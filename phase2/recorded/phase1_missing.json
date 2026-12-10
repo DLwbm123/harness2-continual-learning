@@ -1,0 +1,67 @@
+[
+  {
+    "case": "cents",
+    "arm": "direct",
+    "events": [
+      "step_start",
+      "text",
+      "step_finish"
+    ],
+    "stop": [
+      "stop"
+    ],
+    "message": "I'll read the request.md file to understand the instructions and then complete the task.\n\n<function=read>\n<parameter=filePath>\nworkspace/request.md\n</parameter>\n</function>\n</tool_call>"
+  },
+  {
+    "case": "cents",
+    "arm": "natural",
+    "events": [
+      "step_start",
+      "text",
+      "step_finish"
+    ],
+    "stop": [
+      "stop"
+    ],
+    "message": "I'll read the request.md file to understand the instructions and then complete the task.\n\n<function=read>\n<parameter=filePath>\nworkspace/request.md\n</parameter>\n</function>\n</tool_call>"
+  },
+  {
+    "case": "debits",
+    "arm": "natural",
+    "events": [
+      "step_start",
+      "text",
+      "step_finish"
+    ],
+    "stop": [
+      "stop"
+    ],
+    "message": "I'll read the request.md file to understand the instructions and then complete the task.\n\n<function=read>\n<parameter=filePath>\nworkspace/request.md\n</parameter>\n</function>\n</tool_call>"
+  },
+  {
+    "case": "positive",
+    "arm": "natural",
+    "events": [
+      "step_start",
+      "text",
+      "step_finish"
+    ],
+    "stop": [
+      "stop"
+    ],
+    "message": "I'll read the request.md file to understand the instructions and complete the task.\n\n<function=read>\n<parameter=filePath>\nworkspace/request.md\n</parameter>\n</function>\n</tool_call>"
+  },
+  {
+    "case": "reordered",
+    "arm": "base",
+    "events": [
+      "step_start",
+      "text",
+      "step_finish"
+    ],
+    "stop": [
+      "stop"
+    ],
+    "message": "I'll read the request.md file to understand the instructions and then complete the task.\n\n<function=read>\n<parameter=filePath>\nworkspace/request.md\n</parameter>\n</function>\n</tool_call>"
+  }
+]

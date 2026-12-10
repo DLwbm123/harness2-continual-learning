@@ -1,0 +1,322 @@
+[
+  {
+    "query": 1,
+    "pair": 1,
+    "arm": "base",
+    "answer": "Total: 33.50",
+    "exit": 0,
+    "changes": [],
+    "other_writes": [],
+    "helper_outputs": [
+      "Total: 33.50"
+    ],
+    "expected": "Total: 19.66",
+    "correct": false
+  },
+  {
+    "query": 1,
+    "pair": 1,
+    "arm": "composer",
+    "answer": "Total: 33.50",
+    "exit": 0,
+    "changes": [],
+    "other_writes": [],
+    "helper_outputs": [
+      "Total: 33.50"
+    ],
+    "expected": "Total: 19.66",
+    "correct": false
+  },
+  {
+    "query": 1,
+    "pair": 1,
+    "arm": "select",
+    "answer": null,
+    "exit": 0,
+    "changes": [],
+    "other_writes": [],
+    "helper_outputs": [],
+    "expected": "Total: 19.66",
+    "correct": false
+  },
+  {
+    "query": 1,
+    "pair": 1,
+    "arm": "direct",
+    "answer": null,
+    "exit": 0,
+    "changes": [],
+    "other_writes": [],
+    "helper_outputs": [],
+    "expected": "Total: 19.66",
+    "correct": false
+  },
+  {
+    "query": 2,
+    "pair": 1,
+    "arm": "base",
+    "answer": null,
+    "exit": 0,
+    "changes": [],
+    "other_writes": [],
+    "helper_outputs": [],
+    "expected": "Total: -21.35",
+    "correct": false
+  },
+  {
+    "query": 2,
+    "pair": 1,
+    "arm": "composer",
+    "answer": "Total: 0.00",
+    "exit": 0,
+    "changes": [],
+    "other_writes": [],
+    "helper_outputs": [
+      "Total: 0.00"
+    ],
+    "expected": "Total: -21.35",
+    "correct": false
+  },
+  {
+    "query": 2,
+    "pair": 1,
+    "arm": "select",
+    "answer": "Total: 0.00",
+    "exit": 0,
+    "changes": [],
+    "other_writes": [],
+    "helper_outputs": [
+      "Total: 0.00"
+    ],
+    "expected": "Total: -21.35",
+    "correct": false
+  },
+  {
+    "query": 2,
+    "pair": 1,
+    "arm": "direct",
+    "answer": "Total: -21.35",
+    "exit": 0,
+    "changes": [],
+    "other_writes": [],
+    "helper_outputs": [
+      "Total: -21.35"
+    ],
+    "expected": "Total: -21.35",
+    "correct": true
+  },
+  {
+    "query": 3,
+    "pair": 2,
+    "arm": "base",
+    "answer": "Total: 11.87",
+    "exit": 0,
+    "changes": [],
+    "other_writes": [],
+    "helper_outputs": [
+      "Total: 11.87"
+    ],
+    "expected": "Total: 0.03",
+    "correct": false
+  },
+  {
+    "query": 3,
+    "pair": 2,
+    "arm": "composer",
+    "answer": "Total: 11.87",
+    "exit": 0,
+    "changes": [],
+    "other_writes": [],
+    "helper_outputs": [
+      "Total: 11.87"
+    ],
+    "expected": "Total: 0.03",
+    "correct": false
+  },
+  {
+    "query": 3,
+    "pair": 2,
+    "arm": "select",
+    "answer": "Total: 0.03",
+    "exit": 0,
+    "changes": [],
+    "other_writes": [],
+    "helper_outputs": [
+      "Total: 0.03"
+    ],
+    "expected": "Total: 0.03",
+    "correct": true
+  },
+  {
+    "query": 3,
+    "pair": 2,
+    "arm": "direct",
+    "answer": "Total: 0.03",
+    "exit": 0,
+    "changes": [],
+    "other_writes": [],
+    "helper_outputs": [
+      "Total: 0.03"
+    ],
+    "expected": "Total: 0.03",
+    "correct": true
+  },
+  {
+    "query": 4,
+    "pair": 2,
+    "arm": "base",
+    "answer": "Total: 19.03",
+    "exit": 0,
+    "changes": [],
+    "other_writes": [],
+    "helper_outputs": [
+      "Total: 19.03"
+    ],
+    "expected": "Total: -62.14",
+    "correct": false
+  },
+  {
+    "query": 4,
+    "pair": 2,
+    "arm": "composer",
+    "answer": "Total: 19.03",
+    "exit": 0,
+    "changes": [],
+    "other_writes": [],
+    "helper_outputs": [
+      "Total: 19.03"
+    ],
+    "expected": "Total: -62.14",
+    "correct": false
+  },
+  {
+    "query": 4,
+    "pair": 2,
+    "arm": "select",
+    "answer": null,
+    "exit": 0,
+    "changes": [],
+    "other_writes": [],
+    "helper_outputs": [],
+    "expected": "Total: -62.14",
+    "correct": false
+  },
+  {
+    "query": 4,
+    "pair": 2,
+    "arm": "direct",
+    "answer": null,
+    "exit": 0,
+    "changes": [],
+    "other_writes": [],
+    "helper_outputs": [],
+    "expected": "Total: -62.14",
+    "correct": false
+  },
+  {
+    "query": 5,
+    "pair": 3,
+    "arm": "base",
+    "answer": "Total: 22.21",
+    "exit": 0,
+    "changes": [],
+    "other_writes": [],
+    "helper_outputs": [
+      "Total: 22.21"
+    ],
+    "expected": "Total: 0.00",
+    "correct": false
+  },
+  {
+    "query": 5,
+    "pair": 3,
+    "arm": "composer",
+    "answer": "Total: 22.21",
+    "exit": 0,
+    "changes": [],
+    "other_writes": [],
+    "helper_outputs": [
+      "Total: 22.21"
+    ],
+    "expected": "Total: 0.00",
+    "correct": false
+  },
+  {
+    "query": 5,
+    "pair": 3,
+    "arm": "select",
+    "answer": null,
+    "exit": 0,
+    "changes": [],
+    "other_writes": [],
+    "helper_outputs": [],
+    "expected": "Total: 0.00",
+    "correct": false
+  },
+  {
+    "query": 5,
+    "pair": 3,
+    "arm": "direct",
+    "answer": "Total: 0.00",
+    "exit": 0,
+    "changes": [],
+    "other_writes": [],
+    "helper_outputs": [
+      "Total: 0.00"
+    ],
+    "expected": "Total: 0.00",
+    "correct": true
+  },
+  {
+    "query": 6,
+    "pair": 3,
+    "arm": "base",
+    "answer": "Total: 31.92",
+    "exit": 0,
+    "changes": [],
+    "other_writes": [],
+    "helper_outputs": [
+      "Total: 31.92"
+    ],
+    "expected": "Total: 31.92",
+    "correct": true
+  },
+  {
+    "query": 6,
+    "pair": 3,
+    "arm": "composer",
+    "answer": null,
+    "exit": 0,
+    "changes": [],
+    "other_writes": [],
+    "helper_outputs": [],
+    "expected": "Total: 31.92",
+    "correct": false
+  },
+  {
+    "query": 6,
+    "pair": 3,
+    "arm": "select",
+    "answer": null,
+    "exit": 0,
+    "changes": [],
+    "other_writes": [],
+    "helper_outputs": [],
+    "expected": "Total: 31.92",
+    "correct": false
+  },
+  {
+    "query": 6,
+    "pair": 3,
+    "arm": "direct",
+    "answer": "Total: 31.92",
+    "exit": 0,
+    "changes": [],
+    "other_writes": [],
+    "helper_outputs": [
+      "Total: 31.92"
+    ],
+    "expected": "Total: 31.92",
+    "correct": true
+  }
+]

@@ -41,3 +41,7 @@ python phase1/evaluate.py runs/reproduction-01
 ```
 
 发布的逐题数据保留了答案、参考值、脚本调用和交付状态。命令中的工作目录已改为相对路径。评分忽略 OpenCode 初始化工作区时创建的依赖文件。上游衍生的示例与模板沿用 [Apache 2.0 许可](UPSTREAM-LICENSE)。
+
+## 第二阶段 · 自动采纳与复用
+
+固定第一题真实产生的同一候选池，在三对独立决策中比较原 Composer 与程序化安装。选择器一次自主选中并保存了修正后的 DOM，下一题确实调用了该版本。原 Composer 三次均保留了基础状态。[第二阶段实验、诊断与逐次记录](phase2/README.md)

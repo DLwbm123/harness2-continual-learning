@@ -1,0 +1,186 @@
+[
+  {
+    "block": 1,
+    "task": "net",
+    "order": [
+      "base",
+      "dom1"
+    ],
+    "valid": true,
+    "selected": "dom1",
+    "finish": "stop",
+    "replays": [
+      {
+        "answer": "Total: 11.66",
+        "expected": "Total: 11.66",
+        "correct": true
+      },
+      {
+        "answer": "Total: -10.40",
+        "expected": "Total: -10.40",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "block": 1,
+    "task": "incoming",
+    "order": [
+      "base",
+      "dom1"
+    ],
+    "valid": true,
+    "selected": "base",
+    "finish": "stop",
+    "replays": [
+      {
+        "answer": "Total: 18.37",
+        "expected": "Total: 18.37",
+        "correct": true
+      },
+      {
+        "answer": "Total: 25.78",
+        "expected": "Total: 25.78",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "block": 2,
+    "task": "incoming",
+    "order": [
+      "dom1",
+      "base"
+    ],
+    "valid": true,
+    "selected": "base",
+    "finish": "stop",
+    "replays": [
+      {
+        "answer": "Total: 18.37",
+        "expected": "Total: 18.37",
+        "correct": true
+      },
+      {
+        "answer": "Total: 25.78",
+        "expected": "Total: 25.78",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "block": 2,
+    "task": "net",
+    "order": [
+      "dom1",
+      "base"
+    ],
+    "valid": true,
+    "selected": "dom1",
+    "finish": "stop",
+    "replays": [
+      {
+        "answer": "Total: 11.66",
+        "expected": "Total: 11.66",
+        "correct": true
+      },
+      {
+        "answer": "Total: -10.40",
+        "expected": "Total: -10.40",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "block": 3,
+    "task": "incoming",
+    "order": [
+      "base",
+      "dom1"
+    ],
+    "valid": true,
+    "selected": "base",
+    "finish": "stop",
+    "replays": [
+      {
+        "answer": "Total: 18.37",
+        "expected": "Total: 18.37",
+        "correct": true
+      },
+      {
+        "answer": "Total: 25.78",
+        "expected": "Total: 25.78",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "block": 3,
+    "task": "net",
+    "order": [
+      "base",
+      "dom1"
+    ],
+    "valid": true,
+    "selected": "dom1",
+    "finish": "stop",
+    "replays": [
+      {
+        "answer": "Total: 11.66",
+        "expected": "Total: 11.66",
+        "correct": true
+      },
+      {
+        "answer": "Total: -10.40",
+        "expected": "Total: -10.40",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "block": 4,
+    "task": "net",
+    "order": [
+      "dom1",
+      "base"
+    ],
+    "valid": true,
+    "selected": "dom1",
+    "finish": "stop",
+    "replays": [
+      {
+        "answer": "Total: 11.66",
+        "expected": "Total: 11.66",
+        "correct": true
+      },
+      {
+        "answer": "Total: -10.40",
+        "expected": "Total: -10.40",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "block": 4,
+    "task": "incoming",
+    "order": [
+      "dom1",
+      "base"
+    ],
+    "valid": true,
+    "selected": "base",
+    "finish": "stop",
+    "replays": [
+      {
+        "answer": "Total: 18.37",
+        "expected": "Total: 18.37",
+        "correct": true
+      },
+      {
+        "answer": "Total: 25.78",
+        "expected": "Total: 25.78",
+        "correct": true
+      }
+    ]
+  }
+]
