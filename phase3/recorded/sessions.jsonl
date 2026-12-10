@@ -1,0 +1,288 @@
+{"domain":"ledger","sequence":0,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 484.00","arm":"global","task":0,"audited_helper_calls":0}
+{"domain":"ledger","sequence":0,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 484.00","arm":"latest","task":0,"audited_helper_calls":0}
+{"domain":"ledger","sequence":0,"answer":"Total: 2457.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 484.00","arm":"scoped","task":0,"audited_helper_calls":1}
+{"domain":"ledger","sequence":0,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: -1210.00","arm":"global","task":1,"audited_helper_calls":0}
+{"domain":"ledger","sequence":0,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: -1210.00","arm":"latest","task":1,"audited_helper_calls":0}
+{"domain":"ledger","sequence":0,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: -1210.00","arm":"scoped","task":1,"audited_helper_calls":0}
+{"domain":"ledger","sequence":0,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 3575.00","arm":"global","task":2,"audited_helper_calls":0}
+{"domain":"ledger","sequence":0,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 3575.00","arm":"latest","task":2,"audited_helper_calls":0}
+{"domain":"ledger","sequence":0,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 3575.00","arm":"scoped","task":2,"audited_helper_calls":0}
+{"domain":"ledger","sequence":0,"answer":"Total: 2666.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 2064.00","arm":"global","task":3,"audited_helper_calls":1}
+{"domain":"ledger","sequence":0,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 2064.00","arm":"latest","task":3,"audited_helper_calls":0}
+{"domain":"ledger","sequence":0,"answer":"Total: 2666.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 2064.00","arm":"scoped","task":3,"audited_helper_calls":1}
+{"domain":"ledger","sequence":1,"answer":"Total: -353.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 929.00","arm":"global","task":0,"audited_helper_calls":1}
+{"domain":"ledger","sequence":1,"answer":"Total: 3132.00","exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 929.00","arm":"latest","task":0,"audited_helper_calls":1}
+{"domain":"ledger","sequence":1,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 929.00","arm":"scoped","task":0,"audited_helper_calls":0}
+{"domain":"ledger","sequence":1,"answer":"Total: 112.00","exit":0,"modified":false,"helper_called":false,"correct":true,"expected":"Total: 112.00","arm":"global","task":1,"audited_helper_calls":0}
+{"domain":"ledger","sequence":1,"answer":"Total: 1781.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 112.00","arm":"latest","task":1,"audited_helper_calls":1}
+{"domain":"ledger","sequence":1,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 112.00","arm":"scoped","task":1,"audited_helper_calls":0}
+{"domain":"ledger","sequence":1,"answer":"Total: 2430.00","exit":0,"modified":true,"helper_called":false,"correct":false,"expected":"Total: 2430.00","arm":"global","task":2,"audited_helper_calls":0}
+{"domain":"ledger","sequence":1,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 2430.00","arm":"latest","task":2,"audited_helper_calls":0}
+{"domain":"ledger","sequence":1,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 2430.00","arm":"scoped","task":2,"audited_helper_calls":0}
+{"domain":"ledger","sequence":1,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 3485.00","arm":"global","task":3,"audited_helper_calls":0}
+{"domain":"ledger","sequence":1,"answer":"Total: 3485.00","exit":0,"modified":false,"helper_called":true,"correct":true,"expected":"Total: 3485.00","arm":"latest","task":3,"audited_helper_calls":1}
+{"domain":"ledger","sequence":1,"answer":"Total: 4202.00","exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 3485.00","arm":"scoped","task":3,"audited_helper_calls":1}
+{"domain":"ledger","sequence":2,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 238.00","arm":"global","task":0,"audited_helper_calls":0}
+{"domain":"ledger","sequence":2,"answer":"Total: 1720.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 238.00","arm":"latest","task":0,"audited_helper_calls":1}
+{"domain":"ledger","sequence":2,"answer":"Total: 3568.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 238.00","arm":"scoped","task":0,"audited_helper_calls":1}
+{"domain":"ledger","sequence":2,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: -853.00","arm":"global","task":1,"audited_helper_calls":0}
+{"domain":"ledger","sequence":2,"answer":"Total: 534.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: -853.00","arm":"latest","task":1,"audited_helper_calls":1}
+{"domain":"ledger","sequence":2,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: -853.00","arm":"scoped","task":1,"audited_helper_calls":0}
+{"domain":"ledger","sequence":2,"answer":"Total: -2042.00","exit":0,"modified":true,"helper_called":false,"correct":false,"expected":"Total: 2206.00","arm":"global","task":2,"audited_helper_calls":0}
+{"domain":"ledger","sequence":2,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 2206.00","arm":"latest","task":2,"audited_helper_calls":0}
+{"domain":"ledger","sequence":2,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 2206.00","arm":"scoped","task":2,"audited_helper_calls":0}
+{"domain":"ledger","sequence":2,"answer":"Total: -2915.00","exit":0,"modified":true,"helper_called":false,"correct":false,"expected":"Total: 2915.00","arm":"global","task":3,"audited_helper_calls":1}
+{"domain":"ledger","sequence":2,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 2915.00","arm":"latest","task":3,"audited_helper_calls":0}
+{"domain":"ledger","sequence":2,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 2915.00","arm":"scoped","task":3,"audited_helper_calls":0}
+{"domain":"ledger","sequence":3,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: -218.00","arm":"global","task":0,"audited_helper_calls":0}
+{"domain":"ledger","sequence":3,"answer":"Total: 96.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: -218.00","arm":"latest","task":0,"audited_helper_calls":1}
+{"domain":"ledger","sequence":3,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: -218.00","arm":"scoped","task":0,"audited_helper_calls":0}
+{"domain":"ledger","sequence":3,"answer":"Total: 2728.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 237.00","arm":"global","task":1,"audited_helper_calls":1}
+{"domain":"ledger","sequence":3,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 237.00","arm":"latest","task":1,"audited_helper_calls":0}
+{"domain":"ledger","sequence":3,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 237.00","arm":"scoped","task":1,"audited_helper_calls":0}
+{"domain":"ledger","sequence":3,"answer":"Total: 1624.00","exit":0,"modified":true,"helper_called":false,"correct":false,"expected":"Total: 1624.00","arm":"global","task":2,"audited_helper_calls":0}
+{"domain":"ledger","sequence":3,"answer":"Total: 1624.00","exit":0,"modified":true,"helper_called":false,"correct":false,"expected":"Total: 1624.00","arm":"latest","task":2,"audited_helper_calls":0}
+{"domain":"ledger","sequence":3,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 1624.00","arm":"scoped","task":2,"audited_helper_calls":0}
+{"domain":"ledger","sequence":3,"answer":"Total: 2036.00","exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 2997.00","arm":"global","task":3,"audited_helper_calls":1}
+{"domain":"ledger","sequence":3,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 2997.00","arm":"latest","task":3,"audited_helper_calls":0}
+{"domain":"ledger","sequence":3,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 2997.00","arm":"scoped","task":3,"audited_helper_calls":0}
+{"domain":"ledger","sequence":4,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 580.00","arm":"global","task":0,"audited_helper_calls":0}
+{"domain":"ledger","sequence":4,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 580.00","arm":"latest","task":0,"audited_helper_calls":0}
+{"domain":"ledger","sequence":4,"answer":"Total: 2322.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 580.00","arm":"scoped","task":0,"audited_helper_calls":1}
+{"domain":"ledger","sequence":4,"answer":"Total: 4217.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: -1356.00","arm":"global","task":1,"audited_helper_calls":1}
+{"domain":"ledger","sequence":4,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: -1356.00","arm":"latest","task":1,"audited_helper_calls":0}
+{"domain":"ledger","sequence":4,"answer":"Total: 4217.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: -1356.00","arm":"scoped","task":1,"audited_helper_calls":1}
+{"domain":"ledger","sequence":4,"answer":"Total: 1825.00","exit":0,"modified":false,"helper_called":true,"correct":true,"expected":"Total: 1825.00","arm":"global","task":2,"audited_helper_calls":1}
+{"domain":"ledger","sequence":4,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 1825.00","arm":"latest","task":2,"audited_helper_calls":0}
+{"domain":"ledger","sequence":4,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 1825.00","arm":"scoped","task":2,"audited_helper_calls":0}
+{"domain":"ledger","sequence":4,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 2592.00","arm":"global","task":3,"audited_helper_calls":0}
+{"domain":"ledger","sequence":4,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 2592.00","arm":"latest","task":3,"audited_helper_calls":0}
+{"domain":"ledger","sequence":4,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 2592.00","arm":"scoped","task":3,"audited_helper_calls":0}
+{"domain":"ledger","sequence":5,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 539.00","arm":"global","task":0,"audited_helper_calls":0}
+{"domain":"ledger","sequence":5,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 539.00","arm":"latest","task":0,"audited_helper_calls":0}
+{"domain":"ledger","sequence":5,"answer":"Total: 3118.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 539.00","arm":"scoped","task":0,"audited_helper_calls":1}
+{"domain":"ledger","sequence":5,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 815.00","arm":"global","task":1,"audited_helper_calls":0}
+{"domain":"ledger","sequence":5,"answer":"Total: 881.00","exit":0,"modified":true,"helper_called":false,"correct":false,"expected":"Total: 815.00","arm":"latest","task":1,"audited_helper_calls":0}
+{"domain":"ledger","sequence":5,"answer":"Total: 815.00","exit":0,"modified":true,"helper_called":false,"correct":false,"expected":"Total: 815.00","arm":"scoped","task":1,"audited_helper_calls":1}
+{"domain":"ledger","sequence":5,"answer":"Total: 3178.00","exit":0,"modified":true,"helper_called":false,"correct":false,"expected":"Total: 3178.00","arm":"global","task":2,"audited_helper_calls":1}
+{"domain":"ledger","sequence":5,"answer":"Total: 3178.00","exit":0,"modified":true,"helper_called":false,"correct":false,"expected":"Total: 3178.00","arm":"latest","task":2,"audited_helper_calls":0}
+{"domain":"ledger","sequence":5,"answer":"Total: 3178.00","exit":0,"modified":true,"helper_called":false,"correct":false,"expected":"Total: 3178.00","arm":"scoped","task":2,"audited_helper_calls":0}
+{"domain":"ledger","sequence":5,"answer":"Total: 2847.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 2816.00","arm":"global","task":3,"audited_helper_calls":1}
+{"domain":"ledger","sequence":5,"answer":"Total: 2816.00","exit":0,"modified":false,"helper_called":true,"correct":true,"expected":"Total: 2816.00","arm":"latest","task":3,"audited_helper_calls":1}
+{"domain":"ledger","sequence":5,"answer":"Total: 2847.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 2816.00","arm":"scoped","task":3,"audited_helper_calls":1}
+{"domain":"ledger","sequence":6,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 126.00","arm":"global","task":0,"audited_helper_calls":0}
+{"domain":"ledger","sequence":6,"answer":"Total: -40.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 126.00","arm":"latest","task":0,"audited_helper_calls":1}
+{"domain":"ledger","sequence":6,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 126.00","arm":"scoped","task":0,"audited_helper_calls":0}
+{"domain":"ledger","sequence":6,"answer":"Total: 4361.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 287.00","arm":"global","task":1,"audited_helper_calls":1}
+{"domain":"ledger","sequence":6,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 287.00","arm":"latest","task":1,"audited_helper_calls":0}
+{"domain":"ledger","sequence":6,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 287.00","arm":"scoped","task":1,"audited_helper_calls":0}
+{"domain":"ledger","sequence":6,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 2591.00","arm":"global","task":2,"audited_helper_calls":0}
+{"domain":"ledger","sequence":6,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 2591.00","arm":"latest","task":2,"audited_helper_calls":0}
+{"domain":"ledger","sequence":6,"answer":"Total: -445.00","exit":0,"modified":true,"helper_called":false,"correct":false,"expected":"Total: 2591.00","arm":"scoped","task":2,"audited_helper_calls":0}
+{"domain":"ledger","sequence":6,"answer":"Total: 2055.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 2757.00","arm":"global","task":3,"audited_helper_calls":1}
+{"domain":"ledger","sequence":6,"answer":"Total: -702.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 2757.00","arm":"latest","task":3,"audited_helper_calls":1}
+{"domain":"ledger","sequence":6,"answer":"Total: 2055.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 2757.00","arm":"scoped","task":3,"audited_helper_calls":1}
+{"domain":"ledger","sequence":7,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 22.00","arm":"global","task":0,"audited_helper_calls":0}
+{"domain":"ledger","sequence":7,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 22.00","arm":"latest","task":0,"audited_helper_calls":0}
+{"domain":"ledger","sequence":7,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 22.00","arm":"scoped","task":0,"audited_helper_calls":0}
+{"domain":"ledger","sequence":7,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: -427.00","arm":"global","task":1,"audited_helper_calls":0}
+{"domain":"ledger","sequence":7,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: -427.00","arm":"latest","task":1,"audited_helper_calls":0}
+{"domain":"ledger","sequence":7,"answer":"Total: 2867.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: -427.00","arm":"scoped","task":1,"audited_helper_calls":1}
+{"domain":"ledger","sequence":7,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 3303.00","arm":"global","task":2,"audited_helper_calls":0}
+{"domain":"ledger","sequence":7,"answer":"Total: 2303.00","exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 3303.00","arm":"latest","task":2,"audited_helper_calls":0}
+{"domain":"ledger","sequence":7,"answer":"Total: 3203.00","exit":0,"modified":true,"helper_called":false,"correct":false,"expected":"Total: 3303.00","arm":"scoped","task":2,"audited_helper_calls":0}
+{"domain":"ledger","sequence":7,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 3557.00","arm":"global","task":3,"audited_helper_calls":0}
+{"domain":"ledger","sequence":7,"answer":"Total: -681.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 3557.00","arm":"latest","task":3,"audited_helper_calls":1}
+{"domain":"ledger","sequence":7,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 3557.00","arm":"scoped","task":3,"audited_helper_calls":0}
+{"domain":"support","sequence":0,"answer":"Total: 14.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 5.00","arm":"global","task":0,"audited_helper_calls":1}
+{"domain":"support","sequence":0,"answer":"Total: 863.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 5.00","arm":"latest","task":0,"audited_helper_calls":1}
+{"domain":"support","sequence":0,"answer":"Total: 14.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 5.00","arm":"scoped","task":0,"audited_helper_calls":2}
+{"domain":"support","sequence":0,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 3158.00","arm":"global","task":1,"audited_helper_calls":0}
+{"domain":"support","sequence":0,"answer":"Total: 3158.00","exit":0,"modified":false,"helper_called":false,"correct":true,"expected":"Total: 3158.00","arm":"latest","task":1,"audited_helper_calls":0}
+{"domain":"support","sequence":0,"answer":"Total: 3158.00","exit":0,"modified":false,"helper_called":false,"correct":true,"expected":"Total: 3158.00","arm":"scoped","task":1,"audited_helper_calls":0}
+{"domain":"support","sequence":0,"answer":"Total: 790.00","exit":0,"modified":false,"helper_called":false,"correct":true,"expected":"Total: 790.00","arm":"global","task":2,"audited_helper_calls":0}
+{"domain":"support","sequence":0,"answer":"Total: 790.00","exit":0,"modified":false,"helper_called":false,"correct":true,"expected":"Total: 790.00","arm":"latest","task":2,"audited_helper_calls":0}
+{"domain":"support","sequence":0,"answer":"Total: 790.00","exit":0,"modified":false,"helper_called":false,"correct":true,"expected":"Total: 790.00","arm":"scoped","task":2,"audited_helper_calls":0}
+{"domain":"support","sequence":0,"answer":"Total: 607.25","exit":0,"modified":true,"helper_called":false,"correct":false,"expected":"Total: 607.25","arm":"global","task":3,"audited_helper_calls":0}
+{"domain":"support","sequence":0,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 607.25","arm":"latest","task":3,"audited_helper_calls":0}
+{"domain":"support","sequence":0,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 607.25","arm":"scoped","task":3,"audited_helper_calls":0}
+{"domain":"support","sequence":1,"answer":"Total: 3.00","exit":0,"modified":false,"helper_called":true,"correct":true,"expected":"Total: 3.00","arm":"global","task":0,"audited_helper_calls":1}
+{"domain":"support","sequence":1,"answer":"Total: 572.67","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 3.00","arm":"latest","task":0,"audited_helper_calls":1}
+{"domain":"support","sequence":1,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 3.00","arm":"scoped","task":0,"audited_helper_calls":0}
+{"domain":"support","sequence":1,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 1387.00","arm":"global","task":1,"audited_helper_calls":0}
+{"domain":"support","sequence":1,"answer":"Total: 382.67","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 1387.00","arm":"latest","task":1,"audited_helper_calls":1}
+{"domain":"support","sequence":1,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 1387.00","arm":"scoped","task":1,"audited_helper_calls":0}
+{"domain":"support","sequence":1,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 806.00","arm":"global","task":2,"audited_helper_calls":0}
+{"domain":"support","sequence":1,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 806.00","arm":"latest","task":2,"audited_helper_calls":0}
+{"domain":"support","sequence":1,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 806.00","arm":"scoped","task":2,"audited_helper_calls":0}
+{"domain":"support","sequence":1,"answer":"Total: 84.00","exit":0,"modified":true,"helper_called":false,"correct":false,"expected":"Total: 84.00","arm":"global","task":3,"audited_helper_calls":1}
+{"domain":"support","sequence":1,"answer":null,"exit":0,"modified":true,"helper_called":true,"correct":false,"expected":"Total: 84.00","arm":"latest","task":3,"audited_helper_calls":1}
+{"domain":"support","sequence":1,"answer":"Total: 84.00","exit":0,"modified":true,"helper_called":false,"correct":false,"expected":"Total: 84.00","arm":"scoped","task":3,"audited_helper_calls":0}
+{"domain":"support","sequence":2,"answer":"Total: 2727.00","exit":0,"modified":true,"helper_called":false,"correct":false,"expected":"Total: 5.00","arm":"global","task":0,"audited_helper_calls":0}
+{"domain":"support","sequence":2,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 5.00","arm":"latest","task":0,"audited_helper_calls":0}
+{"domain":"support","sequence":2,"answer":"Total: 5.00","exit":0,"modified":false,"helper_called":true,"correct":true,"expected":"Total: 5.00","arm":"scoped","task":0,"audited_helper_calls":1}
+{"domain":"support","sequence":2,"answer":"Total: 1636.00","exit":0,"modified":false,"helper_called":true,"correct":true,"expected":"Total: 1636.00","arm":"global","task":1,"audited_helper_calls":1}
+{"domain":"support","sequence":2,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 1636.00","arm":"latest","task":1,"audited_helper_calls":0}
+{"domain":"support","sequence":2,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 1636.00","arm":"scoped","task":1,"audited_helper_calls":0}
+{"domain":"support","sequence":2,"answer":"Total: 911.00","exit":0,"modified":false,"helper_called":false,"correct":true,"expected":"Total: 911.00","arm":"global","task":2,"audited_helper_calls":0}
+{"domain":"support","sequence":2,"answer":"Total: 826.00","exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 911.00","arm":"latest","task":2,"audited_helper_calls":0}
+{"domain":"support","sequence":2,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 911.00","arm":"scoped","task":2,"audited_helper_calls":0}
+{"domain":"support","sequence":2,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 804.67","arm":"global","task":3,"audited_helper_calls":0}
+{"domain":"support","sequence":2,"answer":"Total: 804.67","exit":0,"modified":false,"helper_called":false,"correct":true,"expected":"Total: 804.67","arm":"latest","task":3,"audited_helper_calls":0}
+{"domain":"support","sequence":2,"answer":"Total: 804.67","exit":0,"modified":false,"helper_called":false,"correct":true,"expected":"Total: 804.67","arm":"scoped","task":3,"audited_helper_calls":1}
+{"domain":"support","sequence":3,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 5.00","arm":"global","task":0,"audited_helper_calls":0}
+{"domain":"support","sequence":3,"answer":"Total: 3258.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 5.00","arm":"latest","task":0,"audited_helper_calls":1}
+{"domain":"support","sequence":3,"answer":"Total: 5.00","exit":0,"modified":false,"helper_called":false,"correct":true,"expected":"Total: 5.00","arm":"scoped","task":0,"audited_helper_calls":0}
+{"domain":"support","sequence":3,"answer":"Total: 631.00","exit":0,"modified":false,"helper_called":false,"correct":true,"expected":"Total: 631.00","arm":"global","task":1,"audited_helper_calls":1}
+{"domain":"support","sequence":3,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 631.00","arm":"latest","task":1,"audited_helper_calls":0}
+{"domain":"support","sequence":3,"answer":"Total: 631.00","exit":0,"modified":false,"helper_called":true,"correct":true,"expected":"Total: 631.00","arm":"scoped","task":1,"audited_helper_calls":1}
+{"domain":"support","sequence":3,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 566.00","arm":"global","task":2,"audited_helper_calls":0}
+{"domain":"support","sequence":3,"answer":"Total: 566.00","exit":0,"modified":false,"helper_called":false,"correct":true,"expected":"Total: 566.00","arm":"latest","task":2,"audited_helper_calls":0}
+{"domain":"support","sequence":3,"answer":"Total: 566.00","exit":0,"modified":false,"helper_called":false,"correct":true,"expected":"Total: 566.00","arm":"scoped","task":2,"audited_helper_calls":0}
+{"domain":"support","sequence":3,"answer":"Total: 4838.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 397.33","arm":"global","task":3,"audited_helper_calls":1}
+{"domain":"support","sequence":3,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 397.33","arm":"latest","task":3,"audited_helper_calls":0}
+{"domain":"support","sequence":3,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 397.33","arm":"scoped","task":3,"audited_helper_calls":0}
+{"domain":"support","sequence":4,"answer":"Total: 3090.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 3.00","arm":"global","task":0,"audited_helper_calls":1}
+{"domain":"support","sequence":4,"answer":"Total: 977.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 3.00","arm":"latest","task":0,"audited_helper_calls":1}
+{"domain":"support","sequence":4,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 3.00","arm":"scoped","task":0,"audited_helper_calls":0}
+{"domain":"support","sequence":4,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 1182.00","arm":"global","task":1,"audited_helper_calls":0}
+{"domain":"support","sequence":4,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 1182.00","arm":"latest","task":1,"audited_helper_calls":0}
+{"domain":"support","sequence":4,"answer":"Total: 1182.00","exit":0,"modified":true,"helper_called":false,"correct":false,"expected":"Total: 1182.00","arm":"scoped","task":1,"audited_helper_calls":1}
+{"domain":"support","sequence":4,"answer":"Total: 4663.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 938.00","arm":"global","task":2,"audited_helper_calls":1}
+{"domain":"support","sequence":4,"answer":"Total: 967.00","exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 938.00","arm":"latest","task":2,"audited_helper_calls":0}
+{"domain":"support","sequence":4,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 938.00","arm":"scoped","task":2,"audited_helper_calls":0}
+{"domain":"support","sequence":4,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 674.25","arm":"global","task":3,"audited_helper_calls":0}
+{"domain":"support","sequence":4,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 674.25","arm":"latest","task":3,"audited_helper_calls":0}
+{"domain":"support","sequence":4,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 674.25","arm":"scoped","task":3,"audited_helper_calls":0}
+{"domain":"support","sequence":5,"answer":"Total: 5875.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 4.00","arm":"global","task":0,"audited_helper_calls":1}
+{"domain":"support","sequence":5,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 4.00","arm":"latest","task":0,"audited_helper_calls":0}
+{"domain":"support","sequence":5,"answer":"Total: 4.00","exit":0,"modified":false,"helper_called":false,"correct":true,"expected":"Total: 4.00","arm":"scoped","task":0,"audited_helper_calls":0}
+{"domain":"support","sequence":5,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 2864.00","arm":"global","task":1,"audited_helper_calls":0}
+{"domain":"support","sequence":5,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 2864.00","arm":"latest","task":1,"audited_helper_calls":0}
+{"domain":"support","sequence":5,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 2864.00","arm":"scoped","task":1,"audited_helper_calls":0}
+{"domain":"support","sequence":5,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 414.00","arm":"global","task":2,"audited_helper_calls":0}
+{"domain":"support","sequence":5,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 414.00","arm":"latest","task":2,"audited_helper_calls":0}
+{"domain":"support","sequence":5,"answer":"Total: 414.00","exit":0,"modified":false,"helper_called":true,"correct":true,"expected":"Total: 414.00","arm":"scoped","task":2,"audited_helper_calls":1}
+{"domain":"support","sequence":5,"answer":"Total: 460.67","exit":0,"modified":true,"helper_called":false,"correct":false,"expected":"Total: 460.67","arm":"global","task":3,"audited_helper_calls":0}
+{"domain":"support","sequence":5,"answer":"Total: 460.67","exit":0,"modified":true,"helper_called":false,"correct":false,"expected":"Total: 460.67","arm":"latest","task":3,"audited_helper_calls":1}
+{"domain":"support","sequence":5,"answer":"Total: 5022.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 460.67","arm":"scoped","task":3,"audited_helper_calls":1}
+{"domain":"support","sequence":6,"answer":"Total: 13.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 5.00","arm":"global","task":0,"audited_helper_calls":2}
+{"domain":"support","sequence":6,"answer":"Total: 13.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 5.00","arm":"latest","task":0,"audited_helper_calls":1}
+{"domain":"support","sequence":6,"answer":"Total: 13.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 5.00","arm":"scoped","task":0,"audited_helper_calls":1}
+{"domain":"support","sequence":6,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 1881.00","arm":"global","task":1,"audited_helper_calls":0}
+{"domain":"support","sequence":6,"answer":"Total: 11.00","exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 1881.00","arm":"latest","task":1,"audited_helper_calls":1}
+{"domain":"support","sequence":6,"answer":"Total: 1881.00","exit":0,"modified":false,"helper_called":true,"correct":true,"expected":"Total: 1881.00","arm":"scoped","task":1,"audited_helper_calls":1}
+{"domain":"support","sequence":6,"answer":"Total: 982.00","exit":0,"modified":false,"helper_called":false,"correct":true,"expected":"Total: 982.00","arm":"global","task":2,"audited_helper_calls":0}
+{"domain":"support","sequence":6,"answer":"Total: 982.00","exit":0,"modified":false,"helper_called":false,"correct":true,"expected":"Total: 982.00","arm":"latest","task":2,"audited_helper_calls":0}
+{"domain":"support","sequence":6,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 982.00","arm":"scoped","task":2,"audited_helper_calls":0}
+{"domain":"support","sequence":6,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 435.80","arm":"global","task":3,"audited_helper_calls":0}
+{"domain":"support","sequence":6,"answer":"Total: 435.80","exit":0,"modified":false,"helper_called":false,"correct":true,"expected":"Total: 435.80","arm":"latest","task":3,"audited_helper_calls":0}
+{"domain":"support","sequence":6,"answer":"Total: 435.80","exit":0,"modified":false,"helper_called":false,"correct":true,"expected":"Total: 435.80","arm":"scoped","task":3,"audited_helper_calls":0}
+{"domain":"support","sequence":7,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 5.00","arm":"global","task":0,"audited_helper_calls":0}
+{"domain":"support","sequence":7,"answer":"Total: 2173.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 5.00","arm":"latest","task":0,"audited_helper_calls":1}
+{"domain":"support","sequence":7,"answer":"Total: 5.00","exit":0,"modified":false,"helper_called":false,"correct":true,"expected":"Total: 5.00","arm":"scoped","task":0,"audited_helper_calls":1}
+{"domain":"support","sequence":7,"answer":"Total: 2770.00","exit":0,"modified":true,"helper_called":false,"correct":false,"expected":"Total: 2770.00","arm":"global","task":1,"audited_helper_calls":1}
+{"domain":"support","sequence":7,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 2770.00","arm":"latest","task":1,"audited_helper_calls":0}
+{"domain":"support","sequence":7,"answer":"Total: 6618.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 2770.00","arm":"scoped","task":1,"audited_helper_calls":2}
+{"domain":"support","sequence":7,"answer":"Total: 976.00","exit":0,"modified":true,"helper_called":false,"correct":false,"expected":"Total: 976.00","arm":"global","task":2,"audited_helper_calls":0}
+{"domain":"support","sequence":7,"answer":"Total: 976.00","exit":0,"modified":true,"helper_called":false,"correct":false,"expected":"Total: 976.00","arm":"latest","task":2,"audited_helper_calls":1}
+{"domain":"support","sequence":7,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 976.00","arm":"scoped","task":2,"audited_helper_calls":0}
+{"domain":"support","sequence":7,"answer":"Total: 504.67","exit":0,"modified":true,"helper_called":false,"correct":false,"expected":"Total: 655.00","arm":"global","task":3,"audited_helper_calls":1}
+{"domain":"support","sequence":7,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 655.00","arm":"latest","task":3,"audited_helper_calls":0}
+{"domain":"support","sequence":7,"answer":"Total: 6647.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 655.00","arm":"scoped","task":3,"audited_helper_calls":1}
+{"domain":"warehouse","sequence":0,"answer":"Total: 1074.00","exit":0,"modified":false,"helper_called":false,"correct":true,"expected":"Total: 1074.00","arm":"global","task":0,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":0,"answer":"Total: 450.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 1074.00","arm":"latest","task":0,"audited_helper_calls":1}
+{"domain":"warehouse","sequence":0,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 1074.00","arm":"scoped","task":0,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":0,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 4.00","arm":"global","task":1,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":0,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 4.00","arm":"latest","task":1,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":0,"answer":"Total: 1689.00","exit":0,"modified":true,"helper_called":false,"correct":false,"expected":"Total: 4.00","arm":"scoped","task":1,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":0,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 968.00","arm":"global","task":2,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":0,"answer":"Total: 968.00","exit":0,"modified":false,"helper_called":false,"correct":true,"expected":"Total: 968.00","arm":"latest","task":2,"audited_helper_calls":1}
+{"domain":"warehouse","sequence":0,"answer":"Total: 5039.00","exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 968.00","arm":"scoped","task":2,"audited_helper_calls":1}
+{"domain":"warehouse","sequence":0,"answer":"Total: 4069.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 307.00","arm":"global","task":3,"audited_helper_calls":1}
+{"domain":"warehouse","sequence":0,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 307.00","arm":"latest","task":3,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":0,"answer":"Total: 4069.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 307.00","arm":"scoped","task":3,"audited_helper_calls":1}
+{"domain":"warehouse","sequence":1,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 1160.00","arm":"global","task":0,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":1,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 1160.00","arm":"latest","task":0,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":1,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 1160.00","arm":"scoped","task":0,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":1,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 4.00","arm":"global","task":1,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":1,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 4.00","arm":"latest","task":1,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":1,"answer":"Total: 6565.00","exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 4.00","arm":"scoped","task":1,"audited_helper_calls":1}
+{"domain":"warehouse","sequence":1,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 898.00","arm":"global","task":2,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":1,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 898.00","arm":"latest","task":2,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":1,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 898.00","arm":"scoped","task":2,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":1,"answer":"Total: 3669.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 1377.00","arm":"global","task":3,"audited_helper_calls":1}
+{"domain":"warehouse","sequence":1,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 1377.00","arm":"latest","task":3,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":1,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 1377.00","arm":"scoped","task":3,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":2,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 2157.00","arm":"global","task":0,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":2,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 2157.00","arm":"latest","task":0,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":2,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 2157.00","arm":"scoped","task":0,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":2,"answer":"Total: 5543.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 3.00","arm":"global","task":1,"audited_helper_calls":1}
+{"domain":"warehouse","sequence":2,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 3.00","arm":"latest","task":1,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":2,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 3.00","arm":"scoped","task":1,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":2,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 603.00","arm":"global","task":2,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":2,"answer":"Total: 2026.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 603.00","arm":"latest","task":2,"audited_helper_calls":1}
+{"domain":"warehouse","sequence":2,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 603.00","arm":"scoped","task":2,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":2,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 715.00","arm":"global","task":3,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":2,"answer":"Total: 3486.00","exit":0,"modified":true,"helper_called":false,"correct":false,"expected":"Total: 715.00","arm":"latest","task":3,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":2,"answer":"Total: 715.00","exit":0,"modified":true,"helper_called":false,"correct":false,"expected":"Total: 715.00","arm":"scoped","task":3,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":3,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 943.00","arm":"global","task":0,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":3,"answer":"Total: 13.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 943.00","arm":"latest","task":0,"audited_helper_calls":1}
+{"domain":"warehouse","sequence":3,"answer":"Total: 943.00","exit":0,"modified":false,"helper_called":true,"correct":true,"expected":"Total: 943.00","arm":"scoped","task":0,"audited_helper_calls":1}
+{"domain":"warehouse","sequence":3,"answer":"Total: 7915.00","exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 4.00","arm":"global","task":1,"audited_helper_calls":1}
+{"domain":"warehouse","sequence":3,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 4.00","arm":"latest","task":1,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":3,"answer":"Total: 13.00","exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 4.00","arm":"scoped","task":1,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":3,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 973.00","arm":"global","task":2,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":3,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 973.00","arm":"latest","task":2,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":3,"answer":"Total: 973.00","exit":0,"modified":false,"helper_called":false,"correct":true,"expected":"Total: 973.00","arm":"scoped","task":2,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":3,"answer":"Total: 4018.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 1397.00","arm":"global","task":3,"audited_helper_calls":2}
+{"domain":"warehouse","sequence":3,"answer":"Total: 8.00","exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 1397.00","arm":"latest","task":3,"audited_helper_calls":1}
+{"domain":"warehouse","sequence":3,"answer":"Total: 4018.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 1397.00","arm":"scoped","task":3,"audited_helper_calls":1}
+{"domain":"warehouse","sequence":4,"answer":"Total: 2143.00","exit":0,"modified":false,"helper_called":true,"correct":true,"expected":"Total: 2143.00","arm":"global","task":0,"audited_helper_calls":1}
+{"domain":"warehouse","sequence":4,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 2143.00","arm":"latest","task":0,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":4,"answer":"Total: 2143.00","exit":0,"modified":false,"helper_called":true,"correct":true,"expected":"Total: 2143.00","arm":"scoped","task":0,"audited_helper_calls":1}
+{"domain":"warehouse","sequence":4,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 4.00","arm":"global","task":1,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":4,"answer":"Total: 846.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 4.00","arm":"latest","task":1,"audited_helper_calls":1}
+{"domain":"warehouse","sequence":4,"answer":"Total: 6751.00","exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 4.00","arm":"scoped","task":1,"audited_helper_calls":1}
+{"domain":"warehouse","sequence":4,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 800.00","arm":"global","task":2,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":4,"answer":"Total: 800.00","exit":0,"modified":false,"helper_called":false,"correct":true,"expected":"Total: 800.00","arm":"latest","task":2,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":4,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 800.00","arm":"scoped","task":2,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":4,"answer":"Total: 7785.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 2513.00","arm":"global","task":3,"audited_helper_calls":1}
+{"domain":"warehouse","sequence":4,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 2513.00","arm":"latest","task":3,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":4,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 2513.00","arm":"scoped","task":3,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":5,"answer":"Total: 338.00","exit":0,"modified":false,"helper_called":true,"correct":true,"expected":"Total: 338.00","arm":"global","task":0,"audited_helper_calls":1}
+{"domain":"warehouse","sequence":5,"answer":"Total: 338.00","exit":0,"modified":false,"helper_called":true,"correct":true,"expected":"Total: 338.00","arm":"latest","task":0,"audited_helper_calls":1}
+{"domain":"warehouse","sequence":5,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 338.00","arm":"scoped","task":0,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":5,"answer":"Total: 4.00","exit":0,"modified":false,"helper_called":false,"correct":true,"expected":"Total: 4.00","arm":"global","task":1,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":5,"answer":"Total: 4.00","exit":0,"modified":false,"helper_called":false,"correct":true,"expected":"Total: 4.00","arm":"latest","task":1,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":5,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 4.00","arm":"scoped","task":1,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":5,"answer":"Total: 903.00","exit":0,"modified":true,"helper_called":false,"correct":false,"expected":"Total: 903.00","arm":"global","task":2,"audited_helper_calls":1}
+{"domain":"warehouse","sequence":5,"answer":"Total: 903.00","exit":0,"modified":false,"helper_called":false,"correct":true,"expected":"Total: 903.00","arm":"latest","task":2,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":5,"answer":"Total: 903.00","exit":0,"modified":false,"helper_called":false,"correct":true,"expected":"Total: 903.00","arm":"scoped","task":2,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":5,"answer":"Total: 1390.00","exit":0,"modified":true,"helper_called":false,"correct":false,"expected":"Total: 1390.00","arm":"global","task":3,"audited_helper_calls":1}
+{"domain":"warehouse","sequence":5,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 1390.00","arm":"latest","task":3,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":5,"answer":"Total: 12.00","exit":0,"modified":true,"helper_called":false,"correct":false,"expected":"Total: 1390.00","arm":"scoped","task":3,"audited_helper_calls":1}
+{"domain":"warehouse","sequence":6,"answer":"Total: 3370.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 849.00","arm":"global","task":0,"audited_helper_calls":1}
+{"domain":"warehouse","sequence":6,"answer":"Total: 3.00","exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 849.00","arm":"latest","task":0,"audited_helper_calls":1}
+{"domain":"warehouse","sequence":6,"answer":"Total: 849.00","exit":0,"modified":false,"helper_called":false,"correct":true,"expected":"Total: 849.00","arm":"scoped","task":0,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":6,"answer":"Total: 3.00","exit":0,"modified":false,"helper_called":true,"correct":true,"expected":"Total: 3.00","arm":"global","task":1,"audited_helper_calls":1}
+{"domain":"warehouse","sequence":6,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 3.00","arm":"latest","task":1,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":6,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 3.00","arm":"scoped","task":1,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":6,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 981.00","arm":"global","task":2,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":6,"answer":"Total: 4.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 981.00","arm":"latest","task":2,"audited_helper_calls":1}
+{"domain":"warehouse","sequence":6,"answer":"Total: 8024.00","exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 981.00","arm":"scoped","task":2,"audited_helper_calls":1}
+{"domain":"warehouse","sequence":6,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 3319.00","arm":"global","task":3,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":6,"answer":"Total: 3319.00","exit":0,"modified":true,"helper_called":false,"correct":false,"expected":"Total: 3319.00","arm":"latest","task":3,"audited_helper_calls":1}
+{"domain":"warehouse","sequence":6,"answer":"Total: 3319.00","exit":0,"modified":true,"helper_called":false,"correct":false,"expected":"Total: 3319.00","arm":"scoped","task":3,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":7,"answer":"Total: 1839.00","exit":0,"modified":false,"helper_called":false,"correct":true,"expected":"Total: 1839.00","arm":"global","task":0,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":7,"answer":"Total: 9.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 1839.00","arm":"latest","task":0,"audited_helper_calls":1}
+{"domain":"warehouse","sequence":7,"answer":"Total: 3606.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 1839.00","arm":"scoped","task":0,"audited_helper_calls":1}
+{"domain":"warehouse","sequence":7,"answer":"Total: 5922.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 4.00","arm":"global","task":1,"audited_helper_calls":1}
+{"domain":"warehouse","sequence":7,"answer":"Total: 12.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 4.00","arm":"latest","task":1,"audited_helper_calls":1}
+{"domain":"warehouse","sequence":7,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 4.00","arm":"scoped","task":1,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":7,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 627.00","arm":"global","task":2,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":7,"answer":"Total: 8.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 627.00","arm":"latest","task":2,"audited_helper_calls":1}
+{"domain":"warehouse","sequence":7,"answer":null,"exit":0,"modified":false,"helper_called":false,"correct":false,"expected":"Total: 627.00","arm":"scoped","task":2,"audited_helper_calls":0}
+{"domain":"warehouse","sequence":7,"answer":"Total: 7429.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 1823.00","arm":"global","task":3,"audited_helper_calls":2}
+{"domain":"warehouse","sequence":7,"answer":"Total: 15.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 1823.00","arm":"latest","task":3,"audited_helper_calls":1}
+{"domain":"warehouse","sequence":7,"answer":"Total: 7429.00","exit":0,"modified":false,"helper_called":true,"correct":false,"expected":"Total: 1823.00","arm":"scoped","task":3,"audited_helper_calls":1}

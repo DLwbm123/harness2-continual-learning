@@ -1,0 +1,17 @@
+{
+  "proposal": {
+    "calls": 96,
+    "prompt_tokens": 88032,
+    "completion_tokens": 5895
+  },
+  "repair": {
+    "calls": 37,
+    "prompt_tokens": 13069,
+    "completion_tokens": 4018
+  },
+  "global": {
+    "calls": 85,
+    "prompt_tokens": 202826,
+    "completion_tokens": 32665
+  }
+}
