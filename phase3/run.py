@@ -90,9 +90,10 @@ def objective(domain,task,e):
     return format(value.quantize(Decimal(".01"),rounding=ROUND_HALF_UP),".2f")
 
 def schema(domain):
-    return ('Emit JSON only. One rule has {"when":[["keyword"],["word one","word two"]],'
+    return ('Emit one JSON object only. One rule takes two fields: when and action. Shape example for a '
+        'different task: {"when":[["urgent"],["highest","priority"]],'
         '"action":["sum","*","any"]}. A rule matches if any clause has all lower-case literal substrings '
-        'in the request. Earlier rules win. Use short discriminating stems and synonyms. Up to 24 clauses per rule. '
+        'in the request. Earlier rules win. Use short discriminating stems and synonyms. Use 1 to 24 alternative clauses; each clause MUST have 1 to 4 nonempty lowercase fragments, each at most 70 characters. Synonyms belong in separate single-fragment clauses. Never copy literal placeholders. '
         'An action has [reduction, status filter, sign filter]. Reductions: sum, abs_sum, count, max, mean. '
         'Status filter: * or '+", ".join(DOMAINS[domain][1])+'. Sign: any, positive, negative. '
         'No task IDs or external answer keys. Input numeric field '+DOMAINS[domain][0]+'. ')
