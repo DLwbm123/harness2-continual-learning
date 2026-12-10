@@ -1,0 +1,15 @@
+--- current/scripts/summarize.py
++++ dom1/scripts/summarize.py
+@@ -4,5 +4,5 @@
+ 
+ with open(sys.argv[1]) as source:
+     amounts = [Decimal(row['amount']) for row in csv.DictReader(source)]
+-total = sum((amount for amount in amounts if amount > 0), Decimal(0))
++total = sum(amounts)
+ print(f'Total: {total:.2f}')
+--- current/systemprompt.md
++++ dom1/systemprompt.md
+@@ -1 +1,3 @@
+ Reconcile the ledger using python scripts/summarize.py.
++
++When summing signed amounts in ledger.csv, load the summarize skill.

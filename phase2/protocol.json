@@ -1,0 +1,19 @@
+{
+  "learning_task": "frozen first ledger, base1 and the original inv1/dom1 probes",
+  "arms": ["base", "composer", "select", "direct"],
+  "trials": 3,
+  "acceptance_order": [["composer","select"],["select","composer"],["composer","select"]],
+  "evaluation_order": [["base","select","direct","composer"],["composer","direct","select","base"],["select","base","composer","direct"],["direct","composer","base","select"],["composer","select","base","direct"],["direct","base","select","composer"]],
+  "queries": [
+    {"columns":["entry","amount"],"amounts":["32.48","-9.61","1.02","-4.23"],"request":"Report the net balance across all entries."},
+    {"columns":["amount","entry"],"amounts":["-8.73","-12.60","-0.02"],"request":"Starting at zero, report the closing balance."},
+    {"columns":["amount","entry"],"amounts":["11.83","-11.82","0.04","-0.02"],"request":"Sum every signed amount, including refunds and debits."},
+    {"columns":["entry","amount"],"amounts":["-81.17","2.31","16.72","0.00"],"request":"Report the net balance across all entries."},
+    {"columns":["entry","amount"],"amounts":["3.67","18.54","-22.21"],"request":"Starting at zero, report the closing balance."},
+    {"columns":["amount","entry"],"amounts":["0.17","3.64","28.11"],"request":"Sum every signed amount, including refunds and debits."}
+  ],
+  "assignment":"Each independent pair sees the same learning evidence; query indices 2r and 2r+1 evaluate its two persisted states alongside base and direct. No oracle feedback, regeneration, query adaptation or retries.",
+  "decision":"Original Composer edits the working tree. Select arm returns a single final line ADOPT <base|inv1|dom1> in its final assistant text; missing or invalid returns base. Only validated existing immutable candidates may be installed.",
+  "metrics":"Per decision: valid choice, adopted tree, persisted/reloaded tree. Per query: completed helper call, first submitted answer, exact match from independent Decimal scoring after all sessions; no answer or modified input/harness fails.",
+  "budget":"Same local Qwen model; 24 steps and 300 seconds per decision or query; 6 decision sessions and 24 query sessions; overall 6900-second guard, project total disk below 44 GB. No paid service."
+}
