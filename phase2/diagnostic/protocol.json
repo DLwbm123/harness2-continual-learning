@@ -1,0 +1,11 @@
+{
+  "purpose": "Exploratory follow-up motivated by file-tool and decision-format failures; isolate local model choice given visible code and actual program output.",
+  "candidate_pool": ["base", "dom1"],
+  "learning_amounts": ["42.71", "-13.06", "3.18"],
+  "requests": {"net": "Add all signed entries to report net change.", "incoming": "Report the sum of incoming credits only, excluding outgoing debits."},
+  "holdout_amounts": [["-6.71","0.04","18.33"],["22.71","-32.10","3.07","-4.08"]],
+  "sessions": "Two requests x two opaque candidate orders x two repeats, 8 independent local model calls; interleave requests, reverse semantic order on even blocks. Same learning ledger and candidate outputs in both requests.",
+  "decision": "No grader or reference answer in the prompt. Return one final line ADOPT A or ADOPT B. Unparseable decisions fall back to base, and count as invalid even if fallback behaves correctly.",
+  "evaluation": "After all decisions, run the installed helper unchanged on both unseen amount vectors. Score against the appropriate Decimal total for each request. These are deterministic helper replays, not agent rollouts. Report request-stratified choices and ordering.",
+  "budget": "8 local solver-free decision calls, temperature 0.4, top_p 0.95, max_tokens 512. Same FP8 model. No interventions during the run."
+}
