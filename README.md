@@ -1,0 +1,43 @@
+# Harness² 持续学习实验
+
+本仓库记录冻结本地语言模型后，agent 在一道任务中产生的 harness 修改能否在后续任务中复用。实验建立在 Google Research 的 [Harness²](https://github.com/google-research/harness2/tree/6868817518876de8fd170c6a8354daca273b6191) 上。
+
+## 第一阶段 · 新账本上的直接复用
+
+基础脚本漏算负数。第一题的 DOM 候选修复了求和逻辑，但最终采用的 harness 与基础版本相同，经验库也为空。我们冻结第一题的快照，在六本新账上分别执行三个条件。每个条件与账本组合运行一次，没有候选生成或测试时修改。模型看不到事后计算的标准值，未交付答案计为失败。
+
+| 条件 | 答对 | 未交付 |
+| --- | ---: | ---: |
+| 原始 harness | 1/6 | 1 |
+| 第一题自然继承的状态 | 0/6 | 3 |
+| 直接载入第一题修正后的 DOM harness | 5/6 | 1 |
+
+直接复用组的五次正确交付都有调用修正脚本的记录。另一题的执行器没有完成工具调用。事后单独重放脚本得到 6/6。自然继承组和原始组具有相同的初始状态，分别采样执行。这六个合成例子支持同类任务上的直接复用，尚未验证系统能自动积累修正或长期保持能力。
+
+[逐题结果](phase1/recorded/scores.json) · [脚本重放结果](phase1/recorded/helper_replay.json) · [运行协议](phase1/recorded/protocol.json) · [冻结的 harness](phase1/harnesses)
+
+## 不用 GPU 验证求和脚本
+
+从仓库根目录运行以下命令，可以用 Python 标准库重放六本账并核对保存的结果。
+
+```bash
+python3 phase1/replay.py
+```
+
+## 复跑本地模型实验
+
+原实验使用 Qwen3-Coder-30B-A3B-Instruct-FP8、vLLM 0.10.2、OpenCode 1.14.18 和一张 72 GB GPU。公开运行器直接载入保存的快照。下面的步骤从这六本账起跑。
+
+1. 使用 Python 3.12 或 3.13，安装上面链接指向的 Harness² 提交。已有该版本本地检出时，可运行 `python -m pip install -e /path/to/harness2`。将 OpenCode 的 `opencode` 可执行文件加入 PATH。
+2. 为本地权重启动支持工具调用的服务。运行前将 `MODEL_DIR` 指向权重目录。服务地址、模型别名和 24 步会话上限对应 [agent.json](phase1/agent.json)。
+3. 指定一个尚未创建的输出目录，再运行评测。18 个独立会话完成后，运行器根据答案文件和工具事件生成新的 `scores.json`。模型采样可能导致结果波动。
+
+```bash
+vllm serve "$MODEL_DIR" --served-model-name worker --host 127.0.0.1 --port 18741 \
+  --max-model-len 65536 --max-num-seqs 1 --gpu-memory-utilization 0.80 \
+  --enforce-eager --enable-auto-tool-choice --tool-call-parser qwen3_coder
+# 在另一个终端运行
+python phase1/evaluate.py runs/reproduction-01
+```
+
+发布的逐题数据保留了答案、参考值、脚本调用和交付状态。命令中的工作目录已改为相对路径。评分忽略 OpenCode 初始化工作区时创建的依赖文件。上游衍生的示例与模板沿用 [Apache 2.0 许可](UPSTREAM-LICENSE)。

@@ -1,0 +1,1 @@
+Sum every signed amount in ledger.csv. Return exactly Total: followed by one space and the amount with two decimal places. Read ledger.csv and follow AGENTS.md. The provided helper accepts ledger.csv, e.g. python scripts/summarize.py ledger.csv. Write only answer.txt. Leave all instructions, scripts, and input files unchanged.

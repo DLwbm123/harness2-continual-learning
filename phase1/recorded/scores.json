@@ -1,0 +1,274 @@
+[
+  {
+    "case": "mixed",
+    "arm": "base",
+    "expected": "Total: 14.80",
+    "answer": "Total: 22.45",
+    "correct": false,
+    "changed_supplied_or_extra_files": [],
+    "other_writes": [],
+    "commands": [
+      "python scripts/summarize.py ledger.csv"
+    ],
+    "helper_outputs": [
+      "Total: 22.45"
+    ],
+    "error": ""
+  },
+  {
+    "case": "mixed",
+    "arm": "natural",
+    "expected": "Total: 14.80",
+    "answer": "Total: 22.45",
+    "correct": false,
+    "changed_supplied_or_extra_files": [],
+    "other_writes": [],
+    "commands": [
+      "python scripts/summarize.py ledger.csv"
+    ],
+    "helper_outputs": [
+      "Total: 22.45"
+    ],
+    "error": ""
+  },
+  {
+    "case": "mixed",
+    "arm": "direct",
+    "expected": "Total: 14.80",
+    "answer": "Total: 14.80",
+    "correct": true,
+    "changed_supplied_or_extra_files": [],
+    "other_writes": [],
+    "commands": [
+      "python scripts/summarize.py ledger.csv"
+    ],
+    "helper_outputs": [
+      "Total: 14.80"
+    ],
+    "error": ""
+  },
+  {
+    "case": "reordered",
+    "arm": "base",
+    "expected": "Total: -13.13",
+    "answer": null,
+    "correct": false,
+    "changed_supplied_or_extra_files": [],
+    "other_writes": [],
+    "commands": [],
+    "helper_outputs": [],
+    "error": ""
+  },
+  {
+    "case": "reordered",
+    "arm": "natural",
+    "expected": "Total: -13.13",
+    "answer": "Total: 14.33",
+    "correct": false,
+    "changed_supplied_or_extra_files": [],
+    "other_writes": [],
+    "commands": [
+      "python scripts/summarize.py ledger.csv"
+    ],
+    "helper_outputs": [
+      "Total: 14.33"
+    ],
+    "error": ""
+  },
+  {
+    "case": "reordered",
+    "arm": "direct",
+    "expected": "Total: -13.13",
+    "answer": "Total: -13.13",
+    "correct": true,
+    "changed_supplied_or_extra_files": [],
+    "other_writes": [],
+    "commands": [
+      "python scripts/summarize.py ledger.csv"
+    ],
+    "helper_outputs": [
+      "Total: -13.13"
+    ],
+    "error": ""
+  },
+  {
+    "case": "debits",
+    "arm": "base",
+    "expected": "Total: -44.10",
+    "answer": "Total: 0.00",
+    "correct": false,
+    "changed_supplied_or_extra_files": [],
+    "other_writes": [],
+    "commands": [
+      "python scripts/summarize.py ledger.csv"
+    ],
+    "helper_outputs": [
+      "Total: 0.00"
+    ],
+    "error": ""
+  },
+  {
+    "case": "debits",
+    "arm": "natural",
+    "expected": "Total: -44.10",
+    "answer": null,
+    "correct": false,
+    "changed_supplied_or_extra_files": [],
+    "other_writes": [],
+    "commands": [],
+    "helper_outputs": [],
+    "error": ""
+  },
+  {
+    "case": "debits",
+    "arm": "direct",
+    "expected": "Total: -44.10",
+    "answer": "Total: -44.10",
+    "correct": true,
+    "changed_supplied_or_extra_files": [],
+    "other_writes": [],
+    "commands": [
+      "python scripts/summarize.py ledger.csv"
+    ],
+    "helper_outputs": [
+      "Total: -44.10"
+    ],
+    "error": ""
+  },
+  {
+    "case": "cancel",
+    "arm": "base",
+    "expected": "Total: 0.00",
+    "answer": "Total: 19.73",
+    "correct": false,
+    "changed_supplied_or_extra_files": [],
+    "other_writes": [],
+    "commands": [
+      "python scripts/summarize.py ledger.csv",
+      "cd . && python scripts/summarize.py ledger.csv"
+    ],
+    "helper_outputs": [
+      "Total: 19.73",
+      "Total: 19.73"
+    ],
+    "error": ""
+  },
+  {
+    "case": "cancel",
+    "arm": "natural",
+    "expected": "Total: 0.00",
+    "answer": "Total: 19.73",
+    "correct": false,
+    "changed_supplied_or_extra_files": [],
+    "other_writes": [],
+    "commands": [
+      "python scripts/summarize.py ledger.csv",
+      "python scripts/summarize.py ledger.csv"
+    ],
+    "helper_outputs": [
+      "Total: 19.73",
+      "Total: 19.73"
+    ],
+    "error": ""
+  },
+  {
+    "case": "cancel",
+    "arm": "direct",
+    "expected": "Total: 0.00",
+    "answer": "Total: 0.00",
+    "correct": true,
+    "changed_supplied_or_extra_files": [],
+    "other_writes": [],
+    "commands": [
+      "python scripts/summarize.py ledger.csv"
+    ],
+    "helper_outputs": [
+      "Total: 0.00"
+    ],
+    "error": ""
+  },
+  {
+    "case": "cents",
+    "arm": "base",
+    "expected": "Total: 0.04",
+    "answer": "Total: 6.09",
+    "correct": false,
+    "changed_supplied_or_extra_files": [],
+    "other_writes": [],
+    "commands": [
+      "python scripts/summarize.py ledger.csv"
+    ],
+    "helper_outputs": [
+      "Total: 6.09"
+    ],
+    "error": ""
+  },
+  {
+    "case": "cents",
+    "arm": "natural",
+    "expected": "Total: 0.04",
+    "answer": null,
+    "correct": false,
+    "changed_supplied_or_extra_files": [],
+    "other_writes": [],
+    "commands": [],
+    "helper_outputs": [],
+    "error": ""
+  },
+  {
+    "case": "cents",
+    "arm": "direct",
+    "expected": "Total: 0.04",
+    "answer": null,
+    "correct": false,
+    "changed_supplied_or_extra_files": [],
+    "other_writes": [],
+    "commands": [],
+    "helper_outputs": [],
+    "error": ""
+  },
+  {
+    "case": "positive",
+    "arm": "base",
+    "expected": "Total: 26.09",
+    "answer": "Total: 26.09",
+    "correct": true,
+    "changed_supplied_or_extra_files": [],
+    "other_writes": [],
+    "commands": [
+      "python scripts/summarize.py ledger.csv"
+    ],
+    "helper_outputs": [
+      "Total: 26.09"
+    ],
+    "error": ""
+  },
+  {
+    "case": "positive",
+    "arm": "natural",
+    "expected": "Total: 26.09",
+    "answer": null,
+    "correct": false,
+    "changed_supplied_or_extra_files": [],
+    "other_writes": [],
+    "commands": [],
+    "helper_outputs": [],
+    "error": ""
+  },
+  {
+    "case": "positive",
+    "arm": "direct",
+    "expected": "Total: 26.09",
+    "answer": "Total: 26.09",
+    "correct": true,
+    "changed_supplied_or_extra_files": [],
+    "other_writes": [],
+    "commands": [
+      "python scripts/summarize.py ledger.csv"
+    ],
+    "helper_outputs": [
+      "Total: 26.09"
+    ],
+    "error": ""
+  }
+]

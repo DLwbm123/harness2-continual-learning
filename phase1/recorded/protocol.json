@@ -1,0 +1,58 @@
+{
+  "cases_in_order": [
+    "mixed",
+    "reordered",
+    "debits",
+    "cancel",
+    "cents",
+    "positive"
+  ],
+  "arms_in_order": [
+    [
+      "base",
+      "natural",
+      "direct"
+    ],
+    [
+      "base",
+      "direct",
+      "natural"
+    ],
+    [
+      "natural",
+      "base",
+      "direct"
+    ],
+    [
+      "natural",
+      "direct",
+      "base"
+    ],
+    [
+      "direct",
+      "base",
+      "natural"
+    ],
+    [
+      "direct",
+      "natural",
+      "base"
+    ]
+  ],
+  "harnesses": {
+    "base": "base",
+    "natural": "agg1",
+    "direct": "dom1"
+  },
+  "source": "phase1/harnesses",
+  "endpoint": "local only",
+  "agent_steps": 24,
+  "seconds_per_session": 300,
+  "attempts_per_cell": 1,
+  "primary": "exact answer.txt stripped of surrounding whitespace, no changes to supplied files; missing counts as failure",
+  "scoring": "Decimal sum after all sessions",
+  "extras": "trace helper use; report all-positive control separately",
+  "baseline_bytes": 31495094272,
+  "expected_extra_bytes_below": 1000000000,
+  "stop": "18 sessions, 2 hours maximum, 44 GB total project disk guard"
+}
