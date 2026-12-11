@@ -1,0 +1,70 @@
+{
+  "arms": {
+    "current": {
+      "source_immediate": 7,
+      "source_final": 7,
+      "transfer_correct": 2,
+      "intended_route": 29,
+      "exact_selected": 0,
+      "exact_write": 0,
+      "missing_write": 19,
+      "wrong_status": 29,
+      "wrong_operation_or_sign": 0
+    },
+    "retrieved": {
+      "source_immediate": 7,
+      "source_final": 7,
+      "transfer_correct": 1,
+      "intended_route": 22,
+      "exact_selected": 0,
+      "exact_write": 0,
+      "missing_write": 26,
+      "wrong_status": 22,
+      "wrong_operation_or_sign": 1
+    },
+    "global": {
+      "source_immediate": 18,
+      "source_final": 18,
+      "transfer_correct": 22,
+      "intended_route": 22,
+      "exact_selected": 14,
+      "exact_write": 14,
+      "missing_write": 26,
+      "wrong_status": 7,
+      "wrong_operation_or_sign": 1
+    },
+    "scoped": {
+      "source_immediate": 18,
+      "source_final": 18,
+      "transfer_correct": 22,
+      "intended_route": 22,
+      "exact_selected": 21,
+      "exact_write": 21,
+      "missing_write": 26,
+      "wrong_status": 0,
+      "wrong_operation_or_sign": 1
+    }
+  },
+  "paired": [
+    0.4375,
+    0.3125,
+    0.5625
+  ],
+  "costs": {
+    "current": {
+      "calls": 96,
+      "input_tokens": 94457,
+      "output_tokens": 6587
+    },
+    "retrieved": {
+      "calls": 48,
+      "input_tokens": 49640,
+      "output_tokens": 3947
+    },
+    "routing": {
+      "calls": 58,
+      "input_tokens": 8904,
+      "output_tokens": 117
+    }
+  }
+}
