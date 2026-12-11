@@ -1,0 +1,5 @@
+{
+ "ledger":["Using cleared postings only, give the balance including both credit and debit amounts.","For the pending part of this account, report the total after offsets.","Give the total received across all entries by adding only amounts above zero.","Across every status, add the sizes of all negative postings and express the result as a positive number."],
+ "warehouse":["Total the quantities for inventory rows assigned to damaged stock.","How many lot records have the status shipped, including any with zero units?","For the received records, what is the highest quantity recorded on a single lot?","Report the overall quantity that the rows designated shipped account for."],
+ "support":["Count the ticket records still in open status, regardless of their duration.","Sum the recorded minutes spent on tickets in escalated status.","Find the highest number of minutes recorded for any resolved ticket.","Find the mean of the recorded minutes for all resolved tickets, including zero-minute tickets."]
+}
