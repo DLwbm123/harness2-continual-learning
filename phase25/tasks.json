@@ -1,0 +1,20 @@
+{
+ "ledger":[
+  {"action":["sum","void","any"],"learn":["Net the void postings.","Add signed amounts on void records.","Combine all void entries including debits.","Give the balance across postings marked void."],"test":"After offsetting withdrawals against credits, what balance do the void entries show?"},
+  {"action":["count","cleared","positive"],"learn":["Count cleared credits.","How many cleared amounts exceed zero?","Report the number of incoming cleared postings.","Count the positive entries marked cleared."],"test":"How many cleared postings brought money in?"},
+  {"action":["mean","pending","negative"],"learn":["Average the negative pending amounts, retaining their sign.","Give the signed mean of pending debits.","Average only withdrawals marked pending and keep the negative sign.","Find the mean amount among pending records below zero."],"test":"For pending debits alone, what is their average signed amount?"},
+  {"action":["max","void","any"],"learn":["Find the highest signed void amount.","Largest amount among all void postings?","Take the maximum signed value for void entries.","Report the greatest amount on a void record."],"test":"Among postings marked void, what is the largest value on the signed amount scale?"}
+ ],
+ "warehouse":[
+  {"action":["mean","received","any"],"learn":["Average units per received lot.","Give mean received lot size including zero-unit receipts.","Compute the mean units on received rows.","Average all quantities marked received."],"test":"Across receipts, including empty lots, how many units were there per lot on average?"},
+  {"action":["count","shipped","positive"],"learn":["Count shipped lots with more than zero units.","How many nonempty shipped lots appear?","Count positive-quantity shipped entries.","How many shipped rows report strictly positive units?"],"test":"How many dispatched lots actually contained units?"},
+  {"action":["max","shipped","any"],"learn":["Find the largest shipped lot size.","Give the maximum units on a shipped row.","What was the peak shipped quantity on one record?","Report the highest quantity among shipped lots."],"test":"What size was the single biggest outbound lot recorded as shipped?"},
+  {"action":["count","received","any"],"learn":["Count all received lot records.","How many received rows are listed including empty ones?","Number of received lots regardless of quantity?","Count the entries marked received."],"test":"How many receipt records are there, allowing a receipt to record zero units?"}
+ ],
+ "support":[
+  {"action":["mean","escalated","any"],"learn":["Average minutes per escalated case.","Calculate mean duration of all escalated records.","Include zero durations when averaging escalated cases.","Give mean escalated handling time."],"test":"What was the average number of minutes per escalated ticket across the whole escalated queue?"},
+  {"action":["count","open","positive"],"learn":["Count open tickets with positive logged minutes.","How many open cases have time logged above zero?","Count open entries excluding zero durations.","Number of open records with strictly positive minutes?"],"test":"How many still-open tickets have at least some time recorded?"},
+  {"action":["sum","resolved","any"],"learn":["Total the minutes on resolved tickets.","Add recorded durations across resolved cases.","Give combined minutes spent on resolved cases.","Sum time on all records marked resolved."],"test":"Across tickets marked resolved, how many minutes of handling time are recorded altogether?"},
+  {"action":["max","open","any"],"learn":["Find the longest open ticket duration.","Give the maximum minutes on an open ticket.","What is the largest duration among open cases?","Report peak time for a single open case."],"test":"Among cases still open, how much time has the longest one taken?"}
+ ]
+}
