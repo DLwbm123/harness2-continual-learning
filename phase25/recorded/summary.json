@@ -1,0 +1,66 @@
+{
+  "arms": {
+    "verified": {
+      "immediate_correct": 51,
+      "final_correct": 66,
+      "older_final_correct": 49,
+      "exact_selected": 66,
+      "exact_writes": 69
+    },
+    "random": {
+      "immediate_correct": 39,
+      "final_correct": 48,
+      "older_final_correct": 37,
+      "exact_selected": 45,
+      "exact_writes": 47
+    },
+    "adaptive": {
+      "immediate_correct": 36,
+      "final_correct": 45,
+      "older_final_correct": 34,
+      "exact_selected": 42,
+      "exact_writes": 44
+    }
+  },
+  "paired": [
+    -0.03125,
+    -0.0625,
+    -0.010416666666666666
+  ],
+  "coverage": 94,
+  "costs": {
+    "joint": {
+      "calls": 96,
+      "input_tokens": 90150,
+      "output_tokens": 5921
+    },
+    "fields": {
+      "calls": 576,
+      "input_tokens": 57952,
+      "output_tokens": 1152
+    },
+    "logical_random": {
+      "calls": 150,
+      "input_tokens": 24753,
+      "output_tokens": 300,
+      "seconds": 16.526972577907145
+    },
+    "logical_adaptive": {
+      "calls": 150,
+      "input_tokens": 24757,
+      "output_tokens": 300,
+      "seconds": 16.502439009957016
+    },
+    "physical_probes": {
+      "calls": 201,
+      "input_tokens": 33276,
+      "output_tokens": 402,
+      "seconds": 22.079241794534028
+    },
+    "routing": {
+      "calls": 92,
+      "input_tokens": 19911,
+      "output_tokens": 228
+    }
+  }
+}
