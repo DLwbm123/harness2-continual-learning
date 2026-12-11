@@ -1,0 +1,5 @@
+{
+ "ledger":["Across postings marked cleared, what is the net signed total?","Across postings with pending status, what amount remains when all signs are accounted for?","Add the amounts credited to this account, considering every status and leaving out withdrawals.","How much was withdrawn in total across the account, reported as a nonnegative amount?"],
+ "warehouse":["Looking at damaged lots, report the total number of units listed.","Report how many lines in this stock register describe shipped lots, counting lines rather than units.","Identify the greatest unit quantity among the individual received lots.","Across the shipped lots in this register, how many units are listed in all?"],
+ "support":["How many case records in this log have open status?","Report the accumulated duration in minutes for cases listed as escalated.","For the resolved cases, find the largest duration for an individual case.","Taking all resolved cases together, what is the arithmetic mean of their durations?"]
+}
