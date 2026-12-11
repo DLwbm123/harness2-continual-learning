@@ -1,0 +1,5 @@
+{
+ "ledger":["For the cleared portion of today's book, how much is left after the negative postings offset the positive ones?","Net the credits and debits that are still flagged pending in this ledger.","How much cash is credited across the register if outgoing postings are left out completely?","Put all debit entries together across statuses and tell me the magnitude of the outlay."],
+ "warehouse":["For stock recorded as damaged, how many units were affected altogether?","How many separate dispatch records show up here when a shipped lot counts once?","What is the largest quantity on any one received line of inventory?","Treat every shipped batch as its unit quantity and add the batches together."],
+ "support":["How many cases in this list are marked open at present?","Combine all the minutes on tickets whose status is escalated and give the time total.","Out of the tickets resolved, how many minutes did the longest one require?","For tickets marked resolved, what is the arithmetic average of the handling minutes?"]
+}
