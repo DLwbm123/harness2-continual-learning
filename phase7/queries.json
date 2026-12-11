@@ -1,0 +1,20 @@
+{
+ "ledger":[
+  ["Net the postings whose clearance is finished; what balance do they leave?","Restrict this account statement to cleared entries and reconcile their signed amounts."],
+  ["Within the pending part of the statement, how much remains after offsetting withdrawals against deposits?","Find the net posted amount for transactions still labelled pending."],
+  ["Across the account, how much positive activity was recorded before subtracting any negative lines?","Total just the deposits in the register, including those not yet cleared."],
+  ["If every outgoing payment were expressed without its minus sign, what would they sum to?","How large are debits in total across the entire statement, expressed as a magnitude?"]
+ ],
+ "warehouse":[
+  ["What is the combined unit quantity of all lots assigned to damaged stock?","How many pieces of inventory are represented by lines with damage status?"],
+  ["Count the lots on the shipped side, treating a small and a large consignment equally.","After selecting outbound records, what is the number of rows?"],
+  ["For inbound receipts, how large in units was the greatest single lot?","Look at the received rows and report their highest single unit count."],
+  ["How many units in aggregate are accounted for on dispatched inventory rows?","Add the quantities from all lots issued as shipped."]
+ ],
+ "support":[
+  ["What is the size of the current open-ticket queue when counted by case?","Give me a tally of the entries marked open in the support log."],
+  ["How much work time in minutes is attached to escalations in aggregate?","Accumulate the handling duration of every ticket recorded as escalated."],
+  ["Report the highest handling duration seen for any single resolved ticket.","Among completed cases tagged resolved, which duration in minutes is largest?"],
+  ["Compute the mean time per ticket for entries labelled resolved.","What handling duration do the closed cases average if each case has equal weight?"]
+ ]
+}
