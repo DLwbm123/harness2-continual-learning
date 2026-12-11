@@ -1,0 +1,5 @@
+{
+ "ledger":["For cleared rows alone, add the amounts with their signs intact.","Restrict the book to pending rows and report their net amount.","Count only credits toward the sum over this book, whatever the posting status.","What is the absolute total of the debits across all statuses?"],
+ "warehouse":["Sum the unit column just for the lots coded damaged.","How many rows of the inventory log carry the shipped status?","Among lots recorded as received, return the highest unit count on one row.","For lots recorded as shipped, return the sum of their unit counts."],
+ "support":["How many rows of this service log are open cases?","What do the minutes add up to on the escalated case rows?","Of the resolved tickets, give the duration of the one that took longest.","Across all resolved ticket rows, give the mean duration in minutes."]
+}
