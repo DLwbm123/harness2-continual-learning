@@ -66,15 +66,19 @@ def banks_for(domain, seq):
 def run_pair(domain, seq, task, request, banks, cache):
     packet = base.cases(domain, seq + 1900, task, "fresh19", 1)[0]
     packet["request"] = request
+    measure_pair(domain, seq, task, packet, banks, cache, base.ROOT, f"19/{domain}/{seq}/{task}")
+
+
+def measure_pair(domain, seq, task, packet, banks, cache, root, order_seed):
     arms = list(banks)
-    random.Random(f"19/{domain}/{seq}/{task}").shuffle(arms)
+    random.Random(order_seed).shuffle(arms)
     for arm in arms:
-        folder = base.ROOT / domain / str(seq) / f"{task}-{arm}"
+        folder = root / domain / str(seq) / f"{task}-{arm}"
         output = folder / "outcome.json"
         if output.exists():
             continue
         bank = banks[arm]
-        index, valid = chooser.select(request, bank, cache)
+        index, valid = chooser.select(packet["request"], bank, cache)
         state = base.empty(domain)
         if index:
             state["default"] = bank[index-1]["rule"]["action"]
