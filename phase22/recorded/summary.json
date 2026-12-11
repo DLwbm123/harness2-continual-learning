@@ -1,0 +1,68 @@
+{
+  "arms": {
+    "ordinary": {
+      "agent_correct": 27,
+      "final_correct": 63,
+      "audited_correct": 12,
+      "program_correct": 77,
+      "seconds": 2161.6795460851863,
+      "runtime_seconds": 1.9575018668547273,
+      "receipt": 20,
+      "steps": 414,
+      "input_tokens": 3820326,
+      "output_tokens": 36603,
+      "reasoning_tokens": 0,
+      "agent_missing": 45,
+      "runtime_correct": 36,
+      "agent_wrong": 3,
+      "final_wrong": 12,
+      "agent_rejected": 21,
+      "final_rejected": 21,
+      "runtime_wrong": 9
+    },
+    "readonly": {
+      "agent_missing": 43,
+      "final_correct": 67,
+      "runtime_correct": 33,
+      "audited_correct": 15,
+      "program_correct": 77,
+      "seconds": 2283.616357691586,
+      "runtime_seconds": 1.8402673872187734,
+      "receipt": 19,
+      "steps": 421,
+      "input_tokens": 3892271,
+      "output_tokens": 38908,
+      "reasoning_tokens": 0,
+      "final_wrong": 12,
+      "runtime_wrong": 10,
+      "agent_correct": 34,
+      "agent_wrong": 2,
+      "agent_rejected": 17,
+      "final_rejected": 17
+    }
+  },
+  "paired": [
+    0.041666666666666664,
+    -0.052083333333333336,
+    0.13541666666666666
+  ],
+  "routing_calls": 60,
+  "routing_tokens": {
+    "input_tokens": 15699,
+    "output_tokens": 142
+  },
+  "file_events": {
+    "readonly": {
+      "modified_sessions": 17,
+      "modified_correct_program": 14,
+      "explicit_denied_events": 0,
+      "sessions_with_explicit_denial": 0
+    },
+    "ordinary": {
+      "modified_sessions": 21,
+      "modified_correct_program": 17,
+      "explicit_denied_events": 0,
+      "sessions_with_explicit_denial": 0
+    }
+  }
+}
