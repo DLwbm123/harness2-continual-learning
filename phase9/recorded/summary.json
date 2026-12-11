@@ -1,0 +1,96 @@
+{
+  "action_symbol": {
+    "metrics": {
+      "both_correct": 20,
+      "consistent_valid": 20,
+      "cases": 20,
+      "correct": 40,
+      "valid": 40,
+      "requests": 40,
+      "prompt_tokens": 7216,
+      "completion_tokens": 80
+    },
+    "by_direction": {},
+    "output_counts": {
+      "A": 4,
+      "F": 4,
+      "B": 4,
+      "G": 4,
+      "C": 4,
+      "H": 4,
+      "D": 4,
+      "I": 4,
+      "E": 4,
+      "J": 4
+    }
+  },
+  "action_content": {
+    "metrics": {
+      "both_correct": 5,
+      "consistent_valid": 5,
+      "cases": 20,
+      "correct": 18,
+      "valid": 19,
+      "requests": 40,
+      "prompt_tokens": 7656,
+      "completion_tokens": 2982
+    },
+    "by_direction": {},
+    "output_counts": {
+      "null": 21,
+      "[\"count\", \"settled\", \"any\"]": 2,
+      "[\"sum\", \"pending\", \"any\"]": 1,
+      "[\"count\", \"pending\", \"any\"]": 2,
+      "[\"max\", \"settled\", \"any\"]": 2,
+      "[\"mean\", \"settled\", \"any\"]": 4,
+      "[\"mean\", \"pending\", \"any\"]": 3,
+      "[\"sum\", \"*\", \"positive\"]": 1,
+      "[\"abs_sum\", \"*\", \"negative\"]": 2,
+      "[\"sum\", \"settled\", \"any\"]": 2
+    }
+  },
+  "direction_symbol": {
+    "metrics": {
+      "both_correct": 10,
+      "consistent_valid": 18,
+      "cases": 30,
+      "correct": 30,
+      "valid": 60,
+      "requests": 60,
+      "prompt_tokens": 8908,
+      "completion_tokens": 120
+    },
+    "by_direction": {
+      "larger": 8,
+      "unchanged": 2,
+      "smaller": 0
+    },
+    "output_counts": {
+      "U": 42,
+      "D": 16,
+      "S": 2
+    }
+  },
+  "direction_content": {
+    "metrics": {
+      "both_correct": 23,
+      "consistent_valid": 28,
+      "cases": 30,
+      "correct": 48,
+      "valid": 60,
+      "requests": 60,
+      "prompt_tokens": 9988,
+      "completion_tokens": 891
+    },
+    "by_direction": {
+      "larger": 10,
+      "unchanged": 6,
+      "smaller": 7
+    },
+    "output_counts": {
+      "\"larger\"": 26,
+      "\"smaller\"": 22,
+      "\"unchanged\"": 12
+    }
+  }
+}
