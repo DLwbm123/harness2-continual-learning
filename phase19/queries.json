@@ -1,0 +1,5 @@
+{
+ "ledger":["Looking only at settled entries, what total is left once debits offset credits?","For postings still pending, combine the increases and decreases into one net figure.","What is the total of all amounts greater than zero over the whole book?","For all amounts less than zero in this book, add their absolute sizes."],
+ "warehouse":["Give the total number of units in the damaged lots.","Give the number of shipped lots; each row represents one lot.","Of the lots in received status, give the highest quantity on any one row.","Take the quantity on each shipped row and report their total."],
+ "support":["Give the number of case rows with open status.","Take the minutes on every escalated case and report their total.","Among cases recorded as resolved, report the highest duration in minutes.","What is the mean number of minutes recorded per resolved case?"]
+}
