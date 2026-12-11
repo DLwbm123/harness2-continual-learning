@@ -1,0 +1,107 @@
+{
+  "arms": {
+    "a": {
+      "exact_write": 14,
+      "missing_write": 26,
+      "exact_selected": 14,
+      "program_correct": 15,
+      "coincidence": 1,
+      "receipt": 25,
+      "seconds": 754.1581225851551,
+      "runtime_seconds": 0.982393897138536,
+      "agent_wrong": 15,
+      "final_wrong": 33,
+      "steps": 165,
+      "input_tokens": 1502618,
+      "output_tokens": 11933,
+      "reasoning_tokens": 0,
+      "agent_missing": 23,
+      "recovery_wrong": 18,
+      "agent_correct": 10,
+      "final_correct": 15,
+      "recovery_correct": 5
+    },
+    "b": {
+      "exact_write": 21,
+      "missing_write": 26,
+      "exact_selected": 21,
+      "program_correct": 22,
+      "coincidence": 1,
+      "receipt": 25,
+      "seconds": 746.5751443561167,
+      "runtime_seconds": 0.997969756834209,
+      "agent_missing": 23,
+      "final_wrong": 26,
+      "recovery_wrong": 14,
+      "steps": 164,
+      "input_tokens": 1489814,
+      "output_tokens": 11737,
+      "reasoning_tokens": 0,
+      "agent_wrong": 12,
+      "final_correct": 22,
+      "recovery_correct": 9,
+      "agent_correct": 13
+    },
+    "c": {
+      "exact_write": 23,
+      "missing_write": 0,
+      "exact_selected": 23,
+      "program_correct": 24,
+      "coincidence": 1,
+      "receipt": 24,
+      "seconds": 734.1935774898157,
+      "runtime_seconds": 1.0392143605276942,
+      "agent_missing": 24,
+      "final_wrong": 24,
+      "recovery_wrong": 11,
+      "steps": 159,
+      "input_tokens": 1445113,
+      "output_tokens": 11524,
+      "reasoning_tokens": 0,
+      "final_correct": 24,
+      "recovery_correct": 13,
+      "agent_wrong": 13,
+      "agent_correct": 11
+    },
+    "d": {
+      "exact_write": 47,
+      "missing_write": 0,
+      "exact_selected": 47,
+      "program_correct": 48,
+      "coincidence": 1,
+      "receipt": 24,
+      "seconds": 702.8293882152066,
+      "runtime_seconds": 1.0375767406076193,
+      "agent_correct": 24,
+      "final_correct": 48,
+      "steps": 159,
+      "input_tokens": 1447066,
+      "output_tokens": 10861,
+      "reasoning_tokens": 0,
+      "agent_missing": 24,
+      "recovery_correct": 24
+    }
+  },
+  "paired": {
+    "d-c": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "d-b": [
+      0.5416666666666666,
+      0.4166666666666667,
+      0.6666666666666666
+    ],
+    "b-a": [
+      0.14583333333333334,
+      0.0625,
+      0.22916666666666666
+    ]
+  },
+  "routing": {
+    "calls": 63,
+    "input_tokens": 11394,
+    "output_tokens": 126
+  }
+}
