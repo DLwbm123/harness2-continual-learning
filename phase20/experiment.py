@@ -13,9 +13,9 @@ spec.loader.exec_module(acquisition)
 base, chooser = acquisition.base, acquisition.chooser
 
 
-def make_packet(domain, seq, task, request):
+def make_packet(domain, seq, task, request, seed_prefix="20"):
     column, statuses, _ = base.DOMAINS[domain]
-    rng = random.Random(f"20/{domain}/{seq}/{task}")
+    rng = random.Random(f"{seed_prefix}/{domain}/{seq}/{task}")
     rows = []
     for status in statuses:
         values = [rng.randint(1, 999) for _ in range(3)]
