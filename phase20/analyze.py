@@ -44,6 +44,7 @@ def main(src, dst):
                     audited_correct=agent == "correct" and r["answer"] in r["receipts"],
                     recovered=r["runtime_attempt"], target_available=r["target_available"],
                     seconds=r["seconds"], runtime_seconds=r["runtime_seconds"], **usage)
+        item.update({key: r[key] for key in ("selected", "action", "bank_size", "exit", "modified")})
         rows.append(item)
         c = totals[f"{when}_{arm}"]
         c["agent_"+agent] += 1
