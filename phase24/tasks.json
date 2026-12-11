@@ -1,0 +1,20 @@
+{
+ "ledger":[
+  {"action":["count","pending","negative"],"learn":["Count the pending debit rows.","How many pending amounts are below zero?","Report the number of negative pending entries.","Among pending postings, count withdrawals."],"test":"How many entries in the pending section are debits?"},
+  {"action":["sum","cleared","positive"],"learn":["Total the cleared credits.","Add positive cleared amounts.","Give the value received through cleared postings.","Sum only incoming cleared entries."],"test":"How much money came in through postings marked cleared?"},
+  {"action":["abs_sum","void","negative"],"learn":["Add the magnitudes of void debits.","Give the absolute total of negative void postings.","How large are the void withdrawals altogether?","Sum absolute values for void entries below zero."],"test":"Express the total size of withdrawals classified as void as a positive figure."},
+  {"action":["mean","pending","any"],"learn":["Average the signed pending amounts.","Give mean amount per pending entry.","Compute average pending value including zeros and debits.","Across pending rows find the arithmetic mean."],"test":"What is the net pending amount per pending row on average, counting every such row?"}
+ ],
+ "warehouse":[
+  {"action":["count","damaged","any"],"learn":["Count the damaged lots.","Number of damaged lot rows?","How many entries are marked damaged?","Report damaged records regardless of quantity."],"test":"How many separate lots appear under the damaged designation?"},
+  {"action":["mean","shipped","any"],"learn":["Average units per shipped lot.","Find mean quantity among shipped entries.","Compute average size of a shipped lot including empty lots.","Report the arithmetic mean of shipped row quantities."],"test":"What is the average number of units per shipped record, including zero quantities?"},
+  {"action":["sum","received","any"],"learn":["Sum units received.","Add quantities on received lots.","How many units arrived across all received rows?","Total the unit counts for received entries."],"test":"What combined quantity is recorded for lots marked received?"},
+  {"action":["max","damaged","any"],"learn":["Give the largest damaged lot size.","Find the maximum damaged quantity on a row.","Which quantity is highest among damaged lots?","Report the peak units in one damaged lot."],"test":"Among damaged entries, how many units does the largest one contain?"}
+ ],
+ "support":[
+  {"action":["sum","open","any"],"learn":["Total the minutes on open cases.","Sum duration recorded for open tickets.","Add up the time on cases that are open.","Give the combined minutes of open tickets."],"test":"How much time in total has been recorded on tickets still open?"},
+  {"action":["count","resolved","any"],"learn":["Count all resolved tickets.","How many resolved cases are listed?","Report the number of resolved rows.","Count resolved records regardless of minutes."],"test":"What is the size of the resolved case list, counting records?"},
+  {"action":["max","escalated","any"],"learn":["Longest escalated case duration?","Maximum minutes among escalated rows.","Give the peak duration for one escalated case.","Find the largest time on any escalated ticket."],"test":"How many minutes did the longest ticket marked escalated take?"},
+  {"action":["mean","open","any"],"learn":["Average minutes per open case.","Find mean duration for open tickets.","Give arithmetic mean across all open minutes including zeros.","Compute average open-ticket time."],"test":"Across every open record, what is the mean number of minutes per case?"}
+ ]
+}
