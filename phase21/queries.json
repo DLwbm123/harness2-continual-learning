@@ -1,0 +1,5 @@
+{
+ "ledger":["What is the bottom line of the cleared section when you retain the sign of each posting?","Within the pending section, how much is left after the debits and credits offset?","Combine the incoming amounts across the book, leaving every outgoing amount out.","Express the combined size of all withdrawals in this book as a positive amount."],
+ "warehouse":["Report how many units are represented by all lots marked damaged.","Treat each shipped entry as one lot and report how many such lots appear.","Give the quantity of the biggest lot among the received entries.","How many units altogether are represented by lots marked shipped?"],
+ "support":["How many tickets in the log currently have the open designation?","How many minutes in total are attributed to tickets designated escalated?","Give the greatest duration in minutes for a ticket designated resolved.","Give the average minutes per ticket over the set designated resolved."]
+}
