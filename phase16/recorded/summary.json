@@ -1,0 +1,873 @@
+{
+  "propagation": {
+    "snapshots": 384,
+    "bindings_compared": 6144,
+    "different": 0,
+    "strata": [
+      {
+        "size": 1,
+        "staggered": false,
+        "arm": "original",
+        "accuracy": 0.953125,
+        "traces": 96,
+        "fp": 0,
+        "fn": 144,
+        "unrecovered": 0
+      },
+      {
+        "size": 1,
+        "staggered": false,
+        "arm": "corrected",
+        "accuracy": 0.953125,
+        "traces": 96,
+        "fp": 0,
+        "fn": 144,
+        "unrecovered": 0
+      },
+      {
+        "size": 2,
+        "staggered": false,
+        "arm": "original",
+        "accuracy": 0.7604166666666666,
+        "traces": 144,
+        "fp": 408,
+        "fn": 696,
+        "unrecovered": 72
+      },
+      {
+        "size": 2,
+        "staggered": false,
+        "arm": "corrected",
+        "accuracy": 0.859375,
+        "traces": 144,
+        "fp": 216,
+        "fn": 432,
+        "unrecovered": 0
+      },
+      {
+        "size": 2,
+        "staggered": true,
+        "arm": "original",
+        "accuracy": 0.890625,
+        "traces": 288,
+        "fp": 72,
+        "fn": 936,
+        "unrecovered": 24
+      },
+      {
+        "size": 2,
+        "staggered": true,
+        "arm": "corrected",
+        "accuracy": 0.8984375,
+        "traces": 288,
+        "fp": 72,
+        "fn": 864,
+        "unrecovered": 0
+      },
+      {
+        "size": 3,
+        "staggered": false,
+        "arm": "original",
+        "accuracy": 0.8359375,
+        "traces": 96,
+        "fp": 168,
+        "fn": 336,
+        "unrecovered": 0
+      },
+      {
+        "size": 3,
+        "staggered": false,
+        "arm": "corrected",
+        "accuracy": 0.8359375,
+        "traces": 96,
+        "fp": 168,
+        "fn": 336,
+        "unrecovered": 0
+      },
+      {
+        "size": 3,
+        "staggered": true,
+        "arm": "original",
+        "accuracy": 0.8359375,
+        "traces": 288,
+        "fp": 288,
+        "fn": 1224,
+        "unrecovered": 96
+      },
+      {
+        "size": 3,
+        "staggered": true,
+        "arm": "corrected",
+        "accuracy": 0.8359375,
+        "traces": 288,
+        "fp": 288,
+        "fn": 1224,
+        "unrecovered": 96
+      },
+      {
+        "size": 4,
+        "staggered": false,
+        "arm": "original",
+        "accuracy": 0.90625,
+        "traces": 24,
+        "fp": 0,
+        "fn": 72,
+        "unrecovered": 0
+      },
+      {
+        "size": 4,
+        "staggered": false,
+        "arm": "corrected",
+        "accuracy": 0.90625,
+        "traces": 24,
+        "fp": 0,
+        "fn": 72,
+        "unrecovered": 0
+      },
+      {
+        "size": 4,
+        "staggered": true,
+        "arm": "original",
+        "accuracy": 0.8671875,
+        "traces": 96,
+        "fp": 0,
+        "fn": 408,
+        "unrecovered": 0
+      },
+      {
+        "size": 4,
+        "staggered": true,
+        "arm": "corrected",
+        "accuracy": 0.8671875,
+        "traces": 96,
+        "fp": 0,
+        "fn": 408,
+        "unrecovered": 0
+      }
+    ]
+  },
+  "delivery": {
+    "totals": {
+      "lexical": {
+        "n": 96,
+        "original_audited": 7,
+        "original_correct": 19,
+        "recovered_correct": 14,
+        "recovered_wrong": 35,
+        "calls": 49,
+        "seconds": 1.7977424412965775
+      },
+      "semantic": {
+        "n": 96,
+        "original_audited": 17,
+        "original_correct": 28,
+        "recovered_correct": 26,
+        "recovered_wrong": 25,
+        "calls": 51,
+        "seconds": 1.8496018946170807
+      }
+    },
+    "cases": [
+      {
+        "arm": "lexical",
+        "domain": "ledger",
+        "sequence": 80,
+        "task": 0,
+        "correct": true
+      },
+      {
+        "arm": "lexical",
+        "domain": "ledger",
+        "sequence": 80,
+        "task": 1,
+        "correct": true
+      },
+      {
+        "arm": "semantic",
+        "domain": "ledger",
+        "sequence": 80,
+        "task": 1,
+        "correct": true
+      },
+      {
+        "arm": "semantic",
+        "domain": "ledger",
+        "sequence": 80,
+        "task": 2,
+        "correct": true
+      },
+      {
+        "arm": "lexical",
+        "domain": "ledger",
+        "sequence": 81,
+        "task": 0,
+        "correct": false
+      },
+      {
+        "arm": "semantic",
+        "domain": "ledger",
+        "sequence": 81,
+        "task": 0,
+        "correct": false
+      },
+      {
+        "arm": "lexical",
+        "domain": "ledger",
+        "sequence": 81,
+        "task": 2,
+        "correct": false
+      },
+      {
+        "arm": "semantic",
+        "domain": "ledger",
+        "sequence": 82,
+        "task": 0,
+        "correct": false
+      },
+      {
+        "arm": "lexical",
+        "domain": "ledger",
+        "sequence": 82,
+        "task": 1,
+        "correct": false
+      },
+      {
+        "arm": "semantic",
+        "domain": "ledger",
+        "sequence": 82,
+        "task": 1,
+        "correct": false
+      },
+      {
+        "arm": "lexical",
+        "domain": "ledger",
+        "sequence": 82,
+        "task": 2,
+        "correct": false
+      },
+      {
+        "arm": "lexical",
+        "domain": "ledger",
+        "sequence": 82,
+        "task": 3,
+        "correct": false
+      },
+      {
+        "arm": "semantic",
+        "domain": "ledger",
+        "sequence": 82,
+        "task": 3,
+        "correct": false
+      },
+      {
+        "arm": "semantic",
+        "domain": "ledger",
+        "sequence": 83,
+        "task": 0,
+        "correct": false
+      },
+      {
+        "arm": "lexical",
+        "domain": "ledger",
+        "sequence": 83,
+        "task": 3,
+        "correct": true
+      },
+      {
+        "arm": "semantic",
+        "domain": "ledger",
+        "sequence": 83,
+        "task": 3,
+        "correct": true
+      },
+      {
+        "arm": "semantic",
+        "domain": "ledger",
+        "sequence": 84,
+        "task": 0,
+        "correct": false
+      },
+      {
+        "arm": "lexical",
+        "domain": "ledger",
+        "sequence": 84,
+        "task": 1,
+        "correct": true
+      },
+      {
+        "arm": "semantic",
+        "domain": "ledger",
+        "sequence": 84,
+        "task": 1,
+        "correct": true
+      },
+      {
+        "arm": "lexical",
+        "domain": "ledger",
+        "sequence": 84,
+        "task": 3,
+        "correct": false
+      },
+      {
+        "arm": "semantic",
+        "domain": "ledger",
+        "sequence": 84,
+        "task": 3,
+        "correct": false
+      },
+      {
+        "arm": "semantic",
+        "domain": "ledger",
+        "sequence": 85,
+        "task": 1,
+        "correct": false
+      },
+      {
+        "arm": "lexical",
+        "domain": "ledger",
+        "sequence": 85,
+        "task": 3,
+        "correct": false
+      },
+      {
+        "arm": "semantic",
+        "domain": "ledger",
+        "sequence": 85,
+        "task": 3,
+        "correct": false
+      },
+      {
+        "arm": "lexical",
+        "domain": "ledger",
+        "sequence": 86,
+        "task": 0,
+        "correct": false
+      },
+      {
+        "arm": "lexical",
+        "domain": "ledger",
+        "sequence": 86,
+        "task": 2,
+        "correct": false
+      },
+      {
+        "arm": "semantic",
+        "domain": "ledger",
+        "sequence": 86,
+        "task": 2,
+        "correct": true
+      },
+      {
+        "arm": "lexical",
+        "domain": "ledger",
+        "sequence": 86,
+        "task": 3,
+        "correct": false
+      },
+      {
+        "arm": "semantic",
+        "domain": "ledger",
+        "sequence": 86,
+        "task": 3,
+        "correct": false
+      },
+      {
+        "arm": "semantic",
+        "domain": "ledger",
+        "sequence": 87,
+        "task": 1,
+        "correct": true
+      },
+      {
+        "arm": "lexical",
+        "domain": "ledger",
+        "sequence": 87,
+        "task": 2,
+        "correct": false
+      },
+      {
+        "arm": "semantic",
+        "domain": "ledger",
+        "sequence": 87,
+        "task": 2,
+        "correct": true
+      },
+      {
+        "arm": "lexical",
+        "domain": "ledger",
+        "sequence": 87,
+        "task": 3,
+        "correct": false
+      },
+      {
+        "arm": "semantic",
+        "domain": "support",
+        "sequence": 80,
+        "task": 0,
+        "correct": true
+      },
+      {
+        "arm": "semantic",
+        "domain": "support",
+        "sequence": 80,
+        "task": 2,
+        "correct": true
+      },
+      {
+        "arm": "lexical",
+        "domain": "support",
+        "sequence": 80,
+        "task": 3,
+        "correct": false
+      },
+      {
+        "arm": "lexical",
+        "domain": "support",
+        "sequence": 81,
+        "task": 1,
+        "correct": true
+      },
+      {
+        "arm": "semantic",
+        "domain": "support",
+        "sequence": 81,
+        "task": 1,
+        "correct": true
+      },
+      {
+        "arm": "lexical",
+        "domain": "support",
+        "sequence": 81,
+        "task": 2,
+        "correct": false
+      },
+      {
+        "arm": "semantic",
+        "domain": "support",
+        "sequence": 81,
+        "task": 2,
+        "correct": true
+      },
+      {
+        "arm": "lexical",
+        "domain": "support",
+        "sequence": 81,
+        "task": 3,
+        "correct": false
+      },
+      {
+        "arm": "semantic",
+        "domain": "support",
+        "sequence": 81,
+        "task": 3,
+        "correct": true
+      },
+      {
+        "arm": "lexical",
+        "domain": "support",
+        "sequence": 82,
+        "task": 0,
+        "correct": true
+      },
+      {
+        "arm": "semantic",
+        "domain": "support",
+        "sequence": 82,
+        "task": 0,
+        "correct": true
+      },
+      {
+        "arm": "lexical",
+        "domain": "support",
+        "sequence": 82,
+        "task": 1,
+        "correct": true
+      },
+      {
+        "arm": "lexical",
+        "domain": "support",
+        "sequence": 82,
+        "task": 2,
+        "correct": false
+      },
+      {
+        "arm": "semantic",
+        "domain": "support",
+        "sequence": 82,
+        "task": 2,
+        "correct": true
+      },
+      {
+        "arm": "semantic",
+        "domain": "support",
+        "sequence": 82,
+        "task": 3,
+        "correct": true
+      },
+      {
+        "arm": "lexical",
+        "domain": "support",
+        "sequence": 83,
+        "task": 2,
+        "correct": false
+      },
+      {
+        "arm": "semantic",
+        "domain": "support",
+        "sequence": 83,
+        "task": 2,
+        "correct": false
+      },
+      {
+        "arm": "semantic",
+        "domain": "support",
+        "sequence": 83,
+        "task": 3,
+        "correct": false
+      },
+      {
+        "arm": "lexical",
+        "domain": "support",
+        "sequence": 84,
+        "task": 0,
+        "correct": true
+      },
+      {
+        "arm": "lexical",
+        "domain": "support",
+        "sequence": 84,
+        "task": 1,
+        "correct": true
+      },
+      {
+        "arm": "semantic",
+        "domain": "support",
+        "sequence": 84,
+        "task": 1,
+        "correct": true
+      },
+      {
+        "arm": "semantic",
+        "domain": "support",
+        "sequence": 84,
+        "task": 2,
+        "correct": true
+      },
+      {
+        "arm": "lexical",
+        "domain": "support",
+        "sequence": 85,
+        "task": 1,
+        "correct": false
+      },
+      {
+        "arm": "semantic",
+        "domain": "support",
+        "sequence": 85,
+        "task": 2,
+        "correct": true
+      },
+      {
+        "arm": "semantic",
+        "domain": "support",
+        "sequence": 85,
+        "task": 3,
+        "correct": false
+      },
+      {
+        "arm": "lexical",
+        "domain": "support",
+        "sequence": 86,
+        "task": 0,
+        "correct": true
+      },
+      {
+        "arm": "lexical",
+        "domain": "support",
+        "sequence": 86,
+        "task": 1,
+        "correct": true
+      },
+      {
+        "arm": "semantic",
+        "domain": "support",
+        "sequence": 86,
+        "task": 1,
+        "correct": true
+      },
+      {
+        "arm": "lexical",
+        "domain": "support",
+        "sequence": 86,
+        "task": 2,
+        "correct": false
+      },
+      {
+        "arm": "lexical",
+        "domain": "support",
+        "sequence": 86,
+        "task": 3,
+        "correct": false
+      },
+      {
+        "arm": "lexical",
+        "domain": "support",
+        "sequence": 87,
+        "task": 0,
+        "correct": false
+      },
+      {
+        "arm": "lexical",
+        "domain": "support",
+        "sequence": 87,
+        "task": 2,
+        "correct": false
+      },
+      {
+        "arm": "semantic",
+        "domain": "support",
+        "sequence": 87,
+        "task": 2,
+        "correct": true
+      },
+      {
+        "arm": "lexical",
+        "domain": "support",
+        "sequence": 87,
+        "task": 3,
+        "correct": false
+      },
+      {
+        "arm": "semantic",
+        "domain": "warehouse",
+        "sequence": 80,
+        "task": 1,
+        "correct": false
+      },
+      {
+        "arm": "lexical",
+        "domain": "warehouse",
+        "sequence": 80,
+        "task": 2,
+        "correct": false
+      },
+      {
+        "arm": "lexical",
+        "domain": "warehouse",
+        "sequence": 80,
+        "task": 3,
+        "correct": true
+      },
+      {
+        "arm": "semantic",
+        "domain": "warehouse",
+        "sequence": 80,
+        "task": 3,
+        "correct": true
+      },
+      {
+        "arm": "lexical",
+        "domain": "warehouse",
+        "sequence": 81,
+        "task": 0,
+        "correct": false
+      },
+      {
+        "arm": "semantic",
+        "domain": "warehouse",
+        "sequence": 81,
+        "task": 0,
+        "correct": true
+      },
+      {
+        "arm": "semantic",
+        "domain": "warehouse",
+        "sequence": 81,
+        "task": 2,
+        "correct": true
+      },
+      {
+        "arm": "lexical",
+        "domain": "warehouse",
+        "sequence": 81,
+        "task": 3,
+        "correct": false
+      },
+      {
+        "arm": "semantic",
+        "domain": "warehouse",
+        "sequence": 81,
+        "task": 3,
+        "correct": true
+      },
+      {
+        "arm": "lexical",
+        "domain": "warehouse",
+        "sequence": 82,
+        "task": 0,
+        "correct": false
+      },
+      {
+        "arm": "semantic",
+        "domain": "warehouse",
+        "sequence": 82,
+        "task": 1,
+        "correct": false
+      },
+      {
+        "arm": "lexical",
+        "domain": "warehouse",
+        "sequence": 82,
+        "task": 3,
+        "correct": false
+      },
+      {
+        "arm": "semantic",
+        "domain": "warehouse",
+        "sequence": 82,
+        "task": 3,
+        "correct": false
+      },
+      {
+        "arm": "semantic",
+        "domain": "warehouse",
+        "sequence": 83,
+        "task": 0,
+        "correct": true
+      },
+      {
+        "arm": "lexical",
+        "domain": "warehouse",
+        "sequence": 83,
+        "task": 1,
+        "correct": false
+      },
+      {
+        "arm": "lexical",
+        "domain": "warehouse",
+        "sequence": 83,
+        "task": 2,
+        "correct": true
+      },
+      {
+        "arm": "semantic",
+        "domain": "warehouse",
+        "sequence": 83,
+        "task": 3,
+        "correct": true
+      },
+      {
+        "arm": "lexical",
+        "domain": "warehouse",
+        "sequence": 84,
+        "task": 0,
+        "correct": false
+      },
+      {
+        "arm": "lexical",
+        "domain": "warehouse",
+        "sequence": 84,
+        "task": 1,
+        "correct": false
+      },
+      {
+        "arm": "semantic",
+        "domain": "warehouse",
+        "sequence": 84,
+        "task": 1,
+        "correct": false
+      },
+      {
+        "arm": "semantic",
+        "domain": "warehouse",
+        "sequence": 85,
+        "task": 0,
+        "correct": false
+      },
+      {
+        "arm": "lexical",
+        "domain": "warehouse",
+        "sequence": 85,
+        "task": 1,
+        "correct": false
+      },
+      {
+        "arm": "lexical",
+        "domain": "warehouse",
+        "sequence": 85,
+        "task": 2,
+        "correct": false
+      },
+      {
+        "arm": "semantic",
+        "domain": "warehouse",
+        "sequence": 85,
+        "task": 2,
+        "correct": false
+      },
+      {
+        "arm": "lexical",
+        "domain": "warehouse",
+        "sequence": 85,
+        "task": 3,
+        "correct": true
+      },
+      {
+        "arm": "semantic",
+        "domain": "warehouse",
+        "sequence": 86,
+        "task": 1,
+        "correct": false
+      },
+      {
+        "arm": "semantic",
+        "domain": "warehouse",
+        "sequence": 86,
+        "task": 2,
+        "correct": false
+      },
+      {
+        "arm": "lexical",
+        "domain": "warehouse",
+        "sequence": 87,
+        "task": 0,
+        "correct": false
+      },
+      {
+        "arm": "semantic",
+        "domain": "warehouse",
+        "sequence": 87,
+        "task": 0,
+        "correct": false
+      },
+      {
+        "arm": "semantic",
+        "domain": "warehouse",
+        "sequence": 87,
+        "task": 1,
+        "correct": false
+      },
+      {
+        "arm": "lexical",
+        "domain": "warehouse",
+        "sequence": 87,
+        "task": 2,
+        "correct": false
+      },
+      {
+        "arm": "semantic",
+        "domain": "warehouse",
+        "sequence": 87,
+        "task": 2,
+        "correct": false
+      },
+      {
+        "arm": "semantic",
+        "domain": "warehouse",
+        "sequence": 87,
+        "task": 3,
+        "correct": false
+      }
+    ]
+  }
+}
