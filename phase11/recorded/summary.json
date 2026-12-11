@@ -1,0 +1,128 @@
+{
+  "stats": {
+    "all": {
+      "point": {
+        "all": 0.9217122395833334,
+        "affected": 0.5677083333333334,
+        "stable": 0.9872685185185185,
+        "revisited": 1.0,
+        "not_revisited": 0.8910778985507246,
+        "exact": 0.92138671875,
+        "propagated_slots": 0,
+        "other_fixed": 0,
+        "other_damaged": 0
+      },
+      "immediate": {
+        "all": 0.9140625,
+        "affected": 0.8583333333333333,
+        "stable": 0.9243827160493827,
+        "revisited": 0.9403935185185185,
+        "not_revisited": 0.9037590579710145,
+        "exact": 0.9140625,
+        "propagated_slots": 225,
+        "other_fixed": 671,
+        "other_damaged": 624
+      },
+      "confirmed": {
+        "all": 0.9570855034722222,
+        "affected": 0.7440972222222222,
+        "stable": 0.9965277777777778,
+        "revisited": 1.0,
+        "not_revisited": 0.9402928743961353,
+        "exact": 0.9568684895833334,
+        "propagated_slots": 39,
+        "other_fixed": 232,
+        "other_damaged": 0
+      }
+    },
+    "local": {
+      "point": {
+        "all": 0.978515625,
+        "affected": 1.0,
+        "stable": 0.9770833333333333,
+        "revisited": 1.0,
+        "not_revisited": 0.970108695652174,
+        "exact": 0.978515625,
+        "propagated_slots": 0,
+        "other_fixed": 0,
+        "other_damaged": 0
+      },
+      "immediate": {
+        "all": 0.8736979166666666,
+        "affected": 0.5104166666666666,
+        "stable": 0.8979166666666667,
+        "revisited": 0.8912037037037037,
+        "not_revisited": 0.8668478260869565,
+        "exact": 0.8736979166666666,
+        "propagated_slots": 132,
+        "other_fixed": 240,
+        "other_damaged": 552
+      },
+      "confirmed": {
+        "all": 0.994140625,
+        "affected": 1.0,
+        "stable": 0.99375,
+        "revisited": 1.0,
+        "not_revisited": 0.9918478260869565,
+        "exact": 0.994140625,
+        "propagated_slots": 1,
+        "other_fixed": 6,
+        "other_damaged": 0
+      }
+    },
+    "shared": {
+      "point": {
+        "all": 0.8649088541666666,
+        "affected": 0.4596354166666667,
+        "stable": 1.0,
+        "revisited": 1.0,
+        "not_revisited": 0.8120471014492754,
+        "exact": 0.8642578125,
+        "propagated_slots": 0,
+        "other_fixed": 0,
+        "other_damaged": 0
+      },
+      "immediate": {
+        "all": 0.9544270833333334,
+        "affected": 0.9453125,
+        "stable": 0.9574652777777778,
+        "revisited": 0.9895833333333334,
+        "not_revisited": 0.9406702898550725,
+        "exact": 0.9544270833333334,
+        "propagated_slots": 93,
+        "other_fixed": 431,
+        "other_damaged": 72
+      },
+      "confirmed": {
+        "all": 0.9200303819444444,
+        "affected": 0.6801215277777778,
+        "stable": 1.0,
+        "revisited": 1.0,
+        "not_revisited": 0.888737922705314,
+        "exact": 0.9195963541666666,
+        "propagated_slots": 38,
+        "other_fixed": 226,
+        "other_damaged": 0
+      }
+    }
+  },
+  "paired": {
+    "point": [
+      0.035373263888888895,
+      0.026529947916666675,
+      0.04443359375
+    ],
+    "immediate": [
+      0.043023003472222224,
+      0.02490234375,
+      0.06168619791666667
+    ]
+  },
+  "acquisition": {
+    "valid": 768,
+    "exact": 768,
+    "requests": 768,
+    "prompt_tokens": 495426,
+    "completion_tokens": 18688
+  }
+}
