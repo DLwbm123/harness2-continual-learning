@@ -1,0 +1,59 @@
+{
+  "arms": {
+    "fields": {
+      "agent_missing": 50,
+      "final_correct": 71,
+      "runtime_correct": 45,
+      "audited_correct": 18,
+      "program_correct": 84,
+      "seconds": 1967.140160890296,
+      "runtime_seconds": 2.2027412094175816,
+      "receipt": 19,
+      "steps": 359,
+      "input_tokens": 3290489,
+      "output_tokens": 32440,
+      "reasoning_tokens": 0,
+      "agent_correct": 26,
+      "agent_rejected": 14,
+      "final_rejected": 14,
+      "final_wrong": 11,
+      "runtime_wrong": 5,
+      "agent_wrong": 6
+    },
+    "whole": {
+      "agent_correct": 26,
+      "final_correct": 70,
+      "audited_correct": 12,
+      "program_correct": 79,
+      "seconds": 2011.2663291599602,
+      "runtime_seconds": 2.3136644223704934,
+      "receipt": 18,
+      "steps": 379,
+      "input_tokens": 3511078,
+      "output_tokens": 33285,
+      "reasoning_tokens": 0,
+      "agent_missing": 53,
+      "runtime_correct": 44,
+      "final_wrong": 13,
+      "runtime_wrong": 9,
+      "agent_rejected": 13,
+      "final_rejected": 13,
+      "agent_wrong": 4
+    }
+  },
+  "paired": [
+    0.010416666666666666,
+    -0.09375,
+    0.11458333333333333
+  ],
+  "routing_calls": 60,
+  "routing_tokens": {
+    "input_tokens": 15656,
+    "output_tokens": 132
+  },
+  "program_changes": {
+    "changed_action": 13,
+    "wrong_to_correct": 5,
+    "correct_to_wrong": 0
+  }
+}
