@@ -1,0 +1,60 @@
+{
+  "arms": {
+    "literal": {
+      "final": 0.2222222222222222,
+      "learn": 0.1423611111111111,
+      "forget": 0.004629629629629629
+    },
+    "lexical": {
+      "final": 0.4270833333333333,
+      "learn": 0.4965277777777778,
+      "forget": 0.14814814814814817
+    },
+    "semantic": {
+      "final": 0.5729166666666666,
+      "learn": 0.4895833333333333,
+      "forget": 0.01851851851851852
+    }
+  },
+  "final_counts": {
+    "literal": {
+      "final_queries": 288,
+      "correct": 64,
+      "correct_action": 62,
+      "target_available": 162,
+      "default": 216,
+      "invalid": 0
+    },
+    "lexical": {
+      "final_queries": 288,
+      "correct": 123,
+      "correct_action": 114,
+      "target_available": 162,
+      "default": 0,
+      "invalid": 0
+    },
+    "semantic": {
+      "final_queries": 288,
+      "correct": 165,
+      "correct_action": 155,
+      "target_available": 162,
+      "default": 42,
+      "invalid": 16
+    }
+  },
+  "paired": {
+    "literal": [
+      0.3506944444444445,
+      0.2881944444444444,
+      0.4166666666666667
+    ],
+    "lexical": [
+      0.14583333333333334,
+      0.09722222222222222,
+      0.19791666666666666
+    ]
+  },
+  "actual_model_calls": 636,
+  "input_tokens": 125356,
+  "output_tokens": 1516
+}
