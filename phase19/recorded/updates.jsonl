@@ -1,0 +1,96 @@
+{"domain": "ledger", "sequence": 80, "stage": 1, "action": ["sum", "cleared", "any"], "votes": [["sum", "sum"], ["cleared", "cleared"], ["any", "any"]]}
+{"domain": "ledger", "sequence": 80, "stage": 2, "action": null, "votes": [["sum", "abs_sum"], ["pending", "pending"], ["any", "any"]]}
+{"domain": "ledger", "sequence": 80, "stage": 3, "action": null, "votes": [["abs_sum", "abs_sum"], ["*", "*"], ["any", "positive"]]}
+{"domain": "ledger", "sequence": 80, "stage": 4, "action": null, "votes": [["sum", "abs_sum"], ["*", "*"], ["positive", "positive"]]}
+{"domain": "ledger", "sequence": 81, "stage": 1, "action": null, "votes": [["sum", "abs_sum"], ["pending", "pending"], ["any", "any"]]}
+{"domain": "ledger", "sequence": 81, "stage": 2, "action": null, "votes": [["sum", "abs_sum"], ["*", "*"], ["positive", "positive"]]}
+{"domain": "ledger", "sequence": 81, "stage": 3, "action": ["sum", "cleared", "any"], "votes": [["sum", "sum"], ["cleared", "cleared"], ["any", "any"]]}
+{"domain": "ledger", "sequence": 81, "stage": 4, "action": null, "votes": [["abs_sum", "abs_sum"], ["*", "*"], ["any", "positive"]]}
+{"domain": "ledger", "sequence": 82, "stage": 1, "action": null, "votes": [["sum", "abs_sum"], ["*", "*"], ["positive", "positive"]]}
+{"domain": "ledger", "sequence": 82, "stage": 2, "action": null, "votes": [["abs_sum", "abs_sum"], ["*", "*"], ["any", "positive"]]}
+{"domain": "ledger", "sequence": 82, "stage": 3, "action": null, "votes": [["sum", "abs_sum"], ["pending", "pending"], ["any", "any"]]}
+{"domain": "ledger", "sequence": 82, "stage": 4, "action": ["sum", "cleared", "any"], "votes": [["sum", "sum"], ["cleared", "cleared"], ["any", "any"]]}
+{"domain": "ledger", "sequence": 83, "stage": 1, "action": null, "votes": [["abs_sum", "abs_sum"], ["*", "*"], ["any", "positive"]]}
+{"domain": "ledger", "sequence": 83, "stage": 2, "action": ["sum", "cleared", "any"], "votes": [["sum", "sum"], ["cleared", "cleared"], ["any", "any"]]}
+{"domain": "ledger", "sequence": 83, "stage": 3, "action": null, "votes": [["sum", "abs_sum"], ["*", "*"], ["positive", "positive"]]}
+{"domain": "ledger", "sequence": 83, "stage": 4, "action": null, "votes": [["sum", "abs_sum"], ["pending", "pending"], ["any", "any"]]}
+{"domain": "ledger", "sequence": 84, "stage": 1, "action": ["sum", "cleared", "any"], "votes": [["sum", "sum"], ["cleared", "cleared"], ["any", "any"]]}
+{"domain": "ledger", "sequence": 84, "stage": 2, "action": null, "votes": [["sum", "abs_sum"], ["pending", "pending"], ["any", "any"]]}
+{"domain": "ledger", "sequence": 84, "stage": 3, "action": null, "votes": [["abs_sum", "abs_sum"], ["*", "*"], ["any", "positive"]]}
+{"domain": "ledger", "sequence": 84, "stage": 4, "action": null, "votes": [["sum", "abs_sum"], ["*", "*"], ["positive", "positive"]]}
+{"domain": "ledger", "sequence": 85, "stage": 1, "action": null, "votes": [["sum", "abs_sum"], ["pending", "pending"], ["any", "any"]]}
+{"domain": "ledger", "sequence": 85, "stage": 2, "action": null, "votes": [["sum", "abs_sum"], ["*", "*"], ["positive", "positive"]]}
+{"domain": "ledger", "sequence": 85, "stage": 3, "action": ["sum", "cleared", "any"], "votes": [["sum", "sum"], ["cleared", "cleared"], ["any", "any"]]}
+{"domain": "ledger", "sequence": 85, "stage": 4, "action": null, "votes": [["abs_sum", "abs_sum"], ["*", "*"], ["any", "positive"]]}
+{"domain": "ledger", "sequence": 86, "stage": 1, "action": null, "votes": [["sum", "abs_sum"], ["*", "*"], ["positive", "positive"]]}
+{"domain": "ledger", "sequence": 86, "stage": 2, "action": null, "votes": [["abs_sum", "abs_sum"], ["*", "*"], ["any", "positive"]]}
+{"domain": "ledger", "sequence": 86, "stage": 3, "action": null, "votes": [["sum", "abs_sum"], ["pending", "pending"], ["any", "any"]]}
+{"domain": "ledger", "sequence": 86, "stage": 4, "action": ["sum", "cleared", "any"], "votes": [["sum", "sum"], ["cleared", "cleared"], ["any", "any"]]}
+{"domain": "ledger", "sequence": 87, "stage": 1, "action": null, "votes": [["abs_sum", "abs_sum"], ["*", "*"], ["any", "positive"]]}
+{"domain": "ledger", "sequence": 87, "stage": 2, "action": ["sum", "cleared", "any"], "votes": [["sum", "sum"], ["cleared", "cleared"], ["any", "any"]]}
+{"domain": "ledger", "sequence": 87, "stage": 3, "action": null, "votes": [["sum", "abs_sum"], ["*", "*"], ["positive", "positive"]]}
+{"domain": "ledger", "sequence": 87, "stage": 4, "action": null, "votes": [["sum", "abs_sum"], ["pending", "pending"], ["any", "any"]]}
+{"domain": "support", "sequence": 80, "stage": 1, "action": null, "votes": [["count", "count"], ["open", "open"], ["any", "positive"]]}
+{"domain": "support", "sequence": 80, "stage": 2, "action": null, "votes": [["sum", "abs_sum"], ["escalated", "escalated"], ["any", "positive"]]}
+{"domain": "support", "sequence": 80, "stage": 3, "action": ["mean", "resolved", "any"], "votes": [["mean", "mean"], ["resolved", "resolved"], ["any", "any"]]}
+{"domain": "support", "sequence": 80, "stage": 4, "action": ["max", "resolved", "any"], "votes": [["max", "max"], ["resolved", "resolved"], ["any", "any"]]}
+{"domain": "support", "sequence": 81, "stage": 1, "action": null, "votes": [["sum", "abs_sum"], ["escalated", "escalated"], ["positive", "positive"]]}
+{"domain": "support", "sequence": 81, "stage": 2, "action": ["max", "resolved", "any"], "votes": [["max", "max"], ["resolved", "resolved"], ["any", "any"]]}
+{"domain": "support", "sequence": 81, "stage": 3, "action": null, "votes": [["count", "count"], ["open", "open"], ["any", "positive"]]}
+{"domain": "support", "sequence": 81, "stage": 4, "action": null, "votes": [["mean", "mean"], ["resolved", "resolved"], ["any", "positive"]]}
+{"domain": "support", "sequence": 82, "stage": 1, "action": ["max", "resolved", "any"], "votes": [["max", "max"], ["resolved", "resolved"], ["any", "any"]]}
+{"domain": "support", "sequence": 82, "stage": 2, "action": null, "votes": [["mean", "mean"], ["resolved", "resolved"], ["any", "positive"]]}
+{"domain": "support", "sequence": 82, "stage": 3, "action": null, "votes": [["sum", "abs_sum"], ["escalated", "escalated"], ["positive", "positive"]]}
+{"domain": "support", "sequence": 82, "stage": 4, "action": null, "votes": [["count", "count"], ["open", "open"], ["any", "positive"]]}
+{"domain": "support", "sequence": 83, "stage": 1, "action": null, "votes": [["mean", "mean"], ["resolved", "resolved"], ["any", "positive"]]}
+{"domain": "support", "sequence": 83, "stage": 2, "action": null, "votes": [["count", "count"], ["open", "open"], ["any", "positive"]]}
+{"domain": "support", "sequence": 83, "stage": 3, "action": ["max", "resolved", "any"], "votes": [["max", "max"], ["resolved", "resolved"], ["any", "any"]]}
+{"domain": "support", "sequence": 83, "stage": 4, "action": null, "votes": [["sum", "abs_sum"], ["escalated", "escalated"], ["positive", "positive"]]}
+{"domain": "support", "sequence": 84, "stage": 1, "action": null, "votes": [["count", "count"], ["open", "open"], ["any", "positive"]]}
+{"domain": "support", "sequence": 84, "stage": 2, "action": null, "votes": [["sum", "abs_sum"], ["escalated", "escalated"], ["positive", "positive"]]}
+{"domain": "support", "sequence": 84, "stage": 3, "action": null, "votes": [["mean", "mean"], ["resolved", "resolved"], ["any", "positive"]]}
+{"domain": "support", "sequence": 84, "stage": 4, "action": ["max", "resolved", "any"], "votes": [["max", "max"], ["resolved", "resolved"], ["any", "any"]]}
+{"domain": "support", "sequence": 85, "stage": 1, "action": null, "votes": [["sum", "abs_sum"], ["escalated", "escalated"], ["positive", "positive"]]}
+{"domain": "support", "sequence": 85, "stage": 2, "action": ["max", "resolved", "any"], "votes": [["max", "max"], ["resolved", "resolved"], ["any", "any"]]}
+{"domain": "support", "sequence": 85, "stage": 3, "action": null, "votes": [["count", "count"], ["open", "open"], ["any", "positive"]]}
+{"domain": "support", "sequence": 85, "stage": 4, "action": null, "votes": [["mean", "mean"], ["resolved", "resolved"], ["any", "positive"]]}
+{"domain": "support", "sequence": 86, "stage": 1, "action": ["max", "resolved", "any"], "votes": [["max", "max"], ["resolved", "resolved"], ["any", "any"]]}
+{"domain": "support", "sequence": 86, "stage": 2, "action": null, "votes": [["mean", "mean"], ["resolved", "resolved"], ["any", "positive"]]}
+{"domain": "support", "sequence": 86, "stage": 3, "action": null, "votes": [["sum", "abs_sum"], ["escalated", "escalated"], ["positive", "positive"]]}
+{"domain": "support", "sequence": 86, "stage": 4, "action": null, "votes": [["count", "count"], ["open", "open"], ["any", "positive"]]}
+{"domain": "support", "sequence": 87, "stage": 1, "action": null, "votes": [["mean", "mean"], ["resolved", "resolved"], ["any", "positive"]]}
+{"domain": "support", "sequence": 87, "stage": 2, "action": null, "votes": [["count", "count"], ["open", "open"], ["any", "positive"]]}
+{"domain": "support", "sequence": 87, "stage": 3, "action": ["max", "resolved", "any"], "votes": [["max", "max"], ["resolved", "resolved"], ["any", "any"]]}
+{"domain": "support", "sequence": 87, "stage": 4, "action": null, "votes": [["sum", "abs_sum"], ["escalated", "escalated"], ["positive", "positive"]]}
+{"domain": "warehouse", "sequence": 80, "stage": 1, "action": ["abs_sum", "damaged", "any"], "votes": [["abs_sum", "abs_sum"], ["damaged", "damaged"], ["any", "any"]]}
+{"domain": "warehouse", "sequence": 80, "stage": 2, "action": ["count", "shipped", "any"], "votes": [["count", "count"], ["shipped", "shipped"], ["any", "any"]]}
+{"domain": "warehouse", "sequence": 80, "stage": 3, "action": ["abs_sum", "shipped", "any"], "votes": [["abs_sum", "abs_sum"], ["shipped", "shipped"], ["any", "any"]]}
+{"domain": "warehouse", "sequence": 80, "stage": 4, "action": ["max", "received", "any"], "votes": [["max", "max"], ["received", "received"], ["any", "any"]]}
+{"domain": "warehouse", "sequence": 81, "stage": 1, "action": ["count", "shipped", "any"], "votes": [["count", "count"], ["shipped", "shipped"], ["any", "any"]]}
+{"domain": "warehouse", "sequence": 81, "stage": 2, "action": ["max", "received", "any"], "votes": [["max", "max"], ["received", "received"], ["any", "any"]]}
+{"domain": "warehouse", "sequence": 81, "stage": 3, "action": ["abs_sum", "damaged", "any"], "votes": [["abs_sum", "abs_sum"], ["damaged", "damaged"], ["any", "any"]]}
+{"domain": "warehouse", "sequence": 81, "stage": 4, "action": ["abs_sum", "shipped", "any"], "votes": [["abs_sum", "abs_sum"], ["shipped", "shipped"], ["any", "any"]]}
+{"domain": "warehouse", "sequence": 82, "stage": 1, "action": ["max", "received", "any"], "votes": [["max", "max"], ["received", "received"], ["any", "any"]]}
+{"domain": "warehouse", "sequence": 82, "stage": 2, "action": ["abs_sum", "shipped", "any"], "votes": [["abs_sum", "abs_sum"], ["shipped", "shipped"], ["any", "any"]]}
+{"domain": "warehouse", "sequence": 82, "stage": 3, "action": ["count", "shipped", "any"], "votes": [["count", "count"], ["shipped", "shipped"], ["any", "any"]]}
+{"domain": "warehouse", "sequence": 82, "stage": 4, "action": ["abs_sum", "damaged", "any"], "votes": [["abs_sum", "abs_sum"], ["damaged", "damaged"], ["any", "any"]]}
+{"domain": "warehouse", "sequence": 83, "stage": 1, "action": ["abs_sum", "shipped", "any"], "votes": [["abs_sum", "abs_sum"], ["shipped", "shipped"], ["any", "any"]]}
+{"domain": "warehouse", "sequence": 83, "stage": 2, "action": ["abs_sum", "damaged", "any"], "votes": [["abs_sum", "abs_sum"], ["damaged", "damaged"], ["any", "any"]]}
+{"domain": "warehouse", "sequence": 83, "stage": 3, "action": ["max", "received", "any"], "votes": [["max", "max"], ["received", "received"], ["any", "any"]]}
+{"domain": "warehouse", "sequence": 83, "stage": 4, "action": ["count", "shipped", "any"], "votes": [["count", "count"], ["shipped", "shipped"], ["any", "any"]]}
+{"domain": "warehouse", "sequence": 84, "stage": 1, "action": ["abs_sum", "damaged", "any"], "votes": [["abs_sum", "abs_sum"], ["damaged", "damaged"], ["any", "any"]]}
+{"domain": "warehouse", "sequence": 84, "stage": 2, "action": ["count", "shipped", "any"], "votes": [["count", "count"], ["shipped", "shipped"], ["any", "any"]]}
+{"domain": "warehouse", "sequence": 84, "stage": 3, "action": ["abs_sum", "shipped", "any"], "votes": [["abs_sum", "abs_sum"], ["shipped", "shipped"], ["any", "any"]]}
+{"domain": "warehouse", "sequence": 84, "stage": 4, "action": ["max", "received", "any"], "votes": [["max", "max"], ["received", "received"], ["any", "any"]]}
+{"domain": "warehouse", "sequence": 85, "stage": 1, "action": ["count", "shipped", "any"], "votes": [["count", "count"], ["shipped", "shipped"], ["any", "any"]]}
+{"domain": "warehouse", "sequence": 85, "stage": 2, "action": ["max", "received", "any"], "votes": [["max", "max"], ["received", "received"], ["any", "any"]]}
+{"domain": "warehouse", "sequence": 85, "stage": 3, "action": ["abs_sum", "damaged", "any"], "votes": [["abs_sum", "abs_sum"], ["damaged", "damaged"], ["any", "any"]]}
+{"domain": "warehouse", "sequence": 85, "stage": 4, "action": ["abs_sum", "shipped", "any"], "votes": [["abs_sum", "abs_sum"], ["shipped", "shipped"], ["any", "any"]]}
+{"domain": "warehouse", "sequence": 86, "stage": 1, "action": ["max", "received", "any"], "votes": [["max", "max"], ["received", "received"], ["any", "any"]]}
+{"domain": "warehouse", "sequence": 86, "stage": 2, "action": ["abs_sum", "shipped", "any"], "votes": [["abs_sum", "abs_sum"], ["shipped", "shipped"], ["any", "any"]]}
+{"domain": "warehouse", "sequence": 86, "stage": 3, "action": ["count", "shipped", "any"], "votes": [["count", "count"], ["shipped", "shipped"], ["any", "any"]]}
+{"domain": "warehouse", "sequence": 86, "stage": 4, "action": ["abs_sum", "damaged", "any"], "votes": [["abs_sum", "abs_sum"], ["damaged", "damaged"], ["any", "any"]]}
+{"domain": "warehouse", "sequence": 87, "stage": 1, "action": ["abs_sum", "shipped", "any"], "votes": [["abs_sum", "abs_sum"], ["shipped", "shipped"], ["any", "any"]]}
+{"domain": "warehouse", "sequence": 87, "stage": 2, "action": ["abs_sum", "damaged", "any"], "votes": [["abs_sum", "abs_sum"], ["damaged", "damaged"], ["any", "any"]]}
+{"domain": "warehouse", "sequence": 87, "stage": 3, "action": ["max", "received", "any"], "votes": [["max", "max"], ["received", "received"], ["any", "any"]]}
+{"domain": "warehouse", "sequence": 87, "stage": 4, "action": ["count", "shipped", "any"], "votes": [["count", "count"], ["shipped", "shipped"], ["any", "any"]]}
