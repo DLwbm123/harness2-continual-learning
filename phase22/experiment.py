@@ -49,24 +49,21 @@ def check_installation():
             raise RuntimeError("Read-only installation failed delivery probe")
 
 
-def main():
-    check_installation()
-    print("Installation probe passed",flush=True)
+def run_study(queries_path, seed_prefix, prepare):
     updates = HERE.parent/("phase19/recorded" if local else "trial19/export")/"updates.jsonl"
     records = {(r["domain"],r["sequence"],r["stage"]):r for r in map(json.loads,updates.read_text().splitlines())}
     assert len(records) == 96
-    requests = json.loads((HERE/"queries.json").read_text())
+    requests = json.loads(queries_path.read_text())
     calls = base.ROOT/"calls.jsonl"
     cache = {r["prompt"]:r["reply"] for r in map(json.loads,calls.read_text().splitlines())} if calls.exists() else {}
-    prepare = {"ordinary":delivery.combine,"readonly":readonly}
     for seq in range(80,88):
         for domain, queries in requests.items():
             bank = historical.libraries(domain,seq,records)["whole"]
             banks = {arm:bank for arm in prepare}
             for task in base.ORDERS[seq%4]:
-                packet = retention.make_packet(domain,seq,task,queries[task],seed_prefix="22")
+                packet = retention.make_packet(domain,seq,task,queries[task],seed_prefix=seed_prefix)
                 acquisition.measure_pair(domain,seq,task,packet,banks,cache,base.ROOT,
-                                         f"22/{domain}/{seq}/{task}",preparations=prepare)
+                                         f"{seed_prefix}/{domain}/{seq}/{task}",preparations=prepare)
                 folder = base.ROOT/domain/str(seq)
                 pair = [base.get(folder/f"{task}-{arm}"/"outcome.json") for arm in prepare]
                 assert pair[0]["selected"] == pair[1]["selected"] and pair[0]["action"] == pair[1]["action"]
@@ -76,6 +73,12 @@ def main():
             if len(first) != 24 or not any(r["receipts"] for r in first):
                 raise RuntimeError("Initial pairs incomplete or no direct receipts")
     base.save(base.ROOT/"complete.json",dict(pairs=96,sessions=192))
+
+
+def main():
+    check_installation()
+    print("Installation probe passed",flush=True)
+    run_study(HERE/"queries.json", "22", {"ordinary":delivery.combine,"readonly":readonly})
 
 
 if __name__ == "__main__":
