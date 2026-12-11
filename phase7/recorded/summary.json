@@ -1,0 +1,87 @@
+{
+  "arms": {
+    "original": {
+      "final": 0.5729166666666666,
+      "learn": 0.5052083333333334,
+      "forget": 0.006944444444444444
+    },
+    "description": {
+      "final": 0.5729166666666666,
+      "learn": 0.5052083333333334,
+      "forget": 0.006944444444444444
+    },
+    "random": {
+      "final": 0.5989583333333334,
+      "learn": 0.53125,
+      "forget": 0.006944444444444444
+    },
+    "contrast": {
+      "final": 0.6354166666666666,
+      "learn": 0.5729166666666666,
+      "forget": 0.006944444444444444
+    }
+  },
+  "counts": {
+    "original": {
+      "final_exact": 106,
+      "installed_entries": 83,
+      "target_available": 80,
+      "chosen_exact": 54,
+      "same_on_12_independent_inputs": 55
+    },
+    "description": {
+      "final_exact": 106,
+      "installed_entries": 83,
+      "target_available": 80,
+      "chosen_exact": 54,
+      "same_on_12_independent_inputs": 55,
+      "invalid": 83,
+      "prompt_tokens": 16585,
+      "completion_tokens": 1328
+    },
+    "random": {
+      "final_exact": 74,
+      "installed_entries": 83,
+      "target_available": 80,
+      "chosen_exact": 36,
+      "same_on_12_independent_inputs": 58,
+      "invalid": 0,
+      "prompt_tokens": 50168,
+      "completion_tokens": 167,
+      "candidate_pairs_separated": 3349,
+      "candidate_pairs_total": 3735
+    },
+    "contrast": {
+      "final_exact": 78,
+      "installed_entries": 83,
+      "target_available": 80,
+      "chosen_exact": 38,
+      "same_on_12_independent_inputs": 61,
+      "invalid": 0,
+      "prompt_tokens": 49486,
+      "completion_tokens": 167,
+      "candidate_pairs_separated": 3594,
+      "candidate_pairs_total": 3735
+    }
+  },
+  "paired_final": {
+    "original": [
+      0.0625,
+      -0.057291666666666664,
+      0.1875
+    ],
+    "description": [
+      0.0625,
+      -0.057291666666666664,
+      0.1875
+    ],
+    "random": [
+      0.036458333333333336,
+      -0.010416666666666666,
+      0.08333333333333333
+    ]
+  },
+  "shared_routing_calls": 424,
+  "routing_input_tokens": 83471,
+  "routing_output_tokens": 1071
+}
