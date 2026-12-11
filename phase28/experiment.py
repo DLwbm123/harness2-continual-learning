@@ -98,14 +98,17 @@ def run(domain,seq,proposals,cache):
     seed=28000+1000*list(base.DOMAINS).index(domain)+seq*10
     rows,edits=[],[]
     for i,(name,arrival,asof,scope) in enumerate(queries):
-        if arrival in notices and not any(n["received"]==arrival for n in notes[affected]):
-            notice=dict(workspace=affected,queue=code,received=arrival,text=notices[arrival])
+        delivered={n["received"] for n in notes[affected]}
+        for received,text in sorted(notices.items()):
+            if received>arrival or received in delivered:
+                continue
+            notice=dict(workspace=affected,queue=code,received=received,text=text)
             notes[affected].append(notice)
             edit=extract(domain,notice,folder/f"edit-{i}.json",seed+i)
             if edit and edit[0]:
                 timelines[affected].append((edit[1],edit[2]))
                 latest[affected]=edit[2]
-            edits.append(dict(received=arrival,parsed=edit))
+            edits.append(dict(received=received,parsed=edit))
         stage=next(s for s in (2,3) if vocabulary.task_spec(domain,seq,s)[0]["scope"]==scope)
         _,_,target=vocabulary.task_spec(domain,seq,stage)
         request=f"{history.REQUESTS[target[0]]} queue {code} for the {scope} workspace?"
