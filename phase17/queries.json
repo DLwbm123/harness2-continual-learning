@@ -1,0 +1,5 @@
+{
+ "ledger":["After offsetting both signs, what balance belongs to the entries already cleared?","Among pending postings only, what is the signed balance due?","Across the entire ledger, report the combined value of inflows alone.","Across all postings, how large are the debits taken together, expressed without a minus sign?"],
+ "warehouse":["How many pieces fall under the damaged disposition altogether?","What is the row count for lots tagged as shipped, ignoring their unit quantities?","Among the lots logged as received, how many pieces are in the biggest single lot?","What is the combined piece count across lots with shipped status?"],
+ "support":["How many entries in this case log have status open?","Across cases marked escalated, what is the combined time in minutes?","For a resolved case, what is the greatest single duration recorded?","Among resolved cases, what is the arithmetic mean of their recorded minutes?"]
+}
