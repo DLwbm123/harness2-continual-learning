@@ -1,0 +1,360 @@
+{
+  "regimes": {
+    "shared": {
+      "exact": {
+        "seen": 1.0,
+        "unseen": 0.0,
+        "exact_seen": 1,
+        "exact_unseen": 0,
+        "gain": 0.75,
+        "forgetting": 0.0
+      },
+      "nearest": {
+        "seen": 1.0,
+        "unseen": 0.0,
+        "exact_seen": 1,
+        "exact_unseen": 0,
+        "gain": 0.75,
+        "forgetting": 0.0
+      },
+      "factor": {
+        "seen": 1.0,
+        "unseen": 1.0,
+        "exact_seen": 1,
+        "exact_unseen": 1,
+        "gain": 0.3125,
+        "forgetting": 0.0
+      },
+      "residual": {
+        "seen": 1.0,
+        "unseen": 1.0,
+        "exact_seen": 1,
+        "exact_unseen": 1,
+        "gain": 0.3125,
+        "forgetting": 0.0
+      }
+    },
+    "exceptions": {
+      "exact": {
+        "seen": 1.0,
+        "unseen": 0.0,
+        "exact_seen": 1,
+        "exact_unseen": 0,
+        "gain": 0.75,
+        "forgetting": 0.0
+      },
+      "nearest": {
+        "seen": 1.0,
+        "unseen": 0.0,
+        "exact_seen": 1,
+        "exact_unseen": 0,
+        "gain": 0.75,
+        "forgetting": 0.0
+      },
+      "factor": {
+        "seen": 0.8125,
+        "unseen": 0.71875,
+        "exact_seen": 0.8125,
+        "exact_unseen": 0.71875,
+        "gain": 0.40625,
+        "forgetting": 0.125
+      },
+      "residual": {
+        "seen": 1.0,
+        "unseen": 0.71875,
+        "exact_seen": 1,
+        "exact_unseen": 0.71875,
+        "gain": 0.4375,
+        "forgetting": 0.0
+      }
+    },
+    "joint": {
+      "exact": {
+        "seen": 1.0,
+        "unseen": 0.0,
+        "exact_seen": 1,
+        "exact_unseen": 0,
+        "gain": 0.7421875,
+        "forgetting": 0.0
+      },
+      "nearest": {
+        "seen": 1.0,
+        "unseen": 0.0,
+        "exact_seen": 1,
+        "exact_unseen": 0,
+        "gain": 0.7421875,
+        "forgetting": 0.0
+      },
+      "factor": {
+        "seen": 0.15625,
+        "unseen": 0.0,
+        "exact_seen": 0.15625,
+        "exact_unseen": 0,
+        "gain": 0.375,
+        "forgetting": 0.42708333333333337
+      },
+      "residual": {
+        "seen": 1.0,
+        "unseen": 0.0,
+        "exact_seen": 1,
+        "exact_unseen": 0,
+        "gain": 0.7421875,
+        "forgetting": 0.0
+      }
+    }
+  },
+  "primary": [
+    0.859375,
+    0.796875,
+    0.921875
+  ],
+  "acquisition": {
+    "updates": 384,
+    "valid": 384,
+    "exact": 384,
+    "prompt_tokens": 247734,
+    "completion_tokens": 9316
+  },
+  "structure": {
+    "shared/0": {
+      "stage": 16,
+      "axes": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "exception_slots": 0
+    },
+    "shared/1": {
+      "stage": 16,
+      "axes": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "exception_slots": 0
+    },
+    "shared/2": {
+      "stage": 16,
+      "axes": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "exception_slots": 0
+    },
+    "shared/3": {
+      "stage": 16,
+      "axes": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "exception_slots": 0
+    },
+    "shared/4": {
+      "stage": 16,
+      "axes": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "exception_slots": 0
+    },
+    "shared/5": {
+      "stage": 16,
+      "axes": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "exception_slots": 0
+    },
+    "shared/6": {
+      "stage": 16,
+      "axes": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "exception_slots": 0
+    },
+    "shared/7": {
+      "stage": 16,
+      "axes": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "exception_slots": 0
+    },
+    "exceptions/0": {
+      "stage": 16,
+      "axes": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "exception_slots": 1
+    },
+    "exceptions/1": {
+      "stage": 16,
+      "axes": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "exception_slots": 2
+    },
+    "exceptions/2": {
+      "stage": 16,
+      "axes": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "exception_slots": 2
+    },
+    "exceptions/3": {
+      "stage": 16,
+      "axes": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "exception_slots": 2
+    },
+    "exceptions/4": {
+      "stage": 16,
+      "axes": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "exception_slots": 3
+    },
+    "exceptions/5": {
+      "stage": 16,
+      "axes": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "exception_slots": 2
+    },
+    "exceptions/6": {
+      "stage": 16,
+      "axes": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "exception_slots": 3
+    },
+    "exceptions/7": {
+      "stage": 16,
+      "axes": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "exception_slots": 3
+    },
+    "joint/0": {
+      "stage": 16,
+      "axes": [
+        null,
+        1,
+        null,
+        null
+      ],
+      "exception_slots": 19
+    },
+    "joint/1": {
+      "stage": 16,
+      "axes": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exception_slots": 20
+    },
+    "joint/2": {
+      "stage": 16,
+      "axes": [
+        1,
+        null,
+        0,
+        0
+      ],
+      "exception_slots": 20
+    },
+    "joint/3": {
+      "stage": 16,
+      "axes": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "exception_slots": 19
+    },
+    "joint/4": {
+      "stage": 16,
+      "axes": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "exception_slots": 20
+    },
+    "joint/5": {
+      "stage": 16,
+      "axes": [
+        0,
+        0,
+        0,
+        null
+      ],
+      "exception_slots": 20
+    },
+    "joint/6": {
+      "stage": 16,
+      "axes": [
+        null,
+        1,
+        0,
+        0
+      ],
+      "exception_slots": 18
+    },
+    "joint/7": {
+      "stage": 16,
+      "axes": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "exception_slots": 20
+    }
+  }
+}
