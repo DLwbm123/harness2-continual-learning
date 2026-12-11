@@ -15,7 +15,7 @@ def category(value,expected,eligible):
     return "correct" if value==expected else "wrong"
 
 
-def main(src,dst):
+def main(src,dst, *, reference="standard", intervention="combined", primary="agent", seed=917):
     src,dst=Path(src),Path(dst)
     rows=[]
     aggregates=defaultdict(Counter)
@@ -27,7 +27,7 @@ def main(src,dst):
         after=category(r["runtime_answer"] if r["runtime_attempt"] else r["answer"],r["expected"],clean)
         key=(r["domain"],r["sequence"],r["task"])
         assert r["arm"] not in pairs[key]
-        pairs[key][r["arm"]]=int(status=="correct")
+        pairs[key][r["arm"]]=int((after if primary=="final" else status)=="correct")
         c=aggregates[r["arm"]]
         event_counts=Counter()
         for line in (path.parent/"events.jsonl").read_text().splitlines():
@@ -52,9 +52,9 @@ def main(src,dst):
         c.update({k:row[k] for k in ("audited_correct","program_correct","seconds","runtime_seconds","receipt")})
         c.update(event_counts)
     assert len(rows)==192 and len(pairs)==96 and all(len(v)==2 for v in pairs.values())
-    groups=[[mean(pairs[d,s,j]["combined"]-pairs[d,s,j]["standard"] for j in range(4))
+    groups=[[mean(pairs[d,s,j][intervention]-pairs[d,s,j][reference] for j in range(4))
              for s in range(80,88)] for d in ("ledger","support","warehouse")]
-    rng=random.Random(917)
+    rng=random.Random(seed)
     boot=sorted(mean(x for g in groups for x in rng.choices(g,k=8)) for _ in range(4000))
     calls=[json.loads(s) for s in (src/"calls.jsonl").read_text().splitlines()]
     result=dict(arms=aggregates,paired=[mean(map(mean,groups)),boot[99],boot[3899]],routing_calls=len(calls),
