@@ -1,0 +1,62 @@
+{
+  "fallback/current": {
+    "n": 18,
+    "correct": 18,
+    "fallback": 0
+  },
+  "fallback/old": {
+    "n": 54,
+    "correct": 54,
+    "fallback": 36
+  },
+  "fallback/public": {
+    "n": 12,
+    "correct": 12,
+    "fallback": 9
+  },
+  "fallback/transfer": {
+    "n": 36,
+    "correct": 36,
+    "fallback": 18
+  },
+  "frozen/current": {
+    "n": 18,
+    "correct": 0,
+    "fallback": 0
+  },
+  "frozen/old": {
+    "n": 54,
+    "correct": 36,
+    "fallback": 0
+  },
+  "frozen/public": {
+    "n": 12,
+    "correct": 12,
+    "fallback": 0
+  },
+  "frozen/transfer": {
+    "n": 36,
+    "correct": 18,
+    "fallback": 0
+  },
+  "latest/current": {
+    "n": 18,
+    "correct": 18,
+    "fallback": 0
+  },
+  "latest/old": {
+    "n": 54,
+    "correct": 18,
+    "fallback": 0
+  },
+  "latest/public": {
+    "n": 12,
+    "correct": 3,
+    "fallback": 0
+  },
+  "latest/transfer": {
+    "n": 36,
+    "correct": 18,
+    "fallback": 0
+  }
+}
