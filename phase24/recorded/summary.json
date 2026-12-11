@@ -1,0 +1,72 @@
+{
+  "arms": {
+    "joint": {
+      "agent_missing": 48,
+      "final_correct": 62,
+      "runtime_correct": 29,
+      "audited_correct": 33,
+      "program_correct": 62,
+      "seconds": 1574.9508120790124,
+      "runtime_seconds": 2.0617674216628075,
+      "receipt": 48,
+      "steps": 326,
+      "input_tokens": 2979369,
+      "output_tokens": 25274,
+      "reasoning_tokens": 0,
+      "agent_wrong": 13,
+      "final_wrong": 32,
+      "agent_correct": 33,
+      "runtime_wrong": 19,
+      "agent_rejected": 2,
+      "final_rejected": 2,
+      "exact_updates": 63,
+      "installed_updates": 88,
+      "target_available": 63,
+      "older_final_correct": 46
+    },
+    "verified": {
+      "agent_correct": 26,
+      "final_correct": 63,
+      "audited_correct": 26,
+      "program_correct": 63,
+      "seconds": 1318.1784385628998,
+      "runtime_seconds": 2.4047469440847635,
+      "receipt": 40,
+      "steps": 277,
+      "input_tokens": 2503684,
+      "output_tokens": 20252,
+      "reasoning_tokens": 0,
+      "agent_missing": 56,
+      "runtime_correct": 37,
+      "agent_wrong": 14,
+      "final_wrong": 33,
+      "runtime_wrong": 19,
+      "exact_updates": 67,
+      "installed_updates": 89,
+      "target_available": 67,
+      "older_final_correct": 47
+    }
+  },
+  "paired": [
+    0.010416666666666666,
+    -0.020833333333333332,
+    0.041666666666666664
+  ],
+  "routing_calls": 60,
+  "routing_tokens": {
+    "input_tokens": 13796,
+    "output_tokens": 144
+  },
+  "learning_costs": {
+    "shared_joint": {
+      "calls": 96,
+      "input_tokens": 89933,
+      "output_tokens": 7202
+    },
+    "extra_verification": {
+      "calls": 576,
+      "input_tokens": 56704,
+      "output_tokens": 1152
+    }
+  }
+}
