@@ -1,0 +1,50 @@
+{
+  "prior_options": {
+    "I": 83
+  },
+  "screen": {
+    "adaptive": {
+      "actual_D": 41,
+      "correct_D": 30,
+      "actual_U": 71,
+      "empty": 21,
+      "target_in_pool": 80,
+      "target_survived": 11,
+      "functional_in_pool": 81,
+      "functional_survived": 11,
+      "unique_passes": 2,
+      "both_correct": 6,
+      "both_wrong": 57,
+      "actual_S": 69,
+      "correct_S": 3,
+      "correct_U": 52,
+      "unique": 29,
+      "multiple": 33
+    },
+    "random": {
+      "actual_S": 108,
+      "actual_D": 26,
+      "correct_D": 19,
+      "empty": 58,
+      "target_in_pool": 80,
+      "target_survived": 4,
+      "functional_in_pool": 81,
+      "functional_survived": 4,
+      "unique_passes": 3,
+      "both_correct": 15,
+      "both_wrong": 61,
+      "actual_U": 28,
+      "correct_S": 8,
+      "unique": 21,
+      "correct_U": 21,
+      "multiple": 4
+    }
+  },
+  "frozen_phase7_router_replay": {
+    "original": 110,
+    "description": 44,
+    "random": 39,
+    "adaptive": 33,
+    "queries": 192
+  }
+}

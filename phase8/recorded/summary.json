@@ -1,0 +1,75 @@
+{
+  "counts": {
+    "original": {
+      "updates": 96,
+      "installed": 83,
+      "success": 55,
+      "exact": 54
+    },
+    "description": {
+      "updates": 96,
+      "installed": 83,
+      "success": 19,
+      "exact": 6
+    },
+    "random": {
+      "updates": 96,
+      "installed": 83,
+      "success": 18,
+      "exact": 8,
+      "inconsistent": 58,
+      "changed": 19,
+      "fixed": 3,
+      "damaged": 4,
+      "early_stop": 77,
+      "witnesses": 162,
+      "correct_direction": 48,
+      "prior_survives": 6,
+      "one_behavior": 19
+    },
+    "adaptive": {
+      "updates": 96,
+      "installed": 83,
+      "success": 13,
+      "exact": 4,
+      "inconsistent": 21,
+      "changed": 50,
+      "fixed": 7,
+      "damaged": 13,
+      "early_stop": 82,
+      "witnesses": 181,
+      "correct_direction": 85,
+      "one_behavior": 50,
+      "prior_survives": 12
+    }
+  },
+  "paired": {
+    "original": [
+      -0.4375,
+      -0.53125,
+      -0.3541666666666667
+    ],
+    "description": [
+      -0.0625,
+      -0.125,
+      0.010416666666666666
+    ],
+    "random": [
+      -0.052083333333333336,
+      -0.125,
+      0.020833333333333332
+    ]
+  },
+  "unique_usage": {
+    "prior": {
+      "requests": 83,
+      "prompt_tokens": 14344,
+      "completion_tokens": 166
+    },
+    "witness": {
+      "requests": 292,
+      "prompt_tokens": 44935,
+      "completion_tokens": 584
+    }
+  }
+}
