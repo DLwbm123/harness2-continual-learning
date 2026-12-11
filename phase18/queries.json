@@ -1,0 +1,5 @@
+{
+ "ledger":["For cleared postings, what total remains after credits and debits cancel?","What do the pending entries net to when both directions are included?","Give the sum of the positive entries, regardless of posting status.","Ignoring posting status, add up the magnitudes of entries below zero."],
+ "warehouse":["Add the quantities on the lots classified as damaged.","How many separate records are classified as shipped?","What quantity is listed on the largest received lot?","Add up the quantities on all lots classified as shipped."],
+ "support":["Count the individual cases currently classified as open.","Add together all minutes recorded on escalated cases.","What is the longest recorded time among the resolved cases?","For the resolved cases, give the average duration in minutes."]
+}
