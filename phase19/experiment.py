@@ -69,7 +69,7 @@ def run_pair(domain, seq, task, request, banks, cache):
     measure_pair(domain, seq, task, packet, banks, cache, base.ROOT, f"19/{domain}/{seq}/{task}")
 
 
-def measure_pair(domain, seq, task, packet, banks, cache, root, order_seed, *, preparations=None):
+def measure_pair(domain, seq, task, packet, banks, cache, root, order_seed, *, preparations=None, evaluator=None):
     arms = list(banks)
     random.Random(order_seed).shuffle(arms)
     for arm in arms:
@@ -88,10 +88,14 @@ def measure_pair(domain, seq, task, packet, banks, cache, root, order_seed, *, p
         installed = "Total: " + base.answer(state, packet)
         receipts, _ = delivery.six.audit(folder/"events.jsonl", installed)
         available = [base.empty(domain)["default"], *[entry["rule"]["action"] for entry in bank]]
+        if evaluator is None:
+            target, expected = base.target(domain, task), base.objective(domain, task, packet)
+        else:
+            target, expected = evaluator(domain, task, packet)
         result.update(domain=domain, sequence=seq, task=task, arm=arm, selected=index, action=state["default"],
                       valid_choice=valid, installed=installed, receipts=receipts,
-                      target_available=base.target(domain, task) in available, bank_size=len(bank),
-                      expected="Total: "+base.objective(domain, task, packet), seconds=time.monotonic()-start)
+                      target_available=target in available, bank_size=len(bank),
+                      expected="Total: "+expected, seconds=time.monotonic()-start)
         base.save(output, result)
 
 
