@@ -1,0 +1,51 @@
+{
+  "counters": {
+    "beneficial_conflicting_candidates": 0,
+    "rescued": 0,
+    "accepted_repairs_with_training_old_changes": 0,
+    "accepted_repair_candidate_gains": 11,
+    "accepted_repair_candidate_old_losses": 0,
+    "accepted_repair_actual_gains": 28,
+    "accepted_repair_actual_old_losses": 0,
+    "raw_oracle_correct": 340,
+    "raw_actual_correct": 103,
+    "queries": 576
+  },
+  "cost": {
+    "proposal": {
+      "calls": 96,
+      "prompt_tokens": 90136,
+      "completion_tokens": 5593
+    },
+    "repair": {
+      "calls": 48,
+      "prompt_tokens": 18015,
+      "completion_tokens": 4364
+    },
+    "global": {
+      "calls": 83,
+      "prompt_tokens": 201180,
+      "completion_tokens": 29953
+    }
+  },
+  "final_correct_by_domain": {
+    "ledger": {
+      "raw": 51,
+      "gate": 49,
+      "scoped": 49,
+      "global": 54
+    },
+    "warehouse": {
+      "raw": 8,
+      "gate": 6,
+      "scoped": 10,
+      "global": 18
+    },
+    "support": {
+      "raw": 44,
+      "gate": 28,
+      "scoped": 52,
+      "global": 55
+    }
+  }
+}

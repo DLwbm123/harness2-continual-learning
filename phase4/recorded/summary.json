@@ -1,0 +1,75 @@
+{
+  "streams": 24,
+  "counts": {
+    "updates": 96,
+    "valid_candidates": 83,
+    "matching_target_action": 54,
+    "adapt_fired": 228,
+    "adapt_requests": 332,
+    "heldout_fired": 87,
+    "heldout_requests": 498,
+    "off_task_fired": 34,
+    "off_task_requests": 1494,
+    "training_old_changes_trigger": 17,
+    "training_current_misses_trigger": 45,
+    "repair_attempts": 48,
+    "valid_repairs": 47,
+    "accepted_repairs": 14,
+    "raw_current_wrong_to_right": 55,
+    "raw_old_right_to_wrong": 0,
+    "gate_current_wrong_to_right": 35,
+    "gate_old_right_to_wrong": 0,
+    "scoped_current_wrong_to_right": 63,
+    "scoped_old_right_to_wrong": 0,
+    "global_current_wrong_to_right": 67,
+    "global_old_right_to_wrong": 1,
+    "raw_final_default": 458,
+    "gate_final_default": 519,
+    "scoped_final_default": 464,
+    "global_final_default": 379,
+    "final_requests_per_arm": 576
+  },
+  "arms": {
+    "raw": {
+      "final": 0.17881944444444445,
+      "learn": 0.0954861111111111,
+      "bwt": 0.0,
+      "forget": 0.0
+    },
+    "gate": {
+      "final": 0.1440972222222222,
+      "learn": 0.06076388888888889,
+      "bwt": 0.0,
+      "forget": 0.0
+    },
+    "scoped": {
+      "final": 0.19270833333333334,
+      "learn": 0.109375,
+      "bwt": 0.0,
+      "forget": 0.0
+    },
+    "global": {
+      "final": 0.2204861111111111,
+      "learn": 0.11631944444444443,
+      "bwt": 0.023148148148148147,
+      "forget": 0.0023148148148148143
+    }
+  },
+  "paired_final": {
+    "raw": [
+      0.013888888888888888,
+      -0.003472222222222225,
+      0.03298611111111111
+    ],
+    "gate": [
+      0.04861111111111111,
+      0.022569444444444444,
+      0.07465277777777778
+    ],
+    "global": [
+      -0.027777777777777773,
+      -0.05208333333333333,
+      -0.005208333333333328
+    ]
+  }
+}
