@@ -1,0 +1,20 @@
+{
+ "ledger":[
+  ["After crediting and debiting only cleared rows, where does the ledger stand?","Set aside items still pending or voided. Net the amounts on the settled lines.","I need one signed figure for the cleared portion of this register."],
+  ["What net amount is tied up in pending items after their debits are offset?","Limit the reconciliation to pending postings. Give me their combined balance.","What signed amount is outstanding on lines still awaiting settlement?"],
+  ["Ignore the status column and tell me the total money coming in, before any deductions.","If I kept just the credit side of every posting, what would those entries total?","Across the whole register, what is the subtotal for amounts above zero?"],
+  ["Across statuses, how much money went out? Give the amount without a minus sign.","Keep only the negative side of the book and total its magnitude.","I need gross debits expressed as a positive amount, including debits still pending."]
+ ],
+ "warehouse":[
+  ["The write-off covers damaged stock. How many pieces does that represent in total?","Combine the unit counts for lots marked damaged in this register.","What total quantity should be attributed to damage across these lots?"],
+  ["A dispatched lot counts once, irrespective of its size. How many are on file?","I need the number of shipped lines rather than the number of units.","How many outbound batches does this register document?"],
+  ["Of the lots booked as received, give the unit count of the largest individual one.","Which quantity is the maximum on an incoming batch? Report just that quantity.","I need the size in units of the single biggest receipt."],
+  ["For every dispatched lot, add its size. How many pieces does that make?","What quantity of stock went out when all shipped line quantities are combined?","Give the total pieces shipped across consignments, regardless of their number."]
+ ],
+ "support":[
+  ["How many tickets carry the open flag in this register?","After filtering the case list to open status, how many rows are left?","Count the tickets still marked open, ignoring their handling times."],
+  ["What time was charged altogether to cases with escalation status?","If we combine the handling minutes of escalated work, what do we get?","Sum the recorded duration for tickets passed up as escalated."],
+  ["Looking only at resolved tickets, what is the highest individual handling time?","I want the minutes for the longest-running case among the closed ones.","Of all resolved entries, give me the maximum duration recorded on one row."],
+  ["Looking only at resolved tickets, what is the average individual handling time?","I want minutes per closed case, computed as total duration divided by case count.","Of all resolved entries, give me the arithmetic mean of their durations."]
+ ]
+}
