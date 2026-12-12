@@ -87,3 +87,9 @@
 ## 追问为何能成为学习信号
 
 [已有弱监督对话状态跟踪](https://aclanthology.org/2022.tacl-1.68/)研究了没有人工标注词段边界时怎样抽取字段值。[Schema-Guided Dialogue](https://research.google/pubs/towards-scalable-multi-domain-conversational-agents-the-schema-guided-dialogue-dataset/)提供了服务调用、系统行为和逐轮状态。阶段 71 把系统最后一次追问和最终必填键的出现当作时间边界，尝试用较长输入分配边界内的首次提供概率，再将该分布教给逐轮判断器。若规则允许用户改口、系统重复追问或在后台填入默认值，边界可能失效。报告与逐轮标注的冲突，区分字段是否给出、字段值正确和调用实际成功。
+
+## 如何用另一组回执决定旧标签的改动
+
+[Ren 等](https://proceedings.mlr.press/v80/ren18a.html)已研究用一小组高质量验证数据调节训练样本权重，[MoGD](https://arxiv.org/abs/2208.12459)将验证目标用于部分标签的消歧，[ULF](https://aclanthology.org/2023.emnlp-main.254/)用交叉验证修订弱监督标注函数。按后续表现选择训练目标本身已有基础。
+
+[第 74 阶段](phase74/README.md)考察特定的反馈结构。查过目录的用户和未查目录的用户都只有各自所在时刻的分组回执。用外部程序对第一组历史提出修改，在第二组的不同历史表上计算这些修改通过参数传播后的代价。两组互换会改变用途，且查阅预算影响两组的难度分布。在相同预算下，是否能比直接写入更好地保护早期交付并保留后期收益，需要单独验证。
