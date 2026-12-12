@@ -291,3 +291,7 @@ python3 phase55/measure.py
 ## 第 59 阶段的延迟写入
 
 在根目录执行 `python3 phase59/measure.py replay`。复算沿用第 58 阶段的训练划分和输入文件。计算侧保留 phase58/inputs.json、catalog.py 及 memory.py，在同级 phase59 中准备 slow.py、stats.py 和 experiment.py。执行 `python phase59/experiment.py`。成功退出后把 decisions.jsonl 和 complete.json 复制到评分侧 runs/phase59，使用同一份第 58 阶段的 reference.json，执行 `python3 phase59/measure.py`。延迟组尚未写入时，late 和 written 均记为 −1。正式末测使用原生前向，对学习过程按反馈到达前的共享表示和分数估算。
+
+## 第 60 阶段的撤回与改写
+
+运行 `python3 phase60/measure.py replay` 检查匿名结果及每轮增删。重新执行需要阶段 58 输入和阶段 59 运行依赖，在计算侧新建无旧输出的 phase60 目录，放入 experiment.py 与 revision.py，在根目录执行 `python phase60/experiment.py`。历史冻结特征按块写入 block0.pt 至 block6.pt，不含开发请求或标签。保留在计算侧以便复用。仅在执行成功后将 decisions.jsonl、complete.json 传回评分侧 runs/phase60，并在该处复用阶段 58 的 reference.json。运行 `python3 phase60/measure.py`。各历史行的 edits 从自身所在阶段开始，逐项表示当时已接纳的伪标签或暂未接纳的 −1。

@@ -1,0 +1,850 @@
+{
+  "summary": {
+    "fine": {
+      "n": 924,
+      "correct": {
+        "frozen": 655,
+        "vote": 784,
+        "residual": 787,
+        "fixed": 788,
+        "current": 787,
+        "revise": 781,
+        "full": 808
+      },
+      "diff": {
+        "fixed-residual": [
+          0.0010822510822510823,
+          -0.0021645021645021645,
+          0.005411255411255411
+        ],
+        "revise-fixed": [
+          -0.007575757575757576,
+          -0.017316017316017316,
+          0.0
+        ],
+        "revise-current": [
+          -0.006493506493506494,
+          -0.03354978354978355,
+          0.022727272727272728
+        ],
+        "revise-full": [
+          -0.02922077922077922,
+          -0.048701298701298704,
+          -0.012987012987012988
+        ],
+        "revise-vote": [
+          -0.003246753246753247,
+          -0.023809523809523808,
+          0.01406926406926407
+        ],
+        "fixed-vote": [
+          0.004329004329004329,
+          -0.01406926406926407,
+          0.021645021645021644
+        ],
+        "full-vote": [
+          0.025974025974025976,
+          0.008658008658008658,
+          0.044372294372294376
+        ],
+        "current-vote": [
+          0.003246753246753247,
+          -0.02922077922077922,
+          0.030303030303030304
+        ],
+        "revise-frozen": [
+          0.13636363636363635,
+          0.09199134199134198,
+          0.18506493506493507
+        ]
+      }
+    },
+    "joint": {
+      "n": 924,
+      "correct": {
+        "frozen": 684,
+        "vote": 786,
+        "residual": 791,
+        "fixed": 792,
+        "current": 800,
+        "revise": 785,
+        "full": 812
+      },
+      "diff": {
+        "fixed-residual": [
+          0.0010822510822510823,
+          -0.0021645021645021645,
+          0.005411255411255411
+        ],
+        "revise-fixed": [
+          -0.007575757575757576,
+          -0.017316017316017316,
+          0.0
+        ],
+        "revise-current": [
+          -0.016233766233766232,
+          -0.0367965367965368,
+          0.003246753246753247
+        ],
+        "revise-full": [
+          -0.02922077922077922,
+          -0.049783549783549784,
+          -0.011904761904761904
+        ],
+        "revise-vote": [
+          -0.0010822510822510823,
+          -0.021645021645021644,
+          0.017316017316017316
+        ],
+        "fixed-vote": [
+          0.006493506493506494,
+          -0.012987012987012988,
+          0.025974025974025976
+        ],
+        "full-vote": [
+          0.02813852813852814,
+          0.00974025974025974,
+          0.047619047619047616
+        ],
+        "current-vote": [
+          0.015151515151515152,
+          -0.005411255411255411,
+          0.03571428571428571
+        ],
+        "revise-frozen": [
+          0.10930735930735931,
+          0.07142857142857142,
+          0.15151515151515152
+        ]
+      }
+    },
+    "old": {
+      "n": 924,
+      "correct": {
+        "frozen": 686,
+        "vote": 793,
+        "residual": 794,
+        "fixed": 796,
+        "current": 803,
+        "revise": 790,
+        "full": 816
+      },
+      "diff": {
+        "fixed-residual": [
+          0.0021645021645021645,
+          -0.0021645021645021645,
+          0.006493506493506494
+        ],
+        "revise-fixed": [
+          -0.006493506493506494,
+          -0.016233766233766232,
+          0.0010822510822510823
+        ],
+        "revise-current": [
+          -0.01406926406926407,
+          -0.03354978354978355,
+          0.005411255411255411
+        ],
+        "revise-full": [
+          -0.02813852813852814,
+          -0.047619047619047616,
+          -0.010822510822510822
+        ],
+        "revise-vote": [
+          -0.003246753246753247,
+          -0.024891774891774892,
+          0.016233766233766232
+        ],
+        "fixed-vote": [
+          0.003246753246753247,
+          -0.017316017316017316,
+          0.022727272727272728
+        ],
+        "full-vote": [
+          0.024891774891774892,
+          0.006493506493506494,
+          0.044372294372294376
+        ],
+        "current-vote": [
+          0.010822510822510822,
+          -0.00974025974025974,
+          0.031385281385281384
+        ],
+        "revise-frozen": [
+          0.11255411255411256,
+          0.07467532467532467,
+          0.15476190476190477
+        ]
+      }
+    },
+    "new": {
+      "n": 924,
+      "correct": {
+        "frozen": 695,
+        "vote": 788,
+        "residual": 792,
+        "fixed": 793,
+        "current": 801,
+        "revise": 787,
+        "full": 813
+      },
+      "diff": {
+        "fixed-residual": [
+          0.0010822510822510823,
+          -0.0021645021645021645,
+          0.005411255411255411
+        ],
+        "revise-fixed": [
+          -0.006493506493506494,
+          -0.016233766233766232,
+          0.0010822510822510823
+        ],
+        "revise-current": [
+          -0.015151515151515152,
+          -0.03571428571428571,
+          0.004329004329004329
+        ],
+        "revise-full": [
+          -0.02813852813852814,
+          -0.048701298701298704,
+          -0.010822510822510822
+        ],
+        "revise-vote": [
+          -0.0010822510822510823,
+          -0.022727272727272728,
+          0.0183982683982684
+        ],
+        "fixed-vote": [
+          0.005411255411255411,
+          -0.01406926406926407,
+          0.024891774891774892
+        ],
+        "full-vote": [
+          0.027056277056277056,
+          0.008658008658008658,
+          0.046536796536796536
+        ],
+        "current-vote": [
+          0.01406926406926407,
+          -0.006493506493506494,
+          0.03463203463203463
+        ],
+        "revise-frozen": [
+          0.09956709956709957,
+          0.06277056277056277,
+          0.14177489177489178
+        ]
+      }
+    },
+    "changed": {
+      "n": 528,
+      "correct": {
+        "frozen": 404,
+        "vote": 455,
+        "residual": 453,
+        "fixed": 455,
+        "current": 464,
+        "revise": 448,
+        "full": 468
+      },
+      "diff": {
+        "fixed-residual": [
+          0.003787878787878788,
+          0.0,
+          0.00946969696969697
+        ],
+        "revise-fixed": [
+          -0.013257575757575758,
+          -0.028409090909090908,
+          -0.001893939393939394
+        ],
+        "revise-current": [
+          -0.030303030303030304,
+          -0.058712121212121215,
+          -0.005681818181818182
+        ],
+        "revise-full": [
+          -0.03787878787878788,
+          -0.07196969696969698,
+          -0.011363636363636364
+        ],
+        "revise-vote": [
+          -0.013257575757575758,
+          -0.04734848484848485,
+          0.013257575757575758
+        ],
+        "fixed-vote": [
+          0.0,
+          -0.030303030303030304,
+          0.030303030303030304
+        ],
+        "full-vote": [
+          0.02462121212121212,
+          -0.001893939393939394,
+          0.05303030303030303
+        ],
+        "current-vote": [
+          0.017045454545454544,
+          -0.011363636363636364,
+          0.04734848484848485
+        ],
+        "revise-frozen": [
+          0.08333333333333333,
+          0.03977272727272727,
+          0.13257575757575757
+        ]
+      }
+    },
+    "retained": {
+      "n": 396,
+      "correct": {
+        "frozen": 280,
+        "vote": 331,
+        "residual": 338,
+        "fixed": 337,
+        "current": 336,
+        "revise": 337,
+        "full": 344
+      },
+      "diff": {
+        "fixed-residual": [
+          -0.0025252525252525255,
+          -0.007575757575757576,
+          0.0
+        ],
+        "revise-fixed": [
+          0.0,
+          -0.010101010101010102,
+          0.010101010101010102
+        ],
+        "revise-current": [
+          0.0025252525252525255,
+          -0.025252525252525252,
+          0.03282828282828283
+        ],
+        "revise-full": [
+          -0.017676767676767676,
+          -0.03787878787878788,
+          0.0025252525252525255
+        ],
+        "revise-vote": [
+          0.015151515151515152,
+          -0.0025252525252525255,
+          0.03535353535353535
+        ],
+        "fixed-vote": [
+          0.015151515151515152,
+          -0.007575757575757576,
+          0.03787878787878788
+        ],
+        "full-vote": [
+          0.03282828282828283,
+          0.007575757575757576,
+          0.06060606060606061
+        ],
+        "current-vote": [
+          0.012626262626262626,
+          -0.012626262626262626,
+          0.03787878787878788
+        ],
+        "revise-frozen": [
+          0.14393939393939395,
+          0.08080808080808081,
+          0.21717171717171718
+        ]
+      }
+    }
+  },
+  "passed": {
+    "fixed": false,
+    "revise": false,
+    "standalone": false
+  },
+  "history": [
+    {
+      "n": 1292,
+      "correct": {
+        "frozen": 972,
+        "vote": 972,
+        "residual": 972,
+        "fixed": 972,
+        "current": 972,
+        "revise": 972,
+        "full": 972
+      }
+    },
+    {
+      "n": 1293,
+      "correct": {
+        "frozen": 950,
+        "vote": 999,
+        "residual": 950,
+        "fixed": 950,
+        "current": 1053,
+        "revise": 950,
+        "full": 1053
+      }
+    },
+    {
+      "n": 1292,
+      "correct": {
+        "frozen": 940,
+        "vote": 1040,
+        "residual": 940,
+        "fixed": 940,
+        "current": 1056,
+        "revise": 940,
+        "full": 1071
+      }
+    },
+    {
+      "n": 1293,
+      "correct": {
+        "frozen": 932,
+        "vote": 1032,
+        "residual": 833,
+        "fixed": 292,
+        "current": 1065,
+        "revise": 292,
+        "full": 1077
+      }
+    },
+    {
+      "n": 1292,
+      "correct": {
+        "frozen": 951,
+        "vote": 1074,
+        "residual": 910,
+        "fixed": 813,
+        "current": 1072,
+        "revise": 802,
+        "full": 1096
+      }
+    },
+    {
+      "n": 1293,
+      "correct": {
+        "frozen": 917,
+        "vote": 1064,
+        "residual": 981,
+        "fixed": 967,
+        "current": 1074,
+        "revise": 969,
+        "full": 1096
+      }
+    },
+    {
+      "n": 1293,
+      "correct": {
+        "frozen": 948,
+        "vote": 1093,
+        "residual": 1069,
+        "fixed": 1072,
+        "current": 1109,
+        "revise": 1070,
+        "full": 1126
+      }
+    }
+  ],
+  "quality": {
+    "round3": 2067,
+    "round3-correct": 2009,
+    "first": 6914,
+    "first-correct": 6693,
+    "round4": 3666,
+    "round4-correct": 3567,
+    "round5": 5104,
+    "round5-correct": 4985,
+    "round6": 6360,
+    "round6-correct": 6233,
+    "current": 9048,
+    "current-correct": 7979,
+    "full": 9048,
+    "full-correct": 8283,
+    "round2": 519,
+    "round2-correct": 510,
+    "retract": 785,
+    "retract-correct": 688,
+    "restore": 231,
+    "restore-correct": 224,
+    "before": 4,
+    "before-correct": 0,
+    "after": 4,
+    "after-correct": 4
+  },
+  "retention": {
+    "frozen": {
+      "fixed": 0,
+      "harmed": 0,
+      "kept_gain": 0,
+      "undone_loss": 20
+    },
+    "vote": {
+      "fixed": 149,
+      "harmed": 20,
+      "kept_gain": 149,
+      "undone_loss": 0
+    },
+    "residual": {
+      "fixed": 145,
+      "harmed": 13,
+      "kept_gain": 127,
+      "undone_loss": 12
+    },
+    "fixed": {
+      "fixed": 147,
+      "harmed": 14,
+      "kept_gain": 128,
+      "undone_loss": 11
+    },
+    "current": {
+      "fixed": 141,
+      "harmed": 9,
+      "kept_gain": 118,
+      "undone_loss": 13
+    },
+    "revise": {
+      "fixed": 143,
+      "harmed": 17,
+      "kept_gain": 125,
+      "undone_loss": 9
+    },
+    "full": {
+      "fixed": 164,
+      "harmed": 11,
+      "kept_gain": 135,
+      "undone_loss": 11
+    }
+  },
+  "cost": {
+    "parts": [
+      {
+        "name": "history0",
+        "n": 1292,
+        "tokens": 584348,
+        "seconds": 27.51653932686895
+      },
+      {
+        "name": "history1",
+        "n": 1293,
+        "tokens": 584694,
+        "seconds": 27.71242240536958
+      },
+      {
+        "name": "history2",
+        "n": 1292,
+        "tokens": 584242,
+        "seconds": 27.908508598804474
+      },
+      {
+        "name": "history3",
+        "n": 1293,
+        "tokens": 584133,
+        "seconds": 27.97724383417517
+      },
+      {
+        "name": "history4",
+        "n": 1292,
+        "tokens": 583412,
+        "seconds": 27.865404010750353
+      },
+      {
+        "name": "history5",
+        "n": 1293,
+        "tokens": 583899,
+        "seconds": 27.915904328227043
+      },
+      {
+        "name": "history6",
+        "n": 1293,
+        "tokens": 584349,
+        "seconds": 27.88563253544271
+      },
+      {
+        "name": "frozen",
+        "n": 924,
+        "tokens": 416988,
+        "seconds": 19.899171851575375
+      },
+      {
+        "name": "vote",
+        "n": 924,
+        "tokens": 416988,
+        "seconds": 19.95584333036095
+      },
+      {
+        "name": "residual",
+        "n": 924,
+        "tokens": 416988,
+        "seconds": 19.87050443328917
+      },
+      {
+        "name": "fixed",
+        "n": 924,
+        "tokens": 416988,
+        "seconds": 19.88556117657572
+      },
+      {
+        "name": "current",
+        "n": 924,
+        "tokens": 416988,
+        "seconds": 19.877638277597725
+      },
+      {
+        "name": "revise",
+        "n": 924,
+        "tokens": 416988,
+        "seconds": 19.932777944020927
+      },
+      {
+        "name": "full",
+        "n": 924,
+        "tokens": 416988,
+        "seconds": 19.888852606527507
+      }
+    ],
+    "updates": [
+      {
+        "fixed": {
+          "installed": 0,
+          "withdrawn": 0,
+          "changed": 0,
+          "active": 0
+        },
+        "current": {
+          "installed": 1292,
+          "withdrawn": 0,
+          "changed": 0,
+          "active": 1292
+        },
+        "residual": {
+          "installed": 0,
+          "withdrawn": 0,
+          "changed": 0,
+          "active": 0
+        },
+        "revise": {
+          "installed": 0,
+          "withdrawn": 0,
+          "changed": 0,
+          "active": 0
+        },
+        "full": {
+          "installed": 1292,
+          "withdrawn": 0,
+          "changed": 0,
+          "active": 1292
+        }
+      },
+      {
+        "fixed": {
+          "installed": 0,
+          "withdrawn": 0,
+          "changed": 0,
+          "active": 0
+        },
+        "current": {
+          "installed": 1293,
+          "withdrawn": 0,
+          "changed": 0,
+          "active": 2585
+        },
+        "residual": {
+          "installed": 0,
+          "withdrawn": 0,
+          "changed": 0,
+          "active": 0
+        },
+        "revise": {
+          "installed": 0,
+          "withdrawn": 0,
+          "changed": 0,
+          "active": 0
+        },
+        "full": {
+          "installed": 1293,
+          "withdrawn": 0,
+          "changed": 111,
+          "active": 2585
+        }
+      },
+      {
+        "fixed": {
+          "installed": 519,
+          "withdrawn": 0,
+          "changed": 0,
+          "active": 519
+        },
+        "current": {
+          "installed": 1292,
+          "withdrawn": 0,
+          "changed": 0,
+          "active": 3877
+        },
+        "residual": {
+          "installed": 519,
+          "withdrawn": 0,
+          "changed": 0,
+          "active": 519
+        },
+        "revise": {
+          "installed": 519,
+          "withdrawn": 0,
+          "changed": 0,
+          "active": 519
+        },
+        "full": {
+          "installed": 1292,
+          "withdrawn": 0,
+          "changed": 149,
+          "active": 3877
+        }
+      },
+      {
+        "fixed": {
+          "installed": 1630,
+          "withdrawn": 0,
+          "changed": 0,
+          "active": 2149
+        },
+        "current": {
+          "installed": 1293,
+          "withdrawn": 0,
+          "changed": 0,
+          "active": 5170
+        },
+        "residual": {
+          "installed": 1630,
+          "withdrawn": 0,
+          "changed": 0,
+          "active": 2149
+        },
+        "revise": {
+          "installed": 1630,
+          "withdrawn": 82,
+          "changed": 0,
+          "active": 2067
+        },
+        "full": {
+          "installed": 1293,
+          "withdrawn": 0,
+          "changed": 275,
+          "active": 5170
+        }
+      },
+      {
+        "fixed": {
+          "installed": 1745,
+          "withdrawn": 0,
+          "changed": 0,
+          "active": 3894
+        },
+        "current": {
+          "installed": 1292,
+          "withdrawn": 0,
+          "changed": 0,
+          "active": 6462
+        },
+        "residual": {
+          "installed": 1745,
+          "withdrawn": 0,
+          "changed": 0,
+          "active": 3894
+        },
+        "revise": {
+          "installed": 1775,
+          "withdrawn": 176,
+          "changed": 2,
+          "active": 3666
+        },
+        "full": {
+          "installed": 1292,
+          "withdrawn": 0,
+          "changed": 345,
+          "active": 6462
+        }
+      },
+      {
+        "fixed": {
+          "installed": 1575,
+          "withdrawn": 0,
+          "changed": 0,
+          "active": 5469
+        },
+        "current": {
+          "installed": 1293,
+          "withdrawn": 0,
+          "changed": 0,
+          "active": 7755
+        },
+        "residual": {
+          "installed": 1575,
+          "withdrawn": 0,
+          "changed": 0,
+          "active": 5469
+        },
+        "revise": {
+          "installed": 1686,
+          "withdrawn": 248,
+          "changed": 1,
+          "active": 5104
+        },
+        "full": {
+          "installed": 1293,
+          "withdrawn": 0,
+          "changed": 236,
+          "active": 7755
+        }
+      },
+      {
+        "fixed": {
+          "installed": 1445,
+          "withdrawn": 0,
+          "changed": 0,
+          "active": 6914
+        },
+        "current": {
+          "installed": 1293,
+          "withdrawn": 0,
+          "changed": 0,
+          "active": 9048
+        },
+        "residual": {
+          "installed": 1445,
+          "withdrawn": 0,
+          "changed": 0,
+          "active": 6914
+        },
+        "revise": {
+          "installed": 1535,
+          "withdrawn": 279,
+          "changed": 1,
+          "active": 6360
+        },
+        "full": {
+          "installed": 1293,
+          "withdrawn": 0,
+          "changed": 254,
+          "active": 9048
+        }
+      }
+    ],
+    "cache": 299433186,
+    "check": {
+      "revise": 1.1920928955078125e-07,
+      "full": 2.384185791015625e-07
+    },
+    "fast": 74890296,
+    "archive": 77894232,
+    "stats": 35519168,
+    "params": 157696,
+    "rounding": {
+      "fixed": 1,
+      "current": 0,
+      "revise": 0,
+      "full": 0
+    },
+    "seconds": 363.84829608909786,
+    "peak": 51635297280
+  }
+}
