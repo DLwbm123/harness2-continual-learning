@@ -11,3 +11,13 @@ runs/
 /phase*/actions.jsonl
 /phase*/decisions.jsonl
 /weights/
+
+# Execution-only raw data and predictions, never part of a public release.
+/phase*/inputs.json
+/phase*/labels.json
+/phase*/monthly/
+/phase*/calls.jsonl
+/phase*/templates.json
+/phase*/storage.jsonl
+/phase*/budget.json
+/phase*/shared.pt
