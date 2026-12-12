@@ -365,3 +365,7 @@ python3 phase55/measure.py
 ## 第 84 阶段的混合任务的读写归属
 
 执行 `python3 phase84/material.py`，从第 58 阶段公开记录制备三种流。只交付 inputs.json、experiment.py、plan84.py、context84.py 和 memory84.py，模型端复用第 58 阶段的历史输入及第 76 阶段全部程序。首个任务时全部使用冻结代号，此后核对首个重排的整模型词元。各流训练的末端缓存只保留在模型端，不发到公开仓库。预计 2.1 GB，从制备起六小时。完整退出后用 `python3 phase84/assess.py` 或从匿名公开记录运行 `python3 phase84/assess.py replay`。
+
+## 第 77 阶段的交叉拟合与下一批预算
+
+用 experiment.py、plan77.py 和 regret.py，按原顺序读取第 58、69 阶段输入及第 60、64、69 阶段同一历史批次的缓存。训练时重建每个折的完整历史，不复用全量拟合的标签。运行上限六小时、预估 220 MB。完整退出后取回两个数字文件至 runs/phase77，运行 `python3 phase77/assess.py`。已有公开数据运行 `python3 phase77/assess.py replay`。
