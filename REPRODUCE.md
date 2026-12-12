@@ -345,3 +345,7 @@ python3 phase55/measure.py
 ## 第 75 阶段的批次重算
 
 顺序先于 73、74 以及任何后续服务迁移检验。执行 `python3 phase75/make_inputs.py`，只传输 runs/phase75/inputs.json 及 `experiment.py`、`packing.py`、`design.py` 至对应工作目录。依赖第 58 阶段输入、第 60 阶段缓存、第 65、70 阶段和它们的依赖。第 70 阶段的 experiment.py 需保留在自己的目录，不能和本轮入口混合。原始张量仅在 GPU 进程内生效。将本轮匿名数字预测与计费文件置于 runs/phase75 后执行 `python3 phase75/measure.py`。已有公开数据可以直接 `python3 phase75/measure.py replay`，对照 65、70 的原始词元和重排。
+
+## 第 73 阶段的两处干预
+
+复用第 58 阶段投入的测试前开发请求、第 60 阶段的历史表示和相应实现。服务器工作目录只需本阶段的 experiment.py、restore.py 及 paths.py，以及原有依赖。长输入取得的主张量和十六层注意力仅在本轮进程持有。运行文件传回 runs/phase73 后用 `python3 phase73/measure.py` 以第 58 阶段对齐的 924 项精确意图评分。`python3 phase73/measure.py replay` 可从公开记录复核。
