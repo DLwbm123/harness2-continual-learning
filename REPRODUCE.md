@@ -323,3 +323,7 @@ python3 phase55/measure.py
 ## 第 67 阶段的原生中间层表征干预
 
 以第 58 阶段历史输入为唯一数据入口。模型端传 `phase67/{experiment,middle}.py`，复用第 64 阶段及此前的依赖。工作目录内保留原有的 `weights` 与分片索引。包装器使用四小时和 160 MB 预估。长、短历史在本次重新计算。中间层的附加投影和历史只需驻留内存。评分侧沿用第 58 阶段的 `reference.json`。退出后复制数字记录及成本到 `runs/phase67`，运行 `python3 phase67/measure.py`。只复核公开结果运行 `python3 phase67/measure.py replay`。
+
+## 第 68 阶段的有限访问与历史重放
+
+本地按阶段 58 的分区运行 `python3 phase68/material.py`。只传 `inputs.json` 和 `phase68/{experiment,acquire,geometry,scheme}.py`。从首次制作开始的六小时内，以第 64 阶段守卫和 250 MB 预估运行。需要阶段 60 的长历史及阶段 64 的短历史缓存。始终将这些共享前向列入来源成本，不能从重放的模拟调用数推断整个实验已经节省的实际时长。带有 PyTorch 的环境可运行 `python3 phase68/mathcheck.py` 和 `python3 phase68/visibility.py` 核对投影与访问限制。成功后取回数字记录到 `runs/phase68`，执行 `python3 phase68/measure.py`。只复核已发布结果时用 `python3 phase68/measure.py replay`，需要同仓库已发布的阶段 58 匿名记录。

@@ -1,0 +1,6004 @@
+{
+  "summary": {
+    "joint": {
+      "n": 7392,
+      "correct": {
+        "all": 6502,
+        "random": 6190,
+        "margin": 6429,
+        "global": 6378,
+        "residual": 6370,
+        "projected": 6399,
+        "anchor": 6205,
+        "hard": 6478,
+        "fixed": 6286
+      },
+      "diff": {
+        "projected-all": [
+          -0.013933982683982684,
+          -0.021374458874458876,
+          -0.007034632034632035
+        ],
+        "projected-random": [
+          0.028273809523809524,
+          0.016098484848484848,
+          0.040990259740259744
+        ],
+        "projected-margin": [
+          -0.004058441558441558,
+          -0.013528138528138528,
+          0.004734848484848485
+        ],
+        "projected-global": [
+          0.002840909090909091,
+          -0.0035173160173160175,
+          0.009604978354978354
+        ],
+        "projected-residual": [
+          0.003923160173160173,
+          -0.004058441558441558,
+          0.012445887445887446
+        ],
+        "projected-anchor": [
+          0.026244588744588744,
+          0.01691017316017316,
+          0.035173160173160176
+        ],
+        "projected-hard": [
+          -0.010687229437229438,
+          -0.017586580086580088,
+          -0.004058441558441558
+        ],
+        "projected-fixed": [
+          0.015286796536796536,
+          0.004329004329004329,
+          0.027597402597402596
+        ],
+        "margin-random": [
+          0.03233225108225108,
+          0.017045454545454544,
+          0.04883658008658009
+        ],
+        "margin-all": [
+          -0.009875541125541126,
+          -0.017316017316017316,
+          -0.00229978354978355
+        ]
+      }
+    },
+    "fine": {
+      "n": 7392,
+      "correct": {
+        "all": 6451,
+        "random": 6128,
+        "margin": 6363,
+        "global": 6321,
+        "residual": 6309,
+        "projected": 6340,
+        "anchor": 6142,
+        "hard": 6419,
+        "fixed": 6224
+      },
+      "diff": {
+        "projected-all": [
+          -0.015016233766233766,
+          -0.022862554112554112,
+          -0.007711038961038961
+        ],
+        "projected-random": [
+          0.02867965367965368,
+          0.01636904761904762,
+          0.04180194805194805
+        ],
+        "projected-margin": [
+          -0.0031114718614718615,
+          -0.012445887445887446,
+          0.005681818181818182
+        ],
+        "projected-global": [
+          0.0025703463203463205,
+          -0.003382034632034632,
+          0.009063852813852814
+        ],
+        "projected-residual": [
+          0.004193722943722944,
+          -0.003923160173160173,
+          0.012445887445887446
+        ],
+        "projected-anchor": [
+          0.026785714285714284,
+          0.017316017316017316,
+          0.03598484848484849
+        ],
+        "projected-hard": [
+          -0.010687229437229438,
+          -0.0174512987012987,
+          -0.004058441558441558
+        ],
+        "projected-fixed": [
+          0.015692640692640692,
+          0.004464285714285714,
+          0.028273809523809524
+        ],
+        "margin-random": [
+          0.031791125541125544,
+          0.016233766233766232,
+          0.048701298701298704
+        ],
+        "margin-all": [
+          -0.011904761904761904,
+          -0.019886363636363636,
+          -0.003923160173160173
+        ]
+      }
+    },
+    "mixed": {
+      "n": 7392,
+      "correct": {
+        "all": 6558,
+        "random": 6317,
+        "margin": 6488,
+        "global": 6486,
+        "residual": 6501,
+        "projected": 6470,
+        "anchor": 6410,
+        "hard": 6510,
+        "fixed": 6330
+      },
+      "diff": {
+        "projected-all": [
+          -0.011904761904761904,
+          -0.021239177489177488,
+          -0.0031114718614718615
+        ],
+        "projected-random": [
+          0.020698051948051948,
+          0.00946969696969697,
+          0.03273809523809524
+        ],
+        "projected-margin": [
+          -0.002435064935064935,
+          -0.010822510822510822,
+          0.005952380952380952
+        ],
+        "projected-global": [
+          -0.0021645021645021645,
+          -0.00974025974025974,
+          0.006087662337662338
+        ],
+        "projected-residual": [
+          -0.004193722943722944,
+          -0.01176948051948052,
+          0.0036525974025974025
+        ],
+        "projected-anchor": [
+          0.008116883116883116,
+          0.002029220779220779,
+          0.013933982683982684
+        ],
+        "projected-hard": [
+          -0.005411255411255411,
+          -0.010146103896103896,
+          -0.0008116883116883117
+        ],
+        "projected-fixed": [
+          0.01893939393939394,
+          0.0045995670995671,
+          0.03530844155844156
+        ],
+        "margin-random": [
+          0.023133116883116884,
+          0.00974025974025974,
+          0.03760822510822511
+        ],
+        "margin-all": [
+          -0.00946969696969697,
+          -0.017316017316017316,
+          -0.0016233766233766235
+        ]
+      }
+    },
+    "pre": {
+      "n": 72384,
+      "correct": {
+        "all": 58998,
+        "random": 55360,
+        "margin": 56071,
+        "global": 56211,
+        "residual": 55337,
+        "projected": 55998,
+        "anchor": 55069,
+        "hard": 56351,
+        "fixed": 56974
+      },
+      "diff": {
+        "projected-all": [
+          -0.04144562334217507,
+          -0.05099357101110462,
+          -0.03279090018504408
+        ],
+        "projected-random": [
+          0.008814102564102564,
+          -0.0030139264186239867,
+          0.02047616068076586
+        ],
+        "projected-margin": [
+          -0.0010085101679929266,
+          -0.008522403374757724,
+          0.006617647058823529
+        ],
+        "projected-global": [
+          -0.0029426392572944296,
+          -0.009267024488426702,
+          0.0030484529437043405
+        ],
+        "projected-residual": [
+          0.00913185234305924,
+          0.0028306034956579094,
+          0.016016987287658904
+        ],
+        "projected-anchor": [
+          0.012834328028293545,
+          0.011041978209784234,
+          0.01459783449342614
+        ],
+        "projected-hard": [
+          -0.004876768346595933,
+          -0.00631983626507357,
+          -0.0034938722855299936
+        ],
+        "projected-fixed": [
+          -0.013483642793987621,
+          -0.023683744540195964,
+          -0.0031570138959326503
+        ],
+        "margin-random": [
+          0.009822612732095492,
+          -0.006505043558000917,
+          0.025702723394946954
+        ],
+        "margin-all": [
+          -0.04043711317418214,
+          -0.050054764512595835,
+          -0.031741801198091175
+        ]
+      }
+    },
+    "pre_fine": {
+      "n": 72384,
+      "correct": {
+        "all": 58227,
+        "random": 54539,
+        "margin": 55207,
+        "global": 55323,
+        "residual": 54458,
+        "projected": 55098,
+        "anchor": 54156,
+        "hard": 55472,
+        "fixed": 56151
+      },
+      "diff": {
+        "projected-all": [
+          -0.0432277851458886,
+          -0.05376154263986964,
+          -0.03382302699009224
+        ],
+        "projected-random": [
+          0.0077227011494252875,
+          -0.0038656916378251647,
+          0.019279446506918662
+        ],
+        "projected-margin": [
+          -0.0015058576480990273,
+          -0.009189046866771985,
+          0.006237213002955217
+        ],
+        "projected-global": [
+          -0.00310842175066313,
+          -0.00962181129553303,
+          0.0029813295920569824
+        ],
+        "projected-residual": [
+          0.008841732979664015,
+          0.002380425155004429,
+          0.015829990241786836
+        ],
+        "projected-anchor": [
+          0.01301392572944297,
+          0.011223897911832946,
+          0.0148022837809262
+        ],
+        "projected-hard": [
+          -0.005166887709991158,
+          -0.006656642974302898,
+          -0.003710383159886471
+        ],
+        "projected-fixed": [
+          -0.014547413793103448,
+          -0.024584947426674046,
+          -0.004414419496784385
+        ],
+        "margin-random": [
+          0.009228558797524315,
+          -0.006905391994707245,
+          0.02490890457754498
+        ],
+        "margin-all": [
+          -0.041721927497789565,
+          -0.051795332136445243,
+          -0.03283049917718047
+        ]
+      }
+    },
+    "changed": {
+      "n": 4224,
+      "correct": {
+        "all": 3721,
+        "random": 3521,
+        "margin": 3684,
+        "global": 3642,
+        "residual": 3640,
+        "projected": 3656,
+        "anchor": 3544,
+        "hard": 3711,
+        "fixed": 3593
+      },
+      "diff": {
+        "projected-all": [
+          -0.015388257575757576,
+          -0.02616279069767442,
+          -0.004847645429362881
+        ],
+        "projected-random": [
+          0.03196022727272727,
+          0.019461077844311378,
+          0.045454545454545456
+        ],
+        "projected-margin": [
+          -0.006628787878787879,
+          -0.01875593542260209,
+          0.004656862745098039
+        ],
+        "projected-global": [
+          0.0033143939393939395,
+          -0.004589371980676328,
+          0.012275731822474031
+        ],
+        "projected-residual": [
+          0.003787878787878788,
+          -0.007246376811594203,
+          0.01496316758747698
+        ],
+        "projected-anchor": [
+          0.026515151515151516,
+          0.015578635014836795,
+          0.03722879684418146
+        ],
+        "projected-hard": [
+          -0.013020833333333334,
+          -0.022094140249759846,
+          -0.004347826086956522
+        ],
+        "projected-fixed": [
+          0.014914772727272728,
+          0.00273224043715847,
+          0.028767123287671233
+        ],
+        "margin-random": [
+          0.03858901515151515,
+          0.022357723577235773,
+          0.056993642143505906
+        ],
+        "margin-all": [
+          -0.008759469696969696,
+          -0.017935258092738406,
+          0.0009442870632672333
+        ]
+      }
+    },
+    "retained": {
+      "n": 3168,
+      "correct": {
+        "all": 2781,
+        "random": 2669,
+        "margin": 2745,
+        "global": 2736,
+        "residual": 2730,
+        "projected": 2743,
+        "anchor": 2661,
+        "hard": 2767,
+        "fixed": 2693
+      },
+      "diff": {
+        "projected-all": [
+          -0.011994949494949494,
+          -0.024368231046931407,
+          -0.00099601593625498
+        ],
+        "projected-random": [
+          0.02335858585858586,
+          0.00392156862745098,
+          0.04198966408268734
+        ],
+        "projected-margin": [
+          -0.0006313131313131314,
+          -0.01437908496732026,
+          0.013440860215053764
+        ],
+        "projected-global": [
+          0.0022095959595959595,
+          -0.008858267716535433,
+          0.01290097629009763
+        ],
+        "projected-residual": [
+          0.004103535353535354,
+          -0.005249343832020997,
+          0.013020833333333334
+        ],
+        "projected-anchor": [
+          0.025883838383838384,
+          0.014448924731182795,
+          0.036875725900116146
+        ],
+        "projected-hard": [
+          -0.007575757575757576,
+          -0.015287769784172662,
+          0.0
+        ],
+        "projected-fixed": [
+          0.015782828282828284,
+          0.0030978934324659233,
+          0.030797101449275364
+        ],
+        "margin-random": [
+          0.023989898989898988,
+          0.002635046113306983,
+          0.047362110311750596
+        ],
+        "margin-all": [
+          -0.011363636363636364,
+          -0.024114774114774116,
+          0.0
+        ]
+      }
+    }
+  },
+  "passed": {
+    "primary": false,
+    "full": false,
+    "over_global": false,
+    "over_residual": false,
+    "over_anchor": true,
+    "over_hard": false,
+    "over_fixed": true
+  },
+  "seeds": [
+    {
+      "seed": 680,
+      "short": {
+        "all": 813,
+        "random": 792,
+        "margin": 820,
+        "global": 810,
+        "residual": 805,
+        "projected": 818,
+        "anchor": 792,
+        "hard": 818,
+        "fixed": 802
+      },
+      "mixed": {
+        "all": 819,
+        "random": 802,
+        "margin": 816,
+        "global": 817,
+        "residual": 819,
+        "projected": 820,
+        "anchor": 810,
+        "hard": 822,
+        "fixed": 802
+      },
+      "pre": {
+        "all": 7429,
+        "random": 7025,
+        "margin": 7062,
+        "global": 7138,
+        "residual": 7021,
+        "projected": 7130,
+        "anchor": 7034,
+        "hard": 7185,
+        "fixed": 7227
+      },
+      "fine": {
+        "all": 799,
+        "random": 777,
+        "margin": 803,
+        "global": 794,
+        "residual": 789,
+        "projected": 802,
+        "anchor": 780,
+        "hard": 802,
+        "fixed": 785
+      }
+    },
+    {
+      "seed": 681,
+      "short": {
+        "all": 816,
+        "random": 787,
+        "margin": 815,
+        "global": 801,
+        "residual": 803,
+        "projected": 803,
+        "anchor": 781,
+        "hard": 815,
+        "fixed": 795
+      },
+      "mixed": {
+        "all": 817,
+        "random": 797,
+        "margin": 815,
+        "global": 810,
+        "residual": 817,
+        "projected": 812,
+        "anchor": 809,
+        "hard": 811,
+        "fixed": 803
+      },
+      "pre": {
+        "all": 7401,
+        "random": 6921,
+        "margin": 7003,
+        "global": 7040,
+        "residual": 6960,
+        "projected": 7078,
+        "anchor": 6972,
+        "hard": 7115,
+        "fixed": 7190
+      },
+      "fine": {
+        "all": 810,
+        "random": 781,
+        "margin": 808,
+        "global": 795,
+        "residual": 797,
+        "projected": 798,
+        "anchor": 776,
+        "hard": 810,
+        "fixed": 791
+      }
+    },
+    {
+      "seed": 682,
+      "short": {
+        "all": 803,
+        "random": 745,
+        "margin": 785,
+        "global": 779,
+        "residual": 780,
+        "projected": 784,
+        "anchor": 762,
+        "hard": 796,
+        "fixed": 778
+      },
+      "mixed": {
+        "all": 812,
+        "random": 789,
+        "margin": 808,
+        "global": 806,
+        "residual": 812,
+        "projected": 801,
+        "anchor": 795,
+        "hard": 810,
+        "fixed": 786
+      },
+      "pre": {
+        "all": 7369,
+        "random": 6879,
+        "margin": 6950,
+        "global": 7009,
+        "residual": 6841,
+        "projected": 6965,
+        "anchor": 6836,
+        "hard": 7006,
+        "fixed": 7137
+      },
+      "fine": {
+        "all": 800,
+        "random": 742,
+        "margin": 782,
+        "global": 776,
+        "residual": 776,
+        "projected": 780,
+        "anchor": 756,
+        "hard": 793,
+        "fixed": 773
+      }
+    },
+    {
+      "seed": 683,
+      "short": {
+        "all": 813,
+        "random": 784,
+        "margin": 800,
+        "global": 791,
+        "residual": 805,
+        "projected": 808,
+        "anchor": 792,
+        "hard": 812,
+        "fixed": 791
+      },
+      "mixed": {
+        "all": 825,
+        "random": 782,
+        "margin": 817,
+        "global": 814,
+        "residual": 815,
+        "projected": 816,
+        "anchor": 823,
+        "hard": 818,
+        "fixed": 798
+      },
+      "pre": {
+        "all": 7352,
+        "random": 6890,
+        "margin": 6952,
+        "global": 6986,
+        "residual": 6794,
+        "projected": 6964,
+        "anchor": 6803,
+        "hard": 7003,
+        "fixed": 7073
+      },
+      "fine": {
+        "all": 805,
+        "random": 772,
+        "margin": 790,
+        "global": 781,
+        "residual": 793,
+        "projected": 800,
+        "anchor": 784,
+        "hard": 802,
+        "fixed": 780
+      }
+    },
+    {
+      "seed": 684,
+      "short": {
+        "all": 814,
+        "random": 768,
+        "margin": 792,
+        "global": 800,
+        "residual": 786,
+        "projected": 795,
+        "anchor": 769,
+        "hard": 805,
+        "fixed": 773
+      },
+      "mixed": {
+        "all": 821,
+        "random": 786,
+        "margin": 799,
+        "global": 809,
+        "residual": 801,
+        "projected": 803,
+        "anchor": 791,
+        "hard": 809,
+        "fixed": 784
+      },
+      "pre": {
+        "all": 7379,
+        "random": 6963,
+        "margin": 7131,
+        "global": 7032,
+        "residual": 6956,
+        "projected": 7043,
+        "anchor": 6921,
+        "hard": 7087,
+        "fixed": 7160
+      },
+      "fine": {
+        "all": 811,
+        "random": 763,
+        "margin": 783,
+        "global": 795,
+        "residual": 781,
+        "projected": 789,
+        "anchor": 760,
+        "hard": 799,
+        "fixed": 766
+      }
+    },
+    {
+      "seed": 685,
+      "short": {
+        "all": 822,
+        "random": 777,
+        "margin": 817,
+        "global": 801,
+        "residual": 798,
+        "projected": 799,
+        "anchor": 773,
+        "hard": 813,
+        "fixed": 782
+      },
+      "mixed": {
+        "all": 826,
+        "random": 791,
+        "margin": 828,
+        "global": 817,
+        "residual": 816,
+        "projected": 807,
+        "anchor": 797,
+        "hard": 814,
+        "fixed": 787
+      },
+      "pre": {
+        "all": 7340,
+        "random": 6954,
+        "margin": 7029,
+        "global": 7011,
+        "residual": 6930,
+        "projected": 6906,
+        "anchor": 6768,
+        "hard": 6955,
+        "fixed": 7061
+      },
+      "fine": {
+        "all": 812,
+        "random": 764,
+        "margin": 805,
+        "global": 793,
+        "residual": 788,
+        "projected": 788,
+        "anchor": 763,
+        "hard": 804,
+        "fixed": 772
+      }
+    },
+    {
+      "seed": 686,
+      "short": {
+        "all": 808,
+        "random": 764,
+        "margin": 813,
+        "global": 800,
+        "residual": 805,
+        "projected": 793,
+        "anchor": 787,
+        "hard": 807,
+        "fixed": 775
+      },
+      "mixed": {
+        "all": 820,
+        "random": 788,
+        "margin": 811,
+        "global": 813,
+        "residual": 816,
+        "projected": 814,
+        "anchor": 811,
+        "hard": 818,
+        "fixed": 783
+      },
+      "pre": {
+        "all": 7383,
+        "random": 6904,
+        "margin": 7087,
+        "global": 7025,
+        "residual": 6950,
+        "projected": 7069,
+        "anchor": 6979,
+        "hard": 7107,
+        "fixed": 7111
+      },
+      "fine": {
+        "all": 803,
+        "random": 759,
+        "margin": 808,
+        "global": 795,
+        "residual": 800,
+        "projected": 789,
+        "anchor": 785,
+        "hard": 803,
+        "fixed": 770
+      }
+    },
+    {
+      "seed": 687,
+      "short": {
+        "all": 813,
+        "random": 773,
+        "margin": 787,
+        "global": 796,
+        "residual": 788,
+        "projected": 799,
+        "anchor": 749,
+        "hard": 812,
+        "fixed": 790
+      },
+      "mixed": {
+        "all": 818,
+        "random": 782,
+        "margin": 794,
+        "global": 800,
+        "residual": 805,
+        "projected": 797,
+        "anchor": 774,
+        "hard": 808,
+        "fixed": 787
+      },
+      "pre": {
+        "all": 7345,
+        "random": 6824,
+        "margin": 6857,
+        "global": 6970,
+        "residual": 6885,
+        "projected": 6843,
+        "anchor": 6756,
+        "hard": 6893,
+        "fixed": 7015
+      },
+      "fine": {
+        "all": 811,
+        "random": 770,
+        "margin": 784,
+        "global": 792,
+        "residual": 785,
+        "projected": 794,
+        "anchor": 738,
+        "hard": 806,
+        "fixed": 787
+      }
+    }
+  ],
+  "acquired": {
+    "all": 72384,
+    "random": 22720,
+    "margin": 22720,
+    "global": 22720,
+    "residual": 22720,
+    "projected": 22720,
+    "anchor": 22720,
+    "hard": 22720,
+    "fixed": 22720
+  },
+  "quality": {
+    "all": 66125,
+    "random": 19948,
+    "margin": 18703,
+    "global": 18879,
+    "residual": 18824,
+    "projected": 18678,
+    "anchor": 18678,
+    "hard": 18678,
+    "fixed": 17997
+  },
+  "common": {
+    "all": 22720,
+    "random": 12776,
+    "margin": 16747,
+    "global": 17956,
+    "residual": 16709,
+    "projected": 22720,
+    "anchor": 22720,
+    "hard": 22720,
+    "fixed": 22720
+  },
+  "usage": {
+    "all": {
+      "short": {
+        "n": 7392,
+        "tokens": 246048,
+        "seconds": 28.35152382683009
+      },
+      "mixed": {
+        "n": 8864,
+        "tokens": 913655,
+        "seconds": 59.87185779213905
+      }
+    },
+    "random": {
+      "short": {
+        "n": 7392,
+        "tokens": 246048,
+        "seconds": 28.105643460527062
+      },
+      "mixed": {
+        "n": 8864,
+        "tokens": 914671,
+        "seconds": 59.76050758454949
+      }
+    },
+    "margin": {
+      "short": {
+        "n": 7392,
+        "tokens": 246048,
+        "seconds": 28.18228926602751
+      },
+      "mixed": {
+        "n": 8864,
+        "tokens": 913547,
+        "seconds": 59.87913749366999
+      }
+    },
+    "global": {
+      "short": {
+        "n": 7392,
+        "tokens": 246048,
+        "seconds": 28.27190857566893
+      },
+      "mixed": {
+        "n": 8864,
+        "tokens": 913688,
+        "seconds": 60.07360329851508
+      }
+    },
+    "residual": {
+      "short": {
+        "n": 7392,
+        "tokens": 246048,
+        "seconds": 28.317542009055614
+      },
+      "mixed": {
+        "n": 8864,
+        "tokens": 913506,
+        "seconds": 60.061879850924015
+      }
+    },
+    "projected": {
+      "short": {
+        "n": 7392,
+        "tokens": 246048,
+        "seconds": 28.231007828377187
+      },
+      "mixed": {
+        "n": 8864,
+        "tokens": 913823,
+        "seconds": 59.99381707422435
+      }
+    },
+    "anchor": {
+      "short": {
+        "n": 7392,
+        "tokens": 246048,
+        "seconds": 28.197286918759346
+      },
+      "mixed": {
+        "n": 8864,
+        "tokens": 912885,
+        "seconds": 59.94578118622303
+      }
+    },
+    "hard": {
+      "short": {
+        "n": 7392,
+        "tokens": 246048,
+        "seconds": 28.188004231080413
+      },
+      "mixed": {
+        "n": 8864,
+        "tokens": 913450,
+        "seconds": 59.9883790910244
+      }
+    },
+    "fixed": {
+      "short": {
+        "n": 7392,
+        "tokens": 246048,
+        "seconds": 28.185100808739662
+      },
+      "mixed": {
+        "n": 8864,
+        "tokens": 913975,
+        "seconds": 60.0135784400627
+      }
+    }
+  },
+  "cost": {
+    "parts": [
+      {
+        "name": "680_all",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.683812745846808
+      },
+      {
+        "name": "680_all_again",
+        "n": 184,
+        "tokens": 83467,
+        "seconds": 3.847921008244157
+      },
+      {
+        "name": "680_random",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.5189282912760973
+      },
+      {
+        "name": "680_random_again",
+        "n": 184,
+        "tokens": 83533,
+        "seconds": 3.876621806062758
+      },
+      {
+        "name": "680_margin",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.510746592655778
+      },
+      {
+        "name": "680_margin_again",
+        "n": 184,
+        "tokens": 83408,
+        "seconds": 3.8857681527733803
+      },
+      {
+        "name": "680_global",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.5186702543869615
+      },
+      {
+        "name": "680_global_again",
+        "n": 184,
+        "tokens": 83399,
+        "seconds": 3.8972621522843838
+      },
+      {
+        "name": "680_residual",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.5260329423472285
+      },
+      {
+        "name": "680_residual_again",
+        "n": 184,
+        "tokens": 83577,
+        "seconds": 3.9259115485474467
+      },
+      {
+        "name": "680_projected",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.5247003622353077
+      },
+      {
+        "name": "680_projected_again",
+        "n": 184,
+        "tokens": 83423,
+        "seconds": 3.9223959613591433
+      },
+      {
+        "name": "680_anchor",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.514267691411078
+      },
+      {
+        "name": "680_anchor_again",
+        "n": 184,
+        "tokens": 83300,
+        "seconds": 3.9183997502550483
+      },
+      {
+        "name": "680_hard",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.524653758853674
+      },
+      {
+        "name": "680_hard_again",
+        "n": 184,
+        "tokens": 83340,
+        "seconds": 3.935228175483644
+      },
+      {
+        "name": "680_fixed",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.5230104830116034
+      },
+      {
+        "name": "680_fixed_again",
+        "n": 184,
+        "tokens": 83491,
+        "seconds": 3.948900726623833
+      },
+      {
+        "name": "681_all",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.531025394797325
+      },
+      {
+        "name": "681_all_again",
+        "n": 184,
+        "tokens": 83377,
+        "seconds": 3.928846755065024
+      },
+      {
+        "name": "681_random",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.532340851612389
+      },
+      {
+        "name": "681_random_again",
+        "n": 184,
+        "tokens": 83716,
+        "seconds": 3.9637962160632014
+      },
+      {
+        "name": "681_margin",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.5886271987110376
+      },
+      {
+        "name": "681_margin_again",
+        "n": 184,
+        "tokens": 83188,
+        "seconds": 3.9468228286132216
+      },
+      {
+        "name": "681_global",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.585793967358768
+      },
+      {
+        "name": "681_global_again",
+        "n": 184,
+        "tokens": 83406,
+        "seconds": 3.9937077341601253
+      },
+      {
+        "name": "681_residual",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.598200003616512
+      },
+      {
+        "name": "681_residual_again",
+        "n": 184,
+        "tokens": 83338,
+        "seconds": 3.9807439455762506
+      },
+      {
+        "name": "681_projected",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.59162478428334
+      },
+      {
+        "name": "681_projected_again",
+        "n": 184,
+        "tokens": 83422,
+        "seconds": 3.971515097655356
+      },
+      {
+        "name": "681_anchor",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.592691892758012
+      },
+      {
+        "name": "681_anchor_again",
+        "n": 184,
+        "tokens": 83382,
+        "seconds": 3.978619635105133
+      },
+      {
+        "name": "681_hard",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.5866254717111588
+      },
+      {
+        "name": "681_hard_again",
+        "n": 184,
+        "tokens": 83416,
+        "seconds": 3.985067343339324
+      },
+      {
+        "name": "681_fixed",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.594761725515127
+      },
+      {
+        "name": "681_fixed_again",
+        "n": 184,
+        "tokens": 83363,
+        "seconds": 3.9818179262802005
+      },
+      {
+        "name": "682_all",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.554579577408731
+      },
+      {
+        "name": "682_all_again",
+        "n": 184,
+        "tokens": 83509,
+        "seconds": 3.9618827858939767
+      },
+      {
+        "name": "682_random",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.497875975444913
+      },
+      {
+        "name": "682_random_again",
+        "n": 184,
+        "tokens": 83709,
+        "seconds": 3.992815244011581
+      },
+      {
+        "name": "682_margin",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.5076257726177573
+      },
+      {
+        "name": "682_margin_again",
+        "n": 184,
+        "tokens": 83589,
+        "seconds": 3.9929431434720755
+      },
+      {
+        "name": "682_global",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.524135436862707
+      },
+      {
+        "name": "682_global_again",
+        "n": 184,
+        "tokens": 83544,
+        "seconds": 3.9956927867606282
+      },
+      {
+        "name": "682_residual",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.5476468596607447
+      },
+      {
+        "name": "682_residual_again",
+        "n": 184,
+        "tokens": 83357,
+        "seconds": 3.989009067416191
+      },
+      {
+        "name": "682_projected",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.531178331002593
+      },
+      {
+        "name": "682_projected_again",
+        "n": 184,
+        "tokens": 83426,
+        "seconds": 3.9780535455793142
+      },
+      {
+        "name": "682_anchor",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.523158935829997
+      },
+      {
+        "name": "682_anchor_again",
+        "n": 184,
+        "tokens": 83357,
+        "seconds": 3.9716642554849386
+      },
+      {
+        "name": "682_hard",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.517949347384274
+      },
+      {
+        "name": "682_hard_again",
+        "n": 184,
+        "tokens": 83496,
+        "seconds": 3.9812007900327444
+      },
+      {
+        "name": "682_fixed",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.514053993858397
+      },
+      {
+        "name": "682_fixed_again",
+        "n": 184,
+        "tokens": 83439,
+        "seconds": 3.985446263104677
+      },
+      {
+        "name": "683_all",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.5351084461435676
+      },
+      {
+        "name": "683_all_again",
+        "n": 184,
+        "tokens": 83431,
+        "seconds": 3.9559063985943794
+      },
+      {
+        "name": "683_random",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.517697869800031
+      },
+      {
+        "name": "683_random_again",
+        "n": 184,
+        "tokens": 83728,
+        "seconds": 3.9801638051867485
+      },
+      {
+        "name": "683_margin",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.527436583302915
+      },
+      {
+        "name": "683_margin_again",
+        "n": 184,
+        "tokens": 83465,
+        "seconds": 3.965799544006586
+      },
+      {
+        "name": "683_global",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.5233073383569717
+      },
+      {
+        "name": "683_global_again",
+        "n": 184,
+        "tokens": 83494,
+        "seconds": 3.994603732600808
+      },
+      {
+        "name": "683_residual",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.5365425450727344
+      },
+      {
+        "name": "683_residual_again",
+        "n": 184,
+        "tokens": 83432,
+        "seconds": 3.9819058254361153
+      },
+      {
+        "name": "683_projected",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.5165592720732093
+      },
+      {
+        "name": "683_projected_again",
+        "n": 184,
+        "tokens": 83525,
+        "seconds": 3.979800504632294
+      },
+      {
+        "name": "683_anchor",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.5159259224310517
+      },
+      {
+        "name": "683_anchor_again",
+        "n": 184,
+        "tokens": 83311,
+        "seconds": 3.9660387691110373
+      },
+      {
+        "name": "683_hard",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.506592151708901
+      },
+      {
+        "name": "683_hard_again",
+        "n": 184,
+        "tokens": 83510,
+        "seconds": 3.9907464757561684
+      },
+      {
+        "name": "683_fixed",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.4946091631427407
+      },
+      {
+        "name": "683_fixed_again",
+        "n": 184,
+        "tokens": 83557,
+        "seconds": 3.9938075598329306
+      },
+      {
+        "name": "684_all",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.5087006837129593
+      },
+      {
+        "name": "684_all_again",
+        "n": 184,
+        "tokens": 83479,
+        "seconds": 3.9596034921705723
+      },
+      {
+        "name": "684_random",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.5173117127269506
+      },
+      {
+        "name": "684_random_again",
+        "n": 184,
+        "tokens": 83444,
+        "seconds": 3.9627409568056464
+      },
+      {
+        "name": "684_margin",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.524024911224842
+      },
+      {
+        "name": "684_margin_again",
+        "n": 184,
+        "tokens": 83498,
+        "seconds": 3.9704658268019557
+      },
+      {
+        "name": "684_global",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.5467611672356725
+      },
+      {
+        "name": "684_global_again",
+        "n": 184,
+        "tokens": 83398,
+        "seconds": 3.985594137571752
+      },
+      {
+        "name": "684_residual",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.5469222720712423
+      },
+      {
+        "name": "684_residual_again",
+        "n": 184,
+        "tokens": 83524,
+        "seconds": 3.9771970976144075
+      },
+      {
+        "name": "684_projected",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.5130160357803106
+      },
+      {
+        "name": "684_projected_again",
+        "n": 184,
+        "tokens": 83618,
+        "seconds": 3.992671847343445
+      },
+      {
+        "name": "684_anchor",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.523917824961245
+      },
+      {
+        "name": "684_anchor_again",
+        "n": 184,
+        "tokens": 83366,
+        "seconds": 3.9805783312767744
+      },
+      {
+        "name": "684_hard",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.5210551731288433
+      },
+      {
+        "name": "684_hard_again",
+        "n": 184,
+        "tokens": 83496,
+        "seconds": 3.987653843127191
+      },
+      {
+        "name": "684_fixed",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.5314103085547686
+      },
+      {
+        "name": "684_fixed_again",
+        "n": 184,
+        "tokens": 83531,
+        "seconds": 3.9765980569645762
+      },
+      {
+        "name": "685_all",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.5283854017034173
+      },
+      {
+        "name": "685_all_again",
+        "n": 184,
+        "tokens": 83467,
+        "seconds": 3.96153018809855
+      },
+      {
+        "name": "685_random",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.5267567429691553
+      },
+      {
+        "name": "685_random_again",
+        "n": 184,
+        "tokens": 83493,
+        "seconds": 3.969259741716087
+      },
+      {
+        "name": "685_margin",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.517821339890361
+      },
+      {
+        "name": "685_margin_again",
+        "n": 184,
+        "tokens": 83603,
+        "seconds": 3.986626012250781
+      },
+      {
+        "name": "685_global",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.5317243775352836
+      },
+      {
+        "name": "685_global_again",
+        "n": 184,
+        "tokens": 83511,
+        "seconds": 3.9906622814014554
+      },
+      {
+        "name": "685_residual",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.5345991123467684
+      },
+      {
+        "name": "685_residual_again",
+        "n": 184,
+        "tokens": 83537,
+        "seconds": 3.9715934721753
+      },
+      {
+        "name": "685_projected",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.5097256591543555
+      },
+      {
+        "name": "685_projected_again",
+        "n": 184,
+        "tokens": 83470,
+        "seconds": 3.981814857572317
+      },
+      {
+        "name": "685_anchor",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.5089640747755766
+      },
+      {
+        "name": "685_anchor_again",
+        "n": 184,
+        "tokens": 83325,
+        "seconds": 3.9927450995892286
+      },
+      {
+        "name": "685_hard",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.509015992283821
+      },
+      {
+        "name": "685_hard_again",
+        "n": 184,
+        "tokens": 83401,
+        "seconds": 3.9800029741600156
+      },
+      {
+        "name": "685_fixed",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.5084177469834685
+      },
+      {
+        "name": "685_fixed_again",
+        "n": 184,
+        "tokens": 83504,
+        "seconds": 3.9790019914507866
+      },
+      {
+        "name": "686_all",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.509771851822734
+      },
+      {
+        "name": "686_all_again",
+        "n": 184,
+        "tokens": 83489,
+        "seconds": 3.965571293607354
+      },
+      {
+        "name": "686_random",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.505578991957009
+      },
+      {
+        "name": "686_random_again",
+        "n": 184,
+        "tokens": 83542,
+        "seconds": 3.9596643121913075
+      },
+      {
+        "name": "686_margin",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.5125633170828223
+      },
+      {
+        "name": "686_margin_again",
+        "n": 184,
+        "tokens": 83389,
+        "seconds": 3.9796031853184104
+      },
+      {
+        "name": "686_global",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.5266630006954074
+      },
+      {
+        "name": "686_global_again",
+        "n": 184,
+        "tokens": 83514,
+        "seconds": 3.9808433232828975
+      },
+      {
+        "name": "686_residual",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.510540407150984
+      },
+      {
+        "name": "686_residual_again",
+        "n": 184,
+        "tokens": 83431,
+        "seconds": 3.9671850986778736
+      },
+      {
+        "name": "686_projected",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.529710774309933
+      },
+      {
+        "name": "686_projected_again",
+        "n": 184,
+        "tokens": 83462,
+        "seconds": 3.9660724038258195
+      },
+      {
+        "name": "686_anchor",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.5061143403872848
+      },
+      {
+        "name": "686_anchor_again",
+        "n": 184,
+        "tokens": 83377,
+        "seconds": 3.9791889060288668
+      },
+      {
+        "name": "686_hard",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.513487372547388
+      },
+      {
+        "name": "686_hard_again",
+        "n": 184,
+        "tokens": 83425,
+        "seconds": 3.9765711361542344
+      },
+      {
+        "name": "686_fixed",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.511772470548749
+      },
+      {
+        "name": "686_fixed_again",
+        "n": 184,
+        "tokens": 83506,
+        "seconds": 3.9852408580482006
+      },
+      {
+        "name": "687_all",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.500139725394547
+      },
+      {
+        "name": "687_all_again",
+        "n": 184,
+        "tokens": 83388,
+        "seconds": 3.939072043634951
+      },
+      {
+        "name": "687_random",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.489153024740517
+      },
+      {
+        "name": "687_random_again",
+        "n": 184,
+        "tokens": 83458,
+        "seconds": 3.9498020419850945
+      },
+      {
+        "name": "687_margin",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.493443550541997
+      },
+      {
+        "name": "687_margin_again",
+        "n": 184,
+        "tokens": 83359,
+        "seconds": 3.968819534406066
+      },
+      {
+        "name": "687_global",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.5148530332371593
+      },
+      {
+        "name": "687_global_again",
+        "n": 184,
+        "tokens": 83374,
+        "seconds": 3.9633285747841
+      },
+      {
+        "name": "687_residual",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.5170578667894006
+      },
+      {
+        "name": "687_residual_again",
+        "n": 184,
+        "tokens": 83262,
+        "seconds": 3.9507917864248157
+      },
+      {
+        "name": "687_projected",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.514492609538138
+      },
+      {
+        "name": "687_projected_again",
+        "n": 184,
+        "tokens": 83429,
+        "seconds": 3.9704850278794765
+      },
+      {
+        "name": "687_anchor",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.512246236205101
+      },
+      {
+        "name": "687_anchor_again",
+        "n": 184,
+        "tokens": 83419,
+        "seconds": 3.961259520612657
+      },
+      {
+        "name": "687_hard",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.5086249634623528
+      },
+      {
+        "name": "687_hard_again",
+        "n": 184,
+        "tokens": 83318,
+        "seconds": 3.963904121890664
+      },
+      {
+        "name": "687_fixed",
+        "n": 924,
+        "tokens": 30756,
+        "seconds": 3.507064917124808
+      },
+      {
+        "name": "687_fixed_again",
+        "n": 184,
+        "tokens": 83536,
+        "seconds": 3.9776642490178347
+      }
+    ],
+    "replays": [
+      {
+        "seed": 680,
+        "learner": 7.220542796887457,
+        "updates": [
+          {
+            "all": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "random": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "margin": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "global": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "residual": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "projected": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "anchor": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "hard": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "fixed": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            }
+          },
+          {
+            "all": {
+              "n": 1293,
+              "seen": 2585,
+              "changes": 66,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 83,
+              "loss": [
+                912.3270427383759,
+                779.595103808833
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 247,
+              "loss": [
+                1018.6218163067268,
+                846.6207392190541
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 135,
+              "loss": [
+                933.8837201979468,
+                808.7330080426099
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 226,
+              "loss": [
+                1034.225982513571,
+                853.1467126728596
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 200,
+              "loss": [
+                983.9912074201159,
+                827.440543703243
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 200,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 200,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 0,
+              "loss": [
+                932.473938035354,
+                804.5857288419926
+              ]
+            }
+          },
+          {
+            "all": {
+              "n": 1292,
+              "seen": 3877,
+              "changes": 167,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 141,
+              "loss": [
+                1301.650397539834,
+                1038.5071866027477
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 305,
+              "loss": [
+                1439.8229381685996,
+                1136.5799104726707
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 245,
+              "loss": [
+                1319.0240334932957,
+                1077.8853304223505
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 267,
+              "loss": [
+                1424.8604244985656,
+                1120.7260592886823
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 293,
+              "loss": [
+                1394.05411309341,
+                1118.1272925513865
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 293,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 293,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 0,
+              "loss": [
+                1353.1913123826496,
+                1092.5162996058843
+              ]
+            }
+          },
+          {
+            "all": {
+              "n": 1293,
+              "seen": 5170,
+              "changes": 237,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 138,
+              "loss": [
+                1698.6838584565828,
+                1305.3828137016649
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 301,
+              "loss": [
+                1908.391655553377,
+                1442.4309886480753
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 218,
+              "loss": [
+                1747.8344017537815,
+                1372.7840780540423
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 243,
+              "loss": [
+                1889.0349573012436,
+                1437.13246632285
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 268,
+              "loss": [
+                1776.9891123076907,
+                1388.7362247881172
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 268,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 268,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 0,
+              "loss": [
+                1773.5523090214162,
+                1382.8986297637816
+              ]
+            }
+          },
+          {
+            "all": {
+              "n": 1292,
+              "seen": 6462,
+              "changes": 244,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 136,
+              "loss": [
+                2072.927483997894,
+                1558.3235889781233
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 257,
+              "loss": [
+                2285.8341973469687,
+                1710.593588036549
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 228,
+              "loss": [
+                2116.691230809752,
+                1645.1177754299797
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 259,
+              "loss": [
+                2320.717605807877,
+                1721.69178378702
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 184,
+              "loss": [
+                2174.771346704669,
+                1666.8608305810924
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 184,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 184,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 0,
+              "loss": [
+                2185.6066839521964,
+                1672.8803083631306
+              ]
+            }
+          },
+          {
+            "all": {
+              "n": 1293,
+              "seen": 7755,
+              "changes": 227,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 111,
+              "loss": [
+                2433.864090834621,
+                1808.9755516471707
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 190,
+              "loss": [
+                2687.3419710199532,
+                1991.6680924473817
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 165,
+              "loss": [
+                2480.3608319776117,
+                1906.8407104436349
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 181,
+              "loss": [
+                2753.5893926281274,
+                2011.4218204585313
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 168,
+              "loss": [
+                2570.2069696649855,
+                1949.9088764810745
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 168,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 168,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 0,
+              "loss": [
+                2601.2798871633186,
+                1969.2616802886478
+              ]
+            }
+          },
+          {
+            "all": {
+              "n": 1293,
+              "seen": 9048,
+              "changes": 249,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 92,
+              "loss": [
+                2798.8328433555525,
+                2055.155464517129
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 161,
+              "loss": [
+                3111.9264662241853,
+                2289.7467756803926
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 132,
+              "loss": [
+                2861.8887005953834,
+                2185.7700774375103
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 160,
+              "loss": [
+                3163.657870863684,
+                2294.196771813039
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 135,
+              "loss": [
+                2981.822011220987,
+                2243.932712745911
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 135,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 135,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 0,
+              "loss": [
+                3016.2812923375795,
+                2266.974107676628
+              ]
+            }
+          }
+        ],
+        "rounding": {
+          "all": 1,
+          "random": 6,
+          "margin": 1,
+          "global": 3,
+          "residual": 1,
+          "projected": 3,
+          "anchor": 0,
+          "hard": 1,
+          "fixed": 1
+        }
+      },
+      {
+        "seed": 681,
+        "learner": 7.04933069832623,
+        "updates": [
+          {
+            "all": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "random": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "margin": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "global": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "residual": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "projected": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "anchor": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "hard": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "fixed": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            }
+          },
+          {
+            "all": {
+              "n": 1293,
+              "seen": 2585,
+              "changes": 89,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 156,
+              "loss": [
+                932.2681453985616,
+                787.2328514774663
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 285,
+              "loss": [
+                1030.921973287885,
+                856.9717469559637
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 166,
+              "loss": [
+                938.0298327519671,
+                810.1772075821837
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 238,
+              "loss": [
+                1023.132470013502,
+                849.1127563562666
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 215,
+              "loss": [
+                978.8984718490454,
+                826.8205300717423
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 215,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 215,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 0,
+              "loss": [
+                927.5442766828298,
+                798.6332153664088
+              ]
+            }
+          },
+          {
+            "all": {
+              "n": 1292,
+              "seen": 3877,
+              "changes": 161,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 186,
+              "loss": [
+                1308.0308413568969,
+                1040.637736691404
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 402,
+              "loss": [
+                1429.56688621795,
+                1129.4863676265738
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 256,
+              "loss": [
+                1347.5357834129009,
+                1083.8540386437064
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 345,
+              "loss": [
+                1521.4380240837943,
+                1151.723582580196
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 272,
+              "loss": [
+                1408.9933349925916,
+                1123.5154340937731
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 272,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 272,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 0,
+              "loss": [
+                1338.4531232094364,
+                1082.6492029222527
+              ]
+            }
+          },
+          {
+            "all": {
+              "n": 1293,
+              "seen": 5170,
+              "changes": 237,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 176,
+              "loss": [
+                1685.0273966372663,
+                1295.9649793118156
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 311,
+              "loss": [
+                1858.0251232410183,
+                1411.4615161286397
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 279,
+              "loss": [
+                1708.4716352322143,
+                1351.648043652127
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 257,
+              "loss": [
+                1923.5236916279396,
+                1433.2119574908331
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 254,
+              "loss": [
+                1767.5022401379135,
+                1379.796038166231
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 254,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 254,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 0,
+              "loss": [
+                1747.72403389902,
+                1366.524040862042
+              ]
+            }
+          },
+          {
+            "all": {
+              "n": 1292,
+              "seen": 6462,
+              "changes": 285,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 126,
+              "loss": [
+                2051.3119751192576,
+                1544.175746628655
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 256,
+              "loss": [
+                2239.2454650027607,
+                1693.089263045251
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 182,
+              "loss": [
+                2071.7442788125218,
+                1608.0824248417557
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 252,
+              "loss": [
+                2300.610804419128,
+                1704.7635626069566
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 213,
+              "loss": [
+                2160.1452330521493,
+                1656.6536741241148
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 213,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 213,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 0,
+              "loss": [
+                2159.237329146441,
+                1653.8800894615974
+              ]
+            }
+          },
+          {
+            "all": {
+              "n": 1293,
+              "seen": 7755,
+              "changes": 252,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 134,
+              "loss": [
+                2422.210166496232,
+                1802.6013095095063
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 172,
+              "loss": [
+                2680.3179071573973,
+                1982.1332360144354
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 125,
+              "loss": [
+                2463.2974135951695,
+                1890.3222391604786
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 168,
+              "loss": [
+                2719.760045770826,
+                1993.3766184527344
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 159,
+              "loss": [
+                2553.620523548051,
+                1934.7749869872034
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 159,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 159,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 0,
+              "loss": [
+                2573.5324110459223,
+                1946.8316182485937
+              ]
+            }
+          },
+          {
+            "all": {
+              "n": 1293,
+              "seen": 9048,
+              "changes": 267,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 101,
+              "loss": [
+                2790.4022747698286,
+                2054.7149330896896
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 170,
+              "loss": [
+                3112.8221017834603,
+                2281.2681574537132
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 143,
+              "loss": [
+                2854.1335990797515,
+                2176.7669706574766
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 153,
+              "loss": [
+                3169.860731080491,
+                2289.1530187491335
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 136,
+              "loss": [
+                2954.7983896840133,
+                2225.1369170356556
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 136,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 136,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 0,
+              "loss": [
+                2983.1578671410102,
+                2247.7935942433423
+              ]
+            }
+          }
+        ],
+        "rounding": {
+          "all": 1,
+          "random": 4,
+          "margin": 3,
+          "global": 8,
+          "residual": 2,
+          "projected": 4,
+          "anchor": 3,
+          "hard": 3,
+          "fixed": 6
+        }
+      },
+      {
+        "seed": 682,
+        "learner": 7.052373631857336,
+        "updates": [
+          {
+            "all": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "random": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "margin": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "global": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "residual": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "projected": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "anchor": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "hard": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "fixed": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            }
+          },
+          {
+            "all": {
+              "n": 1293,
+              "seen": 2585,
+              "changes": 72,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 119,
+              "loss": [
+                914.2026839481804,
+                776.5639850623525
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 207,
+              "loss": [
+                999.9351378591193,
+                835.68301530082
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 170,
+              "loss": [
+                940.4457024946031,
+                810.9728568889711
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 210,
+              "loss": [
+                1004.1312132118528,
+                845.8702937626751
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 151,
+              "loss": [
+                959.0254511097767,
+                819.3845766607799
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 151,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 151,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 0,
+              "loss": [
+                930.2423235046409,
+                800.7563846482573
+              ]
+            }
+          },
+          {
+            "all": {
+              "n": 1292,
+              "seen": 3877,
+              "changes": 168,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 160,
+              "loss": [
+                1301.4397918594864,
+                1032.4599150421454
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 358,
+              "loss": [
+                1513.8907029763534,
+                1176.8338451374375
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 308,
+              "loss": [
+                1364.1132109354885,
+                1094.8154273659159
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 371,
+              "loss": [
+                1481.837703750431,
+                1149.0721110986342
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 314,
+              "loss": [
+                1404.0142070732672,
+                1122.804389443192
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 314,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 314,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 0,
+              "loss": [
+                1342.8036787105896,
+                1084.5291042287581
+              ]
+            }
+          },
+          {
+            "all": {
+              "n": 1293,
+              "seen": 5170,
+              "changes": 213,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 146,
+              "loss": [
+                1692.1798326368187,
+                1295.8551506894942
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 425,
+              "loss": [
+                1889.287251944434,
+                1443.1179590137099
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 301,
+              "loss": [
+                1728.3224073974297,
+                1367.4857383762003
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 322,
+              "loss": [
+                1944.4655362840183,
+                1452.3238269571618
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 285,
+              "loss": [
+                1797.1490439958927,
+                1394.4526292725743
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 285,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 285,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 0,
+              "loss": [
+                1756.4939814322493,
+                1375.2181629052463
+              ]
+            }
+          },
+          {
+            "all": {
+              "n": 1292,
+              "seen": 6462,
+              "changes": 323,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 127,
+              "loss": [
+                2066.1383925136315,
+                1546.9745698817683
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 254,
+              "loss": [
+                2305.801972546941,
+                1730.8557079309198
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 212,
+              "loss": [
+                2132.9629906067157,
+                1651.606066847353
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 296,
+              "loss": [
+                2336.7134785556427,
+                1725.3021339043003
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 215,
+              "loss": [
+                2214.5224649017423,
+                1686.8458803920578
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 215,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 215,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 0,
+              "loss": [
+                2179.458138003193,
+                1670.0192810613976
+              ]
+            }
+          },
+          {
+            "all": {
+              "n": 1293,
+              "seen": 7755,
+              "changes": 262,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 113,
+              "loss": [
+                2435.0677115029766,
+                1804.4024066373975
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 207,
+              "loss": [
+                2710.7946033065105,
+                2013.1655841120362
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 188,
+              "loss": [
+                2497.6479005743486,
+                1916.8014630910516
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 237,
+              "loss": [
+                2724.251517853454,
+                2001.3277749513973
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 207,
+              "loss": [
+                2578.602224068172,
+                1952.7821830751177
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 207,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 207,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 0,
+              "loss": [
+                2593.523816958471,
+                1962.165760576141
+              ]
+            }
+          },
+          {
+            "all": {
+              "n": 1293,
+              "seen": 9048,
+              "changes": 233,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 97,
+              "loss": [
+                2782.796238583852,
+                2046.632048215312
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 189,
+              "loss": [
+                3207.6702088454294,
+                2325.1513940840237
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 182,
+              "loss": [
+                2886.4926140320745,
+                2191.938594056079
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 163,
+              "loss": [
+                3161.8253141779364,
+                2293.599793667901
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 157,
+              "loss": [
+                2973.0977050640436,
+                2242.464293063845
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 157,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 157,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 0,
+              "loss": [
+                3005.776894874903,
+                2259.0902542779586
+              ]
+            }
+          }
+        ],
+        "rounding": {
+          "all": 2,
+          "random": 6,
+          "margin": 6,
+          "global": 5,
+          "residual": 2,
+          "projected": 8,
+          "anchor": 7,
+          "hard": 6,
+          "fixed": 3
+        }
+      },
+      {
+        "seed": 683,
+        "learner": 7.048787146806717,
+        "updates": [
+          {
+            "all": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "random": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "margin": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "global": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "residual": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "projected": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "anchor": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "hard": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "fixed": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            }
+          },
+          {
+            "all": {
+              "n": 1293,
+              "seen": 2585,
+              "changes": 83,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 134,
+              "loss": [
+                889.1698081280807,
+                761.192566222358
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 240,
+              "loss": [
+                1016.1122551019646,
+                853.9448271897397
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 217,
+              "loss": [
+                940.6703456170387,
+                817.1651412808304
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 210,
+              "loss": [
+                987.7298499670849,
+                837.0627946734684
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 228,
+              "loss": [
+                960.5129760712471,
+                827.3474339865614
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 228,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 228,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 0,
+              "loss": [
+                924.3115857286181,
+                800.521277625004
+              ]
+            }
+          },
+          {
+            "all": {
+              "n": 1292,
+              "seen": 3877,
+              "changes": 180,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 180,
+              "loss": [
+                1275.563603432209,
+                1015.0643284465749
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 338,
+              "loss": [
+                1448.3797125491255,
+                1132.4745546096292
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 242,
+              "loss": [
+                1318.5596256449135,
+                1077.6483433068129
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 317,
+              "loss": [
+                1443.007445351423,
+                1131.0901738703992
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 280,
+              "loss": [
+                1377.171732862634,
+                1104.6564102101836
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 280,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 280,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 0,
+              "loss": [
+                1344.442426655048,
+                1085.3197300480244
+              ]
+            }
+          },
+          {
+            "all": {
+              "n": 1293,
+              "seen": 5170,
+              "changes": 263,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 170,
+              "loss": [
+                1662.7298394352053,
+                1275.744068874635
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 349,
+              "loss": [
+                1890.6900987257773,
+                1444.8899381725664
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 276,
+              "loss": [
+                1760.588003336928,
+                1384.9141387659513
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 437,
+              "loss": [
+                1951.2625802118473,
+                1455.187252303966
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 321,
+              "loss": [
+                1806.3082842727981,
+                1405.478135184297
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 321,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 321,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 0,
+              "loss": [
+                1768.9796276916106,
+                1377.3112517135137
+              ]
+            }
+          },
+          {
+            "all": {
+              "n": 1292,
+              "seen": 6462,
+              "changes": 295,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 153,
+              "loss": [
+                2032.7178408090706,
+                1532.8471730284732
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 307,
+              "loss": [
+                2309.391054250021,
+                1724.5351035661595
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 299,
+              "loss": [
+                2099.9262203574535,
+                1642.029431929451
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 358,
+              "loss": [
+                2342.3149258618946,
+                1726.1693729652714
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 296,
+              "loss": [
+                2196.3524779887916,
+                1680.1218826406312
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 296,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 296,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 0,
+              "loss": [
+                2182.7697306964233,
+                1670.808148761521
+              ]
+            }
+          },
+          {
+            "all": {
+              "n": 1293,
+              "seen": 7755,
+              "changes": 304,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 104,
+              "loss": [
+                2394.0682667984947,
+                1786.7757562653544
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 257,
+              "loss": [
+                2672.2227975330325,
+                1986.9830872441134
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 210,
+              "loss": [
+                2497.4156675402583,
+                1919.420087383305
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 246,
+              "loss": [
+                2761.5294482201343,
+                2009.3272402647083
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 213,
+              "loss": [
+                2583.759582323165,
+                1951.2025926832803
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 213,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 213,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 0,
+              "loss": [
+                2593.640662340577,
+                1963.3327821868909
+              ]
+            }
+          },
+          {
+            "all": {
+              "n": 1293,
+              "seen": 9048,
+              "changes": 297,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 100,
+              "loss": [
+                2746.4231276812466,
+                2037.9079359898785
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 200,
+              "loss": [
+                3116.765062426347,
+                2288.8097432596637
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 185,
+              "loss": [
+                2861.0888668735324,
+                2196.166211381752
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 209,
+              "loss": [
+                3156.0313344828705,
+                2295.676524762398
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 188,
+              "loss": [
+                2952.841430074372,
+                2230.868858265285
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 188,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 188,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 0,
+              "loss": [
+                2997.698898061534,
+                2259.0749424457695
+              ]
+            }
+          }
+        ],
+        "rounding": {
+          "all": 3,
+          "random": 4,
+          "margin": 5,
+          "global": 4,
+          "residual": 5,
+          "projected": 5,
+          "anchor": 5,
+          "hard": 1,
+          "fixed": 4
+        }
+      },
+      {
+        "seed": 684,
+        "learner": 7.06127546261996,
+        "updates": [
+          {
+            "all": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "random": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "margin": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "global": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "residual": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "projected": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "anchor": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "hard": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "fixed": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            }
+          },
+          {
+            "all": {
+              "n": 1293,
+              "seen": 2585,
+              "changes": 82,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 101,
+              "loss": [
+                920.552133688049,
+                781.0219758485968
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 233,
+              "loss": [
+                1022.7248379317047,
+                856.4099100432096
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 189,
+              "loss": [
+                945.5835823221579,
+                815.0235497662316
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 219,
+              "loss": [
+                1013.4284483823338,
+                841.4541861831505
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 186,
+              "loss": [
+                976.445150772227,
+                827.7872169570103
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 186,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 186,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 0,
+              "loss": [
+                928.3751508594123,
+                801.2554575388571
+              ]
+            }
+          },
+          {
+            "all": {
+              "n": 1292,
+              "seen": 3877,
+              "changes": 162,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 175,
+              "loss": [
+                1307.7283366987174,
+                1040.7890406788306
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 307,
+              "loss": [
+                1404.7029057017319,
+                1117.1245437085367
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 240,
+              "loss": [
+                1321.6765278924313,
+                1075.942872832183
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 326,
+              "loss": [
+                1447.6873310152764,
+                1134.4902929841564
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 270,
+              "loss": [
+                1373.6637250303397,
+                1096.7132463901235
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 270,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 270,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 0,
+              "loss": [
+                1351.540889024588,
+                1087.161111779143
+              ]
+            }
+          },
+          {
+            "all": {
+              "n": 1293,
+              "seen": 5170,
+              "changes": 206,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 155,
+              "loss": [
+                1670.0933583752349,
+                1285.1162211134686
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 219,
+              "loss": [
+                1829.796002408521,
+                1408.0917452495682
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 230,
+              "loss": [
+                1702.09389057681,
+                1345.9970223959356
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 272,
+              "loss": [
+                1885.899670749483,
+                1426.9074557198142
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 253,
+              "loss": [
+                1751.1197004921926,
+                1367.1401767469931
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 253,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 253,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 0,
+              "loss": [
+                1760.8879535317963,
+                1370.862996006107
+              ]
+            }
+          },
+          {
+            "all": {
+              "n": 1292,
+              "seen": 6462,
+              "changes": 280,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 119,
+              "loss": [
+                2039.7689444480336,
+                1539.206481593931
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 213,
+              "loss": [
+                2276.9192714418,
+                1709.388694834516
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 178,
+              "loss": [
+                2101.913618948854,
+                1625.4466476620187
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 217,
+              "loss": [
+                2316.0834610983334,
+                1713.2658810015862
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 200,
+              "loss": [
+                2159.456518365449,
+                1647.095965429968
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 200,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 200,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 0,
+              "loss": [
+                2174.8003457384266,
+                1659.3465150096545
+              ]
+            }
+          },
+          {
+            "all": {
+              "n": 1293,
+              "seen": 7755,
+              "changes": 312,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 149,
+              "loss": [
+                2406.90511484461,
+                1795.7866216576267
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 192,
+              "loss": [
+                2745.631836233746,
+                2023.7827802593415
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 168,
+              "loss": [
+                2498.487542027692,
+                1907.671391568263
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 207,
+              "loss": [
+                2801.324331734899,
+                2028.891832004012
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 143,
+              "loss": [
+                2588.5714990866954,
+                1950.6483063397018
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 143,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 143,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 0,
+              "loss": [
+                2599.2258726234563,
+                1959.5701283485107
+              ]
+            }
+          },
+          {
+            "all": {
+              "n": 1293,
+              "seen": 9048,
+              "changes": 270,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 121,
+              "loss": [
+                2772.2444183828516,
+                2051.519484919873
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 196,
+              "loss": [
+                3165.3089525328273,
+                2308.9158603987635
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 178,
+              "loss": [
+                2898.200444376804,
+                2201.661746424167
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 174,
+              "loss": [
+                3236.8587165769045,
+                2317.798113800206
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 198,
+              "loss": [
+                3002.6826950279055,
+                2245.421633366296
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 198,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 198,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 0,
+              "loss": [
+                3022.420705658406,
+                2264.2453605138976
+              ]
+            }
+          }
+        ],
+        "rounding": {
+          "all": 0,
+          "random": 7,
+          "margin": 4,
+          "global": 7,
+          "residual": 3,
+          "projected": 2,
+          "anchor": 1,
+          "hard": 3,
+          "fixed": 6
+        }
+      },
+      {
+        "seed": 685,
+        "learner": 7.052392014302313,
+        "updates": [
+          {
+            "all": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "random": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "margin": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "global": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "residual": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "projected": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "anchor": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "hard": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "fixed": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            }
+          },
+          {
+            "all": {
+              "n": 1293,
+              "seen": 2585,
+              "changes": 63,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 92,
+              "loss": [
+                914.0357642807136,
+                784.786419962845
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 251,
+              "loss": [
+                1018.9493052970975,
+                851.5933811696719
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 130,
+              "loss": [
+                943.3397281626865,
+                810.6272895000983
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 241,
+              "loss": [
+                1032.700481459841,
+                852.8451510910421
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 214,
+              "loss": [
+                991.387002758715,
+                832.7614909119475
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 214,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 214,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 0,
+              "loss": [
+                929.826799678042,
+                799.6072378507575
+              ]
+            }
+          },
+          {
+            "all": {
+              "n": 1292,
+              "seen": 3877,
+              "changes": 224,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 185,
+              "loss": [
+                1303.928751142017,
+                1043.642240352669
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 362,
+              "loss": [
+                1466.4754016268778,
+                1156.720561424278
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 270,
+              "loss": [
+                1347.469983601972,
+                1101.66780742827
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 297,
+              "loss": [
+                1482.4387173718535,
+                1147.1917377704926
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 377,
+              "loss": [
+                1406.1073362759935,
+                1122.9309417303589
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 377,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 377,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 0,
+              "loss": [
+                1357.8726663293462,
+                1091.2533126028122
+              ]
+            }
+          },
+          {
+            "all": {
+              "n": 1293,
+              "seen": 5170,
+              "changes": 240,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 171,
+              "loss": [
+                1675.802530020743,
+                1293.1124271054323
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 361,
+              "loss": [
+                1884.3271922956137,
+                1439.2392237363001
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 311,
+              "loss": [
+                1738.032044688318,
+                1367.5290730752681
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 321,
+              "loss": [
+                1891.9616020604194,
+                1434.9998822239822
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 411,
+              "loss": [
+                1816.8845291578139,
+                1407.315372895705
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 411,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 411,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 0,
+              "loss": [
+                1764.5742836258755,
+                1373.4528922902432
+              ]
+            }
+          },
+          {
+            "all": {
+              "n": 1292,
+              "seen": 6462,
+              "changes": 276,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 150,
+              "loss": [
+                2053.8968965264903,
+                1549.8524637184914
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 280,
+              "loss": [
+                2253.792046052549,
+                1698.7280338167982
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 217,
+              "loss": [
+                2130.8867110201777,
+                1647.958706481047
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 266,
+              "loss": [
+                2304.6558531988544,
+                1710.6783876788393
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 299,
+              "loss": [
+                2171.5867406072025,
+                1673.2560641537623
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 299,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 299,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 0,
+              "loss": [
+                2177.367632438949,
+                1666.3380690130746
+              ]
+            }
+          },
+          {
+            "all": {
+              "n": 1293,
+              "seen": 7755,
+              "changes": 282,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 124,
+              "loss": [
+                2410.6034214734586,
+                1792.8641457421722
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 208,
+              "loss": [
+                2705.7371853131813,
+                2000.5345328666062
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 189,
+              "loss": [
+                2492.0969192082703,
+                1915.6053565245006
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 211,
+              "loss": [
+                2750.642761204754,
+                2002.8455221553609
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 192,
+              "loss": [
+                2575.6174693134144,
+                1955.4680004177446
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 192,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 192,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 0,
+              "loss": [
+                2594.272876942417,
+                1961.777680225811
+              ]
+            }
+          },
+          {
+            "all": {
+              "n": 1293,
+              "seen": 9048,
+              "changes": 266,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 107,
+              "loss": [
+                2777.5163504969078,
+                2042.7412508060472
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 188,
+              "loss": [
+                3137.0014673163023,
+                2298.025178578907
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 156,
+              "loss": [
+                2887.8876389829766,
+                2200.4473039938716
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 199,
+              "loss": [
+                3186.539548070249,
+                2301.6861460798664
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 159,
+              "loss": [
+                2975.2788418289765,
+                2243.477147521055
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 159,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 159,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 0,
+              "loss": [
+                3010.287086412574,
+                2261.4398612763575
+              ]
+            }
+          }
+        ],
+        "rounding": {
+          "all": 1,
+          "random": 4,
+          "margin": 4,
+          "global": 4,
+          "residual": 5,
+          "projected": 6,
+          "anchor": 3,
+          "hard": 0,
+          "fixed": 5
+        }
+      },
+      {
+        "seed": 686,
+        "learner": 7.055995372124016,
+        "updates": [
+          {
+            "all": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "random": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "margin": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "global": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "residual": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "projected": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "anchor": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "hard": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "fixed": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            }
+          },
+          {
+            "all": {
+              "n": 1293,
+              "seen": 2585,
+              "changes": 81,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 124,
+              "loss": [
+                924.6544478404064,
+                789.8428361038841
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 190,
+              "loss": [
+                975.9938431145038,
+                826.0126877625554
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 163,
+              "loss": [
+                930.6586482180362,
+                802.9865525966466
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 218,
+              "loss": [
+                1002.3019241230991,
+                837.5822486582244
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 173,
+              "loss": [
+                959.1144594018203,
+                816.2028024190585
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 173,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 173,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 0,
+              "loss": [
+                933.926119298481,
+                805.1057096598773
+              ]
+            }
+          },
+          {
+            "all": {
+              "n": 1292,
+              "seen": 3877,
+              "changes": 168,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 193,
+              "loss": [
+                1299.9935086350702,
+                1039.144039446226
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 298,
+              "loss": [
+                1446.16125131047,
+                1143.0565307584347
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 292,
+              "loss": [
+                1356.4637548015025,
+                1098.0079022121445
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 338,
+              "loss": [
+                1483.8355088063147,
+                1153.1077043705232
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 292,
+              "loss": [
+                1396.2844660548096,
+                1121.4669849672478
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 292,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 292,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 0,
+              "loss": [
+                1352.916700150046,
+                1093.0805558039278
+              ]
+            }
+          },
+          {
+            "all": {
+              "n": 1293,
+              "seen": 5170,
+              "changes": 303,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 166,
+              "loss": [
+                1695.7470181139222,
+                1302.4375445823955
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 303,
+              "loss": [
+                1919.4357371571773,
+                1442.3520558888486
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 296,
+              "loss": [
+                1740.9148146792254,
+                1368.3472339867244
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 331,
+              "loss": [
+                1871.049453705624,
+                1418.7543925061655
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 272,
+              "loss": [
+                1784.9740521906322,
+                1387.6490563662055
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 272,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 272,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 0,
+              "loss": [
+                1783.7871104837636,
+                1388.5319632260057
+              ]
+            }
+          },
+          {
+            "all": {
+              "n": 1292,
+              "seen": 6462,
+              "changes": 259,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 113,
+              "loss": [
+                2065.9243798499188,
+                1559.3384919800578
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 262,
+              "loss": [
+                2290.825441294415,
+                1712.9711003295279
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 214,
+              "loss": [
+                2115.9523616892297,
+                1642.6207218319068
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 211,
+              "loss": [
+                2304.3155257828207,
+                1710.7524692782933
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 209,
+              "loss": [
+                2189.704461959923,
+                1680.349897923763
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 209,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 209,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 0,
+              "loss": [
+                2198.3076834618732,
+                1682.8953986855952
+              ]
+            }
+          },
+          {
+            "all": {
+              "n": 1293,
+              "seen": 7755,
+              "changes": 257,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 114,
+              "loss": [
+                2422.0638573970646,
+                1803.6308825360343
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 186,
+              "loss": [
+                2746.748006203507,
+                2012.2120396660748
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 150,
+              "loss": [
+                2513.8738339197694,
+                1929.7652918162355
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 176,
+              "loss": [
+                2756.4738001267415,
+                2005.9009716763946
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 177,
+              "loss": [
+                2583.278117094405,
+                1956.9401478156994
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 177,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 177,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 0,
+              "loss": [
+                2608.3617477472335,
+                1975.4291119708944
+              ]
+            }
+          },
+          {
+            "all": {
+              "n": 1293,
+              "seen": 9048,
+              "changes": 237,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 102,
+              "loss": [
+                2782.18041792385,
+                2057.0061669342995
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 177,
+              "loss": [
+                3146.3732149876496,
+                2304.3026074145823
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 158,
+              "loss": [
+                2879.3981833135526,
+                2200.3208170113185
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 149,
+              "loss": [
+                3189.4728981600315,
+                2298.227268587176
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 135,
+              "loss": [
+                2988.407908618698,
+                2243.960070569203
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 135,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 135,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 0,
+              "loss": [
+                3027.319386095513,
+                2273.890574354221
+              ]
+            }
+          }
+        ],
+        "rounding": {
+          "all": 3,
+          "random": 2,
+          "margin": 5,
+          "global": 2,
+          "residual": 1,
+          "projected": 2,
+          "anchor": 2,
+          "hard": 2,
+          "fixed": 6
+        }
+      },
+      {
+        "seed": 687,
+        "learner": 7.040572603233159,
+        "updates": [
+          {
+            "all": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "random": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "margin": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "global": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "residual": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "projected": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "anchor": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "hard": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            },
+            "fixed": {
+              "n": 1292,
+              "seen": 1292,
+              "changes": 0,
+              "loss": null
+            }
+          },
+          {
+            "all": {
+              "n": 1293,
+              "seen": 2585,
+              "changes": 99,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 154,
+              "loss": [
+                928.3126043052641,
+                796.7892389423005
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 317,
+              "loss": [
+                1030.3865403133407,
+                851.2776915149097
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 239,
+              "loss": [
+                951.5599994161166,
+                811.6057189922708
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 255,
+              "loss": [
+                1037.5108491747449,
+                861.0093708243587
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 286,
+              "loss": [
+                999.3854922318251,
+                837.0495672473903
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 286,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 286,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 1550,
+              "changes": 0,
+              "loss": [
+                945.1000128817573,
+                814.247044446543
+              ]
+            }
+          },
+          {
+            "all": {
+              "n": 1292,
+              "seen": 3877,
+              "changes": 226,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 241,
+              "loss": [
+                1323.8568283554346,
+                1056.0360067663746
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 371,
+              "loss": [
+                1467.3117796948725,
+                1128.7809946258276
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 249,
+              "loss": [
+                1350.5419298477823,
+                1086.9044200013714
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 402,
+              "loss": [
+                1435.7576120342985,
+                1121.430812240196
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 391,
+              "loss": [
+                1380.6468177177096,
+                1095.4988036086404
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 391,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 391,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 1808,
+              "changes": 0,
+              "loss": [
+                1344.879256765544,
+                1088.4586046068453
+              ]
+            }
+          },
+          {
+            "all": {
+              "n": 1293,
+              "seen": 5170,
+              "changes": 246,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 195,
+              "loss": [
+                1680.3409937955614,
+                1293.5656893866774
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 303,
+              "loss": [
+                1873.4065801776012,
+                1423.6046748626175
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 225,
+              "loss": [
+                1735.4996779581786,
+                1358.7618079510355
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 320,
+              "loss": [
+                1856.9594039844267,
+                1414.6660632155838
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 258,
+              "loss": [
+                1769.8701503129494,
+                1369.3293099823914
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 258,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 258,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 2066,
+              "changes": 0,
+              "loss": [
+                1765.002654918215,
+                1379.389300063882
+              ]
+            }
+          },
+          {
+            "all": {
+              "n": 1292,
+              "seen": 6462,
+              "changes": 316,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 123,
+              "loss": [
+                2051.4938382158707,
+                1548.583635688416
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 298,
+              "loss": [
+                2309.747971691581,
+                1719.4949533874783
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 211,
+              "loss": [
+                2108.152813810585,
+                1637.7989220237805
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 255,
+              "loss": [
+                2288.3395705907255,
+                1705.191667044263
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 236,
+              "loss": [
+                2176.6687243671086,
+                1670.8180862924326
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 236,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 236,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 2324,
+              "changes": 0,
+              "loss": [
+                2185.402177726338,
+                1676.1935006551876
+              ]
+            }
+          },
+          {
+            "all": {
+              "n": 1293,
+              "seen": 7755,
+              "changes": 254,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 115,
+              "loss": [
+                2424.8052966972477,
+                1806.7354418758096
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 245,
+              "loss": [
+                2732.349005388472,
+                2012.4647112162756
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 179,
+              "loss": [
+                2486.423303251401,
+                1909.367310557128
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 220,
+              "loss": [
+                2744.0691307376005,
+                2002.3197097690852
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 236,
+              "loss": [
+                2594.6755210949304,
+                1950.977013081909
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 236,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 236,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 2582,
+              "changes": 0,
+              "loss": [
+                2600.2760069389037,
+                1966.700127520487
+              ]
+            }
+          },
+          {
+            "all": {
+              "n": 1293,
+              "seen": 9048,
+              "changes": 252,
+              "loss": null
+            },
+            "random": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 92,
+              "loss": [
+                2774.2618797118766,
+                2050.2087990849727
+              ]
+            },
+            "margin": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 221,
+              "loss": [
+                3183.4772093927827,
+                2316.518496100206
+              ]
+            },
+            "global": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 162,
+              "loss": [
+                2885.54211295123,
+                2196.4993254635406
+              ]
+            },
+            "residual": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 182,
+              "loss": [
+                3190.6387571903315,
+                2292.56097560541
+              ]
+            },
+            "projected": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 176,
+              "loss": [
+                2997.8733521663557,
+                2246.6129583520287
+              ]
+            },
+            "anchor": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 176,
+              "loss": null
+            },
+            "hard": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 176,
+              "loss": null
+            },
+            "fixed": {
+              "n": 258,
+              "seen": 2840,
+              "changes": 0,
+              "loss": [
+                3020.194420405073,
+                2266.864114214163
+              ]
+            }
+          }
+        ],
+        "rounding": {
+          "all": 3,
+          "random": 1,
+          "margin": 2,
+          "global": 2,
+          "residual": 2,
+          "projected": 3,
+          "anchor": 2,
+          "hard": 2,
+          "fixed": 3
+        }
+      }
+    ],
+    "seconds": 627.6448248941451,
+    "peak": 51812697600
+  }
+}
