@@ -1,0 +1,634 @@
+{
+  "cost": {
+    "streams": 72,
+    "read": 6912,
+    "sites": 8640,
+    "eligible": 4904,
+    "conflict": 693,
+    "tokens": {
+      "total": 1136796,
+      "at_conflict": 160436
+    },
+    "runtime": {
+      "frozen": 55.30520558357239,
+      "learned": 56.12593078613281
+    },
+    "seconds": 492.22581577301025,
+    "peak": 51593220096,
+    "nin": 617322,
+    "nout": 99742,
+    "participation_ok": 6378,
+    "status_ok": 6912
+  },
+  "all": {
+    "n": 17280,
+    "changed": 7872,
+    "correct": {
+      "local": 9251,
+      "broadcast": 10385,
+      "confirm": 9913,
+      "nearest": 11460,
+      "conditional": 11203,
+      "positive": 11177,
+      "vote": 11997,
+      "recent": 12214,
+      "frozen": 12170,
+      "selective": 12157,
+      "every": 11378,
+      "if_switch": 12170,
+      "if_keep": 12041
+    },
+    "help": {
+      "local": 0,
+      "broadcast": 5255,
+      "confirm": 2294,
+      "nearest": 3964,
+      "conditional": 2688,
+      "positive": 3234,
+      "vote": 3750,
+      "recent": 3766,
+      "frozen": 4134,
+      "selective": 3956,
+      "every": 4285,
+      "if_switch": 4134,
+      "if_keep": 3382
+    },
+    "harm": {
+      "local": 0,
+      "broadcast": 4121,
+      "confirm": 1632,
+      "nearest": 1755,
+      "conditional": 736,
+      "positive": 1308,
+      "vote": 1004,
+      "recent": 803,
+      "frozen": 1215,
+      "selective": 1050,
+      "every": 2158,
+      "if_switch": 1215,
+      "if_keep": 592
+    }
+  },
+  "domain": {
+    "ledger": {
+      "n": 5760,
+      "changed": 2710,
+      "correct": {
+        "local": 2967,
+        "broadcast": 3424,
+        "confirm": 3193,
+        "nearest": 3884,
+        "conditional": 3689,
+        "positive": 3691,
+        "vote": 3886,
+        "recent": 3914,
+        "frozen": 3951,
+        "selective": 3954,
+        "every": 3722,
+        "if_switch": 3951,
+        "if_keep": 3849
+      },
+      "help": {
+        "local": 0,
+        "broadcast": 1797,
+        "confirm": 764,
+        "nearest": 1378,
+        "conditional": 883,
+        "positive": 1017,
+        "vote": 1232,
+        "recent": 1233,
+        "frozen": 1378,
+        "selective": 1332,
+        "every": 1429,
+        "if_switch": 1378,
+        "if_keep": 1087
+      },
+      "harm": {
+        "local": 0,
+        "broadcast": 1340,
+        "confirm": 538,
+        "nearest": 461,
+        "conditional": 161,
+        "positive": 293,
+        "vote": 313,
+        "recent": 286,
+        "frozen": 394,
+        "selective": 345,
+        "every": 674,
+        "if_switch": 394,
+        "if_keep": 205
+      }
+    },
+    "support": {
+      "n": 5760,
+      "changed": 2498,
+      "correct": {
+        "local": 3263,
+        "broadcast": 3456,
+        "confirm": 3360,
+        "nearest": 3947,
+        "conditional": 3933,
+        "positive": 3951,
+        "vote": 4180,
+        "recent": 4249,
+        "frozen": 4222,
+        "selective": 4208,
+        "every": 3886,
+        "if_switch": 4222,
+        "if_keep": 4207
+      },
+      "help": {
+        "local": 0,
+        "broadcast": 1739,
+        "confirm": 721,
+        "nearest": 1312,
+        "conditional": 918,
+        "positive": 1104,
+        "vote": 1261,
+        "recent": 1254,
+        "frozen": 1367,
+        "selective": 1299,
+        "every": 1423,
+        "if_switch": 1367,
+        "if_keep": 1148
+      },
+      "harm": {
+        "local": 0,
+        "broadcast": 1546,
+        "confirm": 624,
+        "nearest": 628,
+        "conditional": 248,
+        "positive": 416,
+        "vote": 344,
+        "recent": 268,
+        "frozen": 408,
+        "selective": 354,
+        "every": 800,
+        "if_switch": 408,
+        "if_keep": 204
+      }
+    },
+    "warehouse": {
+      "n": 5760,
+      "changed": 2664,
+      "correct": {
+        "local": 3021,
+        "broadcast": 3505,
+        "confirm": 3360,
+        "nearest": 3629,
+        "conditional": 3581,
+        "positive": 3535,
+        "vote": 3931,
+        "recent": 4051,
+        "frozen": 3997,
+        "selective": 3995,
+        "every": 3770,
+        "if_switch": 3997,
+        "if_keep": 3985
+      },
+      "help": {
+        "local": 0,
+        "broadcast": 1719,
+        "confirm": 809,
+        "nearest": 1274,
+        "conditional": 887,
+        "positive": 1113,
+        "vote": 1257,
+        "recent": 1279,
+        "frozen": 1389,
+        "selective": 1325,
+        "every": 1433,
+        "if_switch": 1389,
+        "if_keep": 1147
+      },
+      "harm": {
+        "local": 0,
+        "broadcast": 1235,
+        "confirm": 470,
+        "nearest": 666,
+        "conditional": 327,
+        "positive": 599,
+        "vote": 347,
+        "recent": 249,
+        "frozen": 413,
+        "selective": 351,
+        "every": 684,
+        "if_switch": 413,
+        "if_keep": 183
+      }
+    }
+  },
+  "kind": {
+    "random": {
+      "n": 4320,
+      "changed": 1826,
+      "correct": {
+        "local": 2494,
+        "broadcast": 2635,
+        "confirm": 2614,
+        "nearest": 2602,
+        "conditional": 2504,
+        "positive": 2518,
+        "vote": 2504,
+        "recent": 2560,
+        "frozen": 2536,
+        "selective": 2528,
+        "every": 2545,
+        "if_switch": 2536,
+        "if_keep": 2528
+      },
+      "help": {
+        "local": 0,
+        "broadcast": 1196,
+        "confirm": 526,
+        "nearest": 670,
+        "conditional": 298,
+        "positive": 496,
+        "vote": 486,
+        "recent": 486,
+        "frozen": 640,
+        "selective": 554,
+        "every": 788,
+        "if_switch": 640,
+        "if_keep": 332
+      },
+      "harm": {
+        "local": 0,
+        "broadcast": 1055,
+        "confirm": 406,
+        "nearest": 562,
+        "conditional": 288,
+        "positive": 472,
+        "vote": 476,
+        "recent": 420,
+        "frozen": 598,
+        "selective": 520,
+        "every": 737,
+        "if_switch": 598,
+        "if_keep": 298
+      }
+    },
+    "regroup": {
+      "n": 4320,
+      "changed": 2002,
+      "correct": {
+        "local": 2319,
+        "broadcast": 2697,
+        "confirm": 2481,
+        "nearest": 2879,
+        "conditional": 2609,
+        "positive": 2621,
+        "vote": 2719,
+        "recent": 3027,
+        "frozen": 2899,
+        "selective": 2901,
+        "every": 2733,
+        "if_switch": 2899,
+        "if_keep": 2847
+      },
+      "help": {
+        "local": 0,
+        "broadcast": 1386,
+        "confirm": 596,
+        "nearest": 1036,
+        "conditional": 546,
+        "positive": 740,
+        "vote": 790,
+        "recent": 916,
+        "frozen": 1006,
+        "selective": 934,
+        "every": 1038,
+        "if_switch": 1006,
+        "if_keep": 700
+      },
+      "harm": {
+        "local": 0,
+        "broadcast": 1008,
+        "confirm": 434,
+        "nearest": 476,
+        "conditional": 256,
+        "positive": 438,
+        "vote": 390,
+        "recent": 208,
+        "frozen": 426,
+        "selective": 352,
+        "every": 624,
+        "if_switch": 426,
+        "if_keep": 172
+      }
+    },
+    "stable": {
+      "n": 8640,
+      "changed": 4044,
+      "correct": {
+        "local": 4438,
+        "broadcast": 5053,
+        "confirm": 4818,
+        "nearest": 5979,
+        "conditional": 6090,
+        "positive": 6038,
+        "vote": 6774,
+        "recent": 6627,
+        "frozen": 6735,
+        "selective": 6728,
+        "every": 6100,
+        "if_switch": 6735,
+        "if_keep": 6666
+      },
+      "help": {
+        "local": 0,
+        "broadcast": 2673,
+        "confirm": 1172,
+        "nearest": 2258,
+        "conditional": 1844,
+        "positive": 1998,
+        "vote": 2474,
+        "recent": 2364,
+        "frozen": 2488,
+        "selective": 2468,
+        "every": 2459,
+        "if_switch": 2488,
+        "if_keep": 2350
+      },
+      "harm": {
+        "local": 0,
+        "broadcast": 2058,
+        "confirm": 792,
+        "nearest": 717,
+        "conditional": 192,
+        "positive": 398,
+        "vote": 138,
+        "recent": 175,
+        "frozen": 191,
+        "selective": 178,
+        "every": 797,
+        "if_switch": 191,
+        "if_keep": 122
+      }
+    }
+  },
+  "conflict": {
+    "False": {
+      "n": 15894,
+      "changed": 7114,
+      "correct": {
+        "local": 8627,
+        "broadcast": 9662,
+        "confirm": 9189,
+        "nearest": 10676,
+        "conditional": 10520,
+        "positive": 10534,
+        "vote": 11417,
+        "recent": 11417,
+        "frozen": 11417,
+        "selective": 11417,
+        "every": 10638,
+        "if_switch": 11417,
+        "if_keep": 11417
+      },
+      "help": {
+        "local": 0,
+        "broadcast": 4569,
+        "confirm": 1965,
+        "nearest": 3472,
+        "conditional": 2461,
+        "positive": 2919,
+        "vote": 3382,
+        "recent": 3382,
+        "frozen": 3382,
+        "selective": 3382,
+        "every": 3711,
+        "if_switch": 3382,
+        "if_keep": 3382
+      },
+      "harm": {
+        "local": 0,
+        "broadcast": 3534,
+        "confirm": 1403,
+        "nearest": 1423,
+        "conditional": 568,
+        "positive": 1012,
+        "vote": 592,
+        "recent": 592,
+        "frozen": 592,
+        "selective": 592,
+        "every": 1700,
+        "if_switch": 592,
+        "if_keep": 592
+      }
+    },
+    "True": {
+      "n": 1386,
+      "changed": 758,
+      "correct": {
+        "local": 624,
+        "broadcast": 723,
+        "confirm": 724,
+        "nearest": 784,
+        "conditional": 683,
+        "positive": 643,
+        "vote": 580,
+        "recent": 797,
+        "frozen": 753,
+        "selective": 740,
+        "every": 740,
+        "if_switch": 753,
+        "if_keep": 624
+      },
+      "help": {
+        "local": 0,
+        "broadcast": 686,
+        "confirm": 329,
+        "nearest": 492,
+        "conditional": 227,
+        "positive": 315,
+        "vote": 368,
+        "recent": 384,
+        "frozen": 752,
+        "selective": 574,
+        "every": 574,
+        "if_switch": 752,
+        "if_keep": 0
+      },
+      "harm": {
+        "local": 0,
+        "broadcast": 587,
+        "confirm": 229,
+        "nearest": 332,
+        "conditional": 168,
+        "positive": 296,
+        "vote": 412,
+        "recent": 211,
+        "frozen": 623,
+        "selective": 458,
+        "every": 458,
+        "if_switch": 623,
+        "if_keep": 0
+      }
+    }
+  },
+  "changed": {
+    "False": {
+      "n": 9408,
+      "changed": 0,
+      "correct": {
+        "local": 9247,
+        "broadcast": 5126,
+        "confirm": 7615,
+        "nearest": 7492,
+        "conditional": 8511,
+        "positive": 7939,
+        "vote": 8243,
+        "recent": 8444,
+        "frozen": 8032,
+        "selective": 8197,
+        "every": 7089,
+        "if_switch": 8032,
+        "if_keep": 8655
+      },
+      "help": {
+        "local": 0,
+        "broadcast": 0,
+        "confirm": 0,
+        "nearest": 0,
+        "conditional": 0,
+        "positive": 0,
+        "vote": 0,
+        "recent": 0,
+        "frozen": 0,
+        "selective": 0,
+        "every": 0,
+        "if_switch": 0,
+        "if_keep": 0
+      },
+      "harm": {
+        "local": 0,
+        "broadcast": 4121,
+        "confirm": 1632,
+        "nearest": 1755,
+        "conditional": 736,
+        "positive": 1308,
+        "vote": 1004,
+        "recent": 803,
+        "frozen": 1215,
+        "selective": 1050,
+        "every": 2158,
+        "if_switch": 1215,
+        "if_keep": 592
+      }
+    },
+    "True": {
+      "n": 7872,
+      "changed": 7872,
+      "correct": {
+        "local": 4,
+        "broadcast": 5259,
+        "confirm": 2298,
+        "nearest": 3968,
+        "conditional": 2692,
+        "positive": 3238,
+        "vote": 3754,
+        "recent": 3770,
+        "frozen": 4138,
+        "selective": 3960,
+        "every": 4289,
+        "if_switch": 4138,
+        "if_keep": 3386
+      },
+      "help": {
+        "local": 0,
+        "broadcast": 5255,
+        "confirm": 2294,
+        "nearest": 3964,
+        "conditional": 2688,
+        "positive": 3234,
+        "vote": 3750,
+        "recent": 3766,
+        "frozen": 4134,
+        "selective": 3956,
+        "every": 4285,
+        "if_switch": 4134,
+        "if_keep": 3382
+      },
+      "harm": {
+        "local": 0,
+        "broadcast": 0,
+        "confirm": 0,
+        "nearest": 0,
+        "conditional": 0,
+        "positive": 0,
+        "vote": 0,
+        "recent": 0,
+        "frozen": 0,
+        "selective": 0,
+        "every": 0,
+        "if_switch": 0,
+        "if_keep": 0
+      }
+    }
+  },
+  "paired": {
+    "local": [
+      0.1681712962962963,
+      0.15590277777777778,
+      0.18009259259259258
+    ],
+    "broadcast": [
+      0.1025462962962963,
+      0.08605324074074074,
+      0.12008101851851852
+    ],
+    "confirm": [
+      0.12986111111111112,
+      0.11556712962962963,
+      0.14403935185185185
+    ],
+    "nearest": [
+      0.04033564814814815,
+      0.027256944444444445,
+      0.052835648148148145
+    ],
+    "conditional": [
+      0.05520833333333333,
+      0.04241898148148148,
+      0.06730324074074075
+    ],
+    "positive": [
+      0.056712962962962965,
+      0.04461805555555556,
+      0.06869212962962963
+    ],
+    "vote": [
+      0.009259259259259259,
+      0.00474537037037037,
+      0.013888888888888888
+    ],
+    "recent": [
+      -0.003298611111111111,
+      -0.008275462962962964,
+      0.001851851851851852
+    ],
+    "frozen": [
+      -0.0007523148148148148,
+      -0.0045138888888888885,
+      0.0030092592592592593
+    ],
+    "every": [
+      0.04508101851851852,
+      0.03350694444444444,
+      0.05700231481481482
+    ],
+    "if_switch": [
+      -0.0007523148148148148,
+      -0.0045138888888888885,
+      0.0030092592592592593
+    ],
+    "if_keep": [
+      0.006712962962962963,
+      0.001099537037037037,
+      0.01244212962962963
+    ]
+  },
+  "original": true,
+  "additional": false
+}
