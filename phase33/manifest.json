@@ -1,0 +1,674 @@
+[
+  {
+    "id": "2024-31220",
+    "month": 1,
+    "published": "2025-01-02",
+    "url": "https://www.federalregister.gov/d/2024-31220",
+    "multiple": false
+  },
+  {
+    "id": "2024-31637",
+    "month": 1,
+    "published": "2025-01-06",
+    "url": "https://www.federalregister.gov/d/2024-31637",
+    "multiple": false
+  },
+  {
+    "id": "2024-30852",
+    "month": 1,
+    "published": "2025-01-07",
+    "url": "https://www.federalregister.gov/d/2024-30852",
+    "multiple": true
+  },
+  {
+    "id": "2024-30826",
+    "month": 1,
+    "published": "2025-01-08",
+    "url": "https://www.federalregister.gov/d/2024-30826",
+    "multiple": true
+  },
+  {
+    "id": "2025-01145",
+    "month": 1,
+    "published": "2025-01-17",
+    "url": "https://www.federalregister.gov/d/2025-01145",
+    "multiple": true
+  },
+  {
+    "id": "2025-01239",
+    "month": 1,
+    "published": "2025-01-17",
+    "url": "https://www.federalregister.gov/d/2025-01239",
+    "multiple": true
+  },
+  {
+    "id": "2025-01110",
+    "month": 1,
+    "published": "2025-01-21",
+    "url": "https://www.federalregister.gov/d/2025-01110",
+    "multiple": false
+  },
+  {
+    "id": "2025-01789",
+    "month": 1,
+    "published": "2025-01-28",
+    "url": "https://www.federalregister.gov/d/2025-01789",
+    "multiple": false
+  },
+  {
+    "id": "2025-02054",
+    "month": 2,
+    "published": "2025-02-03",
+    "url": "https://www.federalregister.gov/d/2025-02054",
+    "multiple": false
+  },
+  {
+    "id": "2025-02134",
+    "month": 2,
+    "published": "2025-02-04",
+    "url": "https://www.federalregister.gov/d/2025-02134",
+    "multiple": false
+  },
+  {
+    "id": "2025-02208",
+    "month": 2,
+    "published": "2025-02-04",
+    "url": "https://www.federalregister.gov/d/2025-02208",
+    "multiple": true
+  },
+  {
+    "id": "2025-02511",
+    "month": 2,
+    "published": "2025-02-11",
+    "url": "https://www.federalregister.gov/d/2025-02511",
+    "multiple": true
+  },
+  {
+    "id": "2025-02558",
+    "month": 2,
+    "published": "2025-02-13",
+    "url": "https://www.federalregister.gov/d/2025-02558",
+    "multiple": true
+  },
+  {
+    "id": "2025-02602",
+    "month": 2,
+    "published": "2025-02-14",
+    "url": "https://www.federalregister.gov/d/2025-02602",
+    "multiple": true
+  },
+  {
+    "id": "2025-02524",
+    "month": 2,
+    "published": "2025-02-18",
+    "url": "https://www.federalregister.gov/d/2025-02524",
+    "multiple": false
+  },
+  {
+    "id": "2025-02756",
+    "month": 2,
+    "published": "2025-02-19",
+    "url": "https://www.federalregister.gov/d/2025-02756",
+    "multiple": false
+  },
+  {
+    "id": "2025-03538",
+    "month": 3,
+    "published": "2025-03-05",
+    "url": "https://www.federalregister.gov/d/2025-03538",
+    "multiple": true
+  },
+  {
+    "id": "2025-03549",
+    "month": 3,
+    "published": "2025-03-05",
+    "url": "https://www.federalregister.gov/d/2025-03549",
+    "multiple": true
+  },
+  {
+    "id": "2025-03681",
+    "month": 3,
+    "published": "2025-03-07",
+    "url": "https://www.federalregister.gov/d/2025-03681",
+    "multiple": false
+  },
+  {
+    "id": "2025-04707",
+    "month": 3,
+    "published": "2025-03-20",
+    "url": "https://www.federalregister.gov/d/2025-04707",
+    "multiple": true
+  },
+  {
+    "id": "2025-04785",
+    "month": 3,
+    "published": "2025-03-20",
+    "url": "https://www.federalregister.gov/d/2025-04785",
+    "multiple": true
+  },
+  {
+    "id": "2025-04803",
+    "month": 3,
+    "published": "2025-03-21",
+    "url": "https://www.federalregister.gov/d/2025-04803",
+    "multiple": false
+  },
+  {
+    "id": "2025-05339",
+    "month": 3,
+    "published": "2025-03-31",
+    "url": "https://www.federalregister.gov/d/2025-05339",
+    "multiple": false
+  },
+  {
+    "id": "2025-05444",
+    "month": 3,
+    "published": "2025-03-31",
+    "url": "https://www.federalregister.gov/d/2025-05444",
+    "multiple": false
+  },
+  {
+    "id": "2025-06005",
+    "month": 4,
+    "published": "2025-04-08",
+    "url": "https://www.federalregister.gov/d/2025-06005",
+    "multiple": false
+  },
+  {
+    "id": "2025-06238",
+    "month": 4,
+    "published": "2025-04-11",
+    "url": "https://www.federalregister.gov/d/2025-06238",
+    "multiple": true
+  },
+  {
+    "id": "2025-06294",
+    "month": 4,
+    "published": "2025-04-14",
+    "url": "https://www.federalregister.gov/d/2025-06294",
+    "multiple": false
+  },
+  {
+    "id": "2025-06247",
+    "month": 4,
+    "published": "2025-04-16",
+    "url": "https://www.federalregister.gov/d/2025-06247",
+    "multiple": false
+  },
+  {
+    "id": "2025-06622",
+    "month": 4,
+    "published": "2025-04-17",
+    "url": "https://www.federalregister.gov/d/2025-06622",
+    "multiple": true
+  },
+  {
+    "id": "2025-06623",
+    "month": 4,
+    "published": "2025-04-17",
+    "url": "https://www.federalregister.gov/d/2025-06623",
+    "multiple": true
+  },
+  {
+    "id": "2025-06826",
+    "month": 4,
+    "published": "2025-04-21",
+    "url": "https://www.federalregister.gov/d/2025-06826",
+    "multiple": false
+  },
+  {
+    "id": "2025-06947",
+    "month": 4,
+    "published": "2025-04-23",
+    "url": "https://www.federalregister.gov/d/2025-06947",
+    "multiple": true
+  },
+  {
+    "id": "2025-07676",
+    "month": 5,
+    "published": "2025-05-02",
+    "url": "https://www.federalregister.gov/d/2025-07676",
+    "multiple": true
+  },
+  {
+    "id": "2025-07861",
+    "month": 5,
+    "published": "2025-05-08",
+    "url": "https://www.federalregister.gov/d/2025-07861",
+    "multiple": true
+  },
+  {
+    "id": "2025-08150",
+    "month": 5,
+    "published": "2025-05-09",
+    "url": "https://www.federalregister.gov/d/2025-08150",
+    "multiple": true
+  },
+  {
+    "id": "2025-08283",
+    "month": 5,
+    "published": "2025-05-12",
+    "url": "https://www.federalregister.gov/d/2025-08283",
+    "multiple": false
+  },
+  {
+    "id": "2025-08270",
+    "month": 5,
+    "published": "2025-05-13",
+    "url": "https://www.federalregister.gov/d/2025-08270",
+    "multiple": false
+  },
+  {
+    "id": "2025-08568",
+    "month": 5,
+    "published": "2025-05-16",
+    "url": "https://www.federalregister.gov/d/2025-08568",
+    "multiple": true
+  },
+  {
+    "id": "2025-09109",
+    "month": 5,
+    "published": "2025-05-22",
+    "url": "https://www.federalregister.gov/d/2025-09109",
+    "multiple": false
+  },
+  {
+    "id": "2025-09581",
+    "month": 5,
+    "published": "2025-05-29",
+    "url": "https://www.federalregister.gov/d/2025-09581",
+    "multiple": false
+  },
+  {
+    "id": "2025-09985",
+    "month": 6,
+    "published": "2025-06-03",
+    "url": "https://www.federalregister.gov/d/2025-09985",
+    "multiple": true
+  },
+  {
+    "id": "2025-10673",
+    "month": 6,
+    "published": "2025-06-12",
+    "url": "https://www.federalregister.gov/d/2025-10673",
+    "multiple": false
+  },
+  {
+    "id": "2025-11103",
+    "month": 6,
+    "published": "2025-06-17",
+    "url": "https://www.federalregister.gov/d/2025-11103",
+    "multiple": false
+  },
+  {
+    "id": "2025-11199",
+    "month": 6,
+    "published": "2025-06-18",
+    "url": "https://www.federalregister.gov/d/2025-11199",
+    "multiple": false
+  },
+  {
+    "id": "2025-11200",
+    "month": 6,
+    "published": "2025-06-18",
+    "url": "https://www.federalregister.gov/d/2025-11200",
+    "multiple": true
+  },
+  {
+    "id": "2025-11266",
+    "month": 6,
+    "published": "2025-06-18",
+    "url": "https://www.federalregister.gov/d/2025-11266",
+    "multiple": true
+  },
+  {
+    "id": "2025-11283",
+    "month": 6,
+    "published": "2025-06-20",
+    "url": "https://www.federalregister.gov/d/2025-11283",
+    "multiple": true
+  },
+  {
+    "id": "2025-11340",
+    "month": 6,
+    "published": "2025-06-20",
+    "url": "https://www.federalregister.gov/d/2025-11340",
+    "multiple": false
+  },
+  {
+    "id": "2025-12396",
+    "month": 7,
+    "published": "2025-07-02",
+    "url": "https://www.federalregister.gov/d/2025-12396",
+    "multiple": true
+  },
+  {
+    "id": "2025-12363",
+    "month": 7,
+    "published": "2025-07-03",
+    "url": "https://www.federalregister.gov/d/2025-12363",
+    "multiple": true
+  },
+  {
+    "id": "2025-12383",
+    "month": 7,
+    "published": "2025-07-03",
+    "url": "https://www.federalregister.gov/d/2025-12383",
+    "multiple": true
+  },
+  {
+    "id": "2025-12526",
+    "month": 7,
+    "published": "2025-07-08",
+    "url": "https://www.federalregister.gov/d/2025-12526",
+    "multiple": false
+  },
+  {
+    "id": "2025-12726",
+    "month": 7,
+    "published": "2025-07-09",
+    "url": "https://www.federalregister.gov/d/2025-12726",
+    "multiple": false
+  },
+  {
+    "id": "2025-13293",
+    "month": 7,
+    "published": "2025-07-16",
+    "url": "https://www.federalregister.gov/d/2025-13293",
+    "multiple": true
+  },
+  {
+    "id": "2025-13333",
+    "month": 7,
+    "published": "2025-07-16",
+    "url": "https://www.federalregister.gov/d/2025-13333",
+    "multiple": false
+  },
+  {
+    "id": "2025-13382",
+    "month": 7,
+    "published": "2025-07-17",
+    "url": "https://www.federalregister.gov/d/2025-13382",
+    "multiple": false
+  },
+  {
+    "id": "2025-14711",
+    "month": 8,
+    "published": "2025-08-04",
+    "url": "https://www.federalregister.gov/d/2025-14711",
+    "multiple": true
+  },
+  {
+    "id": "2025-15311",
+    "month": 8,
+    "published": "2025-08-12",
+    "url": "https://www.federalregister.gov/d/2025-15311",
+    "multiple": true
+  },
+  {
+    "id": "2025-15443",
+    "month": 8,
+    "published": "2025-08-14",
+    "url": "https://www.federalregister.gov/d/2025-15443",
+    "multiple": false
+  },
+  {
+    "id": "2025-15482",
+    "month": 8,
+    "published": "2025-08-14",
+    "url": "https://www.federalregister.gov/d/2025-15482",
+    "multiple": false
+  },
+  {
+    "id": "2025-15988",
+    "month": 8,
+    "published": "2025-08-21",
+    "url": "https://www.federalregister.gov/d/2025-15988",
+    "multiple": false
+  },
+  {
+    "id": "2025-16194",
+    "month": 8,
+    "published": "2025-08-25",
+    "url": "https://www.federalregister.gov/d/2025-16194",
+    "multiple": true
+  },
+  {
+    "id": "2025-16389",
+    "month": 8,
+    "published": "2025-08-27",
+    "url": "https://www.federalregister.gov/d/2025-16389",
+    "multiple": false
+  },
+  {
+    "id": "2025-16492",
+    "month": 8,
+    "published": "2025-08-28",
+    "url": "https://www.federalregister.gov/d/2025-16492",
+    "multiple": true
+  },
+  {
+    "id": "2025-17360",
+    "month": 9,
+    "published": "2025-09-10",
+    "url": "https://www.federalregister.gov/d/2025-17360",
+    "multiple": false
+  },
+  {
+    "id": "2025-17387",
+    "month": 9,
+    "published": "2025-09-10",
+    "url": "https://www.federalregister.gov/d/2025-17387",
+    "multiple": false
+  },
+  {
+    "id": "2025-17486",
+    "month": 9,
+    "published": "2025-09-11",
+    "url": "https://www.federalregister.gov/d/2025-17486",
+    "multiple": true
+  },
+  {
+    "id": "2025-17851",
+    "month": 9,
+    "published": "2025-09-16",
+    "url": "https://www.federalregister.gov/d/2025-17851",
+    "multiple": false
+  },
+  {
+    "id": "2025-17948",
+    "month": 9,
+    "published": "2025-09-17",
+    "url": "https://www.federalregister.gov/d/2025-17948",
+    "multiple": true
+  },
+  {
+    "id": "2025-18218",
+    "month": 9,
+    "published": "2025-09-19",
+    "url": "https://www.federalregister.gov/d/2025-18218",
+    "multiple": true
+  },
+  {
+    "id": "2025-18499",
+    "month": 9,
+    "published": "2025-09-24",
+    "url": "https://www.federalregister.gov/d/2025-18499",
+    "multiple": false
+  },
+  {
+    "id": "2025-18914",
+    "month": 9,
+    "published": "2025-09-29",
+    "url": "https://www.federalregister.gov/d/2025-18914",
+    "multiple": true
+  },
+  {
+    "id": "2025-19325",
+    "month": 10,
+    "published": "2025-10-02",
+    "url": "https://www.federalregister.gov/d/2025-19325",
+    "multiple": false
+  },
+  {
+    "id": "2025-19332",
+    "month": 10,
+    "published": "2025-10-02",
+    "url": "https://www.federalregister.gov/d/2025-19332",
+    "multiple": true
+  },
+  {
+    "id": "2025-19341",
+    "month": 10,
+    "published": "2025-10-02",
+    "url": "https://www.federalregister.gov/d/2025-19341",
+    "multiple": true
+  },
+  {
+    "id": "2025-19361",
+    "month": 10,
+    "published": "2025-10-02",
+    "url": "https://www.federalregister.gov/d/2025-19361",
+    "multiple": false
+  },
+  {
+    "id": "2025-19392",
+    "month": 10,
+    "published": "2025-10-02",
+    "url": "https://www.federalregister.gov/d/2025-19392",
+    "multiple": false
+  },
+  {
+    "id": "2025-19554",
+    "month": 10,
+    "published": "2025-10-15",
+    "url": "https://www.federalregister.gov/d/2025-19554",
+    "multiple": false
+  },
+  {
+    "id": "2025-19677",
+    "month": 10,
+    "published": "2025-10-28",
+    "url": "https://www.federalregister.gov/d/2025-19677",
+    "multiple": true
+  },
+  {
+    "id": "2025-19712",
+    "month": 10,
+    "published": "2025-10-30",
+    "url": "https://www.federalregister.gov/d/2025-19712",
+    "multiple": true
+  },
+  {
+    "id": "2025-19740",
+    "month": 11,
+    "published": "2025-11-03",
+    "url": "https://www.federalregister.gov/d/2025-19740",
+    "multiple": false
+  },
+  {
+    "id": "2025-19794",
+    "month": 11,
+    "published": "2025-11-05",
+    "url": "https://www.federalregister.gov/d/2025-19794",
+    "multiple": true
+  },
+  {
+    "id": "2025-19806",
+    "month": 11,
+    "published": "2025-11-07",
+    "url": "https://www.federalregister.gov/d/2025-19806",
+    "multiple": true
+  },
+  {
+    "id": "2025-19918",
+    "month": 11,
+    "published": "2025-11-17",
+    "url": "https://www.federalregister.gov/d/2025-19918",
+    "multiple": true
+  },
+  {
+    "id": "2025-20372",
+    "month": 11,
+    "published": "2025-11-20",
+    "url": "https://www.federalregister.gov/d/2025-20372",
+    "multiple": false
+  },
+  {
+    "id": "2025-20399",
+    "month": 11,
+    "published": "2025-11-20",
+    "url": "https://www.federalregister.gov/d/2025-20399",
+    "multiple": true
+  },
+  {
+    "id": "2025-21242",
+    "month": 11,
+    "published": "2025-11-26",
+    "url": "https://www.federalregister.gov/d/2025-21242",
+    "multiple": false
+  },
+  {
+    "id": "2025-21291",
+    "month": 11,
+    "published": "2025-11-26",
+    "url": "https://www.federalregister.gov/d/2025-21291",
+    "multiple": false
+  },
+  {
+    "id": "2025-21888",
+    "month": 12,
+    "published": "2025-12-03",
+    "url": "https://www.federalregister.gov/d/2025-21888",
+    "multiple": false
+  },
+  {
+    "id": "2025-23452",
+    "month": 12,
+    "published": "2025-12-19",
+    "url": "https://www.federalregister.gov/d/2025-23452",
+    "multiple": true
+  },
+  {
+    "id": "2025-23486",
+    "month": 12,
+    "published": "2025-12-19",
+    "url": "https://www.federalregister.gov/d/2025-23486",
+    "multiple": true
+  },
+  {
+    "id": "2025-23750",
+    "month": 12,
+    "published": "2025-12-23",
+    "url": "https://www.federalregister.gov/d/2025-23750",
+    "multiple": false
+  },
+  {
+    "id": "2025-23850",
+    "month": 12,
+    "published": "2025-12-29",
+    "url": "https://www.federalregister.gov/d/2025-23850",
+    "multiple": false
+  },
+  {
+    "id": "2025-24016",
+    "month": 12,
+    "published": "2025-12-30",
+    "url": "https://www.federalregister.gov/d/2025-24016",
+    "multiple": true
+  },
+  {
+    "id": "2025-24028",
+    "month": 12,
+    "published": "2025-12-30",
+    "url": "https://www.federalregister.gov/d/2025-24028",
+    "multiple": true
+  },
+  {
+    "id": "2025-24061",
+    "month": 12,
+    "published": "2025-12-31",
+    "url": "https://www.federalregister.gov/d/2025-24061",
+    "multiple": false
+  }
+]

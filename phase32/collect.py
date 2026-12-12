@@ -23,12 +23,12 @@ def fetch(params):
             if attempt==2: raise
             time.sleep(2+attempt)
 
-def main(out):
+def main(out,year=2024,seed=932):
     docs,labels,manifest=[],[],[]
     for month in range(1,13):
-        ym=f"2024-{month:02d}"
+        ym=f"{year}-{month:02d}"
         params=[("conditions[type][]","RULE"),("conditions[publication_date][gte]",ym+"-01"),
-                ("conditions[publication_date][lte]",ym+f"-{calendar.monthrange(2024,month)[1]}"),
+                ("conditions[publication_date][lte]",ym+f"-{calendar.monthrange(year,month)[1]}"),
                 ("per_page","600"),("order","oldest")]
         params.extend(("fields[]",k) for k in ("document_number","publication_date","dates","effective_on","html_url"))
         items=[]
@@ -46,7 +46,7 @@ def main(out):
             choices=options(text,r["publication_date"])
             multiple=len({c["date"] for c in choices if not c["phrase"].lower().startswith("effective")})>=2
             bins[int(multiple)].append((r["document_number"],r["publication_date"],text,r["effective_on"],r["html_url"],multiple))
-        rng=random.Random(932+month)
+        rng=random.Random(seed+month)
         for group in bins:
             group.sort()
             rng.shuffle(group)
