@@ -1,0 +1,1084 @@
+{
+  "48": {
+    "patterns": {
+      "000": 24,
+      "001": 4,
+      "010": 50,
+      "011": 420,
+      "100": 314,
+      "101": 16,
+      "110": 1,
+      "111": 51
+    },
+    "arms": {
+      "frozen": {
+        "all": {
+          "n": 880,
+          "matches_type_pattern": 57,
+          "all_three": 81,
+          "correct": [
+            516,
+            642,
+            415
+          ],
+          "type_only_correct": [
+            620,
+            642,
+            601
+          ]
+        },
+        "typical": {
+          "n": 734,
+          "matches_type_pattern": 44,
+          "all_three": 36,
+          "correct": [
+            430,
+            536,
+            340
+          ],
+          "type_only_correct": [
+            536,
+            536,
+            536
+          ]
+        },
+        "exception": {
+          "n": 146,
+          "matches_type_pattern": 13,
+          "all_three": 45,
+          "correct": [
+            86,
+            106,
+            75
+          ],
+          "type_only_correct": [
+            84,
+            106,
+            65
+          ]
+        },
+        "date_reports": {
+          "n": 440,
+          "delivered": 49,
+          "derived_from_type": 112
+        },
+        "exception_comment": {
+          "n": 80,
+          "date_correct": 29,
+          "date_and_type_correct": 3
+        },
+        "exception_effective": {
+          "n": 71,
+          "date_correct": 48,
+          "date_and_type_correct": 43
+        }
+      },
+      "protect": {
+        "all": {
+          "n": 880,
+          "matches_type_pattern": 495,
+          "all_three": 466,
+          "correct": [
+            617,
+            803,
+            715
+          ],
+          "type_only_correct": [
+            741,
+            803,
+            746
+          ]
+        },
+        "typical": {
+          "n": 734,
+          "matches_type_pattern": 430,
+          "all_three": 427,
+          "correct": [
+            521,
+            672,
+            644
+          ],
+          "type_only_correct": [
+            672,
+            672,
+            672
+          ]
+        },
+        "exception": {
+          "n": 146,
+          "matches_type_pattern": 65,
+          "all_three": 39,
+          "correct": [
+            96,
+            131,
+            71
+          ],
+          "type_only_correct": [
+            69,
+            131,
+            74
+          ]
+        },
+        "date_reports": {
+          "n": 440,
+          "delivered": 197,
+          "derived_from_type": 252
+        },
+        "exception_comment": {
+          "n": 80,
+          "date_correct": 46,
+          "date_and_type_correct": 42
+        },
+        "exception_effective": {
+          "n": 71,
+          "date_correct": 13,
+          "date_and_type_correct": 12
+        }
+      },
+      "soft": {
+        "all": {
+          "n": 880,
+          "matches_type_pattern": 599,
+          "all_three": 539,
+          "correct": [
+            739,
+            822,
+            682
+          ],
+          "type_only_correct": [
+            764,
+            822,
+            761
+          ]
+        },
+        "typical": {
+          "n": 734,
+          "matches_type_pattern": 513,
+          "all_three": 509,
+          "correct": [
+            648,
+            691,
+            599
+          ],
+          "type_only_correct": [
+            691,
+            691,
+            691
+          ]
+        },
+        "exception": {
+          "n": 146,
+          "matches_type_pattern": 86,
+          "all_three": 30,
+          "correct": [
+            91,
+            131,
+            83
+          ],
+          "type_only_correct": [
+            73,
+            131,
+            70
+          ]
+        },
+        "date_reports": {
+          "n": 440,
+          "delivered": 217,
+          "derived_from_type": 278
+        },
+        "exception_comment": {
+          "n": 80,
+          "date_correct": 30,
+          "date_and_type_correct": 24
+        },
+        "exception_effective": {
+          "n": 71,
+          "date_correct": 21,
+          "date_and_type_correct": 19
+        }
+      },
+      "registry": {
+        "all": {
+          "n": 880,
+          "matches_type_pattern": 681,
+          "all_three": 612,
+          "correct": [
+            785,
+            821,
+            715
+          ],
+          "type_only_correct": [
+            765,
+            821,
+            762
+          ]
+        },
+        "typical": {
+          "n": 734,
+          "matches_type_pattern": 591,
+          "all_three": 588,
+          "correct": [
+            700,
+            691,
+            636
+          ],
+          "type_only_correct": [
+            691,
+            691,
+            691
+          ]
+        },
+        "exception": {
+          "n": 146,
+          "matches_type_pattern": 90,
+          "all_three": 24,
+          "correct": [
+            85,
+            130,
+            79
+          ],
+          "type_only_correct": [
+            74,
+            130,
+            71
+          ]
+        },
+        "date_reports": {
+          "n": 440,
+          "delivered": 261,
+          "derived_from_type": 282
+        },
+        "exception_comment": {
+          "n": 80,
+          "date_correct": 25,
+          "date_and_type_correct": 21
+        },
+        "exception_effective": {
+          "n": 71,
+          "date_correct": 19,
+          "date_and_type_correct": 17
+        }
+      },
+      "known": {
+        "all": {
+          "n": 880,
+          "matches_type_pattern": 721,
+          "all_three": 642,
+          "correct": [
+            785,
+            849,
+            725
+          ],
+          "type_only_correct": [
+            789,
+            849,
+            786
+          ]
+        },
+        "typical": {
+          "n": 734,
+          "matches_type_pattern": 624,
+          "all_three": 621,
+          "correct": [
+            700,
+            715,
+            649
+          ],
+          "type_only_correct": [
+            715,
+            715,
+            715
+          ]
+        },
+        "exception": {
+          "n": 146,
+          "matches_type_pattern": 97,
+          "all_three": 21,
+          "correct": [
+            85,
+            134,
+            76
+          ],
+          "type_only_correct": [
+            74,
+            134,
+            71
+          ]
+        },
+        "date_reports": {
+          "n": 440,
+          "delivered": 262,
+          "derived_from_type": 293
+        },
+        "exception_comment": {
+          "n": 80,
+          "date_correct": 25,
+          "date_and_type_correct": 21
+        },
+        "exception_effective": {
+          "n": 71,
+          "date_correct": 16,
+          "date_and_type_correct": 15
+        }
+      },
+      "lexical": {
+        "all": {
+          "n": 880,
+          "matches_type_pattern": 614,
+          "all_three": 553,
+          "correct": [
+            686,
+            833,
+            725
+          ],
+          "type_only_correct": [
+            775,
+            833,
+            770
+          ]
+        },
+        "typical": {
+          "n": 734,
+          "matches_type_pattern": 529,
+          "all_three": 525,
+          "correct": [
+            604,
+            700,
+            649
+          ],
+          "type_only_correct": [
+            700,
+            700,
+            700
+          ]
+        },
+        "exception": {
+          "n": 146,
+          "matches_type_pattern": 85,
+          "all_three": 28,
+          "correct": [
+            82,
+            133,
+            76
+          ],
+          "type_only_correct": [
+            75,
+            133,
+            70
+          ]
+        },
+        "date_reports": {
+          "n": 440,
+          "delivered": 248,
+          "derived_from_type": 275
+        },
+        "exception_comment": {
+          "n": 80,
+          "date_correct": 26,
+          "date_and_type_correct": 23
+        },
+        "exception_effective": {
+          "n": 71,
+          "date_correct": 16,
+          "date_and_type_correct": 14
+        }
+      },
+      "raw_bound": {
+        "all": {
+          "n": 880,
+          "matches_type_pattern": 204,
+          "all_three": 190,
+          "correct": [
+            604,
+            544,
+            504
+          ],
+          "type_only_correct": [
+            522,
+            544,
+            541
+          ]
+        },
+        "typical": {
+          "n": 734,
+          "matches_type_pattern": 174,
+          "all_three": 159,
+          "correct": [
+            519,
+            460,
+            428
+          ],
+          "type_only_correct": [
+            460,
+            460,
+            460
+          ]
+        },
+        "exception": {
+          "n": 146,
+          "matches_type_pattern": 30,
+          "all_three": 31,
+          "correct": [
+            85,
+            84,
+            76
+          ],
+          "type_only_correct": [
+            62,
+            84,
+            81
+          ]
+        },
+        "date_reports": {
+          "n": 440,
+          "delivered": 94,
+          "derived_from_type": 103
+        },
+        "exception_comment": {
+          "n": 80,
+          "date_correct": 32,
+          "date_and_type_correct": 23
+        },
+        "exception_effective": {
+          "n": 71,
+          "date_correct": 38,
+          "date_and_type_correct": 15
+        }
+      },
+      "direct": {
+        "all": {
+          "n": 880,
+          "matches_type_pattern": 194,
+          "all_three": 174,
+          "correct": [
+            605,
+            589,
+            404
+          ],
+          "type_only_correct": [
+            559,
+            589,
+            582
+          ]
+        },
+        "typical": {
+          "n": 734,
+          "matches_type_pattern": 169,
+          "all_three": 149,
+          "correct": [
+            519,
+            499,
+            336
+          ],
+          "type_only_correct": [
+            499,
+            499,
+            499
+          ]
+        },
+        "exception": {
+          "n": 146,
+          "matches_type_pattern": 25,
+          "all_three": 25,
+          "correct": [
+            86,
+            90,
+            68
+          ],
+          "type_only_correct": [
+            60,
+            90,
+            83
+          ]
+        },
+        "date_reports": {
+          "n": 440,
+          "delivered": 94,
+          "derived_from_type": 130
+        },
+        "exception_comment": {
+          "n": 80,
+          "date_correct": 32,
+          "date_and_type_correct": 22
+        },
+        "exception_effective": {
+          "n": 71,
+          "date_correct": 38,
+          "date_and_type_correct": 19
+        }
+      }
+    }
+  },
+  "50": {
+    "patterns": {
+      "000": 54,
+      "001": 1,
+      "010": 68,
+      "011": 817,
+      "100": 575,
+      "101": 36,
+      "110": 3,
+      "111": 110
+    },
+    "arms": {
+      "frozen": {
+        "all": {
+          "n": 1664,
+          "matches_type_pattern": 163,
+          "all_three": 171,
+          "correct": [
+            967,
+            1229,
+            772
+          ],
+          "type_only_correct": [
+            1157,
+            1229,
+            1175
+          ]
+        },
+        "typical": {
+          "n": 1392,
+          "matches_type_pattern": 129,
+          "all_three": 106,
+          "correct": [
+            828,
+            1031,
+            645
+          ],
+          "type_only_correct": [
+            1031,
+            1031,
+            1031
+          ]
+        },
+        "exception": {
+          "n": 272,
+          "matches_type_pattern": 34,
+          "all_three": 65,
+          "correct": [
+            139,
+            198,
+            127
+          ],
+          "type_only_correct": [
+            126,
+            198,
+            144
+          ]
+        },
+        "date_reports": {
+          "n": 832,
+          "delivered": 93,
+          "derived_from_type": 221
+        },
+        "exception_comment": {
+          "n": 168,
+          "date_correct": 56,
+          "date_and_type_correct": 14
+        },
+        "exception_effective": {
+          "n": 108,
+          "date_correct": 61,
+          "date_and_type_correct": 54
+        }
+      },
+      "soft": {
+        "all": {
+          "n": 1664,
+          "matches_type_pattern": 1105,
+          "all_three": 994,
+          "correct": [
+            1363,
+            1513,
+            1317
+          ],
+          "type_only_correct": [
+            1393,
+            1513,
+            1427
+          ]
+        },
+        "typical": {
+          "n": 1392,
+          "matches_type_pattern": 953,
+          "all_three": 946,
+          "correct": [
+            1218,
+            1276,
+            1153
+          ],
+          "type_only_correct": [
+            1276,
+            1276,
+            1276
+          ]
+        },
+        "exception": {
+          "n": 272,
+          "matches_type_pattern": 152,
+          "all_three": 48,
+          "correct": [
+            145,
+            237,
+            164
+          ],
+          "type_only_correct": [
+            117,
+            237,
+            151
+          ]
+        },
+        "date_reports": {
+          "n": 832,
+          "delivered": 410,
+          "derived_from_type": 501
+        },
+        "exception_comment": {
+          "n": 168,
+          "date_correct": 55,
+          "date_and_type_correct": 44
+        },
+        "exception_effective": {
+          "n": 108,
+          "date_correct": 26,
+          "date_and_type_correct": 22
+        }
+      },
+      "answer": {
+        "all": {
+          "n": 1664,
+          "matches_type_pattern": 1270,
+          "all_three": 1124,
+          "correct": [
+            1459,
+            1520,
+            1394
+          ],
+          "type_only_correct": [
+            1394,
+            1520,
+            1436
+          ]
+        },
+        "typical": {
+          "n": 1392,
+          "matches_type_pattern": 1096,
+          "all_three": 1087,
+          "correct": [
+            1309,
+            1281,
+            1236
+          ],
+          "type_only_correct": [
+            1281,
+            1281,
+            1281
+          ]
+        },
+        "exception": {
+          "n": 272,
+          "matches_type_pattern": 174,
+          "all_three": 37,
+          "correct": [
+            150,
+            239,
+            158
+          ],
+          "type_only_correct": [
+            113,
+            239,
+            155
+          ]
+        },
+        "date_reports": {
+          "n": 832,
+          "delivered": 479,
+          "derived_from_type": 515
+        },
+        "exception_comment": {
+          "n": 168,
+          "date_correct": 49,
+          "date_and_type_correct": 41
+        },
+        "exception_effective": {
+          "n": 108,
+          "date_correct": 23,
+          "date_and_type_correct": 20
+        }
+      },
+      "shared": {
+        "all": {
+          "n": 1664,
+          "matches_type_pattern": 1304,
+          "all_three": 1151,
+          "correct": [
+            1469,
+            1520,
+            1413
+          ],
+          "type_only_correct": [
+            1400,
+            1520,
+            1434
+          ]
+        },
+        "typical": {
+          "n": 1392,
+          "matches_type_pattern": 1126,
+          "all_three": 1117,
+          "correct": [
+            1321,
+            1283,
+            1255
+          ],
+          "type_only_correct": [
+            1283,
+            1283,
+            1283
+          ]
+        },
+        "exception": {
+          "n": 272,
+          "matches_type_pattern": 178,
+          "all_three": 34,
+          "correct": [
+            148,
+            237,
+            158
+          ],
+          "type_only_correct": [
+            117,
+            237,
+            151
+          ]
+        },
+        "date_reports": {
+          "n": 832,
+          "delivered": 498,
+          "derived_from_type": 522
+        },
+        "exception_comment": {
+          "n": 168,
+          "date_correct": 48,
+          "date_and_type_correct": 38
+        },
+        "exception_effective": {
+          "n": 108,
+          "date_correct": 21,
+          "date_and_type_correct": 18
+        }
+      },
+      "pool": {
+        "all": {
+          "n": 1664,
+          "matches_type_pattern": 1380,
+          "all_three": 1205,
+          "correct": [
+            1467,
+            1520,
+            1452
+          ],
+          "type_only_correct": [
+            1404,
+            1520,
+            1438
+          ]
+        },
+        "typical": {
+          "n": 1392,
+          "matches_type_pattern": 1184,
+          "all_three": 1177,
+          "correct": [
+            1331,
+            1286,
+            1298
+          ],
+          "type_only_correct": [
+            1286,
+            1286,
+            1286
+          ]
+        },
+        "exception": {
+          "n": 272,
+          "matches_type_pattern": 196,
+          "all_three": 28,
+          "correct": [
+            136,
+            234,
+            154
+          ],
+          "type_only_correct": [
+            118,
+            234,
+            152
+          ]
+        },
+        "date_reports": {
+          "n": 832,
+          "delivered": 550,
+          "derived_from_type": 535
+        },
+        "exception_comment": {
+          "n": 168,
+          "date_correct": 35,
+          "date_and_type_correct": 30
+        },
+        "exception_effective": {
+          "n": 108,
+          "date_correct": 7,
+          "date_and_type_correct": 5
+        }
+      },
+      "mass": {
+        "all": {
+          "n": 1664,
+          "matches_type_pattern": 1364,
+          "all_three": 1187,
+          "correct": [
+            1468,
+            1519,
+            1445
+          ],
+          "type_only_correct": [
+            1401,
+            1519,
+            1437
+          ]
+        },
+        "typical": {
+          "n": 1392,
+          "matches_type_pattern": 1165,
+          "all_three": 1159,
+          "correct": [
+            1331,
+            1284,
+            1285
+          ],
+          "type_only_correct": [
+            1284,
+            1284,
+            1284
+          ]
+        },
+        "exception": {
+          "n": 272,
+          "matches_type_pattern": 199,
+          "all_three": 28,
+          "correct": [
+            137,
+            235,
+            160
+          ],
+          "type_only_correct": [
+            117,
+            235,
+            153
+          ]
+        },
+        "date_reports": {
+          "n": 832,
+          "delivered": 545,
+          "derived_from_type": 530
+        },
+        "exception_comment": {
+          "n": 168,
+          "date_correct": 35,
+          "date_and_type_correct": 28
+        },
+        "exception_effective": {
+          "n": 108,
+          "date_correct": 11,
+          "date_and_type_correct": 6
+        }
+      },
+      "rolled": {
+        "all": {
+          "n": 1664,
+          "matches_type_pattern": 1014,
+          "all_three": 894,
+          "correct": [
+            1335,
+            1488,
+            1212
+          ],
+          "type_only_correct": [
+            1384,
+            1488,
+            1406
+          ]
+        },
+        "typical": {
+          "n": 1392,
+          "matches_type_pattern": 862,
+          "all_three": 852,
+          "correct": [
+            1186,
+            1260,
+            1066
+          ],
+          "type_only_correct": [
+            1260,
+            1260,
+            1260
+          ]
+        },
+        "exception": {
+          "n": 272,
+          "matches_type_pattern": 152,
+          "all_three": 42,
+          "correct": [
+            149,
+            228,
+            146
+          ],
+          "type_only_correct": [
+            124,
+            228,
+            146
+          ]
+        },
+        "date_reports": {
+          "n": 832,
+          "delivered": 363,
+          "derived_from_type": 469
+        },
+        "exception_comment": {
+          "n": 168,
+          "date_correct": 53,
+          "date_and_type_correct": 36
+        },
+        "exception_effective": {
+          "n": 108,
+          "date_correct": 19,
+          "date_and_type_correct": 16
+        }
+      },
+      "active": {
+        "all": {
+          "n": 1664,
+          "matches_type_pattern": 1384,
+          "all_three": 1220,
+          "correct": [
+            1492,
+            1523,
+            1447
+          ],
+          "type_only_correct": [
+            1399,
+            1523,
+            1437
+          ]
+        },
+        "typical": {
+          "n": 1392,
+          "matches_type_pattern": 1194,
+          "all_three": 1186,
+          "correct": [
+            1347,
+            1284,
+            1297
+          ],
+          "type_only_correct": [
+            1284,
+            1284,
+            1284
+          ]
+        },
+        "exception": {
+          "n": 272,
+          "matches_type_pattern": 190,
+          "all_three": 34,
+          "correct": [
+            145,
+            239,
+            150
+          ],
+          "type_only_correct": [
+            115,
+            239,
+            153
+          ]
+        },
+        "date_reports": {
+          "n": 832,
+          "delivered": 532,
+          "derived_from_type": 522
+        },
+        "exception_comment": {
+          "n": 168,
+          "date_correct": 43,
+          "date_and_type_correct": 36
+        },
+        "exception_effective": {
+          "n": 108,
+          "date_correct": 7,
+          "date_and_type_correct": 6
+        }
+      },
+      "known": {
+        "all": {
+          "n": 1664,
+          "matches_type_pattern": 1455,
+          "all_three": 1281,
+          "correct": [
+            1492,
+            1598,
+            1448
+          ],
+          "type_only_correct": [
+            1466,
+            1598,
+            1500
+          ]
+        },
+        "typical": {
+          "n": 1392,
+          "matches_type_pattern": 1256,
+          "all_three": 1248,
+          "correct": [
+            1347,
+            1349,
+            1297
+          ],
+          "type_only_correct": [
+            1349,
+            1349,
+            1349
+          ]
+        },
+        "exception": {
+          "n": 272,
+          "matches_type_pattern": 199,
+          "all_three": 33,
+          "correct": [
+            145,
+            249,
+            151
+          ],
+          "type_only_correct": [
+            117,
+            249,
+            151
+          ]
+        },
+        "date_reports": {
+          "n": 832,
+          "delivered": 533,
+          "derived_from_type": 538
+        },
+        "exception_comment": {
+          "n": 168,
+          "date_correct": 43,
+          "date_and_type_correct": 34
+        },
+        "exception_effective": {
+          "n": 108,
+          "date_correct": 8,
+          "date_and_type_correct": 7
+        }
+      }
+    }
+  }
+}
