@@ -361,3 +361,7 @@ python3 phase55/measure.py
 ## 第 80 阶段的独立选择与真实回查
 
 用 `python3 phase80/create80.py` 从阶段 64 和 69 的历史顺序生成各批回执。只传本次 inputs.json 和 experiment.py、online.py、credit.py、setup80.py，另并排放入第 77 阶段的 plan77.py、regret.py。第 77 阶段的模型和结果均不用。还要第 58、69 阶段的原有输入、68 和 74 阶段的求解代码及更早的模型依赖。准备至退出最多六小时，预估 280 MB。取回决策和计时文件后 `python3 phase80/assess.py`。已有公开结果用 `python3 phase80/assess.py replay`。
+
+## 第 84 阶段的混合任务的读写归属
+
+执行 `python3 phase84/material.py`，从第 58 阶段公开记录制备三种流。只交付 inputs.json、experiment.py、plan84.py、context84.py 和 memory84.py，模型端复用第 58 阶段的历史输入及第 76 阶段全部程序。首个任务时全部使用冻结代号，此后核对首个重排的整模型词元。各流训练的末端缓存只保留在模型端，不发到公开仓库。预计 2.1 GB，从制备起六小时。完整退出后用 `python3 phase84/assess.py` 或从匿名公开记录运行 `python3 phase84/assess.py replay`。
