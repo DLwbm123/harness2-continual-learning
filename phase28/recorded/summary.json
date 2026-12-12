@@ -1,0 +1,112 @@
+{
+  "arms": {
+    "fixed": {
+      "correct": 83,
+      "exact": 81
+    },
+    "latest": {
+      "correct": 96,
+      "exact": 93
+    },
+    "versioned": {
+      "correct": 190,
+      "exact": 183
+    },
+    "replay": {
+      "correct": 157,
+      "exact": 152
+    }
+  },
+  "scenarios": {
+    "pending": {
+      "fixed": 24,
+      "latest": 0,
+      "versioned": 24,
+      "replay": 24
+    },
+    "first_live": {
+      "fixed": 0,
+      "latest": 24,
+      "versioned": 24,
+      "replay": 24
+    },
+    "draft_live": {
+      "fixed": 0,
+      "latest": 24,
+      "versioned": 24,
+      "replay": 13
+    },
+    "archive_original": {
+      "fixed": 24,
+      "latest": 0,
+      "versioned": 24,
+      "replay": 24
+    },
+    "second_pending": {
+      "fixed": 0,
+      "latest": 1,
+      "versioned": 24,
+      "replay": 16
+    },
+    "second_live": {
+      "fixed": 12,
+      "latest": 23,
+      "versioned": 23,
+      "replay": 24
+    },
+    "archive_first": {
+      "fixed": 0,
+      "latest": 1,
+      "versioned": 24,
+      "replay": 9
+    },
+    "other_workspace": {
+      "fixed": 23,
+      "latest": 23,
+      "versioned": 23,
+      "replay": 23
+    }
+  },
+  "edits": {
+    "legal": 72,
+    "exact": 71,
+    "invalid": 0,
+    "approval_error": 1,
+    "date_error_given_both_approved": 0,
+    "status_error_given_both_approved": 0
+  },
+  "contrasts": {
+    "replay": [
+      0.171875,
+      0.140625,
+      0.203125
+    ],
+    "latest": [
+      0.4895833333333333,
+      0.46875,
+      0.5
+    ],
+    "fixed": [
+      0.5572916666666666,
+      0.53125,
+      0.5833333333333334
+    ]
+  },
+  "costs": {
+    "edit": {
+      "calls": 72,
+      "input_tokens": 9072,
+      "output_tokens": 1963
+    },
+    "replay": {
+      "calls": 168,
+      "input_tokens": 33836,
+      "output_tokens": 1815
+    },
+    "routing": {
+      "calls": 46,
+      "input_tokens": 8999,
+      "output_tokens": 94
+    }
+  }
+}
