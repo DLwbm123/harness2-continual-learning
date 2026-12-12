@@ -287,3 +287,7 @@ python3 phase55/measure.py
 用 `python3 phase58/analysis58.py replay` 仅从数字选择复核，无需下载。其余步骤在独立副本中进行。安装了 PyArrow 的 Python 运行 `python3 phase58/prepare.py`，脚本固定训练分区与元数据的修订。只把 runs/phase58/inputs.json 传给计算侧 phase58。reference.json、原文分区和在线评分器留在准备侧。计算侧从项目根目录运行 `python phase58/experiment.py`，需要阶段 56 的 policy.py、rules.py 及其依赖。程序正常结束后，把 decisions.jsonl 和 complete.json 放回准备侧 runs/phase58。运行 `python3 phase58/analysis58.py` 生成可发布的匿名结果。请勿上传 runs 目录。
 
 77 种语义使用单词元代码。每轮先计算整段的当时预测，再把该段回执写入内存。最终开发评估在冻结的历史库上用真实模型前向独立运行各组。模型推断语义，程序按当前规则表执行。即使意图错了也可能碰巧仍被两版表送入正确的队列，两种指标不能混用。
+
+## 第 59 阶段的延迟写入
+
+在根目录执行 `python3 phase59/measure.py replay`。复算沿用第 58 阶段的训练划分和输入文件。计算侧保留 phase58/inputs.json、catalog.py 及 memory.py，在同级 phase59 中准备 slow.py、stats.py 和 experiment.py。执行 `python phase59/experiment.py`。成功退出后把 decisions.jsonl 和 complete.json 复制到评分侧 runs/phase59，使用同一份第 58 阶段的 reference.json，执行 `python3 phase59/measure.py`。延迟组尚未写入时，late 和 written 均记为 −1。正式末测使用原生前向，对学习过程按反馈到达前的共享表示和分数估算。
