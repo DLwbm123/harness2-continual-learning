@@ -327,3 +327,7 @@ python3 phase55/measure.py
 ## 第 68 阶段的有限访问与历史重放
 
 本地按阶段 58 的分区运行 `python3 phase68/material.py`。只传 `inputs.json` 和 `phase68/{experiment,acquire,geometry,scheme}.py`。从首次制作开始的六小时内，以第 64 阶段守卫和 250 MB 预估运行。需要阶段 60 的长历史及阶段 64 的短历史缓存。始终将这些共享前向列入来源成本，不能从重放的模拟调用数推断整个实验已经节省的实际时长。带有 PyTorch 的环境可运行 `python3 phase68/mathcheck.py` 和 `python3 phase68/visibility.py` 核对投影与访问限制。成功后取回数字记录到 `runs/phase68`，执行 `python3 phase68/measure.py`。只复核已发布结果时用 `python3 phase68/measure.py replay`，需要同仓库已发布的阶段 58 匿名记录。
+
+## 第 69 阶段的第二语料双条件复核
+
+本地在有 PyArrow 的解释器执行 `python3 phase69/multisource.py`。获取固定的 plus 训练和验证分区，额外的领域映射已写入 `multidata.py` 并附来源。按 `start` 记录的首次获取时间起八小时内运行。仅将构造的 `inputs.json` 和 `phase69/{experiment,multiview}.py` 传到模型侧，按 450 MB 与阶段 64 守卫设置。沿用旧代码，不用旧语料或旧拟合状态。评分端保留 `reference.json` 和原始分区。成功退出后只读取数字记录及成本，用 `python3 phase69/measure.py` 评分。公开记录可独立运行 `python3 phase69/measure.py replay`。
