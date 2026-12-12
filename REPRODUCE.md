@@ -319,3 +319,7 @@ python3 phase55/measure.py
 ## 第 66 阶段的成对辨别提示与回执修订
 
 模型端沿用第 58 阶段的匿名历史输入和第 60 阶段历史缓存，使用 `phase66/{writer,experiment}.py`，从空的提示簿开始。第 64 阶段的包装器按 4 小时和 160 MB 预估配置。只在确认成功后取回 `decisions.jsonl` 和 `complete.json`。禁止传出可能复述原始文本的 `private.json`。离线在 `runs/phase66` 下沿用第 58 阶段的评分端 `reference.json`。执行 `python3 phase66/measure.py`，或只复核已发布记录时运行 `python3 phase66/measure.py replay`。评分器从数字候选对、回执和后续版本重建启停和修订次数，不能从数字记录恢复提示原文。
+
+## 第 67 阶段的原生中间层表征干预
+
+以第 58 阶段历史输入为唯一数据入口。模型端传 `phase67/{experiment,middle}.py`，复用第 64 阶段及此前的依赖。工作目录内保留原有的 `weights` 与分片索引。包装器使用四小时和 160 MB 预估。长、短历史在本次重新计算。中间层的附加投影和历史只需驻留内存。评分侧沿用第 58 阶段的 `reference.json`。退出后复制数字记录及成本到 `runs/phase67`，运行 `python3 phase67/measure.py`。只复核公开结果运行 `python3 phase67/measure.py replay`。
