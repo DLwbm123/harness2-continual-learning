@@ -21,3 +21,5 @@ runs/
 /phase*/storage.jsonl
 /phase*/budget.json
 /phase*/shared.pt
+
+/phase*/source.json
