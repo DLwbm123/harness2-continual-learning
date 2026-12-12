@@ -299,3 +299,7 @@ python3 phase55/measure.py
 ## 第 61 阶段的暂定判断与更正
 
 在根目录执行 `python3 phase61/measure.py replay`。重算需保留第 60 阶段的 7 块历史缓存及第 58 阶段计算侧输入，执行 `python phase61/experiment.py`。结束后按前述方式把两个输出文件放在评分侧的 runs/phase61，使用阶段 58 的 reference.json，运行 `python3 phase61/measure.py`。每行 revisions 内层四列依序为全部重判、按领先第二名改写、按领先原判断改写、再要求有多版本区分证据。每一行从初见时起逐个时点记录，先核对原始反馈能否容纳各意图，再逐期复核变更、退回和当前活跃数。
+
+## 第 62 阶段的专家选择
+
+在根目录执行 `python3 phase62/measure.py replay`，核对候选得分排序、预算与真实决策。独立运行时仅需阶段 58 的输入数据，保留第 61 阶段的依赖，执行 `python phase62/experiment.py`。辅助重算对每个位置的八个专家按门控权重降序排列，对原始模型路由无改动。尺度文件只在计算侧。程序成功后将 decisions.jsonl 与 complete.json 放回评分侧 runs/phase62，依旧用阶段 58 的 reference.json，执行 `python3 phase62/measure.py`。scores 的每项按累计调用数、相对共享的下一批净胜数、累计改判数的顺序记录。
