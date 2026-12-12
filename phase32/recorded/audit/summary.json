@@ -1,0 +1,48 @@
+{
+  "arms": {
+    "direct": {
+      "write_exact": 96,
+      "missing": 0,
+      "wrong_publication": 0,
+      "other_exact": 48,
+      "multi_exact": 48,
+      "correct": 192,
+      "horizon_0": 96,
+      "horizon_30": 96
+    },
+    "guess": {
+      "write_exact": 96,
+      "missing": 0,
+      "wrong_publication": 0,
+      "other_exact": 48,
+      "multi_exact": 48,
+      "correct": 192,
+      "horizon_0": 96,
+      "horizon_30": 96
+    },
+    "selected": {
+      "write_exact": 96,
+      "missing": 0,
+      "wrong_publication": 0,
+      "other_exact": 48,
+      "multi_exact": 48,
+      "correct": 192,
+      "horizon_0": 96,
+      "horizon_30": 96
+    }
+  },
+  "paired": {
+    "direct": [
+      0,
+      0,
+      0
+    ],
+    "guess": [
+      0,
+      0,
+      0
+    ]
+  },
+  "costs": {},
+  "selected_mentions": 96
+}

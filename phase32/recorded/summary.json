@@ -1,0 +1,59 @@
+{
+  "arms": {
+    "direct": {
+      "write_exact": 0,
+      "missing": 96,
+      "wrong_publication": 0,
+      "other_exact": 0,
+      "multi_exact": 0,
+      "correct": 14,
+      "horizon_0": 9,
+      "horizon_30": 5
+    },
+    "guess": {
+      "write_exact": 0,
+      "missing": 96,
+      "wrong_publication": 0,
+      "other_exact": 0,
+      "multi_exact": 0,
+      "correct": 14,
+      "horizon_0": 9,
+      "horizon_30": 5
+    },
+    "selected": {
+      "write_exact": 58,
+      "missing": 38,
+      "wrong_publication": 0,
+      "other_exact": 46,
+      "multi_exact": 12,
+      "correct": 43,
+      "horizon_0": 23,
+      "horizon_30": 20
+    }
+  },
+  "paired": {
+    "direct": [
+      0.15104166666666666,
+      0.0625,
+      0.25
+    ],
+    "guess": [
+      0.15104166666666666,
+      0.0625,
+      0.25
+    ]
+  },
+  "costs": {
+    "direct": {
+      "calls": 96,
+      "input_tokens": 11835,
+      "output_tokens": 9678
+    },
+    "mentions": {
+      "calls": 96,
+      "input_tokens": 22369,
+      "output_tokens": 8644
+    }
+  },
+  "selected_mentions": 58
+}
