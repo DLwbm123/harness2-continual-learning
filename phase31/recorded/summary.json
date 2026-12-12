@@ -1,0 +1,98 @@
+{
+  "arms": {
+    "direct": {
+      "before": 93,
+      "correct": 273,
+      "exact": 261,
+      "on": 87,
+      "after": 93,
+      "other": 24
+    },
+    "guess": {
+      "before": 93,
+      "correct": 272,
+      "exact": 260,
+      "on": 86,
+      "after": 93,
+      "other": 24
+    },
+    "compiled": {
+      "before": 88,
+      "correct": 267,
+      "exact": 255,
+      "on": 86,
+      "after": 93,
+      "other": 24
+    }
+  },
+  "edits": {
+    "direct": {
+      "exact": 87,
+      "used_quote": 0,
+      "invalid": 0,
+      "change_error": 9,
+      "approval_error": 3,
+      "date_error": 6,
+      "early_one": 0,
+      "late_one": 6,
+      "status_error": 0,
+      "draft_error": 0,
+      "renew_error": 0
+    },
+    "guess": {
+      "exact": 86,
+      "used_quote": 0,
+      "invalid": 0,
+      "change_error": 10,
+      "approval_error": 3,
+      "date_error": 7,
+      "early_one": 0,
+      "late_one": 7,
+      "status_error": 0,
+      "draft_error": 0,
+      "renew_error": 0
+    },
+    "compiled": {
+      "exact": 81,
+      "used_quote": 6,
+      "invalid": 0,
+      "change_error": 15,
+      "approval_error": 3,
+      "date_error": 12,
+      "early_one": 0,
+      "late_one": 7,
+      "status_error": 0,
+      "draft_error": 0,
+      "renew_error": 0
+    }
+  },
+  "paired": {
+    "direct": [
+      -0.020833333333333332,
+      -0.04861111111111111,
+      0.006944444444444444
+    ],
+    "guess": [
+      -0.017361111111111112,
+      -0.03125,
+      -0.006944444444444444
+    ]
+  },
+  "costs": {
+    "direct": {
+      "calls": 96,
+      "input_tokens": 16480,
+      "output_tokens": 2953
+    },
+    "structured": {
+      "calls": 96,
+      "input_tokens": 22336,
+      "output_tokens": 8800
+    },
+    "routing": {
+      "calls": 46,
+      "input_tokens": 8999,
+      "output_tokens": 93
+    }
+  }
+}
