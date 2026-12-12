@@ -1,0 +1,111 @@
+{
+  "arms": {
+    "original": {
+      "effective_correct": 88,
+      "primary_correct": 177,
+      "primary_exact": 177,
+      "prior_correct": 89,
+      "other_correct": 24
+    },
+    "reread": {
+      "effective_correct": 91,
+      "primary_correct": 181,
+      "primary_exact": 181,
+      "prior_correct": 90,
+      "other_correct": 24
+    },
+    "evidence": {
+      "effective_correct": 91,
+      "primary_correct": 181,
+      "primary_exact": 181,
+      "prior_correct": 90,
+      "other_correct": 24
+    }
+  },
+  "edits": {
+    "original": {
+      "exact": 84,
+      "triggered": 0,
+      "accepted": 0,
+      "change_repaired": 0,
+      "change_damaged": 0,
+      "change_errors": 6,
+      "wrong_first_no_trigger": 12,
+      "draft_repaired": 0,
+      "draft_damaged": 0,
+      "draft_errors": 0,
+      "renew_repaired": 0,
+      "renew_damaged": 0,
+      "renew_errors": 6
+    },
+    "reread": {
+      "exact": 84,
+      "triggered": 18,
+      "accepted": 16,
+      "change_repaired": 0,
+      "change_damaged": 0,
+      "change_errors": 6,
+      "wrong_first_no_trigger": 9,
+      "draft_repaired": 0,
+      "draft_damaged": 0,
+      "draft_errors": 0,
+      "renew_repaired": 0,
+      "renew_damaged": 0,
+      "renew_errors": 6
+    },
+    "evidence": {
+      "exact": 84,
+      "triggered": 18,
+      "accepted": 4,
+      "change_repaired": 0,
+      "change_damaged": 0,
+      "change_errors": 6,
+      "wrong_first_no_trigger": 9,
+      "draft_repaired": 0,
+      "draft_damaged": 0,
+      "draft_errors": 0,
+      "renew_repaired": 0,
+      "renew_damaged": 0,
+      "renew_errors": 6
+    }
+  },
+  "paired": {
+    "original": [
+      0.020833333333333332,
+      0,
+      0.0625
+    ],
+    "reread": [
+      0,
+      0,
+      0
+    ]
+  },
+  "costs": {
+    "logical_reread": {
+      "calls": 18,
+      "input_tokens": 2625,
+      "output_tokens": 1366
+    },
+    "logical_evidence": {
+      "calls": 18,
+      "input_tokens": 2625,
+      "output_tokens": 1366
+    },
+    "edit": {
+      "calls": 96,
+      "input_tokens": 12476,
+      "output_tokens": 2692
+    },
+    "review": {
+      "calls": 18,
+      "input_tokens": 2625,
+      "output_tokens": 1366
+    },
+    "routing": {
+      "calls": 46,
+      "input_tokens": 8999,
+      "output_tokens": 93
+    }
+  }
+}
