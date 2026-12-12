@@ -275,3 +275,7 @@ python3 phase55/measure.py
 用 `python3 phase56/evaluate.py replay` 在无 GPU 环境复核。模拟器公开生成原规则，执行端只加载当时的文字与两条历史回执。评分端用独立的四位真值表重建每个候选的结果，核对程序代号正确与九条记录全对是否等价。历史及评估通知以不同标识生成。抽象后相同的表达会复用，独立工作区的区间仅条件于登记的措辞；应另外看分措辞结果。
 
 另行重算时先在数据准备侧运行 `python3 phase56/material.py`，只传其生成的 `runs/phase56/inputs.json` 至执行侧的 `phase56/`。该目录的运行组件是 experiment.py、policy.py 和 rules.py，需要前序的 phase53/core.py 及其依赖。在根目录运行 `python phase56/experiment.py`。成功退出后将 complete.json 和 decisions.jsonl 放在评分侧的 runs/phase56 目录，最后用 `python3 phase56/evaluate.py` 核对。运行组件不需导入材料生成器。
+
+## 第 57 阶段的回执合并与动作对称
+
+在项目根目录运行 `python3 phase57/measure.py replay`。本阶段区间以 16 个措辞为块。重新生成数据用 `python3 phase57/data57.py`。只传 inputs.json 及运行组件 normalize.py、experiment.py，按照第 56 阶段相同目录布局准备前置依赖。执行 `python phase57/experiment.py`，成功退出后把 decisions.jsonl 及 complete.json 移入评分侧 runs/phase57，再运行 `python3 phase57/measure.py`。
