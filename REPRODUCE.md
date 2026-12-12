@@ -353,3 +353,7 @@ python3 phase55/measure.py
 ## 第 74 阶段的逐项写入检验
 
 利用第 60、64 阶段历史缓存与第 68 阶段的访问接口，用 `python3 phase74/streams.py` 生成 12 组队列回执。只交付 inputs.json、experiment.py、learner.py、counterfactual.py、setup74.py，评分所用的精确意图保留在另一侧。可先用 `python3 phase74/verify.py` 检验联合二次型与重拟合、未查行权限。结束后把数字输出放在 runs/phase74，运行 `python3 phase74/measure.py` 或用 `python3 phase74/measure.py replay` 对照公开记录。这里对固定历史表示按可见性重放，不把相同结果当作全模型重新按到达批次执行。
+
+## 第 76 阶段的按到达位置重算与词元级复核
+
+先运行 `python3 phase76/spec76.py` 验证第 70 阶段的原方案失败且第 75 阶段的到达原精度版本合格。第 72 阶段旧协议没有执行。给模型侧送本次 inputs.json、experiment.py、decoder.py、spec76.py 及第 72 阶段的 config.py、evidence.py 和 scopes.py。需要第 58 阶段历史输入和既有实现。六小时与 230 MB 预估从生成输入起算。把完整退出的数字记录置于 runs/phase76，运行 `python3 phase76/assess.py`。仅复核时用 `python3 phase76/assess.py replay`，依赖阶段 70 和 75 的公开结果。
