@@ -269,3 +269,9 @@ python phase55/experiment.py
 cp phase55/decisions.jsonl phase55/complete.json runs/phase55/
 python3 phase55/measure.py
 ```
+
+## 第 56 阶段的程序选择
+
+用 `python3 phase56/evaluate.py replay` 在无 GPU 环境复核。模拟器公开生成原规则，执行端只加载当时的文字与两条历史回执。评分端用独立的四位真值表重建每个候选的结果，核对程序代号正确与九条记录全对是否等价。历史及评估通知以不同标识生成。抽象后相同的表达会复用，独立工作区的区间仅条件于登记的措辞；应另外看分措辞结果。
+
+另行重算时先在数据准备侧运行 `python3 phase56/material.py`，只传其生成的 `runs/phase56/inputs.json` 至执行侧的 `phase56/`。该目录的运行组件是 experiment.py、policy.py 和 rules.py，需要前序的 phase53/core.py 及其依赖。在根目录运行 `python phase56/experiment.py`。成功退出后将 complete.json 和 decisions.jsonl 放在评分侧的 runs/phase56 目录，最后用 `python3 phase56/evaluate.py` 核对。运行组件不需导入材料生成器。
