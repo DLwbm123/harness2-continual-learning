@@ -113,6 +113,7 @@ def compare(events,field="all"):
 def usage(cost):
     by={p["name"]:p for p in cost["parts"]}
     def acc(names):
+        names=tuple(names)
         return {k:sum(by[v][k] for v in names) for k in ("n","tokens","seconds")}
     return dict(history={a:acc(f"{t}_hist_{a}" for t in range(7)) for a in ("long","short")},
                 final={a:acc([f"6_dev_{a}"]) for a in DEPLOY})

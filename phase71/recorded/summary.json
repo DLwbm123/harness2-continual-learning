@@ -1,0 +1,2284 @@
+{
+  "summary": {
+    "joint": {
+      "n": 1040,
+      "correct": {
+        "long": 878,
+        "short": 483,
+        "last": 402,
+        "early": 866,
+        "uniform": 543,
+        "prior": 848,
+        "uncensored": 835,
+        "self": 766,
+        "interval": 853,
+        "reset": 525
+      },
+      "diff": {
+        "interval-long": [
+          -0.02403846153846154,
+          -0.07115384615384615,
+          0.023076923076923078
+        ],
+        "interval-short": [
+          0.3557692307692308,
+          0.29903846153846153,
+          0.4182692307692308
+        ],
+        "interval-last": [
+          0.43365384615384617,
+          0.32884615384615384,
+          0.5365384615384615
+        ],
+        "interval-early": [
+          -0.0125,
+          -0.022115384615384617,
+          -0.0028846153846153848
+        ],
+        "interval-uniform": [
+          0.2980769230769231,
+          0.2144230769230769,
+          0.3875
+        ],
+        "interval-prior": [
+          0.004807692307692308,
+          -0.009615384615384616,
+          0.019230769230769232
+        ],
+        "interval-uncensored": [
+          0.01730769230769231,
+          0.0038461538461538464,
+          0.03173076923076923
+        ],
+        "interval-self": [
+          0.08365384615384615,
+          0.052884615384615384,
+          0.11538461538461539
+        ],
+        "interval-reset": [
+          0.3153846153846154,
+          0.21826923076923077,
+          0.40865384615384615
+        ],
+        "short-long": [
+          -0.3798076923076923,
+          -0.4576923076923077,
+          -0.3057692307692308
+        ]
+      }
+    },
+    "first": {
+      "n": 1040,
+      "correct": {
+        "long": 957,
+        "short": 714,
+        "last": 711,
+        "early": 938,
+        "uniform": 759,
+        "prior": 937,
+        "uncensored": 917,
+        "self": 866,
+        "interval": 925,
+        "reset": 925
+      },
+      "diff": {
+        "interval-long": [
+          -0.03076923076923077,
+          -0.05961538461538462,
+          -0.0028846153846153848
+        ],
+        "interval-short": [
+          0.20288461538461539,
+          0.16346153846153846,
+          0.24711538461538463
+        ],
+        "interval-last": [
+          0.20576923076923076,
+          0.15,
+          0.2586538461538462
+        ],
+        "interval-early": [
+          -0.0125,
+          -0.022115384615384617,
+          -0.004807692307692308
+        ],
+        "interval-uniform": [
+          0.1596153846153846,
+          0.10673076923076923,
+          0.21057692307692308
+        ],
+        "interval-prior": [
+          -0.011538461538461539,
+          -0.02403846153846154,
+          0.0
+        ],
+        "interval-uncensored": [
+          0.007692307692307693,
+          -0.0019230769230769232,
+          0.01730769230769231
+        ],
+        "interval-self": [
+          0.05673076923076923,
+          0.032692307692307694,
+          0.08365384615384615
+        ],
+        "interval-reset": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "short-long": [
+          -0.23365384615384616,
+          -0.28076923076923077,
+          -0.19038461538461537
+        ]
+      }
+    },
+    "last": {
+      "n": 1040,
+      "correct": {
+        "long": 979,
+        "short": 611,
+        "last": 791,
+        "early": 979,
+        "uniform": 918,
+        "prior": 993,
+        "uncensored": 891,
+        "self": 918,
+        "interval": 971,
+        "reset": 654
+      },
+      "diff": {
+        "interval-long": [
+          -0.007692307692307693,
+          -0.04423076923076923,
+          0.027884615384615386
+        ],
+        "interval-short": [
+          0.34615384615384615,
+          0.27884615384615385,
+          0.4125
+        ],
+        "interval-last": [
+          0.17307692307692307,
+          0.09519230769230769,
+          0.26346153846153847
+        ],
+        "interval-early": [
+          -0.007692307692307693,
+          -0.019230769230769232,
+          0.0019230769230769232
+        ],
+        "interval-uniform": [
+          0.05096153846153846,
+          0.010576923076923078,
+          0.09134615384615384
+        ],
+        "interval-prior": [
+          -0.021153846153846155,
+          -0.038461538461538464,
+          -0.006730769230769231
+        ],
+        "interval-uncensored": [
+          0.07692307692307693,
+          0.05096153846153846,
+          0.10288461538461538
+        ],
+        "interval-self": [
+          0.05096153846153846,
+          0.025961538461538463,
+          0.07884615384615384
+        ],
+        "interval-reset": [
+          0.30480769230769234,
+          0.19903846153846153,
+          0.40865384615384615
+        ],
+        "short-long": [
+          -0.35384615384615387,
+          -0.4326923076923077,
+          -0.27692307692307694
+        ]
+      }
+    },
+    "fresh": {
+      "n": 869,
+      "correct": {
+        "long": 722,
+        "short": 367,
+        "last": 313,
+        "early": 710,
+        "uniform": 427,
+        "prior": 694,
+        "uncensored": 677,
+        "self": 617,
+        "interval": 696,
+        "reset": 417
+      },
+      "diff": {
+        "interval-long": [
+          -0.02991944764096663,
+          -0.0835214446952596,
+          0.022754491017964073
+        ],
+        "interval-short": [
+          0.378596087456847,
+          0.32027649769585254,
+          0.43729189789123196
+        ],
+        "interval-last": [
+          0.4407364787111623,
+          0.3368544600938967,
+          0.5407673860911271
+        ],
+        "interval-early": [
+          -0.01611047180667434,
+          -0.02844141069397042,
+          -0.004519774011299435
+        ],
+        "interval-uniform": [
+          0.3095512082853855,
+          0.22337962962962962,
+          0.3962485345838218
+        ],
+        "interval-prior": [
+          0.0023014959723820483,
+          -0.016073478760045924,
+          0.02
+        ],
+        "interval-uncensored": [
+          0.02186421173762946,
+          0.0035087719298245615,
+          0.041379310344827586
+        ],
+        "interval-self": [
+          0.09090909090909091,
+          0.05625717566016074,
+          0.12689173457508732
+        ],
+        "interval-reset": [
+          0.32105868814729577,
+          0.22379912663755458,
+          0.416289592760181
+        ],
+        "short-long": [
+          -0.4085155350978136,
+          -0.4868270332187858,
+          -0.3321554770318021
+        ]
+      }
+    },
+    "multiple": {
+      "n": 900,
+      "correct": {
+        "long": 748,
+        "short": 464,
+        "last": 316,
+        "early": 744,
+        "uniform": 445,
+        "prior": 721,
+        "uncensored": 720,
+        "self": 660,
+        "interval": 733,
+        "reset": 405
+      },
+      "diff": {
+        "interval-long": [
+          -0.016666666666666666,
+          -0.06382978723404255,
+          0.030337078651685393
+        ],
+        "interval-short": [
+          0.29888888888888887,
+          0.2393258426966292,
+          0.3612004287245445
+        ],
+        "interval-last": [
+          0.4633333333333333,
+          0.35906432748538014,
+          0.5657458563535912
+        ],
+        "interval-early": [
+          -0.012222222222222223,
+          -0.0227765726681128,
+          -0.0011376564277588168
+        ],
+        "interval-uniform": [
+          0.32,
+          0.23170731707317074,
+          0.4125560538116592
+        ],
+        "interval-prior": [
+          0.013333333333333334,
+          -0.0023584905660377358,
+          0.02826086956521739
+        ],
+        "interval-uncensored": [
+          0.014444444444444444,
+          0.0011160714285714285,
+          0.02912621359223301
+        ],
+        "interval-self": [
+          0.0811111111111111,
+          0.04864864864864865,
+          0.11393805309734513
+        ],
+        "interval-reset": [
+          0.36444444444444446,
+          0.2651869158878505,
+          0.45474613686534215
+        ],
+        "short-long": [
+          -0.31555555555555553,
+          -0.40131578947368424,
+          -0.23404255319148937
+        ]
+      }
+    },
+    "arrival": {
+      "n": 5477,
+      "correct": {
+        "long": 4579,
+        "short": 2628,
+        "last": 2229,
+        "early": 4216,
+        "uniform": 2942,
+        "prior": 4154,
+        "uncensored": 4114,
+        "self": 3827,
+        "interval": 4190,
+        "reset": 2603
+      },
+      "diff": {
+        "interval-long": [
+          -0.07102428336680665,
+          -0.10416666666666667,
+          -0.037926235212247736
+        ],
+        "interval-short": [
+          0.28519262369910536,
+          0.2384354348990891,
+          0.3395127118644068
+        ],
+        "interval-last": [
+          0.35804272411904325,
+          0.283763277693475,
+          0.4344655536365381
+        ],
+        "interval-early": [
+          -0.004747124338141318,
+          -0.008387342737323675,
+          -0.0010895224260032686
+        ],
+        "interval-uniform": [
+          0.22786196823078328,
+          0.17017543859649123,
+          0.2860877684407096
+        ],
+        "interval-prior": [
+          0.006572941391272595,
+          -0.0030616150019135095,
+          0.01666364788987502
+        ],
+        "interval-uncensored": [
+          0.0138762096037977,
+          0.006494711449248469,
+          0.022368649211028265
+        ],
+        "interval-self": [
+          0.06627715902866532,
+          0.049990567817392945,
+          0.08205313573106814
+        ],
+        "interval-reset": [
+          0.28975716633193355,
+          0.20810249307479226,
+          0.37253521126760564
+        ],
+        "short-long": [
+          -0.35621690706591197,
+          -0.4319869588842601,
+          -0.2912209889001009
+        ]
+      }
+    }
+  },
+  "history_batches": [
+    {
+      "n": 782,
+      "turns": 1949,
+      "slots": 5204,
+      "all": {
+        "long": 651,
+        "short": 374,
+        "last": 374,
+        "early": 374,
+        "uniform": 374,
+        "prior": 374,
+        "uncensored": 374,
+        "self": 374,
+        "interval": 374,
+        "reset": 247
+      },
+      "first": {
+        "long": 730,
+        "short": 558,
+        "last": 558,
+        "early": 558,
+        "uniform": 558,
+        "prior": 558,
+        "uncensored": 558,
+        "self": 558,
+        "interval": 558,
+        "reset": 558
+      },
+      "last": {
+        "long": 730,
+        "short": 455,
+        "last": 455,
+        "early": 455,
+        "uniform": 455,
+        "prior": 455,
+        "uncensored": 455,
+        "self": 455,
+        "interval": 455,
+        "reset": 275
+      },
+      "turn": {
+        "long": 1743,
+        "short": 1244,
+        "last": 1244,
+        "early": 1244,
+        "uniform": 1244,
+        "prior": 1244,
+        "uncensored": 1244,
+        "self": 1244,
+        "interval": 1244,
+        "reset": 959
+      },
+      "key": {
+        "long": 4981,
+        "short": 4338,
+        "last": 4338,
+        "early": 4338,
+        "uniform": 4338,
+        "prior": 4338,
+        "uncensored": 4338,
+        "self": 4338,
+        "interval": 4338,
+        "reset": 3448
+      },
+      "unsafe": {
+        "long": 44,
+        "short": 22,
+        "last": 22,
+        "early": 22,
+        "uniform": 22,
+        "prior": 22,
+        "uncensored": 22,
+        "self": 22,
+        "interval": 22,
+        "reset": 12
+      },
+      "late": {
+        "long": 75,
+        "short": 440,
+        "last": 440,
+        "early": 440,
+        "uniform": 440,
+        "prior": 440,
+        "uncensored": 440,
+        "self": 440,
+        "interval": 440,
+        "reset": 696
+      },
+      "repeat": {
+        "long": 126,
+        "short": 793,
+        "last": 793,
+        "early": 793,
+        "uniform": 793,
+        "prior": 793,
+        "uncensored": 793,
+        "self": 793,
+        "interval": 793,
+        "reset": 1694
+      },
+      "omission": {
+        "long": 97,
+        "short": 73,
+        "last": 73,
+        "early": 73,
+        "uniform": 73,
+        "prior": 73,
+        "uncensored": 73,
+        "self": 73,
+        "interval": 73,
+        "reset": 62
+      }
+    },
+    {
+      "n": 782,
+      "turns": 1928,
+      "slots": 4989,
+      "all": {
+        "long": 658,
+        "short": 381,
+        "last": 278,
+        "early": 624,
+        "uniform": 408,
+        "prior": 614,
+        "uncensored": 604,
+        "self": 573,
+        "interval": 625,
+        "reset": 379
+      },
+      "first": {
+        "long": 748,
+        "short": 557,
+        "last": 557,
+        "early": 693,
+        "uniform": 610,
+        "prior": 702,
+        "uncensored": 684,
+        "self": 651,
+        "interval": 696,
+        "reset": 696
+      },
+      "last": {
+        "long": 722,
+        "short": 459,
+        "last": 534,
+        "early": 708,
+        "uniform": 668,
+        "prior": 725,
+        "uncensored": 647,
+        "self": 651,
+        "interval": 702,
+        "reset": 428
+      },
+      "turn": {
+        "long": 1753,
+        "short": 1273,
+        "last": 1057,
+        "early": 1690,
+        "uniform": 1305,
+        "prior": 1688,
+        "uncensored": 1609,
+        "self": 1578,
+        "interval": 1688,
+        "reset": 1245
+      },
+      "key": {
+        "long": 4795,
+        "short": 4214,
+        "last": 3274,
+        "early": 4729,
+        "uniform": 4056,
+        "prior": 4725,
+        "uncensored": 4625,
+        "self": 4585,
+        "interval": 4729,
+        "reset": 3832
+      },
+      "unsafe": {
+        "long": 27,
+        "short": 19,
+        "last": 66,
+        "early": 40,
+        "uniform": 77,
+        "prior": 56,
+        "uncensored": 20,
+        "self": 23,
+        "interval": 31,
+        "reset": 24
+      },
+      "late": {
+        "long": 74,
+        "short": 401,
+        "last": 424,
+        "early": 92,
+        "uniform": 257,
+        "prior": 73,
+        "uncensored": 169,
+        "self": 170,
+        "interval": 99,
+        "reset": 476
+      },
+      "repeat": {
+        "long": 118,
+        "short": 723,
+        "last": 1568,
+        "early": 168,
+        "uniform": 783,
+        "prior": 144,
+        "uncensored": 313,
+        "self": 349,
+        "interval": 181,
+        "reset": 1086
+      },
+      "omission": {
+        "long": 76,
+        "short": 52,
+        "last": 147,
+        "early": 92,
+        "uniform": 150,
+        "prior": 120,
+        "uncensored": 51,
+        "self": 55,
+        "interval": 79,
+        "reset": 71
+      }
+    },
+    {
+      "n": 783,
+      "turns": 1933,
+      "slots": 5175,
+      "all": {
+        "long": 663,
+        "short": 384,
+        "last": 306,
+        "early": 640,
+        "uniform": 429,
+        "prior": 639,
+        "uncensored": 619,
+        "self": 569,
+        "interval": 635,
+        "reset": 397
+      },
+      "first": {
+        "long": 740,
+        "short": 564,
+        "last": 553,
+        "early": 703,
+        "uniform": 607,
+        "prior": 715,
+        "uncensored": 696,
+        "self": 653,
+        "interval": 698,
+        "reset": 698
+      },
+      "last": {
+        "long": 724,
+        "short": 460,
+        "last": 549,
+        "early": 721,
+        "uniform": 678,
+        "prior": 735,
+        "uncensored": 668,
+        "self": 677,
+        "interval": 712,
+        "reset": 460
+      },
+      "turn": {
+        "long": 1750,
+        "short": 1286,
+        "last": 1066,
+        "early": 1727,
+        "uniform": 1324,
+        "prior": 1729,
+        "uncensored": 1632,
+        "self": 1591,
+        "interval": 1707,
+        "reset": 1247
+      },
+      "key": {
+        "long": 4974,
+        "short": 4384,
+        "last": 3481,
+        "early": 4954,
+        "uniform": 4297,
+        "prior": 4959,
+        "uncensored": 4856,
+        "self": 4803,
+        "interval": 4932,
+        "reset": 4035
+      },
+      "unsafe": {
+        "long": 28,
+        "short": 19,
+        "last": 50,
+        "early": 38,
+        "uniform": 63,
+        "prior": 50,
+        "uncensored": 26,
+        "self": 29,
+        "interval": 36,
+        "reset": 24
+      },
+      "late": {
+        "long": 82,
+        "short": 400,
+        "last": 432,
+        "early": 75,
+        "uniform": 260,
+        "prior": 60,
+        "uncensored": 153,
+        "self": 144,
+        "interval": 85,
+        "reset": 469
+      },
+      "repeat": {
+        "long": 131,
+        "short": 715,
+        "last": 1569,
+        "early": 131,
+        "uniform": 742,
+        "prior": 101,
+        "uncensored": 258,
+        "self": 293,
+        "interval": 159,
+        "reset": 1067
+      },
+      "omission": {
+        "long": 70,
+        "short": 76,
+        "last": 125,
+        "early": 90,
+        "uniform": 136,
+        "prior": 115,
+        "uncensored": 61,
+        "self": 79,
+        "interval": 84,
+        "reset": 73
+      }
+    },
+    {
+      "n": 782,
+      "turns": 1941,
+      "slots": 5175,
+      "all": {
+        "long": 654,
+        "short": 376,
+        "last": 298,
+        "early": 628,
+        "uniform": 401,
+        "prior": 616,
+        "uncensored": 614,
+        "self": 564,
+        "interval": 620,
+        "reset": 388
+      },
+      "first": {
+        "long": 739,
+        "short": 553,
+        "last": 545,
+        "early": 706,
+        "uniform": 586,
+        "prior": 701,
+        "uncensored": 701,
+        "self": 657,
+        "interval": 701,
+        "reset": 701
+      },
+      "last": {
+        "long": 718,
+        "short": 441,
+        "last": 556,
+        "early": 718,
+        "uniform": 657,
+        "prior": 734,
+        "uncensored": 659,
+        "self": 674,
+        "interval": 716,
+        "reset": 471
+      },
+      "turn": {
+        "long": 1756,
+        "short": 1238,
+        "last": 1072,
+        "early": 1714,
+        "uniform": 1274,
+        "prior": 1717,
+        "uncensored": 1643,
+        "self": 1578,
+        "interval": 1702,
+        "reset": 1275
+      },
+      "key": {
+        "long": 4980,
+        "short": 4283,
+        "last": 3376,
+        "early": 4930,
+        "uniform": 4167,
+        "prior": 4933,
+        "uncensored": 4835,
+        "self": 4762,
+        "interval": 4916,
+        "reset": 4063
+      },
+      "unsafe": {
+        "long": 25,
+        "short": 15,
+        "last": 58,
+        "early": 40,
+        "uniform": 67,
+        "prior": 60,
+        "uncensored": 20,
+        "self": 33,
+        "interval": 39,
+        "reset": 25
+      },
+      "late": {
+        "long": 88,
+        "short": 445,
+        "last": 439,
+        "early": 86,
+        "uniform": 295,
+        "prior": 65,
+        "uncensored": 172,
+        "self": 169,
+        "interval": 93,
+        "reset": 465
+      },
+      "repeat": {
+        "long": 129,
+        "short": 843,
+        "last": 1675,
+        "early": 150,
+        "uniform": 873,
+        "prior": 111,
+        "uncensored": 286,
+        "self": 341,
+        "interval": 165,
+        "reset": 1025
+      },
+      "omission": {
+        "long": 66,
+        "short": 49,
+        "last": 124,
+        "early": 95,
+        "uniform": 135,
+        "prior": 131,
+        "uncensored": 54,
+        "self": 72,
+        "interval": 94,
+        "reset": 87
+      }
+    },
+    {
+      "n": 783,
+      "turns": 1952,
+      "slots": 5284,
+      "all": {
+        "long": 657,
+        "short": 373,
+        "last": 307,
+        "early": 652,
+        "uniform": 424,
+        "prior": 643,
+        "uncensored": 636,
+        "self": 583,
+        "interval": 645,
+        "reset": 385
+      },
+      "first": {
+        "long": 735,
+        "short": 565,
+        "last": 545,
+        "early": 714,
+        "uniform": 594,
+        "prior": 716,
+        "uncensored": 703,
+        "self": 656,
+        "interval": 709,
+        "reset": 709
+      },
+      "last": {
+        "long": 715,
+        "short": 446,
+        "last": 560,
+        "early": 723,
+        "uniform": 673,
+        "prior": 738,
+        "uncensored": 673,
+        "self": 681,
+        "interval": 721,
+        "reset": 457
+      },
+      "turn": {
+        "long": 1762,
+        "short": 1253,
+        "last": 1072,
+        "early": 1738,
+        "uniform": 1328,
+        "prior": 1737,
+        "uncensored": 1663,
+        "self": 1607,
+        "interval": 1723,
+        "reset": 1252
+      },
+      "key": {
+        "long": 5072,
+        "short": 4415,
+        "last": 3512,
+        "early": 5038,
+        "uniform": 4311,
+        "prior": 5034,
+        "uncensored": 4941,
+        "self": 4865,
+        "interval": 5020,
+        "reset": 4143
+      },
+      "unsafe": {
+        "long": 25,
+        "short": 14,
+        "last": 47,
+        "early": 30,
+        "uniform": 52,
+        "prior": 41,
+        "uncensored": 16,
+        "self": 21,
+        "interval": 32,
+        "reset": 22
+      },
+      "late": {
+        "long": 88,
+        "short": 429,
+        "last": 420,
+        "early": 78,
+        "uniform": 265,
+        "prior": 66,
+        "uncensored": 150,
+        "self": 152,
+        "interval": 85,
+        "reset": 483
+      },
+      "repeat": {
+        "long": 145,
+        "short": 806,
+        "last": 1657,
+        "early": 157,
+        "uniform": 857,
+        "prior": 136,
+        "uncensored": 287,
+        "self": 351,
+        "interval": 181,
+        "reset": 1067
+      },
+      "omission": {
+        "long": 67,
+        "short": 63,
+        "last": 115,
+        "early": 89,
+        "uniform": 116,
+        "prior": 114,
+        "uncensored": 56,
+        "self": 68,
+        "interval": 83,
+        "reset": 74
+      }
+    },
+    {
+      "n": 782,
+      "turns": 1884,
+      "slots": 4832,
+      "all": {
+        "long": 646,
+        "short": 355,
+        "last": 341,
+        "early": 647,
+        "uniform": 460,
+        "prior": 634,
+        "uncensored": 628,
+        "self": 583,
+        "interval": 643,
+        "reset": 408
+      },
+      "first": {
+        "long": 733,
+        "short": 514,
+        "last": 564,
+        "early": 705,
+        "uniform": 610,
+        "prior": 707,
+        "uncensored": 683,
+        "self": 652,
+        "interval": 703,
+        "reset": 703
+      },
+      "last": {
+        "long": 721,
+        "short": 430,
+        "last": 584,
+        "early": 727,
+        "uniform": 700,
+        "prior": 750,
+        "uncensored": 668,
+        "self": 692,
+        "interval": 732,
+        "reset": 478
+      },
+      "turn": {
+        "long": 1685,
+        "short": 1149,
+        "last": 1087,
+        "early": 1675,
+        "uniform": 1319,
+        "prior": 1674,
+        "uncensored": 1594,
+        "self": 1533,
+        "interval": 1672,
+        "reset": 1241
+      },
+      "key": {
+        "long": 4617,
+        "short": 3916,
+        "last": 3241,
+        "early": 4607,
+        "uniform": 3983,
+        "prior": 4612,
+        "uncensored": 4497,
+        "self": 4409,
+        "interval": 4600,
+        "reset": 3805
+      },
+      "unsafe": {
+        "long": 41,
+        "short": 30,
+        "last": 46,
+        "early": 43,
+        "uniform": 58,
+        "prior": 66,
+        "uncensored": 24,
+        "self": 40,
+        "interval": 43,
+        "reset": 33
+      },
+      "late": {
+        "long": 87,
+        "short": 446,
+        "last": 379,
+        "early": 76,
+        "uniform": 233,
+        "prior": 48,
+        "uncensored": 154,
+        "self": 151,
+        "interval": 75,
+        "reset": 443
+      },
+      "repeat": {
+        "long": 131,
+        "short": 853,
+        "last": 1489,
+        "early": 150,
+        "uniform": 750,
+        "prior": 102,
+        "uncensored": 283,
+        "self": 358,
+        "interval": 158,
+        "reset": 956
+      },
+      "omission": {
+        "long": 84,
+        "short": 63,
+        "last": 102,
+        "early": 75,
+        "uniform": 99,
+        "prior": 118,
+        "uncensored": 52,
+        "self": 65,
+        "interval": 74,
+        "reset": 71
+      }
+    },
+    {
+      "n": 783,
+      "turns": 1948,
+      "slots": 5190,
+      "all": {
+        "long": 650,
+        "short": 385,
+        "last": 325,
+        "early": 651,
+        "uniform": 446,
+        "prior": 634,
+        "uncensored": 639,
+        "self": 581,
+        "interval": 648,
+        "reset": 399
+      },
+      "first": {
+        "long": 732,
+        "short": 542,
+        "last": 551,
+        "early": 704,
+        "uniform": 597,
+        "prior": 705,
+        "uncensored": 698,
+        "self": 653,
+        "interval": 700,
+        "reset": 700
+      },
+      "last": {
+        "long": 717,
+        "short": 454,
+        "last": 553,
+        "early": 734,
+        "uniform": 679,
+        "prior": 741,
+        "uncensored": 683,
+        "self": 680,
+        "interval": 729,
+        "reset": 486
+      },
+      "turn": {
+        "long": 1756,
+        "short": 1297,
+        "last": 1069,
+        "early": 1735,
+        "uniform": 1335,
+        "prior": 1724,
+        "uncensored": 1673,
+        "self": 1602,
+        "interval": 1727,
+        "reset": 1290
+      },
+      "key": {
+        "long": 4981,
+        "short": 4386,
+        "last": 3420,
+        "early": 4962,
+        "uniform": 4205,
+        "prior": 4953,
+        "uncensored": 4885,
+        "self": 4780,
+        "interval": 4954,
+        "reset": 4105
+      },
+      "unsafe": {
+        "long": 34,
+        "short": 20,
+        "last": 44,
+        "early": 42,
+        "uniform": 48,
+        "prior": 58,
+        "uncensored": 24,
+        "self": 33,
+        "interval": 38,
+        "reset": 19
+      },
+      "late": {
+        "long": 87,
+        "short": 415,
+        "last": 435,
+        "early": 69,
+        "uniform": 274,
+        "prior": 63,
+        "uncensored": 136,
+        "self": 151,
+        "interval": 79,
+        "reset": 450
+      },
+      "repeat": {
+        "long": 128,
+        "short": 743,
+        "last": 1668,
+        "early": 139,
+        "uniform": 891,
+        "prior": 122,
+        "uncensored": 250,
+        "self": 343,
+        "interval": 159,
+        "reset": 1019
+      },
+      "omission": {
+        "long": 81,
+        "short": 61,
+        "last": 102,
+        "early": 89,
+        "uniform": 94,
+        "prior": 115,
+        "uncensored": 55,
+        "self": 67,
+        "interval": 77,
+        "reset": 66
+      }
+    }
+  ],
+  "raw": {
+    "n": 5477,
+    "turns": 13535,
+    "slots": 35849,
+    "all": {
+      "long": 4579,
+      "short": 2628,
+      "last": 2229,
+      "early": 4216,
+      "uniform": 2942,
+      "prior": 4154,
+      "uncensored": 4114,
+      "self": 3827,
+      "interval": 4190,
+      "reset": 2603
+    },
+    "first": {
+      "long": 5157,
+      "short": 3853,
+      "last": 3873,
+      "early": 4783,
+      "uniform": 4162,
+      "prior": 4804,
+      "uncensored": 4723,
+      "self": 4480,
+      "interval": 4765,
+      "reset": 4765
+    },
+    "last": {
+      "long": 5047,
+      "short": 3145,
+      "last": 3791,
+      "early": 4786,
+      "uniform": 4510,
+      "prior": 4878,
+      "uncensored": 4453,
+      "self": 4510,
+      "interval": 4767,
+      "reset": 3055
+    },
+    "turn": {
+      "long": 12205,
+      "short": 8740,
+      "last": 7667,
+      "early": 11523,
+      "uniform": 9129,
+      "prior": 11513,
+      "uncensored": 11058,
+      "self": 10733,
+      "interval": 11463,
+      "reset": 8509
+    },
+    "key": {
+      "long": 34400,
+      "short": 29936,
+      "last": 24642,
+      "early": 33558,
+      "uniform": 29357,
+      "prior": 33554,
+      "uncensored": 32977,
+      "self": 32542,
+      "interval": 33489,
+      "reset": 27431
+    },
+    "unsafe": {
+      "long": 224,
+      "short": 139,
+      "last": 333,
+      "early": 255,
+      "uniform": 387,
+      "prior": 353,
+      "uncensored": 152,
+      "self": 201,
+      "interval": 241,
+      "reset": 159
+    },
+    "late": {
+      "long": 581,
+      "short": 2976,
+      "last": 2969,
+      "early": 916,
+      "uniform": 2024,
+      "prior": 815,
+      "uncensored": 1374,
+      "self": 1377,
+      "interval": 956,
+      "reset": 3482
+    },
+    "repeat": {
+      "long": 908,
+      "short": 5476,
+      "last": 10419,
+      "early": 1688,
+      "uniform": 5689,
+      "prior": 1509,
+      "uncensored": 2470,
+      "self": 2828,
+      "interval": 1796,
+      "reset": 7914
+    },
+    "omission": {
+      "long": 541,
+      "short": 437,
+      "last": 788,
+      "early": 603,
+      "uniform": 803,
+      "prior": 786,
+      "uncensored": 402,
+      "self": 479,
+      "interval": 564,
+      "reset": 504
+    }
+  },
+  "dev": [
+    {
+      "n": 1040,
+      "turns": 2647,
+      "slots": 6899,
+      "all": {
+        "long": 878,
+        "short": 483,
+        "last": 359,
+        "early": 820,
+        "uniform": 508,
+        "prior": 809,
+        "uncensored": 790,
+        "self": 724,
+        "interval": 817,
+        "reset": 499
+      },
+      "first": {
+        "long": 957,
+        "short": 714,
+        "last": 706,
+        "early": 910,
+        "uniform": 752,
+        "prior": 907,
+        "uncensored": 891,
+        "self": 838,
+        "interval": 903,
+        "reset": 903
+      },
+      "last": {
+        "long": 979,
+        "short": 611,
+        "last": 741,
+        "early": 943,
+        "uniform": 890,
+        "prior": 967,
+        "uncensored": 845,
+        "self": 880,
+        "interval": 937,
+        "reset": 590
+      },
+      "turn": {
+        "long": 2398,
+        "short": 1709,
+        "last": 1398,
+        "early": 2307,
+        "uniform": 1727,
+        "prior": 2315,
+        "uncensored": 2170,
+        "self": 2105,
+        "interval": 2291,
+        "reset": 1663
+      },
+      "key": {
+        "long": 6636,
+        "short": 5746,
+        "last": 4413,
+        "early": 6518,
+        "uniform": 5505,
+        "prior": 6542,
+        "uncensored": 6343,
+        "self": 6279,
+        "interval": 6506,
+        "reset": 5260
+      },
+      "unsafe": {
+        "long": 36,
+        "short": 37,
+        "last": 51,
+        "early": 52,
+        "uniform": 80,
+        "prior": 77,
+        "uncensored": 25,
+        "self": 38,
+        "interval": 47,
+        "reset": 33
+      },
+      "late": {
+        "long": 97,
+        "short": 587,
+        "last": 670,
+        "early": 144,
+        "uniform": 434,
+        "prior": 107,
+        "uncensored": 280,
+        "self": 264,
+        "interval": 154,
+        "reset": 702
+      },
+      "repeat": {
+        "long": 152,
+        "short": 1059,
+        "last": 2351,
+        "early": 262,
+        "uniform": 1236,
+        "prior": 194,
+        "uncensored": 490,
+        "self": 523,
+        "interval": 284,
+        "reset": 1538
+      },
+      "omission": {
+        "long": 111,
+        "short": 94,
+        "last": 135,
+        "early": 119,
+        "uniform": 158,
+        "prior": 163,
+        "uncensored": 66,
+        "self": 97,
+        "interval": 109,
+        "reset": 101
+      }
+    },
+    {
+      "n": 1040,
+      "turns": 2647,
+      "slots": 6899,
+      "all": {
+        "long": 878,
+        "short": 483,
+        "last": 392,
+        "early": 867,
+        "uniform": 542,
+        "prior": 845,
+        "uncensored": 839,
+        "self": 763,
+        "interval": 855,
+        "reset": 529
+      },
+      "first": {
+        "long": 957,
+        "short": 714,
+        "last": 707,
+        "early": 938,
+        "uniform": 765,
+        "prior": 939,
+        "uncensored": 916,
+        "self": 866,
+        "interval": 929,
+        "reset": 929
+      },
+      "last": {
+        "long": 979,
+        "short": 611,
+        "last": 777,
+        "early": 970,
+        "uniform": 908,
+        "prior": 989,
+        "uncensored": 894,
+        "self": 907,
+        "interval": 972,
+        "reset": 655
+      },
+      "turn": {
+        "long": 2398,
+        "short": 1709,
+        "last": 1441,
+        "early": 2379,
+        "uniform": 1751,
+        "prior": 2367,
+        "uncensored": 2271,
+        "self": 2173,
+        "interval": 2355,
+        "reset": 1751
+      },
+      "key": {
+        "long": 6636,
+        "short": 5746,
+        "last": 4456,
+        "early": 6605,
+        "uniform": 5518,
+        "prior": 6599,
+        "uncensored": 6469,
+        "self": 6345,
+        "interval": 6578,
+        "reset": 5452
+      },
+      "unsafe": {
+        "long": 36,
+        "short": 37,
+        "last": 45,
+        "early": 39,
+        "uniform": 54,
+        "prior": 68,
+        "uncensored": 24,
+        "self": 40,
+        "interval": 42,
+        "reset": 29
+      },
+      "late": {
+        "long": 97,
+        "short": 587,
+        "last": 635,
+        "early": 99,
+        "uniform": 434,
+        "prior": 80,
+        "uncensored": 207,
+        "self": 217,
+        "interval": 106,
+        "reset": 625
+      },
+      "repeat": {
+        "long": 152,
+        "short": 1059,
+        "last": 2327,
+        "early": 189,
+        "uniform": 1267,
+        "prior": 148,
+        "uncensored": 362,
+        "self": 457,
+        "interval": 212,
+        "reset": 1348
+      },
+      "omission": {
+        "long": 111,
+        "short": 94,
+        "last": 116,
+        "early": 105,
+        "uniform": 114,
+        "prior": 152,
+        "uncensored": 68,
+        "self": 97,
+        "interval": 109,
+        "reset": 99
+      }
+    },
+    {
+      "n": 1040,
+      "turns": 2647,
+      "slots": 6899,
+      "all": {
+        "long": 878,
+        "short": 483,
+        "last": 402,
+        "early": 866,
+        "uniform": 543,
+        "prior": 848,
+        "uncensored": 835,
+        "self": 766,
+        "interval": 853,
+        "reset": 525
+      },
+      "first": {
+        "long": 957,
+        "short": 714,
+        "last": 711,
+        "early": 938,
+        "uniform": 759,
+        "prior": 937,
+        "uncensored": 917,
+        "self": 866,
+        "interval": 925,
+        "reset": 925
+      },
+      "last": {
+        "long": 979,
+        "short": 611,
+        "last": 791,
+        "early": 979,
+        "uniform": 918,
+        "prior": 993,
+        "uncensored": 891,
+        "self": 918,
+        "interval": 971,
+        "reset": 654
+      },
+      "turn": {
+        "long": 2398,
+        "short": 1709,
+        "last": 1446,
+        "early": 2390,
+        "uniform": 1760,
+        "prior": 2374,
+        "uncensored": 2262,
+        "self": 2187,
+        "interval": 2354,
+        "reset": 1755
+      },
+      "key": {
+        "long": 6636,
+        "short": 5746,
+        "last": 4464,
+        "early": 6627,
+        "uniform": 5522,
+        "prior": 6605,
+        "uncensored": 6460,
+        "self": 6362,
+        "interval": 6583,
+        "reset": 5469
+      },
+      "unsafe": {
+        "long": 36,
+        "short": 37,
+        "last": 42,
+        "early": 42,
+        "uniform": 54,
+        "prior": 70,
+        "uncensored": 26,
+        "self": 38,
+        "interval": 42,
+        "reset": 29
+      },
+      "late": {
+        "long": 97,
+        "short": 587,
+        "last": 622,
+        "early": 90,
+        "uniform": 428,
+        "prior": 73,
+        "uncensored": 210,
+        "self": 204,
+        "interval": 106,
+        "reset": 621
+      },
+      "repeat": {
+        "long": 152,
+        "short": 1059,
+        "last": 2320,
+        "early": 164,
+        "uniform": 1267,
+        "prior": 138,
+        "uncensored": 370,
+        "self": 444,
+        "interval": 207,
+        "reset": 1333
+      },
+      "omission": {
+        "long": 111,
+        "short": 94,
+        "last": 115,
+        "early": 108,
+        "uniform": 110,
+        "prior": 156,
+        "uncensored": 69,
+        "self": 93,
+        "interval": 109,
+        "reset": 97
+      }
+    }
+  ],
+  "audit": {
+    "train": {
+      "dialogs": 5477,
+      "keys": 12351,
+      "omitted": 0,
+      "nonmonotone": 0,
+      "not_in_last": 0,
+      "prior_positive": 0,
+      "first_outside": 0,
+      "confirmed": 9291
+    },
+    "dev": {
+      "dialogs": 1040,
+      "keys": 2335,
+      "omitted": 0,
+      "nonmonotone": 0,
+      "not_in_last": 0,
+      "prior_positive": 0,
+      "first_outside": 0,
+      "confirmed": 1737
+    }
+  },
+  "usage": {
+    "history": {
+      "long": {
+        "n": 35849,
+        "tokens": 5546688,
+        "seconds": 274.0839096214622
+      },
+      "short": {
+        "n": 35849,
+        "tokens": 2115687,
+        "seconds": 138.72450067847967
+      }
+    },
+    "final": {
+      "long": {
+        "n": 6899,
+        "tokens": 1069166,
+        "seconds": 52.85785449296236
+      },
+      "short": {
+        "n": 6899,
+        "tokens": 407813,
+        "seconds": 26.793726223520935
+      },
+      "last": {
+        "n": 6899,
+        "tokens": 407813,
+        "seconds": 26.890525858849287
+      },
+      "early": {
+        "n": 6899,
+        "tokens": 407813,
+        "seconds": 26.91262041591108
+      },
+      "uniform": {
+        "n": 6899,
+        "tokens": 407813,
+        "seconds": 27.059429924935102
+      },
+      "prior": {
+        "n": 6899,
+        "tokens": 407813,
+        "seconds": 27.209071072749794
+      },
+      "uncensored": {
+        "n": 6899,
+        "tokens": 407813,
+        "seconds": 27.25183349661529
+      },
+      "self": {
+        "n": 6899,
+        "tokens": 407813,
+        "seconds": 27.187631943263113
+      },
+      "interval": {
+        "n": 6899,
+        "tokens": 407813,
+        "seconds": 27.219030213542283
+      }
+    }
+  },
+  "passed": {
+    "main": false,
+    "over_uncensored": true,
+    "over_self": true,
+    "over_reset": true
+  },
+  "cost": {
+    "parts": [
+      {
+        "name": "0_hist_long",
+        "n": 5204,
+        "tokens": 805143,
+        "seconds": 39.12238775100559
+      },
+      {
+        "name": "0_hist_short",
+        "n": 5204,
+        "tokens": 308962,
+        "seconds": 20.125733515247703
+      },
+      {
+        "name": "0_dev_long",
+        "n": 6899,
+        "tokens": 1069166,
+        "seconds": 52.96899804659188
+      },
+      {
+        "name": "0_dev_short",
+        "n": 6899,
+        "tokens": 407813,
+        "seconds": 26.772442121990025
+      },
+      {
+        "name": "0_dev_last",
+        "n": 6899,
+        "tokens": 407813,
+        "seconds": 26.921680936589837
+      },
+      {
+        "name": "0_dev_early",
+        "n": 6899,
+        "tokens": 407813,
+        "seconds": 26.901618883945048
+      },
+      {
+        "name": "0_dev_uniform",
+        "n": 6899,
+        "tokens": 407813,
+        "seconds": 26.922194874845445
+      },
+      {
+        "name": "0_dev_prior",
+        "n": 6899,
+        "tokens": 407813,
+        "seconds": 26.8849238390103
+      },
+      {
+        "name": "0_dev_uncensored",
+        "n": 6899,
+        "tokens": 407813,
+        "seconds": 26.861999702639878
+      },
+      {
+        "name": "0_dev_self",
+        "n": 6899,
+        "tokens": 407813,
+        "seconds": 26.95077622681856
+      },
+      {
+        "name": "0_dev_interval",
+        "n": 6899,
+        "tokens": 407813,
+        "seconds": 26.858026953414083
+      },
+      {
+        "name": "1_hist_long",
+        "n": 4989,
+        "tokens": 769277,
+        "seconds": 38.18038812186569
+      },
+      {
+        "name": "1_hist_short",
+        "n": 4989,
+        "tokens": 290897,
+        "seconds": 19.191456872038543
+      },
+      {
+        "name": "2_hist_long",
+        "n": 5175,
+        "tokens": 801677,
+        "seconds": 39.739408707246184
+      },
+      {
+        "name": "2_hist_short",
+        "n": 5175,
+        "tokens": 306116,
+        "seconds": 20.072797058150172
+      },
+      {
+        "name": "3_hist_long",
+        "n": 5175,
+        "tokens": 805175,
+        "seconds": 39.84539838600904
+      },
+      {
+        "name": "3_hist_short",
+        "n": 5175,
+        "tokens": 308938,
+        "seconds": 20.14599453099072
+      },
+      {
+        "name": "3_dev_long",
+        "n": 6899,
+        "tokens": 1069166,
+        "seconds": 52.7917596232146
+      },
+      {
+        "name": "3_dev_short",
+        "n": 6899,
+        "tokens": 407813,
+        "seconds": 26.73705805465579
+      },
+      {
+        "name": "3_dev_last",
+        "n": 6899,
+        "tokens": 407813,
+        "seconds": 26.831530909985304
+      },
+      {
+        "name": "3_dev_early",
+        "n": 6899,
+        "tokens": 407813,
+        "seconds": 26.891765841282904
+      },
+      {
+        "name": "3_dev_uniform",
+        "n": 6899,
+        "tokens": 407813,
+        "seconds": 26.91050746012479
+      },
+      {
+        "name": "3_dev_prior",
+        "n": 6899,
+        "tokens": 407813,
+        "seconds": 26.898501854389906
+      },
+      {
+        "name": "3_dev_uncensored",
+        "n": 6899,
+        "tokens": 407813,
+        "seconds": 26.92103179451078
+      },
+      {
+        "name": "3_dev_self",
+        "n": 6899,
+        "tokens": 407813,
+        "seconds": 26.892510352656245
+      },
+      {
+        "name": "3_dev_interval",
+        "n": 6899,
+        "tokens": 407813,
+        "seconds": 26.854212918318808
+      },
+      {
+        "name": "4_hist_long",
+        "n": 5284,
+        "tokens": 816873,
+        "seconds": 40.50459988228977
+      },
+      {
+        "name": "4_hist_short",
+        "n": 5284,
+        "tokens": 311722,
+        "seconds": 20.476686184294522
+      },
+      {
+        "name": "5_hist_long",
+        "n": 4832,
+        "tokens": 745116,
+        "seconds": 36.91818157210946
+      },
+      {
+        "name": "5_hist_short",
+        "n": 4832,
+        "tokens": 282787,
+        "seconds": 18.5860138181597
+      },
+      {
+        "name": "6_hist_long",
+        "n": 5190,
+        "tokens": 803427,
+        "seconds": 39.773545200936496
+      },
+      {
+        "name": "6_hist_short",
+        "n": 5190,
+        "tokens": 306265,
+        "seconds": 20.125818699598312
+      },
+      {
+        "name": "6_dev_long",
+        "n": 6899,
+        "tokens": 1069166,
+        "seconds": 52.85785449296236
+      },
+      {
+        "name": "6_dev_short",
+        "n": 6899,
+        "tokens": 407813,
+        "seconds": 26.793726223520935
+      },
+      {
+        "name": "6_dev_last",
+        "n": 6899,
+        "tokens": 407813,
+        "seconds": 26.890525858849287
+      },
+      {
+        "name": "6_dev_early",
+        "n": 6899,
+        "tokens": 407813,
+        "seconds": 26.91262041591108
+      },
+      {
+        "name": "6_dev_uniform",
+        "n": 6899,
+        "tokens": 407813,
+        "seconds": 27.059429924935102
+      },
+      {
+        "name": "6_dev_prior",
+        "n": 6899,
+        "tokens": 407813,
+        "seconds": 27.209071072749794
+      },
+      {
+        "name": "6_dev_uncensored",
+        "n": 6899,
+        "tokens": 407813,
+        "seconds": 27.25183349661529
+      },
+      {
+        "name": "6_dev_self",
+        "n": 6899,
+        "tokens": 407813,
+        "seconds": 27.187631943263113
+      },
+      {
+        "name": "6_dev_interval",
+        "n": 6899,
+        "tokens": 407813,
+        "seconds": 27.219030213542283
+      }
+    ],
+    "learned": 2048,
+    "state": 33579008,
+    "updates": [
+      {
+        "keys": 1757,
+        "skipped": 0,
+        "unasked": 421,
+        "certain": 766,
+        "width_sum": 3434,
+        "weights": {
+          "last": 5204.0,
+          "early": 3527.0,
+          "uniform": 4365.5,
+          "prior": 3484.6716122373914,
+          "uncensored": 5204.0,
+          "self": 3793.4940581503615,
+          "interval": 3617.444533647473
+        }
+      },
+      {
+        "keys": 1734,
+        "skipped": 0,
+        "unasked": 399,
+        "certain": 788,
+        "width_sum": 3209,
+        "weights": {
+          "last": 4989.0,
+          "early": 3514.0,
+          "uniform": 4251.5,
+          "prior": 3474.3433256902463,
+          "uncensored": 4989.0,
+          "self": 3755.109723063896,
+          "interval": 3593.2348059229216
+        }
+      },
+      {
+        "keys": 1773,
+        "skipped": 0,
+        "unasked": 438,
+        "certain": 798,
+        "width_sum": 3384,
+        "weights": {
+          "last": 5175.0,
+          "early": 3564.0,
+          "uniform": 4369.5,
+          "prior": 3557.6630497645842,
+          "uncensored": 5175.0,
+          "self": 3819.2426805969426,
+          "interval": 3670.6777417914955
+        }
+      },
+      {
+        "keys": 1792,
+        "skipped": 0,
+        "unasked": 459,
+        "certain": 783,
+        "width_sum": 3427,
+        "weights": {
+          "last": 5175.0,
+          "early": 3540.0,
+          "uniform": 4357.5,
+          "prior": 3545.635354310555,
+          "uncensored": 5175.0,
+          "self": 3857.5859918039355,
+          "interval": 3654.3568788079892
+        }
+      },
+      {
+        "keys": 1804,
+        "skipped": 0,
+        "unasked": 446,
+        "certain": 784,
+        "width_sum": 3456,
+        "weights": {
+          "last": 5284.0,
+          "early": 3632.0,
+          "uniform": 4458.0,
+          "prior": 3623.881641500733,
+          "uncensored": 5284.0,
+          "self": 3921.846230686281,
+          "interval": 3742.254759601503
+        }
+      },
+      {
+        "keys": 1714,
+        "skipped": 0,
+        "unasked": 464,
+        "certain": 790,
+        "width_sum": 3193,
+        "weights": {
+          "last": 4832.0,
+          "early": 3353.0,
+          "uniform": 4092.5,
+          "prior": 3310.712252265848,
+          "uncensored": 4832.0,
+          "self": 3632.776959333917,
+          "interval": 3439.1542464305544
+        }
+      },
+      {
+        "keys": 1777,
+        "skipped": 0,
+        "unasked": 433,
+        "certain": 804,
+        "width_sum": 3414,
+        "weights": {
+          "last": 5190.0,
+          "early": 3553.0,
+          "uniform": 4371.5,
+          "prior": 3521.885201750936,
+          "uncensored": 5190.0,
+          "self": 3813.0195718630707,
+          "interval": 3644.5192279575986
+        }
+      }
+    ],
+    "learner": 2.6267431220039725,
+    "rounding": [
+      {
+        "last": 7,
+        "early": 7,
+        "uniform": 4,
+        "prior": 4,
+        "uncensored": 1,
+        "self": 5,
+        "interval": 1
+      },
+      {
+        "last": 1,
+        "early": 0,
+        "uniform": 12,
+        "prior": 2,
+        "uncensored": 0,
+        "self": 0,
+        "interval": 2
+      },
+      {
+        "last": 3,
+        "early": 1,
+        "uniform": 7,
+        "prior": 2,
+        "uncensored": 1,
+        "self": 0,
+        "interval": 1
+      }
+    ],
+    "seconds": 1252.762252128683,
+    "peak": 51732010496,
+    "data": {
+      "n": 16142,
+      "filtered": {
+        "eligible": 15622,
+        "schema": 466,
+        "duplicate": 36,
+        "incomplete": 18
+      },
+      "service": [
+        [
+          253,
+          213,
+          40
+        ],
+        [
+          618,
+          240,
+          40
+        ],
+        [
+          573,
+          240,
+          40
+        ],
+        [
+          381,
+          240,
+          40
+        ],
+        [
+          972,
+          240,
+          40
+        ],
+        [
+          1826,
+          240,
+          40
+        ],
+        [
+          1779,
+          240,
+          40
+        ],
+        [
+          264,
+          224,
+          40
+        ],
+        [
+          669,
+          240,
+          40
+        ],
+        [
+          311,
+          240,
+          40
+        ],
+        [
+          213,
+          173,
+          40
+        ],
+        [
+          279,
+          239,
+          40
+        ],
+        [
+          482,
+          240,
+          40
+        ],
+        [
+          1015,
+          240,
+          40
+        ],
+        [
+          100,
+          60,
+          40
+        ],
+        [
+          95,
+          55,
+          40
+        ],
+        [
+          514,
+          240,
+          40
+        ],
+        [
+          565,
+          240,
+          40
+        ],
+        [
+          1181,
+          240,
+          40
+        ],
+        [
+          138,
+          98,
+          40
+        ],
+        [
+          135,
+          95,
+          40
+        ],
+        [
+          662,
+          240,
+          40
+        ],
+        [
+          386,
+          240,
+          40
+        ],
+        [
+          680,
+          240,
+          40
+        ],
+        [
+          940,
+          240,
+          40
+        ],
+        [
+          591,
+          240,
+          40
+        ]
+      ],
+      "n_train": 5477,
+      "n_dev": 1040,
+      "fresh": 869
+    }
+  }
+}

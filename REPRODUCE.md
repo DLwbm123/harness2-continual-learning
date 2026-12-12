@@ -335,3 +335,9 @@ python3 phase55/measure.py
 ## 第 70 阶段的分组独立重排与准确率差估计
 
 用公开阶段 58 数字记录，在准备侧运行 `python3 phase70/material.py`，只给运行侧发送构造的 `inputs.json` 和 `phase70/{sequence,experiment}.py`。复用阶段 60 的长请求缓存和阶段 65 的算法组件，重置全部拟合状态。以 150 MB 和 4 小时预算运行阶段 64 的守卫。返回两个数字文件后运行 `python3 phase70/measure.py` 或复核时 `python3 phase70/measure.py replay`，均依赖阶段 65 的匿名记录。`python3 phase70/check.py` 做条件期望恒等式验证，`python3 phase70/diagnose.py` 区分控制流不同选择的类型。
+
+## 第 71 阶段的多轮字段状态与追问
+
+获取 Google SGD 训练数据时需显式设置有效 HTTPS_PROXY，将 NO_PROXY 和 no_proxy 留空。执行 `python3 phase71/source.py`，按固定版本只读训练分区，生成 inputs.json 与独立 reference.json。服务器仅接收前者和 `phase71` 下的 `experiment.py`、`intervals.py`、`layout.py`，复用第 60 阶段及其依赖。不要把历史用户状态或开发未来回执加入输入。用 `python3 phase71/example.py` 可在合成例子上核验生存权重。运行结束后将 decisions.jsonl、complete.json 放到 runs/phase71，执行 `python3 phase71/measure.py`，或用 `python3 phase71/measure.py replay` 从数字记录独立复核。发布的数字衍生记录适用 [CC BY-SA 4.0](phase71/recorded/NOTICE.md)。
+
+另可运行 `python3 phase71/diagnose.py`，用匿名记录检查旧回执的时间边界、首次出错方向和交付时点。若已在本地制备语料，追加 `with-input` 可排查短输入逐字重复。
