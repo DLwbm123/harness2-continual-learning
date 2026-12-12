@@ -1,0 +1,99 @@
+{
+  "arms": {
+    "a": {
+      "agent_missing": 56,
+      "final_correct": 56,
+      "runtime_correct": 39,
+      "audited_correct": 17,
+      "program_correct": 56,
+      "seconds": 1242.5024023829028,
+      "runtime_seconds": 2.3663128837943077,
+      "receipt": 40,
+      "steps": 277,
+      "input_tokens": 2521507,
+      "output_tokens": 18668,
+      "reasoning_tokens": 0,
+      "agent_wrong": 23,
+      "final_wrong": 40,
+      "runtime_wrong": 17,
+      "agent_correct": 17,
+      "exact_selected": 53
+    },
+    "b": {
+      "agent_missing": 51,
+      "final_correct": 91,
+      "runtime_correct": 48,
+      "audited_correct": 43,
+      "program_correct": 91,
+      "seconds": 1344.9051361046731,
+      "runtime_seconds": 2.186648522503674,
+      "receipt": 45,
+      "steps": 294,
+      "input_tokens": 2676734,
+      "output_tokens": 20625,
+      "reasoning_tokens": 0,
+      "agent_correct": 43,
+      "final_wrong": 5,
+      "runtime_wrong": 3,
+      "agent_wrong": 2,
+      "exact_selected": 88
+    }
+  },
+  "paired": [
+    0.3645833333333333,
+    0.23958333333333334,
+    0.5
+  ],
+  "routing_calls": 96,
+  "routing_tokens": {
+    "input_tokens": 19812,
+    "output_tokens": 193
+  },
+  "scenarios": {
+    "pending": {
+      "a": 12,
+      "b": 12
+    },
+    "draft_live": {
+      "a": 2,
+      "b": 11
+    },
+    "second_pending": {
+      "a": 0,
+      "b": 11
+    },
+    "archive_first": {
+      "a": 0,
+      "b": 11
+    },
+    "first_live": {
+      "a": 7,
+      "b": 11
+    },
+    "archive_original": {
+      "a": 12,
+      "b": 12
+    },
+    "second_live": {
+      "a": 12,
+      "b": 12
+    },
+    "other_workspace": {
+      "a": 11,
+      "b": 11
+    }
+  },
+  "binding_costs": {
+    "edit": {
+      "calls": 72,
+      "input_tokens": 9183,
+      "output_tokens": 1983
+    },
+    "replay": {
+      "calls": 84,
+      "input_tokens": 17271,
+      "output_tokens": 939
+    }
+  },
+  "exact_edits": 70
+}
