@@ -303,3 +303,7 @@ python3 phase55/measure.py
 ## 第 62 阶段的专家选择
 
 在根目录执行 `python3 phase62/measure.py replay`，核对候选得分排序、预算与真实决策。独立运行时仅需阶段 58 的输入数据，保留第 61 阶段的依赖，执行 `python phase62/experiment.py`。辅助重算对每个位置的八个专家按门控权重降序排列，对原始模型路由无改动。尺度文件只在计算侧。程序成功后将 decisions.jsonl 与 complete.json 放回评分侧 runs/phase62，依旧用阶段 58 的 reference.json，执行 `python3 phase62/measure.py`。scores 的每项按累计调用数、相对共享的下一批净胜数、累计改判数的顺序记录。
+
+## 第 63 阶段的可区分分组
+
+用 `python3 phase63/rank.py` 以精确有理数复核组数与秩，`python3 phase63/measure.py replay` 重算多时间点配对结果。计算侧依赖第 58 阶段输入和第 60 阶段七个历史块。执行 `python phase63/experiment.py`，成功后移动两个输出到评分侧 runs/phase63，使用阶段 58 的 reference.json，再运行 `python3 phase63/measure.py`。同一开发请求的 attempts 按时间排序，每一次记录均有以前后两张表评价的一次语义回答。分组条件是历史队列序列完全相同，矩阵秩没有用于算法选择。
