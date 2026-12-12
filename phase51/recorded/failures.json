@@ -1,0 +1,338 @@
+{
+  "all": {
+    "n": 1140,
+    "calls": {
+      "selected": 799,
+      "multiple_wrappers": 341
+    },
+    "by_form": {
+      "comment_3": {
+        "selected": 52,
+        "multiple_wrappers": 20
+      },
+      "rule_4": {
+        "multiple_wrappers": 48
+      },
+      "effective_3": {
+        "selected": 24
+      },
+      "rule_7": {
+        "multiple_wrappers": 46
+      },
+      "effective_1": {
+        "selected": 23,
+        "multiple_wrappers": 1
+      },
+      "comment_0": {
+        "selected": 71,
+        "multiple_wrappers": 1
+      },
+      "rule_0": {
+        "selected": 11,
+        "multiple_wrappers": 37
+      },
+      "comment_6": {
+        "selected": 66,
+        "multiple_wrappers": 3
+      },
+      "rule_1": {
+        "selected": 24,
+        "multiple_wrappers": 24
+      },
+      "effective_4": {
+        "multiple_wrappers": 8,
+        "selected": 16
+      },
+      "comment_4": {
+        "selected": 68,
+        "multiple_wrappers": 4
+      },
+      "effective_5": {
+        "multiple_wrappers": 10,
+        "selected": 14
+      },
+      "comment_7": {
+        "selected": 63,
+        "multiple_wrappers": 6
+      },
+      "rule_2": {
+        "multiple_wrappers": 48
+      },
+      "comment_5": {
+        "selected": 70,
+        "multiple_wrappers": 2
+      },
+      "rule_6": {
+        "multiple_wrappers": 21,
+        "selected": 25
+      },
+      "effective_6": {
+        "selected": 19,
+        "multiple_wrappers": 4
+      },
+      "comment_1": {
+        "selected": 63,
+        "multiple_wrappers": 9
+      },
+      "rule_3": {
+        "selected": 25,
+        "multiple_wrappers": 23
+      },
+      "effective_7": {
+        "selected": 20,
+        "multiple_wrappers": 3
+      },
+      "comment_2": {
+        "selected": 66,
+        "multiple_wrappers": 6
+      },
+      "effective_2": {
+        "selected": 24
+      },
+      "rule_5": {
+        "selected": 31,
+        "multiple_wrappers": 17
+      },
+      "effective_0": {
+        "selected": 24
+      }
+    }
+  },
+  "stages": {
+    "1": {
+      "n": 190,
+      "calls": {
+        "selected": 190
+      },
+      "by_form": {
+        "comment_3": {
+          "selected": 24
+        },
+        "comment_0": {
+          "selected": 24
+        },
+        "comment_6": {
+          "selected": 23
+        },
+        "comment_4": {
+          "selected": 24
+        },
+        "comment_7": {
+          "selected": 23
+        },
+        "comment_5": {
+          "selected": 24
+        },
+        "comment_1": {
+          "selected": 24
+        },
+        "comment_2": {
+          "selected": 24
+        }
+      }
+    },
+    "2": {
+      "n": 380,
+      "calls": {
+        "multiple_wrappers": 158,
+        "selected": 222
+      },
+      "by_form": {
+        "comment_3": {
+          "multiple_wrappers": 13,
+          "selected": 11
+        },
+        "rule_4": {
+          "multiple_wrappers": 24
+        },
+        "rule_7": {
+          "multiple_wrappers": 23
+        },
+        "comment_0": {
+          "selected": 23,
+          "multiple_wrappers": 1
+        },
+        "rule_0": {
+          "selected": 7,
+          "multiple_wrappers": 17
+        },
+        "comment_6": {
+          "selected": 21,
+          "multiple_wrappers": 2
+        },
+        "rule_1": {
+          "selected": 10,
+          "multiple_wrappers": 14
+        },
+        "comment_4": {
+          "selected": 24
+        },
+        "comment_7": {
+          "selected": 23
+        },
+        "rule_2": {
+          "multiple_wrappers": 24
+        },
+        "comment_5": {
+          "multiple_wrappers": 2,
+          "selected": 22
+        },
+        "rule_6": {
+          "multiple_wrappers": 13,
+          "selected": 10
+        },
+        "comment_1": {
+          "selected": 19,
+          "multiple_wrappers": 5
+        },
+        "rule_3": {
+          "selected": 13,
+          "multiple_wrappers": 11
+        },
+        "comment_2": {
+          "selected": 23,
+          "multiple_wrappers": 1
+        },
+        "rule_5": {
+          "selected": 16,
+          "multiple_wrappers": 8
+        }
+      }
+    },
+    "3": {
+      "n": 570,
+      "calls": {
+        "selected": 387,
+        "multiple_wrappers": 183
+      },
+      "by_form": {
+        "comment_3": {
+          "selected": 17,
+          "multiple_wrappers": 7
+        },
+        "rule_4": {
+          "multiple_wrappers": 24
+        },
+        "effective_3": {
+          "selected": 24
+        },
+        "rule_7": {
+          "multiple_wrappers": 23
+        },
+        "effective_1": {
+          "selected": 23,
+          "multiple_wrappers": 1
+        },
+        "comment_0": {
+          "selected": 24
+        },
+        "rule_0": {
+          "multiple_wrappers": 20,
+          "selected": 4
+        },
+        "comment_6": {
+          "selected": 22,
+          "multiple_wrappers": 1
+        },
+        "rule_1": {
+          "multiple_wrappers": 10,
+          "selected": 14
+        },
+        "effective_4": {
+          "multiple_wrappers": 8,
+          "selected": 16
+        },
+        "comment_4": {
+          "selected": 20,
+          "multiple_wrappers": 4
+        },
+        "effective_5": {
+          "multiple_wrappers": 10,
+          "selected": 14
+        },
+        "comment_7": {
+          "selected": 17,
+          "multiple_wrappers": 6
+        },
+        "rule_2": {
+          "multiple_wrappers": 24
+        },
+        "comment_5": {
+          "selected": 24
+        },
+        "rule_6": {
+          "multiple_wrappers": 8,
+          "selected": 15
+        },
+        "effective_6": {
+          "selected": 19,
+          "multiple_wrappers": 4
+        },
+        "comment_1": {
+          "selected": 20,
+          "multiple_wrappers": 4
+        },
+        "rule_3": {
+          "selected": 12,
+          "multiple_wrappers": 12
+        },
+        "effective_7": {
+          "selected": 20,
+          "multiple_wrappers": 3
+        },
+        "comment_2": {
+          "selected": 19,
+          "multiple_wrappers": 5
+        },
+        "effective_2": {
+          "selected": 24
+        },
+        "rule_5": {
+          "multiple_wrappers": 9,
+          "selected": 15
+        },
+        "effective_0": {
+          "selected": 24
+        }
+      }
+    }
+  },
+  "retention": {
+    "selected to selected": 203,
+    "multiple_wrappers to multiple_wrappers": 114,
+    "selected to multiple_wrappers": 43,
+    "multiple_wrappers to selected": 20
+  },
+  "final_delivery": {
+    "frozen": {
+      "invalid_response": 76,
+      "invalid_call": 183,
+      "selected_right_sum": 301,
+      "wrong_sum": 10
+    },
+    "installed": {
+      "selected_right_sum": 198,
+      "invalid_call": 183,
+      "invalid_response": 171,
+      "wrong_sum": 18
+    },
+    "shared": {
+      "selected_right_sum": 201,
+      "invalid_call": 183,
+      "invalid_response": 170,
+      "wrong_sum": 16
+    },
+    "active": {
+      "invalid_response": 170,
+      "invalid_call": 183,
+      "selected_right_sum": 193,
+      "wrong_sum": 24
+    },
+    "soft": {
+      "invalid_response": 173,
+      "invalid_call": 183,
+      "selected_right_sum": 197,
+      "wrong_sum": 17
+    }
+  }
+}

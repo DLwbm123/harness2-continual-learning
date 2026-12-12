@@ -1,0 +1,425 @@
+{
+  "48": {
+    "forms": {
+      "comment_2": 37,
+      "rule_4": 36,
+      "effective_1": 37,
+      "comment_1": 37,
+      "rule_5": 36,
+      "effective_5": 36,
+      "rule_0": 37,
+      "effective_0": 37,
+      "comment_3": 37,
+      "effective_3": 37,
+      "comment_5": 36,
+      "rule_2": 37,
+      "rule_1": 37,
+      "effective_2": 37,
+      "comment_4": 36,
+      "effective_4": 36,
+      "rule_3": 37,
+      "comment_0": 37
+    },
+    "routing_errors": {
+      "effective_0": 11,
+      "rule_5": 8
+    },
+    "comparisons": {
+      "registry-soft": {
+        "forms": {
+          "n": 660,
+          "net": 48,
+          "diff": 0.07272727272727272,
+          "leave_out": [
+            0.06581059390048154,
+            0.07865168539325842
+          ],
+          "groups": 18,
+          "wins": 15,
+          "losses": 1,
+          "ties": 2
+        },
+        "months": {
+          "n": 660,
+          "net": 48,
+          "diff": 0.07272727272727272,
+          "leave_out": [
+            0.06333333333333334,
+            0.085
+          ],
+          "groups": 11,
+          "wins": 10,
+          "losses": 1,
+          "ties": 0
+        }
+      },
+      "registry-direct": {
+        "forms": {
+          "n": 660,
+          "net": 286,
+          "diff": 0.43333333333333335,
+          "leave_out": [
+            0.41185897435897434,
+            0.45746388443017655
+          ],
+          "groups": 18,
+          "wins": 18,
+          "losses": 0,
+          "ties": 0
+        },
+        "months": {
+          "n": 660,
+          "net": 286,
+          "diff": 0.43333333333333335,
+          "leave_out": [
+            0.425,
+            0.445
+          ],
+          "groups": 11,
+          "wins": 11,
+          "losses": 0,
+          "ties": 0
+        }
+      },
+      "registry-lexical": {
+        "forms": {
+          "n": 660,
+          "net": 19,
+          "diff": 0.02878787878787879,
+          "leave_out": [
+            0.008012820512820512,
+            0.03210272873194221
+          ],
+          "groups": 18,
+          "wins": 2,
+          "losses": 1,
+          "ties": 15
+        },
+        "months": {
+          "n": 660,
+          "net": 19,
+          "diff": 0.02878787878787879,
+          "leave_out": [
+            0.025,
+            0.035
+          ],
+          "groups": 11,
+          "wins": 9,
+          "losses": 1,
+          "ties": 1
+        }
+      }
+    }
+  },
+  "50": {
+    "forms": {
+      "comment_7": 52,
+      "rule_3": 52,
+      "effective_2": 52,
+      "comment_0": 52,
+      "effective_6": 52,
+      "comment_6": 52,
+      "effective_7": 52,
+      "comment_3": 52,
+      "rule_5": 52,
+      "effective_4": 52,
+      "effective_0": 52,
+      "comment_1": 52,
+      "rule_2": 52,
+      "comment_2": 52,
+      "rule_4": 52,
+      "comment_4": 52,
+      "rule_1": 52,
+      "comment_5": 52,
+      "rule_6": 52,
+      "effective_1": 52,
+      "rule_7": 52,
+      "effective_5": 52,
+      "effective_3": 52,
+      "rule_0": 52
+    },
+    "routing_errors": {
+      "rule_2": 6,
+      "effective_4": 17,
+      "rule_7": 11,
+      "rule_6": 6
+    },
+    "comparisons": {
+      "active-answer": {
+        "forms": {
+          "n": 1248,
+          "net": 60,
+          "diff": 0.04807692307692308,
+          "leave_out": [
+            0.04013377926421405,
+            0.05351170568561873
+          ],
+          "groups": 24,
+          "wins": 14,
+          "losses": 5,
+          "ties": 5
+        },
+        "months": {
+          "n": 1248,
+          "net": 60,
+          "diff": 0.04807692307692308,
+          "leave_out": [
+            0.041245791245791245,
+            0.054713804713804715
+          ],
+          "groups": 22,
+          "wins": 18,
+          "losses": 3,
+          "ties": 1
+        }
+      },
+      "active-shared": {
+        "forms": {
+          "n": 1248,
+          "net": 39,
+          "diff": 0.03125,
+          "leave_out": [
+            0.024247491638795988,
+            0.03595317725752508
+          ],
+          "groups": 24,
+          "wins": 12,
+          "losses": 6,
+          "ties": 6
+        },
+        "months": {
+          "n": 1248,
+          "net": 39,
+          "diff": 0.03125,
+          "leave_out": [
+            0.02441077441077441,
+            0.037037037037037035
+          ],
+          "groups": 22,
+          "wins": 13,
+          "losses": 5,
+          "ties": 4
+        }
+      },
+      "active-pool": {
+        "forms": {
+          "n": 1248,
+          "net": -19,
+          "diff": -0.015224358974358974,
+          "leave_out": [
+            -0.019230769230769232,
+            -0.008361204013377926
+          ],
+          "groups": 24,
+          "wins": 7,
+          "losses": 10,
+          "ties": 7
+        },
+        "months": {
+          "n": 1248,
+          "net": -19,
+          "diff": -0.015224358974358974,
+          "leave_out": [
+            -0.01936026936026936,
+            -0.010942760942760943
+          ],
+          "groups": 22,
+          "wins": 7,
+          "losses": 13,
+          "ties": 2
+        }
+      },
+      "active-rolled": {
+        "forms": {
+          "n": 1248,
+          "net": 211,
+          "diff": 0.16907051282051283,
+          "leave_out": [
+            0.16304347826086957,
+            0.17391304347826086
+          ],
+          "groups": 24,
+          "wins": 24,
+          "losses": 0,
+          "ties": 0
+        },
+        "months": {
+          "n": 1248,
+          "net": 211,
+          "diff": 0.16907051282051283,
+          "leave_out": [
+            0.1590909090909091,
+            0.18013468013468015
+          ],
+          "groups": 22,
+          "wins": 21,
+          "losses": 1,
+          "ties": 0
+        }
+      }
+    }
+  },
+  "51": {
+    "forms": {
+      "comment_3": 24,
+      "rule_4": 24,
+      "effective_3": 24,
+      "rule_7": 23,
+      "effective_1": 24,
+      "comment_0": 24,
+      "rule_0": 24,
+      "comment_6": 23,
+      "rule_1": 24,
+      "effective_4": 24,
+      "comment_4": 24,
+      "effective_5": 24,
+      "comment_7": 23,
+      "rule_2": 24,
+      "comment_5": 24,
+      "rule_6": 23,
+      "effective_6": 23,
+      "comment_1": 24,
+      "rule_3": 24,
+      "effective_7": 23,
+      "comment_2": 24,
+      "effective_2": 24,
+      "rule_5": 24,
+      "effective_0": 24
+    },
+    "routing_errors": {
+      "rule_4": 24,
+      "comment_3": 7,
+      "rule_7": 23,
+      "rule_0": 20,
+      "rule_1": 10,
+      "effective_4": 8,
+      "effective_5": 10,
+      "rule_2": 24,
+      "rule_6": 8,
+      "rule_3": 12,
+      "comment_7": 6,
+      "comment_4": 4,
+      "effective_6": 4,
+      "comment_1": 4,
+      "rule_5": 9,
+      "effective_7": 3,
+      "comment_2": 5,
+      "effective_1": 1,
+      "comment_6": 1
+    },
+    "comparisons": {
+      "installed-soft": {
+        "forms": {
+          "n": 570,
+          "net": 15,
+          "diff": 0.02631578947368421,
+          "leave_out": [
+            0.02010968921389397,
+            0.031135531135531136
+          ],
+          "groups": 24,
+          "wins": 11,
+          "losses": 3,
+          "ties": 10
+        },
+        "months": {
+          "n": 570,
+          "net": 15,
+          "diff": 0.02631578947368421,
+          "leave_out": [
+            0.022222222222222223,
+            0.03148148148148148
+          ],
+          "groups": 20,
+          "wins": 11,
+          "losses": 2,
+          "ties": 7
+        }
+      },
+      "installed-shared": {
+        "forms": {
+          "n": 570,
+          "net": -5,
+          "diff": -0.008771929824561403,
+          "leave_out": [
+            -0.009157509157509158,
+            -0.005494505494505495
+          ],
+          "groups": 24,
+          "wins": 0,
+          "losses": 4,
+          "ties": 20
+        },
+        "months": {
+          "n": 570,
+          "net": -5,
+          "diff": -0.008771929824561403,
+          "leave_out": [
+            -0.011111111111111112,
+            -0.005555555555555556
+          ],
+          "groups": 20,
+          "wins": 3,
+          "losses": 7,
+          "ties": 10
+        }
+      },
+      "active-installed": {
+        "forms": {
+          "n": 570,
+          "net": 8,
+          "diff": 0.014035087719298246,
+          "leave_out": [
+            0.009157509157509158,
+            0.016483516483516484
+          ],
+          "groups": 24,
+          "wins": 7,
+          "losses": 5,
+          "ties": 12
+        },
+        "months": {
+          "n": 570,
+          "net": 8,
+          "diff": 0.014035087719298246,
+          "leave_out": [
+            0.009259259259259259,
+            0.020370370370370372
+          ],
+          "groups": 20,
+          "wins": 10,
+          "losses": 4,
+          "ties": 6
+        }
+      },
+      "active-shared": {
+        "forms": {
+          "n": 570,
+          "net": 3,
+          "diff": 0.005263157894736842,
+          "leave_out": [
+            0.0,
+            0.009140767824497258
+          ],
+          "groups": 24,
+          "wins": 5,
+          "losses": 5,
+          "ties": 14
+        },
+        "months": {
+          "n": 570,
+          "net": 3,
+          "diff": 0.005263157894736842,
+          "leave_out": [
+            0.0,
+            0.009259259259259259
+          ],
+          "groups": 20,
+          "wins": 7,
+          "losses": 6,
+          "ties": 7
+        }
+      }
+    }
+  }
+}

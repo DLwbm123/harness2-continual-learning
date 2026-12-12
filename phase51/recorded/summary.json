@@ -1,0 +1,855 @@
+{
+  "cost": {
+    "documents": 760,
+    "shared_tokens": 614882,
+    "rows": 1140,
+    "first": {
+      "requests": 1140,
+      "tokens_in": 503133,
+      "tokens_out": 43264,
+      "limit_hits": 0
+    },
+    "second": {
+      "requests": 3583,
+      "tokens_in": 1748902,
+      "tokens_out": 10992,
+      "limit_hits": 0
+    },
+    "model_tool_evaluations": 11400,
+    "tool_inputs_per_pass": 388777,
+    "preparation_seconds": 158.1074576685205,
+    "seconds": 583.8034720933065,
+    "peak": 51376501248
+  },
+  "steps": {
+    "1": {
+      "routes": 190,
+      "valid": 190,
+      "confusion": [
+        [
+          190,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "n": 190,
+      "paired": {
+        "frozen": [
+          0.5105263157894737,
+          0.41397849462365593,
+          0.6079545454545454
+        ],
+        "shared": [
+          -0.010526315789473684,
+          -0.03571428571428571,
+          0.015
+        ],
+        "active": [
+          -0.005263157894736842,
+          -0.0625,
+          0.04639175257731959
+        ]
+      },
+      "installed": {
+        "correct": 120,
+        "fixed": 0,
+        "broken": 0
+      },
+      "frozen": {
+        "correct": 23,
+        "fixed": 106,
+        "broken": 9
+      },
+      "shared": {
+        "correct": 122,
+        "fixed": 3,
+        "broken": 5
+      },
+      "active": {
+        "correct": 121,
+        "fixed": 16,
+        "broken": 17
+      },
+      "execution": {
+        "installed": {
+          "tool_correct": 127,
+          "delivered": 180,
+          "faithful": 180,
+          "accidental": 0,
+          "fixed": 0,
+          "damaged": 7,
+          "canceled": 1
+        },
+        "frozen": {
+          "tool_correct": 25,
+          "delivered": 182,
+          "faithful": 182,
+          "accidental": 0,
+          "fixed": 0,
+          "damaged": 2,
+          "canceled": 2
+        },
+        "shared": {
+          "tool_correct": 128,
+          "delivered": 182,
+          "faithful": 182,
+          "accidental": 0,
+          "fixed": 0,
+          "damaged": 6,
+          "canceled": 1
+        },
+        "active": {
+          "tool_correct": 128,
+          "delivered": 178,
+          "faithful": 178,
+          "accidental": 0,
+          "fixed": 0,
+          "damaged": 7,
+          "canceled": 1
+        }
+      }
+    },
+    "2": {
+      "routes": 222,
+      "valid": 222,
+      "confusion": [
+        [
+          166,
+          0,
+          0,
+          24
+        ],
+        [
+          0,
+          56,
+          0,
+          134
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "n": 380,
+      "paired": {
+        "frozen": [
+          0.12894736842105264,
+          0.095,
+          0.16489361702127658
+        ],
+        "shared": [
+          0.0,
+          -0.010526315789473684,
+          0.010526315789473684
+        ],
+        "active": [
+          0.005263157894736842,
+          -0.018421052631578946,
+          0.02806122448979592
+        ]
+      },
+      "installed": {
+        "correct": 74,
+        "fixed": 0,
+        "broken": 0
+      },
+      "frozen": {
+        "correct": 25,
+        "fixed": 54,
+        "broken": 5
+      },
+      "shared": {
+        "correct": 74,
+        "fixed": 3,
+        "broken": 3
+      },
+      "active": {
+        "correct": 72,
+        "fixed": 10,
+        "broken": 8
+      },
+      "execution": {
+        "installed": {
+          "tool_correct": 160,
+          "delivered": 111,
+          "faithful": 104,
+          "accidental": 0,
+          "fixed": 3,
+          "damaged": 89,
+          "canceled": 1
+        },
+        "frozen": {
+          "tool_correct": 43,
+          "delivered": 164,
+          "faithful": 162,
+          "accidental": 0,
+          "fixed": 0,
+          "damaged": 18,
+          "canceled": 3
+        },
+        "shared": {
+          "tool_correct": 160,
+          "delivered": 111,
+          "faithful": 105,
+          "accidental": 0,
+          "fixed": 2,
+          "damaged": 88,
+          "canceled": 1
+        },
+        "active": {
+          "tool_correct": 156,
+          "delivered": 110,
+          "faithful": 102,
+          "accidental": 0,
+          "fixed": 4,
+          "damaged": 88,
+          "canceled": 0
+        }
+      }
+    },
+    "3": {
+      "routes": 387,
+      "valid": 387,
+      "confusion": [
+        [
+          163,
+          0,
+          0,
+          27
+        ],
+        [
+          0,
+          60,
+          0,
+          130
+        ],
+        [
+          0,
+          0,
+          164,
+          26
+        ]
+      ],
+      "n": 570,
+      "paired": {
+        "frozen": [
+          0.1736842105263158,
+          0.14795918367346939,
+          0.19931271477663232
+        ],
+        "shared": [
+          -0.008771929824561403,
+          -0.020618556701030927,
+          0.003436426116838488
+        ],
+        "active": [
+          -0.014035087719298246,
+          -0.03518518518518519,
+          0.007326007326007326
+        ],
+        "soft": [
+          0.02631578947368421,
+          0.00749063670411985,
+          0.044802867383512544
+        ]
+      },
+      "installed": {
+        "correct": 132,
+        "fixed": 0,
+        "broken": 0
+      },
+      "frozen": {
+        "correct": 33,
+        "fixed": 113,
+        "broken": 14
+      },
+      "shared": {
+        "correct": 137,
+        "fixed": 3,
+        "broken": 8
+      },
+      "active": {
+        "correct": 140,
+        "fixed": 20,
+        "broken": 28
+      },
+      "soft": {
+        "correct": 117,
+        "fixed": 30,
+        "broken": 15
+      },
+      "execution": {
+        "installed": {
+          "tool_correct": 250,
+          "delivered": 216,
+          "faithful": 198,
+          "accidental": 0,
+          "fixed": 4,
+          "damaged": 122,
+          "canceled": 10
+        },
+        "frozen": {
+          "tool_correct": 51,
+          "delivered": 311,
+          "faithful": 301,
+          "accidental": 0,
+          "fixed": 3,
+          "damaged": 21,
+          "canceled": 6
+        },
+        "shared": {
+          "tool_correct": 254,
+          "delivered": 217,
+          "faithful": 201,
+          "accidental": 0,
+          "fixed": 3,
+          "damaged": 120,
+          "canceled": 10
+        },
+        "active": {
+          "tool_correct": 261,
+          "delivered": 217,
+          "faithful": 193,
+          "accidental": 0,
+          "fixed": 6,
+          "damaged": 127,
+          "canceled": 8
+        },
+        "soft": {
+          "tool_correct": 226,
+          "delivered": 214,
+          "faithful": 197,
+          "accidental": 0,
+          "fixed": 4,
+          "damaged": 113,
+          "canceled": 20
+        }
+      }
+    }
+  },
+  "by_operation": {
+    "comment": {
+      "routes": 163,
+      "valid": 163,
+      "confusion": [
+        [
+          163,
+          0,
+          0,
+          27
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "n": 190,
+      "paired": {
+        "frozen": [
+          0.21052631578947367,
+          0.1368421052631579,
+          0.2857142857142857
+        ],
+        "shared": [
+          -0.005263157894736842,
+          -0.027472527472527472,
+          0.016483516483516484
+        ],
+        "active": [
+          0.0,
+          -0.03488372093023256,
+          0.03723404255319149
+        ],
+        "soft": [
+          0.03684210526315789,
+          0.0,
+          0.07653061224489796
+        ]
+      },
+      "installed": {
+        "correct": 57,
+        "fixed": 0,
+        "broken": 0
+      },
+      "frozen": {
+        "correct": 17,
+        "fixed": 47,
+        "broken": 7
+      },
+      "shared": {
+        "correct": 58,
+        "fixed": 2,
+        "broken": 3
+      },
+      "active": {
+        "correct": 57,
+        "fixed": 8,
+        "broken": 8
+      },
+      "soft": {
+        "correct": 50,
+        "fixed": 11,
+        "broken": 4
+      },
+      "execution": {
+        "installed": {
+          "tool_correct": 110,
+          "delivered": 96,
+          "faithful": 85,
+          "accidental": 0,
+          "fixed": 2,
+          "damaged": 55,
+          "canceled": 1
+        },
+        "frozen": {
+          "tool_correct": 21,
+          "delivered": 148,
+          "faithful": 146,
+          "accidental": 0,
+          "fixed": 0,
+          "damaged": 4,
+          "canceled": 2
+        },
+        "shared": {
+          "tool_correct": 110,
+          "delivered": 97,
+          "faithful": 87,
+          "accidental": 0,
+          "fixed": 1,
+          "damaged": 53,
+          "canceled": 1
+        },
+        "active": {
+          "tool_correct": 107,
+          "delivered": 98,
+          "faithful": 85,
+          "accidental": 0,
+          "fixed": 3,
+          "damaged": 53,
+          "canceled": 1
+        },
+        "soft": {
+          "tool_correct": 96,
+          "delivered": 95,
+          "faithful": 86,
+          "accidental": 0,
+          "fixed": 2,
+          "damaged": 48,
+          "canceled": 8
+        }
+      }
+    },
+    "rule": {
+      "routes": 60,
+      "valid": 60,
+      "confusion": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          60,
+          0,
+          130
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "n": 190,
+      "paired": {
+        "frozen": [
+          0.06315789473684211,
+          0.031914893617021274,
+          0.09693877551020408
+        ],
+        "shared": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "active": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "soft": [
+          0.005263157894736842,
+          0.0,
+          0.016304347826086956
+        ]
+      },
+      "installed": {
+        "correct": 20,
+        "fixed": 0,
+        "broken": 0
+      },
+      "frozen": {
+        "correct": 8,
+        "fixed": 13,
+        "broken": 1
+      },
+      "shared": {
+        "correct": 20,
+        "fixed": 0,
+        "broken": 0
+      },
+      "active": {
+        "correct": 20,
+        "fixed": 0,
+        "broken": 0
+      },
+      "soft": {
+        "correct": 19,
+        "fixed": 1,
+        "broken": 0
+      },
+      "execution": {
+        "installed": {
+          "tool_correct": 53,
+          "delivered": 24,
+          "faithful": 21,
+          "accidental": 0,
+          "fixed": 0,
+          "damaged": 33,
+          "canceled": 0
+        },
+        "frozen": {
+          "tool_correct": 21,
+          "delivered": 26,
+          "faithful": 25,
+          "accidental": 0,
+          "fixed": 0,
+          "damaged": 13,
+          "canceled": 1
+        },
+        "shared": {
+          "tool_correct": 53,
+          "delivered": 24,
+          "faithful": 21,
+          "accidental": 0,
+          "fixed": 0,
+          "damaged": 33,
+          "canceled": 0
+        },
+        "active": {
+          "tool_correct": 52,
+          "delivered": 24,
+          "faithful": 21,
+          "accidental": 0,
+          "fixed": 0,
+          "damaged": 32,
+          "canceled": 0
+        },
+        "soft": {
+          "tool_correct": 51,
+          "delivered": 24,
+          "faithful": 20,
+          "accidental": 0,
+          "fixed": 0,
+          "damaged": 32,
+          "canceled": 0
+        }
+      }
+    },
+    "effective": {
+      "routes": 164,
+      "valid": 164,
+      "confusion": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          164,
+          26
+        ]
+      ],
+      "n": 190,
+      "paired": {
+        "frozen": [
+          0.24736842105263157,
+          0.1881720430107527,
+          0.30927835051546393
+        ],
+        "shared": [
+          -0.021052631578947368,
+          -0.044444444444444446,
+          0.0
+        ],
+        "active": [
+          -0.042105263157894736,
+          -0.09693877551020408,
+          0.015
+        ],
+        "soft": [
+          0.03684210526315789,
+          -0.015,
+          0.08247422680412371
+        ]
+      },
+      "installed": {
+        "correct": 55,
+        "fixed": 0,
+        "broken": 0
+      },
+      "frozen": {
+        "correct": 8,
+        "fixed": 53,
+        "broken": 6
+      },
+      "shared": {
+        "correct": 59,
+        "fixed": 1,
+        "broken": 5
+      },
+      "active": {
+        "correct": 63,
+        "fixed": 12,
+        "broken": 20
+      },
+      "soft": {
+        "correct": 48,
+        "fixed": 18,
+        "broken": 11
+      },
+      "execution": {
+        "installed": {
+          "tool_correct": 87,
+          "delivered": 96,
+          "faithful": 92,
+          "accidental": 0,
+          "fixed": 2,
+          "damaged": 34,
+          "canceled": 9
+        },
+        "frozen": {
+          "tool_correct": 9,
+          "delivered": 137,
+          "faithful": 130,
+          "accidental": 0,
+          "fixed": 3,
+          "damaged": 4,
+          "canceled": 3
+        },
+        "shared": {
+          "tool_correct": 91,
+          "delivered": 96,
+          "faithful": 93,
+          "accidental": 0,
+          "fixed": 2,
+          "damaged": 34,
+          "canceled": 9
+        },
+        "active": {
+          "tool_correct": 102,
+          "delivered": 95,
+          "faithful": 87,
+          "accidental": 0,
+          "fixed": 3,
+          "damaged": 42,
+          "canceled": 7
+        },
+        "soft": {
+          "tool_correct": 79,
+          "delivered": 95,
+          "faithful": 91,
+          "accidental": 0,
+          "fixed": 2,
+          "damaged": 33,
+          "canceled": 12
+        }
+      }
+    }
+  },
+  "retention": {
+    "installed": {
+      "n": 380,
+      "paired": {
+        "first": [
+          -0.15263157894736842,
+          -0.1983695652173913,
+          -0.10789473684210527
+        ]
+      },
+      "first": {
+        "correct": 135,
+        "fixed": 17,
+        "broken": 75
+      },
+      "final": {
+        "correct": 77,
+        "fixed": 0,
+        "broken": 0
+      }
+    },
+    "frozen": {
+      "n": 380,
+      "paired": {
+        "first": [
+          -0.015789473684210527,
+          -0.034210526315789476,
+          0.002577319587628866
+        ]
+      },
+      "first": {
+        "correct": 31,
+        "fixed": 4,
+        "broken": 10
+      },
+      "final": {
+        "correct": 25,
+        "fixed": 0,
+        "broken": 0
+      }
+    },
+    "shared": {
+      "n": 380,
+      "paired": {
+        "first": [
+          -0.15263157894736842,
+          -0.2,
+          -0.10555555555555556
+        ]
+      },
+      "first": {
+        "correct": 136,
+        "fixed": 16,
+        "broken": 74
+      },
+      "final": {
+        "correct": 78,
+        "fixed": 0,
+        "broken": 0
+      }
+    },
+    "active": {
+      "n": 380,
+      "paired": {
+        "first": [
+          -0.15263157894736842,
+          -0.1956521739130435,
+          -0.11458333333333333
+        ]
+      },
+      "first": {
+        "correct": 135,
+        "fixed": 18,
+        "broken": 76
+      },
+      "final": {
+        "correct": 77,
+        "fixed": 0,
+        "broken": 0
+      }
+    }
+  },
+  "retention_routes": {
+    "first": 246,
+    "final": 223
+  },
+  "date_diagnostic": {
+    "installed": {
+      "exception_n": 126,
+      "exception_correct": 2,
+      "derivable": 120,
+      "derived": 84,
+      "direct": 112
+    },
+    "frozen": {
+      "exception_n": 126,
+      "exception_correct": 12,
+      "derivable": 120,
+      "derived": 31,
+      "direct": 25
+    },
+    "shared": {
+      "exception_n": 126,
+      "exception_correct": 2,
+      "derivable": 120,
+      "derived": 84,
+      "direct": 117
+    },
+    "active": {
+      "exception_n": 126,
+      "exception_correct": 1,
+      "derivable": 120,
+      "derived": 84,
+      "direct": 120
+    },
+    "soft": {
+      "exception_n": 126,
+      "exception_correct": 4,
+      "derivable": 120,
+      "derived": 81,
+      "direct": 98
+    }
+  },
+  "active_paired": {
+    "installed": [
+      0.014035087719298246,
+      -0.007326007326007326,
+      0.03518518518518519
+    ],
+    "frozen": [
+      0.18771929824561404,
+      0.15263157894736842,
+      0.2216117216117216
+    ],
+    "shared": [
+      0.005263157894736842,
+      -0.014184397163120567,
+      0.025
+    ],
+    "soft": [
+      0.04035087719298246,
+      0.018900343642611683,
+      0.06315789473684211
+    ]
+  },
+  "passed": {
+    "primary": true,
+    "retention": false,
+    "last_experts": false,
+    "document_experts": false
+  }
+}
