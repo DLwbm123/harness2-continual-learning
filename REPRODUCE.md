@@ -116,3 +116,29 @@ python phase45/analyze.py
 ```
 
 其中 `check.py` 只依赖相同 Python 环境，使用 CPU 上的三块随机特征检查未压缩时的代数等价性。第 45 阶段的 `state.pt` 包含当前增量、按被选专家列压缩的历史矩阵及归一尺度。内存比较按算法状态张量计算，另报告序列化文件的实际字节数。运行期间会在显存里暂时重建完整矩阵。
+
+## 重叠工作区和按指令选择模型参数
+
+第 46 阶段不读取前轮测试输出，使用第 40 阶段的增量和模板，以及第 44 阶段的既有推断代码。每个独立流展开三条分支，前八轮共用。离线复核会重新运行范围推断和数值程序，可能需要约一分钟。第 47 阶段的离线重放使用原始问题划分和逐项预测，不需要 GPU。
+
+```bash
+python phase46/analyze.py replay
+python3 phase47/analyze.py replay
+```
+
+第 47 阶段的新采集需已有第 41、43、45 阶段的临时输入目录和公开清单用于排重。两个固定的已训练控制组在第 43、45 阶段各自的 `state.pt` 中，需先从对应学习输入生成。只在新的隔离目录运行。第一次采集起使用同一六小时时钟。
+
+```bash
+set -e
+umask 077
+python phase46/experiment.py
+python phase46/analyze.py
+python phase47/collect.py runs/phase47
+cp runs/phase47/inputs.json phase47/inputs.json
+python phase47/experiment.py
+test -s phase47/complete.json
+cp runs/phase47/labels.json phase47/labels.json
+python phase47/analyze.py
+```
+
+采集时各月数量由当时源站的可用记录决定。原运行的固定数量检查针对公开清单。若源站新增、撤回或更改记录，需要以同一文号清单取回对应材料并记录差异。不能将变动后的样本当作同一批。
