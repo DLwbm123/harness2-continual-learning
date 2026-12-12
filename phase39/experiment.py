@@ -35,7 +35,7 @@ def run():
           "source_tokens":sum(map(lengths,source[::2])),"extra_alias_tokens":sum(map(lengths,source[1::2])),
           "per_validation_tokens":sum(map(lengths,test)),"segments":{}}
     export=[{k:r[k] for k in ("index","form","cycle","site")} for r in valid]
-    put(export,"base",frozen.tolist())
+    put(export,"base",(frozen==0).tolist())
     rng=random.Random(380)
     torch.manual_seed(380)
     adam=ExpertDelta().cuda()

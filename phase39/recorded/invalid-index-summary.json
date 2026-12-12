@@ -1,0 +1,857 @@
+{
+  "meta": {
+    "visits": 1728,
+    "supervised": 1390,
+    "test": 3456,
+    "source_tokens": 127491,
+    "extra_alias_tokens": 127488,
+    "per_validation_tokens": 321328,
+    "segments": {
+      "1": {
+        "single": {
+          "rows": 473,
+          "columns": 13056,
+          "lambda": 18.237516403198242,
+          "active": 17,
+          "mean_abs_residual": 0.42406636476516724,
+          "solver_seconds": 2.059838777408004
+        },
+        "shared": {
+          "rows": 946,
+          "columns": 2048,
+          "lambda": 40.97696304321289,
+          "active": 17,
+          "mean_abs_residual": 0.06544274836778641,
+          "solver_seconds": 0.00183913204818964
+        },
+        "paired": {
+          "rows": 946,
+          "columns": 13056,
+          "lambda": 18.237529754638672,
+          "active": 17,
+          "mean_abs_residual": 0.33021077513694763,
+          "solver_seconds": 0.002314153127372265
+        }
+      },
+      "2": {
+        "single": {
+          "rows": 941,
+          "columns": 13824,
+          "lambda": 17.291900634765625,
+          "active": 18,
+          "mean_abs_residual": 0.34548160433769226,
+          "solver_seconds": 0.002844882197678089
+        },
+        "shared": {
+          "rows": 1882,
+          "columns": 2048,
+          "lambda": 41.438682556152344,
+          "active": 18,
+          "mean_abs_residual": 0.057019516825675964,
+          "solver_seconds": 0.0022979555651545525
+        },
+        "paired": {
+          "rows": 1882,
+          "columns": 13824,
+          "lambda": 17.27887535095215,
+          "active": 18,
+          "mean_abs_residual": 0.28639835119247437,
+          "solver_seconds": 0.005063239485025406
+        }
+      },
+      "3": {
+        "single": {
+          "rows": 1390,
+          "columns": 13824,
+          "lambda": 17.863862991333008,
+          "active": 18,
+          "mean_abs_residual": 0.4418979585170746,
+          "solver_seconds": 0.003733051009476185
+        },
+        "shared": {
+          "rows": 2780,
+          "columns": 2048,
+          "lambda": 40.48511505126953,
+          "active": 18,
+          "mean_abs_residual": 0.0870186984539032,
+          "solver_seconds": 0.0030679795891046524
+        },
+        "paired": {
+          "rows": 2780,
+          "columns": 13824,
+          "lambda": 17.873027801513672,
+          "active": 18,
+          "mean_abs_residual": 0.36075499653816223,
+          "solver_seconds": 0.008855038322508335
+        }
+      }
+    },
+    "seconds": 97.0291850566864,
+    "peak": 51729787392
+  },
+  "all": {
+    "n": 2592,
+    "positive": 1350,
+    "matches": 2520,
+    "base": {
+      "correct": 200,
+      "fp": 1042,
+      "fn": 1350
+    },
+    "dictionary3": {
+      "correct": 2520,
+      "fp": 0,
+      "fn": 72
+    },
+    "adam_live": {
+      "correct": 2529,
+      "fp": 63,
+      "fn": 0
+    },
+    "single3": {
+      "correct": 2477,
+      "fp": 115,
+      "fn": 0
+    },
+    "shared3": {
+      "correct": 2578,
+      "fp": 14,
+      "fn": 0
+    },
+    "paired3": {
+      "correct": 2488,
+      "fp": 104,
+      "fn": 0
+    },
+    "live": {
+      "correct": 2480,
+      "fp": 112,
+      "fn": 0
+    }
+  },
+  "primary": {
+    "n": 483,
+    "positive": 170,
+    "matches": 411,
+    "base": {
+      "correct": 41,
+      "fp": 272,
+      "fn": 170
+    },
+    "dictionary3": {
+      "correct": 411,
+      "fp": 0,
+      "fn": 72
+    },
+    "adam_live": {
+      "correct": 471,
+      "fp": 12,
+      "fn": 0
+    },
+    "single3": {
+      "correct": 460,
+      "fp": 23,
+      "fn": 0
+    },
+    "shared3": {
+      "correct": 479,
+      "fp": 4,
+      "fn": 0
+    },
+    "paired3": {
+      "correct": 463,
+      "fp": 20,
+      "fn": 0
+    },
+    "live": {
+      "correct": 460,
+      "fp": 23,
+      "fn": 0
+    }
+  },
+  "cache_matches": {
+    "live": 3433,
+    "adam_live": 3456
+  },
+  "0": {
+    "all": {
+      "n": 864,
+      "positive": 450,
+      "matches": 811,
+      "base": {
+        "correct": 68,
+        "fp": 346,
+        "fn": 450
+      },
+      "dictionary3": {
+        "correct": 811,
+        "fp": 0,
+        "fn": 53
+      },
+      "adam_live": {
+        "correct": 824,
+        "fp": 40,
+        "fn": 0
+      },
+      "single3": {
+        "correct": 811,
+        "fp": 53,
+        "fn": 0
+      },
+      "shared3": {
+        "correct": 850,
+        "fp": 14,
+        "fn": 0
+      },
+      "paired3": {
+        "correct": 818,
+        "fp": 46,
+        "fn": 0
+      },
+      "live": {
+        "correct": 818,
+        "fp": 46,
+        "fn": 0
+      }
+    },
+    "ambiguous": {
+      "n": 156,
+      "positive": 53,
+      "matches": 103,
+      "base": {
+        "correct": 15,
+        "fp": 88,
+        "fn": 53
+      },
+      "dictionary3": {
+        "correct": 103,
+        "fp": 0,
+        "fn": 53
+      },
+      "adam_live": {
+        "correct": 148,
+        "fp": 8,
+        "fn": 0
+      },
+      "single3": {
+        "correct": 144,
+        "fp": 12,
+        "fn": 0
+      },
+      "shared3": {
+        "correct": 152,
+        "fp": 4,
+        "fn": 0
+      },
+      "paired3": {
+        "correct": 146,
+        "fp": 10,
+        "fn": 0
+      },
+      "live": {
+        "correct": 146,
+        "fp": 10,
+        "fn": 0
+      }
+    },
+    "history": {
+      "n": 864,
+      "positive": 450,
+      "matches": 811,
+      "adam1": {
+        "correct": 850,
+        "fp": 14,
+        "fn": 0
+      },
+      "dictionary1": {
+        "correct": 811,
+        "fp": 0,
+        "fn": 53
+      },
+      "paired1": {
+        "correct": 824,
+        "fp": 40,
+        "fn": 0
+      },
+      "single1": {
+        "correct": 817,
+        "fp": 47,
+        "fn": 0
+      },
+      "shared1": {
+        "correct": 858,
+        "fp": 6,
+        "fn": 0
+      },
+      "adam2": {
+        "correct": 837,
+        "fp": 27,
+        "fn": 0
+      },
+      "dictionary2": {
+        "correct": 811,
+        "fp": 0,
+        "fn": 53
+      },
+      "paired2": {
+        "correct": 824,
+        "fp": 40,
+        "fn": 0
+      },
+      "single2": {
+        "correct": 817,
+        "fp": 47,
+        "fn": 0
+      },
+      "shared2": {
+        "correct": 845,
+        "fp": 19,
+        "fn": 0
+      },
+      "adam3": {
+        "correct": 824,
+        "fp": 40,
+        "fn": 0
+      },
+      "dictionary3": {
+        "correct": 811,
+        "fp": 0,
+        "fn": 53
+      },
+      "paired3": {
+        "correct": 818,
+        "fp": 46,
+        "fn": 0
+      },
+      "single3": {
+        "correct": 811,
+        "fp": 53,
+        "fn": 0
+      },
+      "shared3": {
+        "correct": 850,
+        "fp": 14,
+        "fn": 0
+      }
+    }
+  },
+  "1": {
+    "all": {
+      "n": 864,
+      "positive": 450,
+      "matches": 845,
+      "base": {
+        "correct": 0,
+        "fp": 414,
+        "fn": 450
+      },
+      "dictionary3": {
+        "correct": 845,
+        "fp": 0,
+        "fn": 19
+      },
+      "adam_live": {
+        "correct": 864,
+        "fp": 0,
+        "fn": 0
+      },
+      "single3": {
+        "correct": 864,
+        "fp": 0,
+        "fn": 0
+      },
+      "shared3": {
+        "correct": 864,
+        "fp": 0,
+        "fn": 0
+      },
+      "paired3": {
+        "correct": 864,
+        "fp": 0,
+        "fn": 0
+      },
+      "live": {
+        "correct": 864,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    "ambiguous": {
+      "n": 178,
+      "positive": 60,
+      "matches": 159,
+      "base": {
+        "correct": 0,
+        "fp": 118,
+        "fn": 60
+      },
+      "dictionary3": {
+        "correct": 159,
+        "fp": 0,
+        "fn": 19
+      },
+      "adam_live": {
+        "correct": 178,
+        "fp": 0,
+        "fn": 0
+      },
+      "single3": {
+        "correct": 178,
+        "fp": 0,
+        "fn": 0
+      },
+      "shared3": {
+        "correct": 178,
+        "fp": 0,
+        "fn": 0
+      },
+      "paired3": {
+        "correct": 178,
+        "fp": 0,
+        "fn": 0
+      },
+      "live": {
+        "correct": 178,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    "history": {
+      "n": 864,
+      "positive": 450,
+      "matches": 845,
+      "adam1": {
+        "correct": 864,
+        "fp": 0,
+        "fn": 0
+      },
+      "dictionary1": {
+        "correct": 0,
+        "fp": 414,
+        "fn": 450
+      },
+      "paired1": {
+        "correct": 864,
+        "fp": 0,
+        "fn": 0
+      },
+      "single1": {
+        "correct": 864,
+        "fp": 0,
+        "fn": 0
+      },
+      "shared1": {
+        "correct": 864,
+        "fp": 0,
+        "fn": 0
+      },
+      "adam2": {
+        "correct": 864,
+        "fp": 0,
+        "fn": 0
+      },
+      "dictionary2": {
+        "correct": 845,
+        "fp": 0,
+        "fn": 19
+      },
+      "paired2": {
+        "correct": 864,
+        "fp": 0,
+        "fn": 0
+      },
+      "single2": {
+        "correct": 864,
+        "fp": 0,
+        "fn": 0
+      },
+      "shared2": {
+        "correct": 864,
+        "fp": 0,
+        "fn": 0
+      },
+      "adam3": {
+        "correct": 864,
+        "fp": 0,
+        "fn": 0
+      },
+      "dictionary3": {
+        "correct": 845,
+        "fp": 0,
+        "fn": 19
+      },
+      "paired3": {
+        "correct": 864,
+        "fp": 0,
+        "fn": 0
+      },
+      "single3": {
+        "correct": 864,
+        "fp": 0,
+        "fn": 0
+      },
+      "shared3": {
+        "correct": 864,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  "2": {
+    "all": {
+      "n": 864,
+      "positive": 450,
+      "matches": 864,
+      "base": {
+        "correct": 132,
+        "fp": 282,
+        "fn": 450
+      },
+      "dictionary3": {
+        "correct": 864,
+        "fp": 0,
+        "fn": 0
+      },
+      "adam_live": {
+        "correct": 841,
+        "fp": 23,
+        "fn": 0
+      },
+      "single3": {
+        "correct": 802,
+        "fp": 62,
+        "fn": 0
+      },
+      "shared3": {
+        "correct": 864,
+        "fp": 0,
+        "fn": 0
+      },
+      "paired3": {
+        "correct": 806,
+        "fp": 58,
+        "fn": 0
+      },
+      "live": {
+        "correct": 798,
+        "fp": 66,
+        "fn": 0
+      }
+    },
+    "ambiguous": {
+      "n": 149,
+      "positive": 57,
+      "matches": 149,
+      "base": {
+        "correct": 26,
+        "fp": 66,
+        "fn": 57
+      },
+      "dictionary3": {
+        "correct": 149,
+        "fp": 0,
+        "fn": 0
+      },
+      "adam_live": {
+        "correct": 145,
+        "fp": 4,
+        "fn": 0
+      },
+      "single3": {
+        "correct": 138,
+        "fp": 11,
+        "fn": 0
+      },
+      "shared3": {
+        "correct": 149,
+        "fp": 0,
+        "fn": 0
+      },
+      "paired3": {
+        "correct": 139,
+        "fp": 10,
+        "fn": 0
+      },
+      "live": {
+        "correct": 136,
+        "fp": 13,
+        "fn": 0
+      }
+    },
+    "history": {
+      "n": 864,
+      "positive": 450,
+      "matches": 864,
+      "adam1": {
+        "correct": 699,
+        "fp": 132,
+        "fn": 33
+      },
+      "dictionary1": {
+        "correct": 132,
+        "fp": 282,
+        "fn": 450
+      },
+      "paired1": {
+        "correct": 601,
+        "fp": 132,
+        "fn": 131
+      },
+      "single1": {
+        "correct": 703,
+        "fp": 132,
+        "fn": 29
+      },
+      "shared1": {
+        "correct": 707,
+        "fp": 132,
+        "fn": 25
+      },
+      "adam2": {
+        "correct": 726,
+        "fp": 132,
+        "fn": 6
+      },
+      "dictionary2": {
+        "correct": 132,
+        "fp": 282,
+        "fn": 450
+      },
+      "paired2": {
+        "correct": 697,
+        "fp": 132,
+        "fn": 35
+      },
+      "single2": {
+        "correct": 726,
+        "fp": 132,
+        "fn": 6
+      },
+      "shared2": {
+        "correct": 732,
+        "fp": 132,
+        "fn": 0
+      },
+      "adam3": {
+        "correct": 841,
+        "fp": 23,
+        "fn": 0
+      },
+      "dictionary3": {
+        "correct": 864,
+        "fp": 0,
+        "fn": 0
+      },
+      "paired3": {
+        "correct": 806,
+        "fp": 58,
+        "fn": 0
+      },
+      "single3": {
+        "correct": 802,
+        "fp": 62,
+        "fn": 0
+      },
+      "shared3": {
+        "correct": 864,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  "3": {
+    "all": {
+      "n": 864,
+      "positive": 450,
+      "matches": 0,
+      "base": {
+        "correct": 101,
+        "fp": 313,
+        "fn": 450
+      },
+      "dictionary3": {
+        "correct": 101,
+        "fp": 313,
+        "fn": 450
+      },
+      "adam_live": {
+        "correct": 864,
+        "fp": 0,
+        "fn": 0
+      },
+      "single3": {
+        "correct": 849,
+        "fp": 15,
+        "fn": 0
+      },
+      "shared3": {
+        "correct": 864,
+        "fp": 0,
+        "fn": 0
+      },
+      "paired3": {
+        "correct": 864,
+        "fp": 0,
+        "fn": 0
+      },
+      "live": {
+        "correct": 849,
+        "fp": 15,
+        "fn": 0
+      }
+    },
+    "ambiguous": {
+      "n": 174,
+      "positive": 56,
+      "matches": 0,
+      "base": {
+        "correct": 28,
+        "fp": 90,
+        "fn": 56
+      },
+      "dictionary3": {
+        "correct": 28,
+        "fp": 90,
+        "fn": 56
+      },
+      "adam_live": {
+        "correct": 174,
+        "fp": 0,
+        "fn": 0
+      },
+      "single3": {
+        "correct": 170,
+        "fp": 4,
+        "fn": 0
+      },
+      "shared3": {
+        "correct": 174,
+        "fp": 0,
+        "fn": 0
+      },
+      "paired3": {
+        "correct": 174,
+        "fp": 0,
+        "fn": 0
+      },
+      "live": {
+        "correct": 170,
+        "fp": 4,
+        "fn": 0
+      }
+    },
+    "history": {
+      "n": 864,
+      "positive": 450,
+      "matches": 0,
+      "adam1": {
+        "correct": 864,
+        "fp": 0,
+        "fn": 0
+      },
+      "dictionary1": {
+        "correct": 101,
+        "fp": 313,
+        "fn": 450
+      },
+      "paired1": {
+        "correct": 814,
+        "fp": 50,
+        "fn": 0
+      },
+      "single1": {
+        "correct": 814,
+        "fp": 50,
+        "fn": 0
+      },
+      "shared1": {
+        "correct": 832,
+        "fp": 32,
+        "fn": 0
+      },
+      "adam2": {
+        "correct": 849,
+        "fp": 15,
+        "fn": 0
+      },
+      "dictionary2": {
+        "correct": 101,
+        "fp": 313,
+        "fn": 450
+      },
+      "paired2": {
+        "correct": 814,
+        "fp": 50,
+        "fn": 0
+      },
+      "single2": {
+        "correct": 814,
+        "fp": 50,
+        "fn": 0
+      },
+      "shared2": {
+        "correct": 809,
+        "fp": 55,
+        "fn": 0
+      },
+      "adam3": {
+        "correct": 864,
+        "fp": 0,
+        "fn": 0
+      },
+      "dictionary3": {
+        "correct": 101,
+        "fp": 313,
+        "fn": 450
+      },
+      "paired3": {
+        "correct": 864,
+        "fp": 0,
+        "fn": 0
+      },
+      "single3": {
+        "correct": 849,
+        "fp": 15,
+        "fn": 0
+      },
+      "shared3": {
+        "correct": 864,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  "paired": {
+    "base": [
+      0.8674948240165632,
+      0.824,
+      0.9080962800875274
+    ],
+    "dictionary3": [
+      0.10144927536231885,
+      0.06609808102345416,
+      0.1375770020533881
+    ],
+    "adam_live": [
+      -0.022774327122153208,
+      -0.03861788617886179,
+      -0.006109979633401222
+    ],
+    "single3": [
+      0.0,
+      -0.010121457489878543,
+      0.01016260162601626
+    ],
+    "shared3": [
+      -0.039337474120082816,
+      -0.058091286307053944,
+      -0.021739130434782608
+    ],
+    "paired3": [
+      -0.006211180124223602,
+      -0.01079913606911447,
+      -0.002012072434607646
+    ]
+  },
+  "passed": false
+}
