@@ -2,7 +2,7 @@
 import json
 import random
 import time
-from tasks import HERE,Prefix,partition
+from bulletins import HERE,Prefix,partition
 import torch
 import torch.nn.functional as F
 from engine import Native
