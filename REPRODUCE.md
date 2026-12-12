@@ -349,3 +349,7 @@ python3 phase55/measure.py
 ## 第 73 阶段的两处干预
 
 复用第 58 阶段投入的测试前开发请求、第 60 阶段的历史表示和相应实现。服务器工作目录只需本阶段的 experiment.py、restore.py 及 paths.py，以及原有依赖。长输入取得的主张量和十六层注意力仅在本轮进程持有。运行文件传回 runs/phase73 后用 `python3 phase73/measure.py` 以第 58 阶段对齐的 924 项精确意图评分。`python3 phase73/measure.py replay` 可从公开记录复核。
+
+## 第 74 阶段的逐项写入检验
+
+利用第 60、64 阶段历史缓存与第 68 阶段的访问接口，用 `python3 phase74/streams.py` 生成 12 组队列回执。只交付 inputs.json、experiment.py、learner.py、counterfactual.py、setup74.py，评分所用的精确意图保留在另一侧。可先用 `python3 phase74/verify.py` 检验联合二次型与重拟合、未查行权限。结束后把数字输出放在 runs/phase74，运行 `python3 phase74/measure.py` 或用 `python3 phase74/measure.py replay` 对照公开记录。这里对固定历史表示按可见性重放，不把相同结果当作全模型重新按到达批次执行。
