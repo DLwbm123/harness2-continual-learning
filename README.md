@@ -1,6 +1,6 @@
 # Harness² 持续学习实验
 
-[新系列 · 规则修订和知识巩固](CONSOLIDATION.md)
+[当前使用的三个 benchmark 与实际计分例子](BENCHMARKS.md) · [新系列 · 规则修订和知识巩固](CONSOLIDATION.md)
 
 本项目从 Google Research 的 [Harness²](https://github.com/google-research/harness2/tree/6868817518876de8fd170c6a8354daca273b6191) 出发，研究本地模型怎样在连续请求之间保留可执行的修复、决定修订影响哪些工作区，以及如何通过弱监督学习可安装的模型参数。早期实验使用冻结模型，后续实验在只读 MoE 上训练输出增量。原始 Harness² 仓库与本仓库分开维护。
 
