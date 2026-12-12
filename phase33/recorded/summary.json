@@ -1,0 +1,78 @@
+{
+  "arms": {
+    "append": {
+      "first_exact": 95,
+      "first_missing": 0,
+      "correct": 185,
+      "lost": 0,
+      "recovered": 0,
+      "terminal_exact": 95,
+      "terminal_missing": 0
+    },
+    "rebuild": {
+      "first_exact": 95,
+      "first_missing": 0,
+      "correct": 185,
+      "lost": 0,
+      "recovered": 0,
+      "terminal_exact": 95,
+      "terminal_missing": 0
+    },
+    "guess": {
+      "first_exact": 95,
+      "first_missing": 0,
+      "correct": 185,
+      "lost": 0,
+      "recovered": 0,
+      "terminal_exact": 95,
+      "terminal_missing": 0
+    },
+    "selected": {
+      "first_exact": 95,
+      "first_missing": 0,
+      "correct": 185,
+      "lost": 0,
+      "recovered": 0,
+      "terminal_exact": 95,
+      "terminal_missing": 0
+    }
+  },
+  "paired": {
+    "append-rebuild": [
+      0,
+      0,
+      0
+    ],
+    "selected-append": [
+      0,
+      0,
+      0
+    ],
+    "selected-guess": [
+      0,
+      0,
+      0
+    ]
+  },
+  "costs": {
+    "mentions": {
+      "calls": 96,
+      "input_tokens": 24751,
+      "output_tokens": 4024,
+      "seconds": 205.45520323514938
+    },
+    "append": {
+      "calls": 96,
+      "input_tokens": 14362,
+      "output_tokens": 2688,
+      "seconds": 137.63950092624873
+    },
+    "rebuild": {
+      "calls": 96,
+      "input_tokens": 42055,
+      "output_tokens": 11088,
+      "seconds": 563.3006327152252
+    }
+  },
+  "used": 96
+}
