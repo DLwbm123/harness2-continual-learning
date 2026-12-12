@@ -295,3 +295,7 @@ python3 phase55/measure.py
 ## 第 60 阶段的撤回与改写
 
 运行 `python3 phase60/measure.py replay` 检查匿名结果及每轮增删。重新执行需要阶段 58 输入和阶段 59 运行依赖，在计算侧新建无旧输出的 phase60 目录，放入 experiment.py 与 revision.py，在根目录执行 `python phase60/experiment.py`。历史冻结特征按块写入 block0.pt 至 block6.pt，不含开发请求或标签。保留在计算侧以便复用。仅在执行成功后将 decisions.jsonl、complete.json 传回评分侧 runs/phase60，并在该处复用阶段 58 的 reference.json。运行 `python3 phase60/measure.py`。各历史行的 edits 从自身所在阶段开始，逐项表示当时已接纳的伪标签或暂未接纳的 −1。
+
+## 第 61 阶段的暂定判断与更正
+
+在根目录执行 `python3 phase61/measure.py replay`。重算需保留第 60 阶段的 7 块历史缓存及第 58 阶段计算侧输入，执行 `python phase61/experiment.py`。结束后按前述方式把两个输出文件放在评分侧的 runs/phase61，使用阶段 58 的 reference.json，运行 `python3 phase61/measure.py`。每行 revisions 内层四列依序为全部重判、按领先第二名改写、按领先原判断改写、再要求有多版本区分证据。每一行从初见时起逐个时点记录，先核对原始反馈能否容纳各意图，再逐期复核变更、退回和当前活跃数。
