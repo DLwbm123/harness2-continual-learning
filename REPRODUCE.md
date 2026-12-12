@@ -315,3 +315,7 @@ python3 phase55/measure.py
 ## 第 65 阶段的互斥意图组与返回顺序
 
 先按第 58 阶段获得源训练分区。运行 `python3 phase65/order.py`（PyArrow）。仅传 `runs/phase65/inputs.json` 与 `phase65/{experiment,exposure}.py` 到模型端的第 65 阶段目录。使用前述模型环境和依赖、`phase64/control.py` 包装器及不超过六小时的剩余时间。只重用早期源代码，此次重新获取所有状态。成功退出后复制数字输出和成本到本地 `runs/phase65`，运行 `python3 phase65/measure.py` 和 `python3 phase65/measure.py replay`。单独复核公开结果只需第二条。分组与首版队列随机数种子相同，阶段 70 预先登记了独立重排。
+
+## 第 66 阶段的成对辨别提示与回执修订
+
+模型端沿用第 58 阶段的匿名历史输入和第 60 阶段历史缓存，使用 `phase66/{writer,experiment}.py`，从空的提示簿开始。第 64 阶段的包装器按 4 小时和 160 MB 预估配置。只在确认成功后取回 `decisions.jsonl` 和 `complete.json`。禁止传出可能复述原始文本的 `private.json`。离线在 `runs/phase66` 下沿用第 58 阶段的评分端 `reference.json`。执行 `python3 phase66/measure.py`，或只复核已发布记录时运行 `python3 phase66/measure.py replay`。评分器从数字候选对、回执和后续版本重建启停和修订次数，不能从数字记录恢复提示原文。
