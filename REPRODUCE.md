@@ -169,3 +169,35 @@ python phase49/analyze.py
 ```
 
 请在新的隔离副本中执行上述命令，沿用原有时间和空间守卫。阶段 48 需第 47 阶段使用过的排重输入和清单，网络变动需要按公开文号核对。阶段 49 的输入完全由新随机域生成，语义模型只能访问本轮已到访站点的通告，未访问状态仅由事后的评分生成器使用。
+
+## 正文路由和两次自由生成
+
+阶段 50 与 51 使用阶段 47 的学习文档，按先前所有清单排重。公开重放只需 Python 标准库，不访问源站、模型、服务器或私有文件。
+
+```bash
+python3 phase50/analyze.py replay
+python3 phase51/analyze.py replay
+python3 audit/dependence.py 48 50
+```
+
+对于拥有相同权重和运行环境的独立副本，下列命令按先后顺序执行。阶段 50 需要第 45 和第 47 阶段的学习所得参数，阶段 51 还需要第 50 阶段保存的 `state.pt`。阶段 50 的主增量只由当前任务弱监督拟合。对照中使用旧的完整参数文件，但不读取旧评测决策表。阶段 51 用 3,385 份学习材料重建仅共享对照，各次自由调用和最终回答都没有词表限制。为避免漏传答案，采集目录与预测环境应相互隔离，模型只接收相应输入文件。沿用既有时间和容量保护。
+
+```bash
+set -e
+umask 077
+python phase50/check.py
+python phase50/collect.py runs/phase50
+cp runs/phase50/inputs.json runs/phase50/source.json phase50/
+python phase50/experiment.py
+test -s phase50/complete.json
+cp runs/phase50/labels.json phase50/
+python phase50/analyze.py
+python phase51/collect.py runs/phase51
+cp runs/phase51/inputs.json runs/phase51/source.json phase51/
+python phase51/experiment.py
+test -s phase51/complete.json
+cp runs/phase51/labels.json phase51/
+python phase51/analyze.py
+```
+
+`phase50/check.py` 在 CPU 上把隐式求解与双精度的显式设计矩阵比较，并检验了文档向量平移和打乱路由。实际推理还逐批验证输出请求顺序、同一正文的 token 边界和归一化的原生路由概率。阶段 51 的重放重新解析完整原生工具调用、检查别名和批次参数、复核每个工具的复用结果，重新计算交付数及学习前后的配对差。
