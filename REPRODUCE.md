@@ -311,3 +311,7 @@ python3 phase55/measure.py
 ## 第 64 阶段的长目录撤下与恢复
 
 计算侧准备阶段 58 的 inputs.json、第 60 阶段七块历史缓存和阶段 64 的 transfer.py、experiment.py。执行 `python phase64/experiment.py`，成功后把两个运行输出放回评分侧 runs/phase64，使用第 58 阶段的 reference.json，执行 `python3 phase64/measure.py`。短历史特征保留在计算侧。无原始数据复核用 `python3 phase64/measure.py replay`。每个时点的 gap 表示短请求正式选择前两名的近似分差。两次请求的总量和计时在 usage 字段内，恢复时已包括短请求，不重复累加。表中时间为各次前向调用及其分词之和，不含调用之间的分差排序、离线评测和训练更新。对二次调用的分批差异、早晚时点与成本估计，可用 `python3 phase64/audit.py` 复核。
+
+## 第 65 阶段的互斥意图组与返回顺序
+
+先按第 58 阶段获得源训练分区。运行 `python3 phase65/order.py`（PyArrow）。仅传 `runs/phase65/inputs.json` 与 `phase65/{experiment,exposure}.py` 到模型端的第 65 阶段目录。使用前述模型环境和依赖、`phase64/control.py` 包装器及不超过六小时的剩余时间。只重用早期源代码，此次重新获取所有状态。成功退出后复制数字输出和成本到本地 `runs/phase65`，运行 `python3 phase65/measure.py` 和 `python3 phase65/measure.py replay`。单独复核公开结果只需第二条。分组与首版队列随机数种子相同，阶段 70 预先登记了独立重排。
