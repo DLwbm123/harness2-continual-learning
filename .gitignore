@@ -2,3 +2,12 @@ __pycache__/
 .venv/
 .DS_Store
 runs/
+
+# Private execution outputs. Curated public rows belong under phase*/recorded/.
+/phase*/export/
+/phase*/*.pt
+/phase*/complete.json
+/phase*/read-*.json
+/phase*/actions.jsonl
+/phase*/decisions.jsonl
+/weights/
