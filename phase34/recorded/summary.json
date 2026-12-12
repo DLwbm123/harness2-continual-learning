@@ -1,0 +1,244 @@
+{
+ "overall": {
+  "n": 5760,
+  "correct": {
+   "local": 3055,
+   "broadcast": 3520,
+   "confirm": 3373,
+   "nearest": 3766,
+   "conditional": 3679,
+   "positive": 3608
+  },
+  "fixed": {
+   "local": 0,
+   "broadcast": 1716,
+   "confirm": 794,
+   "nearest": 1275,
+   "conditional": 880,
+   "positive": 1064
+  },
+  "harmed": {
+   "local": 0,
+   "broadcast": 1251,
+   "confirm": 476,
+   "nearest": 564,
+   "conditional": 256,
+   "positive": 511
+  }
+ },
+ "calls": 2304,
+ "model": {
+  "tokens_in": 205611,
+  "tokens_out": 33325,
+  "seconds": 1709.7674376191571,
+  "participation_ok": 2083,
+  "status_ok": 2304
+ },
+ "comparisons": {
+  "local": [
+   0.10833333333333334,
+   0.09565972222222222,
+   0.12100694444444444
+  ],
+  "nearest": [
+   -0.015104166666666667,
+   -0.03333333333333333,
+   0.003472222222222222
+  ]
+ },
+ "regime": {
+  "random": {
+   "n": 1440,
+   "correct": {
+    "local": 872,
+    "broadcast": 936,
+    "confirm": 930,
+    "nearest": 936,
+    "conditional": 890,
+    "positive": 848
+   },
+   "fixed": {
+    "local": 0,
+    "broadcast": 378,
+    "confirm": 180,
+    "nearest": 230,
+    "conditional": 104,
+    "positive": 150
+   },
+   "harmed": {
+    "local": 0,
+    "broadcast": 314,
+    "confirm": 122,
+    "nearest": 166,
+    "conditional": 86,
+    "positive": 174
+   }
+  },
+  "regroup": {
+   "n": 1440,
+   "correct": {
+    "local": 808,
+    "broadcast": 914,
+    "confirm": 876,
+    "nearest": 938,
+    "conditional": 892,
+    "positive": 912
+   },
+   "fixed": {
+    "local": 0,
+    "broadcast": 408,
+    "confirm": 182,
+    "nearest": 274,
+    "conditional": 142,
+    "positive": 220
+   },
+   "harmed": {
+    "local": 0,
+    "broadcast": 302,
+    "confirm": 114,
+    "nearest": 144,
+    "conditional": 58,
+    "positive": 116
+   }
+  },
+  "stable": {
+   "n": 2880,
+   "correct": {
+    "local": 1375,
+    "broadcast": 1670,
+    "confirm": 1567,
+    "nearest": 1892,
+    "conditional": 1897,
+    "positive": 1848
+   },
+   "fixed": {
+    "local": 0,
+    "broadcast": 930,
+    "confirm": 432,
+    "nearest": 771,
+    "conditional": 634,
+    "positive": 694
+   },
+   "harmed": {
+    "local": 0,
+    "broadcast": 635,
+    "confirm": 240,
+    "nearest": 254,
+    "conditional": 112,
+    "positive": 221
+   }
+  }
+ },
+ "changed": {
+  "False": {
+   "n": 3110,
+   "correct": {
+    "local": 3053,
+    "broadcast": 1802,
+    "confirm": 2577,
+    "nearest": 2489,
+    "conditional": 2797,
+    "positive": 2542
+   },
+   "fixed": {
+    "local": 0,
+    "broadcast": 0,
+    "confirm": 0,
+    "nearest": 0,
+    "conditional": 0,
+    "positive": 0
+   },
+   "harmed": {
+    "local": 0,
+    "broadcast": 1251,
+    "confirm": 476,
+    "nearest": 564,
+    "conditional": 256,
+    "positive": 511
+   }
+  },
+  "True": {
+   "n": 2650,
+   "correct": {
+    "local": 2,
+    "broadcast": 1718,
+    "confirm": 796,
+    "nearest": 1277,
+    "conditional": 882,
+    "positive": 1066
+   },
+   "fixed": {
+    "local": 0,
+    "broadcast": 1716,
+    "confirm": 794,
+    "nearest": 1275,
+    "conditional": 880,
+    "positive": 1064
+   },
+   "harmed": {
+    "local": 0,
+    "broadcast": 0,
+    "confirm": 0,
+    "nearest": 0,
+    "conditional": 0,
+    "positive": 0
+   }
+  }
+ },
+ "participates": {
+  "False": {
+   "n": 2764,
+   "correct": {
+    "local": 2712,
+    "broadcast": 1468,
+    "confirm": 2236,
+    "nearest": 2153,
+    "conditional": 2458,
+    "positive": 2204
+   },
+   "fixed": {
+    "local": 0,
+    "broadcast": 0,
+    "confirm": 0,
+    "nearest": 0,
+    "conditional": 0,
+    "positive": 0
+   },
+   "harmed": {
+    "local": 0,
+    "broadcast": 1244,
+    "confirm": 476,
+    "nearest": 559,
+    "conditional": 254,
+    "positive": 508
+   }
+  },
+  "True": {
+   "n": 2996,
+   "correct": {
+    "local": 343,
+    "broadcast": 2052,
+    "confirm": 1137,
+    "nearest": 1613,
+    "conditional": 1221,
+    "positive": 1404
+   },
+   "fixed": {
+    "local": 0,
+    "broadcast": 1716,
+    "confirm": 794,
+    "nearest": 1275,
+    "conditional": 880,
+    "positive": 1064
+   },
+   "harmed": {
+    "local": 0,
+    "broadcast": 7,
+    "confirm": 0,
+    "nearest": 5,
+    "conditional": 2,
+    "positive": 3
+   }
+  }
+ }
+}
