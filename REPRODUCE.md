@@ -64,3 +64,29 @@ python phase41/analyze.py
 ```
 
 重新运行产生的统计量位于各阶段的 `export/`。重放命令使用 `recorded/` 中的原始实验记录，二者应分开保存。
+
+## 随时间修订和多操作保持
+
+阶段 42 从阶段 40 读取训练结束时的 `identified-1728.pt` 和 `templates.json`，完全不读取其测试预测。阶段 43 的数据采集使用阶段 41 在 `runs/phase41` 下的原始输入；只将学习期能辨认的信号用于第二个操作。它还需阶段 32、33、41 的文号清单以排除重合。完成记录发布后，离线重放分别使用以下命令，前者会重建决策历史和实际数值，后者核对记录的分组、保持和区间。
+
+```bash
+python phase42/analyze.py replay
+python3 phase43/analyze.py replay
+```
+
+重新运行请使用新的受控目录，先按上节产生阶段 40 的学习增量。阶段 43 的时间限制从采集开始，数据库参考类型和日期字段的评分必须等所有训练和预测成功退出后才执行。
+
+```bash
+set -e
+umask 077
+python phase42/experiment.py
+python phase42/analyze.py
+python phase43/collect.py runs/phase43 runs/phase41
+cp runs/phase43/inputs.json phase43/inputs.json
+python phase43/experiment.py
+test -s phase43/complete.json
+cp runs/phase43/labels.json phase43/labels.json
+python phase43/analyze.py
+```
+
+阶段 43 的历史状态按 float32 未压缩张量统计，含每个方向使用的所有 128 个专家位置。全量回放按保留的设计矩阵和目标统计。它们不等同于压缩后磁盘文件大小，也不能用来替代整个进程的显存峰值。比较组共享一次来源预填充。实际复核主方法时可移除全量回放对照及其缓存。
