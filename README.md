@@ -1,5 +1,7 @@
 # Harness² 持续学习实验
 
+[新系列 · 规则修订和知识巩固](CONSOLIDATION.md)
+
 本项目从 Google Research 的 [Harness²](https://github.com/google-research/harness2/tree/6868817518876de8fd170c6a8354daca273b6191) 出发，研究本地模型怎样在连续请求之间保留可执行的修复、决定修订影响哪些工作区，以及如何通过弱监督学习可安装的模型参数。早期实验使用冻结模型，后续实验在只读 MoE 上训练输出增量。原始 Harness² 仓库与本仓库分开维护。
 
 [本轮研究结论](STUDY.md) · [最终对照](phase52/RESULTS.md) · [三段调用记录](phase52/CASES.md) · [用时与存储](RESOURCES.md) · [复核指南](REPRODUCE.md) · [相关研究和证据边界](SCOPE.md) · [数据与措辞诊断](audit/README.md)
@@ -249,3 +251,7 @@ python phase1/evaluate.py runs/reproduction-01
 ## 第五十二阶段 · 让模型从一个入口选择操作，在独立上下文里汇总
 
 564 份新文档组成 141 组。三个操作安装完毕后，原流程答对 96/423，单入口配合隔离答复达到 293/423。旧问题从 210/282 保持在 210/282，逐题成败未变。仅共享表示达到 306/423，原生路由的额外优势未得到支持。本轮按预设目标停止。[预注册](phase52/README.md) · [四组对照和错误来源](phase52/RESULTS.md) · [交互实例](phase52/CASES.md)
+
+## 第五十三阶段 · 单版历史是否导致规则僵化
+
+固定规则历史使原表述下应改判的 384 对从 108 对全对升至 208 对。改写后本应保持的 384 对从 344 对降至 205 对。原先预想的单版规则僵化没有得到支持，措辞依赖值得检验。[设计](phase53/README.md) · [结果](phase53/RESULTS.md)

@@ -225,3 +225,33 @@ test -s phase52/complete.json
 cp runs/phase52/labels.json phase52/
 python phase52/analyze.py
 ```
+
+## 阶段 53、54 的修订诊断
+
+在项目根目录用 Python 3.12 执行。只依赖标准库。阶段 53 和 54 使用全新模拟流。推理端输入生成和事后评价在同一公开代码库内，隔离依靠调用顺序。仅训练函数访问历史记录的目标。未把测试标签传给特征提取器或用于选择参数。重放程序从种子恢复分组、两版答案和所有配对区间。
+
+```bash
+python3 phase53/analyze.py replay
+python3 phase54/evaluate.py replay
+```
+
+若需要从模型重算，请另建工作副本并按本文件前部说明准备环境。保留此前各阶段脚本，权重为同一只读本地 FP8 模型。执行下列一阶段命令需要遵守本机的资源要求。保持单卡，阶段之间不并行。生成器不依赖网络。程序会在对应阶段目录写入状态和输出。只有进程成功退出后才将两个输出移到该阶段的离线评分目录。分析会写入 recorded，故请在隔离的副本中操作。
+
+```bash
+set -e
+umask 077
+for n in 53 54
+do
+    mkdir -p "runs/phase$n"
+    python "phase$n/experiment.py"
+    cp "phase$n/complete.json" "phase$n/decisions.jsonl" "runs/phase$n/"
+    if test "$n" = 53
+    then
+        python phase53/analyze.py
+    else
+        python phase54/evaluate.py
+    fi
+done
+```
+
+不同版本的底层内核、舍入和批次可能影响相近词元的排序。离线一致性仅验证保存的模型判断如何对应到报告中的结论。
