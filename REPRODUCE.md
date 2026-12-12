@@ -307,3 +307,7 @@ python3 phase55/measure.py
 ## 第 63 阶段的可区分分组
 
 用 `python3 phase63/rank.py` 以精确有理数复核组数与秩，`python3 phase63/measure.py replay` 重算多时间点配对结果。计算侧依赖第 58 阶段输入和第 60 阶段七个历史块。执行 `python phase63/experiment.py`，成功后移动两个输出到评分侧 runs/phase63，使用阶段 58 的 reference.json，再运行 `python3 phase63/measure.py`。同一开发请求的 attempts 按时间排序，每一次记录均有以前后两张表评价的一次语义回答。分组条件是历史队列序列完全相同，矩阵秩没有用于算法选择。
+
+## 第 64 阶段的长目录撤下与恢复
+
+计算侧准备阶段 58 的 inputs.json、第 60 阶段七块历史缓存和阶段 64 的 transfer.py、experiment.py。执行 `python phase64/experiment.py`，成功后把两个运行输出放回评分侧 runs/phase64，使用第 58 阶段的 reference.json，执行 `python3 phase64/measure.py`。短历史特征保留在计算侧。无原始数据复核用 `python3 phase64/measure.py replay`。每个时点的 gap 表示短请求正式选择前两名的近似分差。两次请求的总量和计时在 usage 字段内，恢复时已包括短请求，不重复累加。表中时间为各次前向调用及其分词之和，不含调用之间的分差排序、离线评测和训练更新。对二次调用的分批差异、早晚时点与成本估计，可用 `python3 phase64/audit.py` 复核。
