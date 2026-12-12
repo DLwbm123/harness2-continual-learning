@@ -255,3 +255,17 @@ done
 ```
 
 不同版本的底层内核、舍入和批次可能影响相近词元的排序。离线一致性仅验证保存的模型判断如何对应到报告中的结论。
+
+## 第 55 阶段的外部规则转换
+
+从根目录执行 `python3 phase55/measure.py replay`。一份通知的四个执行共享转换，脚本要求同一通知的原始生成一致，逐行解析，核对程序执行输出，再重算每个工作区的成对判断。有效性、语义恢复和最终记录判断是三个不同层次。
+
+若需在独立工作副本重新计算，先以相同配置运行第 54 阶段，保留其 `state.pt` 中的 ordinary 向量。然后执行下列命令。
+
+```bash
+set -e
+mkdir -p runs/phase55
+python phase55/experiment.py
+cp phase55/decisions.jsonl phase55/complete.json runs/phase55/
+python3 phase55/measure.py
+```
