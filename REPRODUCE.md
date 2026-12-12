@@ -373,3 +373,7 @@ python3 phase55/measure.py
 ## 第 86 阶段的按前缀合并工作区
 
 用 experiment.py、plan86.py、ablate.py 和 compile86.py 读取第 84 阶段的私有训练张量与原输入，不重新计算原历史，另外重跑三个首顺序做整模型核对。模型侧需保留第 84 阶段代码及其依赖。最多四小时，预估 180 MB。评分需第 84 阶段公开预测及第 58 阶段的匿名参考。完整退出后运行 `python3 phase86/assess.py`，需要从公开数字独立复核时用 `python3 phase86/assess.py replay`。复核包括从冻结代号和历史写入地址独立恢复前缀检验。
+
+## 第 78 阶段的去掉结构化提示后的对话重放
+
+用 experiment.py、clocks.py、spec78.py 及第 71 阶段的输入和依赖。追问位置仅用于独立的特权对照。六小时、预估 200 MB。取回数字记录后 `python3 phase78/assess.py`，复核已发布数据只需 `python3 phase78/assess.py replay` 和第 71 阶段匿名结果。由原语料衍生的记录适用 [CC BY-SA 4.0](phase78/recorded/NOTICE.md)。
