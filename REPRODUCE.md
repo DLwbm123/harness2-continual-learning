@@ -201,3 +201,27 @@ python phase51/analyze.py
 ```
 
 `phase50/check.py` 在 CPU 上把隐式求解与双精度的显式设计矩阵比较，并检验了文档向量平移和打乱路由。实际推理还逐批验证输出请求顺序、同一正文的 token 边界和归一化的原生路由概率。阶段 51 的重放重新解析完整原生工具调用、检查别名和批次参数、复核每个工具的复用结果，重新计算交付数及学习前后的配对差。
+
+## 工具入口与答复隔离
+
+阶段 52 的新验证复用与第 51 阶段相同的三个历史参数文件，额外按照第 50 阶段的推导重建共享和正文均值两组。统一的旧问题和别名保存在逐请求记录中。以下复核只需要标准库。
+
+```bash
+python3 phase52/analyze.py replay
+python3 phase52/trace.py
+```
+
+复核程序根据清单重建各次工具目录，分别解析多函数与单函数的原始输出，确认同一操作返回的判断逐项一致，再计算只能提交一项数字的严格结果。每个问题下的全部方法、阶段在同一个月组内，差中之差比较加入第三个操作时新旧交互流程各自的变化。说明和次序在同批次内固定，不同批次会改变。
+
+从源站重建时需要前轮临时输入以排重，以及阶段 47 的训练用记录。推理与评分遵循此前的隔离和资源上限。
+
+```bash
+set -e
+umask 077
+python phase52/collect.py runs/phase52
+cp runs/phase52/inputs.json runs/phase52/source.json phase52/
+python phase52/experiment.py
+test -s phase52/complete.json
+cp runs/phase52/labels.json phase52/
+python phase52/analyze.py
+```
