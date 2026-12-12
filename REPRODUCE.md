@@ -331,3 +331,7 @@ python3 phase55/measure.py
 ## 第 69 阶段的第二语料双条件复核
 
 本地在有 PyArrow 的解释器执行 `python3 phase69/multisource.py`。获取固定的 plus 训练和验证分区，额外的领域映射已写入 `multidata.py` 并附来源。按 `start` 记录的首次获取时间起八小时内运行。仅将构造的 `inputs.json` 和 `phase69/{experiment,multiview}.py` 传到模型侧，按 450 MB 与阶段 64 守卫设置。沿用旧代码，不用旧语料或旧拟合状态。评分端保留 `reference.json` 和原始分区。成功退出后只读取数字记录及成本，用 `python3 phase69/measure.py` 评分。公开记录可独立运行 `python3 phase69/measure.py replay`。
+
+## 第 70 阶段的分组独立重排与准确率差估计
+
+用公开阶段 58 数字记录，在准备侧运行 `python3 phase70/material.py`，只给运行侧发送构造的 `inputs.json` 和 `phase70/{sequence,experiment}.py`。复用阶段 60 的长请求缓存和阶段 65 的算法组件，重置全部拟合状态。以 150 MB 和 4 小时预算运行阶段 64 的守卫。返回两个数字文件后运行 `python3 phase70/measure.py` 或复核时 `python3 phase70/measure.py replay`，均依赖阶段 65 的匿名记录。`python3 phase70/check.py` 做条件期望恒等式验证，`python3 phase70/diagnose.py` 区分控制流不同选择的类型。
