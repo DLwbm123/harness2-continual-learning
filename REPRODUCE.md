@@ -341,3 +341,7 @@ python3 phase55/measure.py
 获取 Google SGD 训练数据时需显式设置有效 HTTPS_PROXY，将 NO_PROXY 和 no_proxy 留空。执行 `python3 phase71/source.py`，按固定版本只读训练分区，生成 inputs.json 与独立 reference.json。服务器仅接收前者和 `phase71` 下的 `experiment.py`、`intervals.py`、`layout.py`，复用第 60 阶段及其依赖。不要把历史用户状态或开发未来回执加入输入。用 `python3 phase71/example.py` 可在合成例子上核验生存权重。运行结束后将 decisions.jsonl、complete.json 放到 runs/phase71，执行 `python3 phase71/measure.py`，或用 `python3 phase71/measure.py replay` 从数字记录独立复核。发布的数字衍生记录适用 [CC BY-SA 4.0](phase71/recorded/NOTICE.md)。
 
 另可运行 `python3 phase71/diagnose.py`，用匿名记录检查旧回执的时间边界、首次出错方向和交付时点。若已在本地制备语料，追加 `with-input` 可排查短输入逐字重复。
+
+## 第 75 阶段的批次重算
+
+顺序先于 73、74 以及任何后续服务迁移检验。执行 `python3 phase75/make_inputs.py`，只传输 runs/phase75/inputs.json 及 `experiment.py`、`packing.py`、`design.py` 至对应工作目录。依赖第 58 阶段输入、第 60 阶段缓存、第 65、70 阶段和它们的依赖。第 70 阶段的 experiment.py 需保留在自己的目录，不能和本轮入口混合。原始张量仅在 GPU 进程内生效。将本轮匿名数字预测与计费文件置于 runs/phase75 后执行 `python3 phase75/measure.py`。已有公开数据可以直接 `python3 phase75/measure.py replay`，对照 65、70 的原始词元和重排。
