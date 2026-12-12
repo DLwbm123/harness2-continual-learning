@@ -23,3 +23,5 @@ runs/
 /phase*/shared.pt
 
 /phase*/source.json
+
+/phase*/private.json
