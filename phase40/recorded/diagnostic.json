@@ -1,0 +1,51 @@
+{
+  "transitions": {
+    "memory": {
+      "fixed_by_dual": 533,
+      "broken_by_dual": 277,
+      "different_sites": 446
+    },
+    "adapter": {
+      "fixed_by_dual": 40,
+      "broken_by_dual": 44,
+      "different_sites": 42
+    },
+    "recent": {
+      "fixed_by_dual": 1093,
+      "broken_by_dual": 1178,
+      "different_sites": 1152
+    },
+    "shared": {
+      "fixed_by_dual": 302,
+      "broken_by_dual": 210,
+      "different_sites": 271
+    },
+    "oracle_seen": {
+      "fixed_by_dual": 185,
+      "broken_by_dual": 235,
+      "different_sites": 217
+    }
+  },
+  "observed_scope_oracle": {
+    "all": {
+      "n": 34560,
+      "correct": 24245,
+      "dual": 24195
+    },
+    "stable": {
+      "n": 17280,
+      "correct": 13059,
+      "dual": 13021
+    },
+    "regroup": {
+      "n": 8640,
+      "correct": 6102,
+      "dual": 6112
+    },
+    "random": {
+      "n": 8640,
+      "correct": 5084,
+      "dual": 5062
+    }
+  }
+}

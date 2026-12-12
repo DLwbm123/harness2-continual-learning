@@ -1,0 +1,1526 @@
+{
+  "total": {
+    "n": 34560,
+    "changed": 15574,
+    "correct": {
+      "local": 18584,
+      "broadcast": 20926,
+      "confirm": 20003,
+      "nearest": 22318,
+      "conditional": 21604,
+      "positive": 21579,
+      "recent": 24280,
+      "frozen": 23869,
+      "adapter": 24199,
+      "memory": 23939,
+      "dual": 24195,
+      "shared": 24103
+    },
+    "help": {
+      "local": 0,
+      "broadcast": 9639,
+      "confirm": 4444,
+      "nearest": 7472,
+      "conditional": 5174,
+      "positive": 6192,
+      "recent": 7434,
+      "frozen": 7139,
+      "adapter": 7339,
+      "memory": 7215,
+      "dual": 7337,
+      "shared": 7296
+    },
+    "harm": {
+      "local": 0,
+      "broadcast": 7297,
+      "confirm": 3025,
+      "nearest": 3738,
+      "conditional": 2154,
+      "positive": 3197,
+      "recent": 1738,
+      "frozen": 1854,
+      "adapter": 1724,
+      "memory": 1860,
+      "dual": 1726,
+      "shared": 1777
+    }
+  },
+  "calls": {
+    "n": 13824,
+    "matched": 6720,
+    "status_ok": 13736,
+    "frozen": {
+      "n": 13824,
+      "correct": 11855,
+      "fp": 1797,
+      "fn": 172
+    },
+    "adapter": {
+      "n": 13824,
+      "correct": 12959,
+      "fp": 420,
+      "fn": 445
+    },
+    "memory": {
+      "n": 13824,
+      "correct": 12410,
+      "fp": 1285,
+      "fn": 129
+    },
+    "dual": {
+      "n": 13824,
+      "correct": 13068,
+      "fp": 311,
+      "fn": 445
+    },
+    "shared": {
+      "n": 13824,
+      "correct": 12885,
+      "fp": 668,
+      "fn": 271
+    },
+    "json_flag": {
+      "n": 13824,
+      "correct": 11847,
+      "fp": 1804,
+      "fn": 173
+    }
+  },
+  "cost": {
+    "source": {
+      "n": 1728,
+      "supervised": 1415,
+      "nin": 158331,
+      "extra_input": 129868,
+      "templates": 18
+    },
+    "updates": [
+      {
+        "at": 864,
+        "labels": 716,
+        "positive": 402,
+        "steps": 288
+      },
+      {
+        "at": 1728,
+        "labels": 1415,
+        "positive": 786,
+        "steps": 576
+      }
+    ],
+    "shared": {
+      "rows": 2830,
+      "columns": 2048,
+      "lambda": 40.49073028564453,
+      "active": 18,
+      "mean_abs_residual": 0.08340702205896378
+    },
+    "one_pass_input": 1275720,
+    "unmatched_input": 658254,
+    "seconds": 871.9039585590363,
+    "peak": 51377850880,
+    "streams": 144,
+    "visits": 13824,
+    "templates": 6720,
+    "nin": 1206600,
+    "nout": 199900
+  },
+  "domain": {
+    "ledger": {
+      "n": 11520,
+      "changed": 5178,
+      "correct": {
+        "local": 6122,
+        "broadcast": 6654,
+        "confirm": 6434,
+        "nearest": 7480,
+        "conditional": 7107,
+        "positive": 7076,
+        "recent": 7787,
+        "frozen": 7771,
+        "adapter": 7882,
+        "memory": 7805,
+        "dual": 7882,
+        "shared": 7866
+      },
+      "help": {
+        "local": 0,
+        "broadcast": 3217,
+        "confirm": 1446,
+        "nearest": 2529,
+        "conditional": 1572,
+        "positive": 1851,
+        "recent": 2312,
+        "frozen": 2296,
+        "adapter": 2356,
+        "memory": 2328,
+        "dual": 2356,
+        "shared": 2352
+      },
+      "harm": {
+        "local": 0,
+        "broadcast": 2685,
+        "confirm": 1134,
+        "nearest": 1171,
+        "conditional": 587,
+        "positive": 897,
+        "recent": 647,
+        "frozen": 647,
+        "adapter": 596,
+        "memory": 645,
+        "dual": 596,
+        "shared": 608
+      }
+    },
+    "support": {
+      "n": 11520,
+      "changed": 5184,
+      "correct": {
+        "local": 6357,
+        "broadcast": 7255,
+        "confirm": 6961,
+        "nearest": 7501,
+        "conditional": 7428,
+        "positive": 7343,
+        "recent": 8450,
+        "frozen": 8292,
+        "adapter": 8398,
+        "memory": 8322,
+        "dual": 8396,
+        "shared": 8337
+      },
+      "help": {
+        "local": 0,
+        "broadcast": 3265,
+        "confirm": 1544,
+        "nearest": 2513,
+        "conditional": 1883,
+        "positive": 2227,
+        "recent": 2609,
+        "frozen": 2507,
+        "adapter": 2553,
+        "memory": 2529,
+        "dual": 2555,
+        "shared": 2518
+      },
+      "harm": {
+        "local": 0,
+        "broadcast": 2367,
+        "confirm": 940,
+        "nearest": 1369,
+        "conditional": 812,
+        "positive": 1241,
+        "recent": 516,
+        "frozen": 572,
+        "adapter": 512,
+        "memory": 564,
+        "dual": 516,
+        "shared": 538
+      }
+    },
+    "warehouse": {
+      "n": 11520,
+      "changed": 5212,
+      "correct": {
+        "local": 6105,
+        "broadcast": 7017,
+        "confirm": 6608,
+        "nearest": 7337,
+        "conditional": 7069,
+        "positive": 7160,
+        "recent": 8043,
+        "frozen": 7806,
+        "adapter": 7919,
+        "memory": 7812,
+        "dual": 7917,
+        "shared": 7900
+      },
+      "help": {
+        "local": 0,
+        "broadcast": 3157,
+        "confirm": 1454,
+        "nearest": 2430,
+        "conditional": 1719,
+        "positive": 2114,
+        "recent": 2513,
+        "frozen": 2336,
+        "adapter": 2430,
+        "memory": 2358,
+        "dual": 2426,
+        "shared": 2426
+      },
+      "harm": {
+        "local": 0,
+        "broadcast": 2245,
+        "confirm": 951,
+        "nearest": 1198,
+        "conditional": 755,
+        "positive": 1059,
+        "recent": 575,
+        "frozen": 635,
+        "adapter": 616,
+        "memory": 651,
+        "dual": 614,
+        "shared": 631
+      }
+    }
+  },
+  "kind": {
+    "random": {
+      "n": 8640,
+      "changed": 3544,
+      "correct": {
+        "local": 5087,
+        "broadcast": 5154,
+        "confirm": 5207,
+        "nearest": 5070,
+        "conditional": 5072,
+        "positive": 4988,
+        "recent": 5105,
+        "frozen": 5034,
+        "adapter": 5050,
+        "memory": 5038,
+        "dual": 5062,
+        "shared": 5076
+      },
+      "help": {
+        "local": 0,
+        "broadcast": 2279,
+        "confirm": 1088,
+        "nearest": 1493,
+        "conditional": 833,
+        "positive": 1145,
+        "recent": 1010,
+        "frozen": 955,
+        "adapter": 941,
+        "memory": 963,
+        "dual": 951,
+        "shared": 977
+      },
+      "harm": {
+        "local": 0,
+        "broadcast": 2212,
+        "confirm": 968,
+        "nearest": 1510,
+        "conditional": 848,
+        "positive": 1244,
+        "recent": 992,
+        "frozen": 1008,
+        "adapter": 978,
+        "memory": 1012,
+        "dual": 976,
+        "shared": 988
+      }
+    },
+    "regroup": {
+      "n": 8640,
+      "changed": 4108,
+      "correct": {
+        "local": 4512,
+        "broadcast": 5404,
+        "confirm": 5052,
+        "nearest": 5562,
+        "conditional": 4982,
+        "positive": 5098,
+        "recent": 6076,
+        "frozen": 5960,
+        "adapter": 6120,
+        "memory": 5986,
+        "dual": 6112,
+        "shared": 6019
+      },
+      "help": {
+        "local": 0,
+        "broadcast": 2576,
+        "confirm": 1198,
+        "nearest": 1876,
+        "conditional": 1014,
+        "positive": 1404,
+        "recent": 1918,
+        "frozen": 1854,
+        "adapter": 1956,
+        "memory": 1886,
+        "dual": 1952,
+        "shared": 1895
+      },
+      "harm": {
+        "local": 0,
+        "broadcast": 1684,
+        "confirm": 658,
+        "nearest": 826,
+        "conditional": 544,
+        "positive": 818,
+        "recent": 354,
+        "frozen": 406,
+        "adapter": 348,
+        "memory": 412,
+        "dual": 352,
+        "shared": 388
+      }
+    },
+    "stable": {
+      "n": 17280,
+      "changed": 7922,
+      "correct": {
+        "local": 8985,
+        "broadcast": 10368,
+        "confirm": 9744,
+        "nearest": 11686,
+        "conditional": 11550,
+        "positive": 11493,
+        "recent": 13099,
+        "frozen": 12875,
+        "adapter": 13029,
+        "memory": 12915,
+        "dual": 13021,
+        "shared": 13008
+      },
+      "help": {
+        "local": 0,
+        "broadcast": 4784,
+        "confirm": 2158,
+        "nearest": 4103,
+        "conditional": 3327,
+        "positive": 3643,
+        "recent": 4506,
+        "frozen": 4330,
+        "adapter": 4442,
+        "memory": 4366,
+        "dual": 4434,
+        "shared": 4424
+      },
+      "harm": {
+        "local": 0,
+        "broadcast": 3401,
+        "confirm": 1399,
+        "nearest": 1402,
+        "conditional": 762,
+        "positive": 1135,
+        "recent": 392,
+        "frozen": 440,
+        "adapter": 398,
+        "memory": 436,
+        "dual": 398,
+        "shared": 401
+      }
+    }
+  },
+  "form": {
+    "0": {
+      "n": 5760,
+      "changed": 2504,
+      "correct": {
+        "local": 3192,
+        "broadcast": 3464,
+        "confirm": 3294,
+        "nearest": 3868,
+        "conditional": 3717,
+        "positive": 3689,
+        "recent": 4107,
+        "frozen": 4052,
+        "adapter": 4090,
+        "memory": 4084,
+        "dual": 4084,
+        "shared": 4084
+      },
+      "help": {
+        "local": 0,
+        "broadcast": 1647,
+        "confirm": 749,
+        "nearest": 1254,
+        "conditional": 775,
+        "positive": 921,
+        "recent": 1245,
+        "frozen": 1186,
+        "adapter": 1220,
+        "memory": 1218,
+        "dual": 1218,
+        "shared": 1218
+      },
+      "harm": {
+        "local": 0,
+        "broadcast": 1375,
+        "confirm": 647,
+        "nearest": 578,
+        "conditional": 250,
+        "positive": 424,
+        "recent": 330,
+        "frozen": 326,
+        "adapter": 322,
+        "memory": 326,
+        "dual": 326,
+        "shared": 326
+      }
+    },
+    "1": {
+      "n": 5760,
+      "changed": 2772,
+      "correct": {
+        "local": 2934,
+        "broadcast": 3519,
+        "confirm": 3202,
+        "nearest": 4112,
+        "conditional": 3817,
+        "positive": 3807,
+        "recent": 4053,
+        "frozen": 4047,
+        "adapter": 4047,
+        "memory": 4047,
+        "dual": 4047,
+        "shared": 4047
+      },
+      "help": {
+        "local": 0,
+        "broadcast": 2002,
+        "confirm": 864,
+        "nearest": 1607,
+        "conditional": 1030,
+        "positive": 1128,
+        "recent": 1390,
+        "frozen": 1380,
+        "adapter": 1380,
+        "memory": 1380,
+        "dual": 1380,
+        "shared": 1380
+      },
+      "harm": {
+        "local": 0,
+        "broadcast": 1417,
+        "confirm": 596,
+        "nearest": 429,
+        "conditional": 147,
+        "positive": 255,
+        "recent": 271,
+        "frozen": 267,
+        "adapter": 267,
+        "memory": 267,
+        "dual": 267,
+        "shared": 267
+      }
+    },
+    "2": {
+      "n": 5760,
+      "changed": 2648,
+      "correct": {
+        "local": 3056,
+        "broadcast": 3587,
+        "confirm": 3390,
+        "nearest": 3671,
+        "conditional": 3491,
+        "positive": 3556,
+        "recent": 3998,
+        "frozen": 3906,
+        "adapter": 3942,
+        "memory": 3944,
+        "dual": 3944,
+        "shared": 3944
+      },
+      "help": {
+        "local": 0,
+        "broadcast": 1610,
+        "confirm": 785,
+        "nearest": 1203,
+        "conditional": 790,
+        "positive": 1077,
+        "recent": 1235,
+        "frozen": 1152,
+        "adapter": 1196,
+        "memory": 1196,
+        "dual": 1196,
+        "shared": 1196
+      },
+      "harm": {
+        "local": 0,
+        "broadcast": 1079,
+        "confirm": 451,
+        "nearest": 588,
+        "conditional": 355,
+        "positive": 577,
+        "recent": 293,
+        "frozen": 302,
+        "adapter": 310,
+        "memory": 308,
+        "dual": 308,
+        "shared": 308
+      }
+    },
+    "4": {
+      "n": 5760,
+      "changed": 2470,
+      "correct": {
+        "local": 3241,
+        "broadcast": 3487,
+        "confirm": 3392,
+        "nearest": 3813,
+        "conditional": 3779,
+        "positive": 3691,
+        "recent": 4072,
+        "frozen": 4078,
+        "adapter": 4106,
+        "memory": 4078,
+        "dual": 4106,
+        "shared": 4114
+      },
+      "help": {
+        "local": 0,
+        "broadcast": 1660,
+        "confirm": 776,
+        "nearest": 1236,
+        "conditional": 798,
+        "positive": 908,
+        "recent": 1131,
+        "frozen": 1113,
+        "adapter": 1125,
+        "memory": 1113,
+        "dual": 1125,
+        "shared": 1131
+      },
+      "harm": {
+        "local": 0,
+        "broadcast": 1414,
+        "confirm": 625,
+        "nearest": 664,
+        "conditional": 260,
+        "positive": 458,
+        "recent": 300,
+        "frozen": 276,
+        "adapter": 260,
+        "memory": 276,
+        "dual": 260,
+        "shared": 258
+      }
+    },
+    "5": {
+      "n": 5760,
+      "changed": 2514,
+      "correct": {
+        "local": 3142,
+        "broadcast": 3402,
+        "confirm": 3335,
+        "nearest": 3431,
+        "conditional": 3368,
+        "positive": 3393,
+        "recent": 3930,
+        "frozen": 3862,
+        "adapter": 3957,
+        "memory": 3862,
+        "dual": 3957,
+        "shared": 3955
+      },
+      "help": {
+        "local": 0,
+        "broadcast": 1341,
+        "confirm": 599,
+        "nearest": 986,
+        "conditional": 653,
+        "positive": 859,
+        "recent": 1073,
+        "frozen": 1020,
+        "adapter": 1070,
+        "memory": 1020,
+        "dual": 1070,
+        "shared": 1070
+      },
+      "harm": {
+        "local": 0,
+        "broadcast": 1081,
+        "confirm": 406,
+        "nearest": 697,
+        "conditional": 427,
+        "positive": 608,
+        "recent": 285,
+        "frozen": 300,
+        "adapter": 255,
+        "memory": 300,
+        "dual": 255,
+        "shared": 257
+      }
+    },
+    "6": {
+      "n": 5760,
+      "changed": 2666,
+      "correct": {
+        "local": 3019,
+        "broadcast": 3467,
+        "confirm": 3390,
+        "nearest": 3423,
+        "conditional": 3432,
+        "positive": 3443,
+        "recent": 4120,
+        "frozen": 3924,
+        "adapter": 4057,
+        "memory": 3924,
+        "dual": 4057,
+        "shared": 3959
+      },
+      "help": {
+        "local": 0,
+        "broadcast": 1379,
+        "confirm": 671,
+        "nearest": 1186,
+        "conditional": 1128,
+        "positive": 1299,
+        "recent": 1360,
+        "frozen": 1288,
+        "adapter": 1348,
+        "memory": 1288,
+        "dual": 1348,
+        "shared": 1301
+      },
+      "harm": {
+        "local": 0,
+        "broadcast": 931,
+        "confirm": 300,
+        "nearest": 782,
+        "conditional": 715,
+        "positive": 875,
+        "recent": 259,
+        "frozen": 383,
+        "adapter": 310,
+        "memory": 383,
+        "dual": 310,
+        "shared": 361
+      }
+    }
+  },
+  "early": {
+    "False": {
+      "n": 24182,
+      "changed": 10548,
+      "correct": {
+        "local": 13320,
+        "broadcast": 15256,
+        "confirm": 14557,
+        "nearest": 16875,
+        "conditional": 16166,
+        "positive": 16123,
+        "recent": 19016,
+        "frozen": 18488,
+        "adapter": 18733,
+        "memory": 18550,
+        "dual": 18737,
+        "shared": 18694
+      },
+      "help": {
+        "local": 0,
+        "broadcast": 8556,
+        "confirm": 4174,
+        "nearest": 6913,
+        "conditional": 4720,
+        "positive": 5648,
+        "recent": 7434,
+        "frozen": 6915,
+        "adapter": 7059,
+        "memory": 6985,
+        "dual": 7069,
+        "shared": 7055
+      },
+      "harm": {
+        "local": 0,
+        "broadcast": 6620,
+        "confirm": 2937,
+        "nearest": 3358,
+        "conditional": 1874,
+        "positive": 2845,
+        "recent": 1738,
+        "frozen": 1747,
+        "adapter": 1646,
+        "memory": 1755,
+        "dual": 1652,
+        "shared": 1681
+      }
+    },
+    "True": {
+      "n": 10378,
+      "changed": 5026,
+      "correct": {
+        "local": 5264,
+        "broadcast": 5670,
+        "confirm": 5446,
+        "nearest": 5443,
+        "conditional": 5438,
+        "positive": 5456,
+        "recent": 5264,
+        "frozen": 5381,
+        "adapter": 5466,
+        "memory": 5389,
+        "dual": 5458,
+        "shared": 5409
+      },
+      "help": {
+        "local": 0,
+        "broadcast": 1083,
+        "confirm": 270,
+        "nearest": 559,
+        "conditional": 454,
+        "positive": 544,
+        "recent": 0,
+        "frozen": 224,
+        "adapter": 280,
+        "memory": 230,
+        "dual": 268,
+        "shared": 241
+      },
+      "harm": {
+        "local": 0,
+        "broadcast": 677,
+        "confirm": 88,
+        "nearest": 380,
+        "conditional": 280,
+        "positive": 352,
+        "recent": 0,
+        "frozen": 107,
+        "adapter": 78,
+        "memory": 105,
+        "dual": 74,
+        "shared": 96
+      }
+    }
+  },
+  "changed": {
+    "False": {
+      "n": 18986,
+      "changed": 0,
+      "correct": {
+        "local": 18538,
+        "broadcast": 11269,
+        "confirm": 15523,
+        "nearest": 14818,
+        "conditional": 16400,
+        "positive": 15359,
+        "recent": 16804,
+        "frozen": 16700,
+        "adapter": 16820,
+        "memory": 16694,
+        "dual": 16818,
+        "shared": 16775
+      },
+      "help": {
+        "local": 0,
+        "broadcast": 22,
+        "confirm": 10,
+        "nearest": 16,
+        "conditional": 14,
+        "positive": 16,
+        "recent": 4,
+        "frozen": 16,
+        "adapter": 6,
+        "memory": 16,
+        "dual": 6,
+        "shared": 14
+      },
+      "harm": {
+        "local": 0,
+        "broadcast": 7291,
+        "confirm": 3025,
+        "nearest": 3736,
+        "conditional": 2152,
+        "positive": 3195,
+        "recent": 1738,
+        "frozen": 1854,
+        "adapter": 1724,
+        "memory": 1860,
+        "dual": 1726,
+        "shared": 1777
+      }
+    },
+    "True": {
+      "n": 15574,
+      "changed": 15574,
+      "correct": {
+        "local": 46,
+        "broadcast": 9657,
+        "confirm": 4480,
+        "nearest": 7500,
+        "conditional": 5204,
+        "positive": 6220,
+        "recent": 7476,
+        "frozen": 7169,
+        "adapter": 7379,
+        "memory": 7245,
+        "dual": 7377,
+        "shared": 7328
+      },
+      "help": {
+        "local": 0,
+        "broadcast": 9617,
+        "confirm": 4434,
+        "nearest": 7456,
+        "conditional": 5160,
+        "positive": 6176,
+        "recent": 7430,
+        "frozen": 7123,
+        "adapter": 7333,
+        "memory": 7199,
+        "dual": 7331,
+        "shared": 7282
+      },
+      "harm": {
+        "local": 0,
+        "broadcast": 6,
+        "confirm": 0,
+        "nearest": 2,
+        "conditional": 2,
+        "positive": 2,
+        "recent": 0,
+        "frozen": 0,
+        "adapter": 0,
+        "memory": 0,
+        "dual": 0,
+        "shared": 0
+      }
+    }
+  },
+  "extraction": {
+    "0": {
+      "n": 2304,
+      "matched": 2158,
+      "status_ok": 2304,
+      "frozen": {
+        "n": 2304,
+        "correct": 2126,
+        "fp": 178,
+        "fn": 0
+      },
+      "adapter": {
+        "n": 2304,
+        "correct": 2287,
+        "fp": 17,
+        "fn": 0
+      },
+      "memory": {
+        "n": 2304,
+        "correct": 2304,
+        "fp": 0,
+        "fn": 0
+      },
+      "dual": {
+        "n": 2304,
+        "correct": 2304,
+        "fp": 0,
+        "fn": 0
+      },
+      "shared": {
+        "n": 2304,
+        "correct": 2304,
+        "fp": 0,
+        "fn": 0
+      },
+      "json_flag": {
+        "n": 2304,
+        "correct": 2121,
+        "fp": 183,
+        "fn": 0
+      }
+    },
+    "1": {
+      "n": 2304,
+      "matched": 2258,
+      "status_ok": 2304,
+      "frozen": {
+        "n": 2304,
+        "correct": 2304,
+        "fp": 0,
+        "fn": 0
+      },
+      "adapter": {
+        "n": 2304,
+        "correct": 2304,
+        "fp": 0,
+        "fn": 0
+      },
+      "memory": {
+        "n": 2304,
+        "correct": 2304,
+        "fp": 0,
+        "fn": 0
+      },
+      "dual": {
+        "n": 2304,
+        "correct": 2304,
+        "fp": 0,
+        "fn": 0
+      },
+      "shared": {
+        "n": 2304,
+        "correct": 2304,
+        "fp": 0,
+        "fn": 0
+      },
+      "json_flag": {
+        "n": 2304,
+        "correct": 2304,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    "2": {
+      "n": 2304,
+      "matched": 2304,
+      "status_ok": 2304,
+      "frozen": {
+        "n": 2304,
+        "correct": 1927,
+        "fp": 334,
+        "fn": 43
+      },
+      "adapter": {
+        "n": 2304,
+        "correct": 2212,
+        "fp": 92,
+        "fn": 0
+      },
+      "memory": {
+        "n": 2304,
+        "correct": 2304,
+        "fp": 0,
+        "fn": 0
+      },
+      "dual": {
+        "n": 2304,
+        "correct": 2304,
+        "fp": 0,
+        "fn": 0
+      },
+      "shared": {
+        "n": 2304,
+        "correct": 2304,
+        "fp": 0,
+        "fn": 0
+      },
+      "json_flag": {
+        "n": 2304,
+        "correct": 1928,
+        "fp": 335,
+        "fn": 41
+      }
+    },
+    "4": {
+      "n": 2304,
+      "matched": 0,
+      "status_ok": 2301,
+      "frozen": {
+        "n": 2304,
+        "correct": 2167,
+        "fp": 137,
+        "fn": 0
+      },
+      "adapter": {
+        "n": 2304,
+        "correct": 2251,
+        "fp": 0,
+        "fn": 53
+      },
+      "memory": {
+        "n": 2304,
+        "correct": 2167,
+        "fp": 137,
+        "fn": 0
+      },
+      "dual": {
+        "n": 2304,
+        "correct": 2251,
+        "fp": 0,
+        "fn": 53
+      },
+      "shared": {
+        "n": 2304,
+        "correct": 2272,
+        "fp": 32,
+        "fn": 0
+      },
+      "json_flag": {
+        "n": 2304,
+        "correct": 2165,
+        "fp": 139,
+        "fn": 0
+      }
+    },
+    "5": {
+      "n": 2304,
+      "matched": 0,
+      "status_ok": 2248,
+      "frozen": {
+        "n": 2304,
+        "correct": 1758,
+        "fp": 417,
+        "fn": 129
+      },
+      "adapter": {
+        "n": 2304,
+        "correct": 1871,
+        "fp": 193,
+        "fn": 240
+      },
+      "memory": {
+        "n": 2304,
+        "correct": 1758,
+        "fp": 417,
+        "fn": 129
+      },
+      "dual": {
+        "n": 2304,
+        "correct": 1871,
+        "fp": 193,
+        "fn": 240
+      },
+      "shared": {
+        "n": 2304,
+        "correct": 1941,
+        "fp": 103,
+        "fn": 260
+      },
+      "json_flag": {
+        "n": 2304,
+        "correct": 1754,
+        "fp": 418,
+        "fn": 132
+      }
+    },
+    "6": {
+      "n": 2304,
+      "matched": 0,
+      "status_ok": 2275,
+      "frozen": {
+        "n": 2304,
+        "correct": 1573,
+        "fp": 731,
+        "fn": 0
+      },
+      "adapter": {
+        "n": 2304,
+        "correct": 2034,
+        "fp": 118,
+        "fn": 152
+      },
+      "memory": {
+        "n": 2304,
+        "correct": 1573,
+        "fp": 731,
+        "fn": 0
+      },
+      "dual": {
+        "n": 2304,
+        "correct": 2034,
+        "fp": 118,
+        "fn": 152
+      },
+      "shared": {
+        "n": 2304,
+        "correct": 1760,
+        "fp": 533,
+        "fn": 11
+      },
+      "json_flag": {
+        "n": 2304,
+        "correct": 1575,
+        "fp": 729,
+        "fn": 0
+      }
+    }
+  },
+  "new_language": {
+    "n": 17280,
+    "changed": 7650,
+    "correct": {
+      "local": 9402,
+      "broadcast": 10356,
+      "confirm": 10117,
+      "nearest": 10667,
+      "conditional": 10579,
+      "positive": 10527,
+      "recent": 12122,
+      "frozen": 11864,
+      "adapter": 12120,
+      "memory": 11864,
+      "dual": 12120,
+      "shared": 12028
+    },
+    "help": {
+      "local": 0,
+      "broadcast": 4380,
+      "confirm": 2046,
+      "nearest": 3408,
+      "conditional": 2579,
+      "positive": 3066,
+      "recent": 3564,
+      "frozen": 3421,
+      "adapter": 3543,
+      "memory": 3421,
+      "dual": 3543,
+      "shared": 3502
+    },
+    "harm": {
+      "local": 0,
+      "broadcast": 3426,
+      "confirm": 1331,
+      "nearest": 2143,
+      "conditional": 1402,
+      "positive": 1941,
+      "recent": 844,
+      "frozen": 959,
+      "adapter": 825,
+      "memory": 959,
+      "dual": 825,
+      "shared": 876
+    },
+    "effects": {
+      "recent": [
+        -0.00011574074074074075,
+        -0.006655092592592593,
+        0.006712962962962963
+      ],
+      "memory": [
+        0.014814814814814815,
+        0.009953703703703704,
+        0.019502314814814816
+      ],
+      "adapter": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "frozen": [
+        0.014814814814814815,
+        0.009953703703703704,
+        0.019502314814814816
+      ],
+      "shared": [
+        0.005324074074074074,
+        0.001736111111111111,
+        0.009027777777777777
+      ]
+    },
+    "extraction": {
+      "n": 6912,
+      "matched": 0,
+      "status_ok": 6824,
+      "frozen": {
+        "n": 6912,
+        "correct": 5498,
+        "fp": 1285,
+        "fn": 129
+      },
+      "adapter": {
+        "n": 6912,
+        "correct": 6156,
+        "fp": 311,
+        "fn": 445
+      },
+      "memory": {
+        "n": 6912,
+        "correct": 5498,
+        "fp": 1285,
+        "fn": 129
+      },
+      "dual": {
+        "n": 6912,
+        "correct": 6156,
+        "fp": 311,
+        "fn": 445
+      },
+      "shared": {
+        "n": 6912,
+        "correct": 5973,
+        "fp": 668,
+        "fn": 271
+      },
+      "json_flag": {
+        "n": 6912,
+        "correct": 5494,
+        "fp": 1286,
+        "fn": 132
+      }
+    }
+  },
+  "seen_language": {
+    "n": 17280,
+    "changed": 7924,
+    "correct": {
+      "local": 9182,
+      "broadcast": 10570,
+      "confirm": 9886,
+      "nearest": 11651,
+      "conditional": 11025,
+      "positive": 11052,
+      "recent": 12158,
+      "frozen": 12005,
+      "adapter": 12079,
+      "memory": 12075,
+      "dual": 12075,
+      "shared": 12075
+    },
+    "help": {
+      "local": 0,
+      "broadcast": 5259,
+      "confirm": 2398,
+      "nearest": 4064,
+      "conditional": 2595,
+      "positive": 3126,
+      "recent": 3870,
+      "frozen": 3718,
+      "adapter": 3796,
+      "memory": 3794,
+      "dual": 3794,
+      "shared": 3794
+    },
+    "harm": {
+      "local": 0,
+      "broadcast": 3871,
+      "confirm": 1694,
+      "nearest": 1595,
+      "conditional": 752,
+      "positive": 1256,
+      "recent": 894,
+      "frozen": 895,
+      "adapter": 899,
+      "memory": 901,
+      "dual": 901,
+      "shared": 901
+    },
+    "effects": {
+      "recent": [
+        -0.004803240740740741,
+        -0.01099537037037037,
+        0.0013310185185185185
+      ],
+      "memory": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adapter": [
+        -0.0002314814814814815,
+        -0.001851851851851852,
+        0.001388888888888889
+      ],
+      "frozen": [
+        0.004050925925925926,
+        0.0008101851851851852,
+        0.007175925925925926
+      ],
+      "shared": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "extraction": {
+      "n": 6912,
+      "matched": 6720,
+      "status_ok": 6912,
+      "frozen": {
+        "n": 6912,
+        "correct": 6357,
+        "fp": 512,
+        "fn": 43
+      },
+      "adapter": {
+        "n": 6912,
+        "correct": 6803,
+        "fp": 109,
+        "fn": 0
+      },
+      "memory": {
+        "n": 6912,
+        "correct": 6912,
+        "fp": 0,
+        "fn": 0
+      },
+      "dual": {
+        "n": 6912,
+        "correct": 6912,
+        "fp": 0,
+        "fn": 0
+      },
+      "shared": {
+        "n": 6912,
+        "correct": 6912,
+        "fp": 0,
+        "fn": 0
+      },
+      "json_flag": {
+        "n": 6912,
+        "correct": 6353,
+        "fp": 518,
+        "fn": 41
+      }
+    }
+  },
+  "new_domain": {
+    "n": 23040,
+    "changed": 10396,
+    "correct": {
+      "local": 12462,
+      "broadcast": 14272,
+      "confirm": 13569,
+      "nearest": 14838,
+      "conditional": 14497,
+      "positive": 14503,
+      "recent": 16493,
+      "frozen": 16098,
+      "adapter": 16317,
+      "memory": 16134,
+      "dual": 16313,
+      "shared": 16237
+    },
+    "help": {
+      "local": 0,
+      "broadcast": 6422,
+      "confirm": 2998,
+      "nearest": 4943,
+      "conditional": 3602,
+      "positive": 4341,
+      "recent": 5122,
+      "frozen": 4843,
+      "adapter": 4983,
+      "memory": 4887,
+      "dual": 4981,
+      "shared": 4944
+    },
+    "harm": {
+      "local": 0,
+      "broadcast": 4612,
+      "confirm": 1891,
+      "nearest": 2567,
+      "conditional": 1567,
+      "positive": 2300,
+      "recent": 1091,
+      "frozen": 1207,
+      "adapter": 1128,
+      "memory": 1215,
+      "dual": 1130,
+      "shared": 1169
+    },
+    "effects": {
+      "recent": [
+        -0.0078125,
+        -0.01349826388888889,
+        -0.002170138888888889
+      ],
+      "memory": [
+        0.007769097222222222,
+        0.005164930555555555,
+        0.010503472222222223
+      ],
+      "adapter": [
+        -0.00017361111111111112,
+        -0.001388888888888889,
+        0.0010416666666666667
+      ],
+      "frozen": [
+        0.009331597222222222,
+        0.006119791666666667,
+        0.012586805555555556
+      ],
+      "shared": [
+        0.003298611111111111,
+        0.0009548611111111111,
+        0.005729166666666666
+      ]
+    },
+    "extraction": {
+      "n": 9216,
+      "matched": 4482,
+      "status_ok": 9180,
+      "frozen": {
+        "n": 9216,
+        "correct": 7902,
+        "fp": 1314,
+        "fn": 0
+      },
+      "adapter": {
+        "n": 9216,
+        "correct": 8659,
+        "fp": 381,
+        "fn": 176
+      },
+      "memory": {
+        "n": 9216,
+        "correct": 8289,
+        "fp": 927,
+        "fn": 0
+      },
+      "dual": {
+        "n": 9216,
+        "correct": 8768,
+        "fp": 272,
+        "fn": 176
+      },
+      "shared": {
+        "n": 9216,
+        "correct": 8550,
+        "fp": 535,
+        "fn": 131
+      },
+      "json_flag": {
+        "n": 9216,
+        "correct": 7899,
+        "fp": 1311,
+        "fn": 6
+      }
+    }
+  },
+  "paired": {
+    "local": [
+      0.16235532407407408,
+      0.1543113425925926,
+      0.17060185185185187
+    ],
+    "broadcast": [
+      0.09458912037037037,
+      0.0837962962962963,
+      0.10598958333333333
+    ],
+    "confirm": [
+      0.12129629629629629,
+      0.11281828703703704,
+      0.13003472222222223
+    ],
+    "nearest": [
+      0.05431134259259259,
+      0.04560185185185185,
+      0.06310763888888889
+    ],
+    "conditional": [
+      0.07497106481481482,
+      0.06666666666666667,
+      0.08359375
+    ],
+    "positive": [
+      0.07569444444444444,
+      0.06724537037037037,
+      0.08454861111111112
+    ],
+    "recent": [
+      -0.002459490740740741,
+      -0.007146990740740741,
+      0.0022280092592592594
+    ],
+    "frozen": [
+      0.009432870370370371,
+      0.006712962962962963,
+      0.012326388888888888
+    ],
+    "adapter": [
+      -0.00011574074074074075,
+      -0.000925925925925926,
+      0.0006944444444444445
+    ],
+    "memory": [
+      0.007407407407407408,
+      0.005179398148148148,
+      0.009693287037037037
+    ],
+    "shared": [
+      0.002662037037037037,
+      0.0008680555555555555,
+      0.004542824074074074
+    ]
+  },
+  "passed": {
+    "original": true,
+    "increment": false,
+    "both": false
+  }
+}
