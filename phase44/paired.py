@@ -153,3 +153,12 @@ def rollout(records):
         assert all((x["domain"],x["index"],x["form"])==(d,i,f) for x in block)
         for row in stream(block):
             yield dict(domain=d,index=i,form=f,**row)
+
+def unpack(rows,side):
+    assert side in SIDES and len(rows)%144==0
+    result=[]
+    for i in range(0,len(rows),144):
+        result.extend(rows[i:i+48])
+        start=i+(48 if side=="repeat" else 96)
+        result.extend(rows[start:start+48])
+    return result
