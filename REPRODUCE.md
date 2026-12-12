@@ -357,3 +357,7 @@ python3 phase55/measure.py
 ## 第 76 阶段的按到达位置重算与词元级复核
 
 先运行 `python3 phase76/spec76.py` 验证第 70 阶段的原方案失败且第 75 阶段的到达原精度版本合格。第 72 阶段旧协议没有执行。给模型侧送本次 inputs.json、experiment.py、decoder.py、spec76.py 及第 72 阶段的 config.py、evidence.py 和 scopes.py。需要第 58 阶段历史输入和既有实现。六小时与 230 MB 预估从生成输入起算。把完整退出的数字记录置于 runs/phase76，运行 `python3 phase76/assess.py`。仅复核时用 `python3 phase76/assess.py replay`，依赖阶段 70 和 75 的公开结果。
+
+## 第 80 阶段的独立选择与真实回查
+
+用 `python3 phase80/create80.py` 从阶段 64 和 69 的历史顺序生成各批回执。只传本次 inputs.json 和 experiment.py、online.py、credit.py、setup80.py，另并排放入第 77 阶段的 plan77.py、regret.py。第 77 阶段的模型和结果均不用。还要第 58、69 阶段的原有输入、68 和 74 阶段的求解代码及更早的模型依赖。准备至退出最多六小时，预估 280 MB。取回决策和计时文件后 `python3 phase80/assess.py`。已有公开结果用 `python3 phase80/assess.py replay`。
