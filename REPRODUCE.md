@@ -90,3 +90,29 @@ python phase43/analyze.py
 ```
 
 阶段 43 的历史状态按 float32 未压缩张量统计，含每个方向使用的所有 128 个专家位置。全量回放按保留的设计矩阵和目标统计。它们不等同于压缩后磁盘文件大小，也不能用来替代整个进程的显存峰值。比较组共享一次来源预填充。实际复核主方法时可移除全量回放对照及其缓存。
+
+## 独立复验和固定字节预算
+
+阶段 44 需要阶段 40 的已训练增量与模板。阶段 42 的源码用于推断，不依赖其测试记录。阶段 45 使用原始采集目录中第 41、43 阶段的摘要排重，沿用 43 的学习样本和提问方式。它不需要读取 43 的测试答案。下列第一组命令使用公开的已评分记录。第二组是独立复现，含新采集，须与原始运行目录隔离。
+
+```bash
+python phase44/analyze.py replay
+python3 phase42/sensitivity.py
+python3 phase45/analyze.py replay
+```
+
+```bash
+set -e
+umask 077
+python phase44/experiment.py
+python phase44/analyze.py
+python phase45/check.py
+python phase45/collect.py runs/phase45
+cp runs/phase45/inputs.json phase45/inputs.json
+python phase45/experiment.py
+test -s phase45/complete.json
+cp runs/phase45/labels.json phase45/labels.json
+python phase45/analyze.py
+```
+
+其中 `check.py` 只依赖相同 Python 环境，使用 CPU 上的三块随机特征检查未压缩时的代数等价性。第 45 阶段的 `state.pt` 包含当前增量、按被选专家列压缩的历史矩阵及归一尺度。内存比较按算法状态张量计算，另报告序列化文件的实际字节数。运行期间会在显存里暂时重建完整矩阵。
