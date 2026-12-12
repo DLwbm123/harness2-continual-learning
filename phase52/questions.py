@@ -118,3 +118,14 @@ def closed(text):
     return [dict(role="system",content="Count the true entries in the result of a completed operation. "
                  "Reply with just one integer from 0 to 4."),
             dict(role="user",content=text)]
+
+VERSIONS=("flat","entry")
+BASE=("flat","entry","isolated","bound")
+CONTROL=("frozen","soft","shared","pool","active")
+ARMS=BASE+CONTROL
+
+
+def binding(name):
+    assert name in ARMS
+    mode="flat" if name in ("flat","isolated") else "entry"
+    return mode,("installed" if name in BASE else name),name not in VERSIONS
