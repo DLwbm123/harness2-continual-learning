@@ -421,5 +421,215 @@
         }
       }
     }
+  },
+  "52": {
+    "forms": {
+      "comment_1": 18,
+      "rule_6": 17,
+      "effective_2": 18,
+      "comment_6": 17,
+      "effective_4": 18,
+      "rule_7": 17,
+      "comment_7": 17,
+      "rule_2": 18,
+      "comment_2": 18,
+      "effective_0": 18,
+      "comment_4": 18,
+      "rule_5": 17,
+      "effective_1": 18,
+      "effective_5": 17,
+      "comment_0": 18,
+      "effective_7": 17,
+      "effective_6": 17,
+      "rule_3": 18,
+      "effective_3": 18,
+      "rule_0": 18,
+      "rule_1": 18,
+      "comment_5": 17,
+      "comment_3": 18,
+      "rule_4": 18
+    },
+    "routing_errors": {},
+    "comparisons": {
+      "bound-flat": {
+        "forms": {
+          "n": 423,
+          "net": 197,
+          "diff": 0.4657210401891253,
+          "leave_out": [
+            0.4458128078817734,
+            0.4839506172839506
+          ],
+          "groups": 24,
+          "wins": 24,
+          "losses": 0,
+          "ties": 0
+        },
+        "months": {
+          "n": 423,
+          "net": 197,
+          "diff": 0.4657210401891253,
+          "leave_out": [
+            0.45112781954887216,
+            0.47368421052631576
+          ],
+          "groups": 18,
+          "wins": 18,
+          "losses": 0,
+          "ties": 0
+        }
+      },
+      "bound-entry": {
+        "forms": {
+          "n": 423,
+          "net": 46,
+          "diff": 0.10874704491725769,
+          "leave_out": [
+            0.10123456790123457,
+            0.11358024691358025
+          ],
+          "groups": 24,
+          "wins": 18,
+          "losses": 0,
+          "ties": 6
+        },
+        "months": {
+          "n": 423,
+          "net": 46,
+          "diff": 0.10874704491725769,
+          "leave_out": [
+            0.10025062656641603,
+            0.11528822055137844
+          ],
+          "groups": 18,
+          "wins": 17,
+          "losses": 0,
+          "ties": 1
+        }
+      },
+      "bound-isolated": {
+        "forms": {
+          "n": 423,
+          "net": 108,
+          "diff": 0.2553191489361702,
+          "leave_out": [
+            0.2271604938271605,
+            0.26666666666666666
+          ],
+          "groups": 24,
+          "wins": 15,
+          "losses": 0,
+          "ties": 9
+        },
+        "months": {
+          "n": 423,
+          "net": 108,
+          "diff": 0.2553191489361702,
+          "leave_out": [
+            0.2506265664160401,
+            0.2631578947368421
+          ],
+          "groups": 18,
+          "wins": 18,
+          "losses": 0,
+          "ties": 0
+        }
+      },
+      "bound-soft": {
+        "forms": {
+          "n": 423,
+          "net": 23,
+          "diff": 0.054373522458628844,
+          "leave_out": [
+            0.044444444444444446,
+            0.05925925925925926
+          ],
+          "groups": 24,
+          "wins": 13,
+          "losses": 3,
+          "ties": 8
+        },
+        "months": {
+          "n": 423,
+          "net": 23,
+          "diff": 0.054373522458628844,
+          "leave_out": [
+            0.045112781954887216,
+            0.06265664160401002
+          ],
+          "groups": 18,
+          "wins": 11,
+          "losses": 3,
+          "ties": 4
+        }
+      },
+      "bound-shared": {
+        "forms": {
+          "n": 423,
+          "net": -13,
+          "diff": -0.030732860520094562,
+          "leave_out": [
+            -0.0345679012345679,
+            -0.027160493827160494
+          ],
+          "groups": 24,
+          "wins": 1,
+          "losses": 12,
+          "ties": 11
+        },
+        "months": {
+          "n": 423,
+          "net": -13,
+          "diff": -0.030732860520094562,
+          "leave_out": [
+            -0.03759398496240601,
+            -0.02506265664160401
+          ],
+          "groups": 18,
+          "wins": 1,
+          "losses": 11,
+          "ties": 6
+        }
+      },
+      "active-pool": {
+        "forms": {
+          "n": 423,
+          "net": 3,
+          "diff": 0.0070921985815602835,
+          "leave_out": [
+            0.0024630541871921183,
+            0.012345679012345678
+          ],
+          "groups": 24,
+          "wins": 9,
+          "losses": 7,
+          "ties": 8
+        },
+        "months": {
+          "n": 423,
+          "net": 3,
+          "diff": 0.0070921985815602835,
+          "leave_out": [
+            0.0,
+            0.017543859649122806
+          ],
+          "groups": 18,
+          "wins": 9,
+          "losses": 5,
+          "ties": 4
+        }
+      }
+    },
+    "complete_batches": {
+      "flat": 0,
+      "entry": 29,
+      "isolated": 14,
+      "bound": 45,
+      "frozen": 0,
+      "soft": 32,
+      "shared": 53,
+      "pool": 48,
+      "active": 53
+    }
   }
 }

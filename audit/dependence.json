@@ -1080,5 +1080,391 @@
         }
       }
     }
+  },
+  "52": {
+    "patterns": {
+      "000": 22,
+      "001": 1,
+      "010": 27,
+      "011": 284,
+      "100": 175,
+      "101": 8,
+      "110": 2,
+      "111": 45
+    },
+    "arms": {
+      "bound": {
+        "all": {
+          "n": 564,
+          "matches_type_pattern": 468,
+          "all_three": 413,
+          "correct": [
+            489,
+            549,
+            485
+          ],
+          "type_only_correct": [
+            491,
+            549,
+            515
+          ]
+        },
+        "typical": {
+          "n": 459,
+          "matches_type_pattern": 400,
+          "all_three": 398,
+          "correct": [
+            433,
+            451,
+            424
+          ],
+          "type_only_correct": [
+            451,
+            451,
+            451
+          ]
+        },
+        "exception": {
+          "n": 105,
+          "matches_type_pattern": 68,
+          "all_three": 15,
+          "correct": [
+            56,
+            98,
+            61
+          ],
+          "type_only_correct": [
+            40,
+            98,
+            64
+          ]
+        },
+        "date_reports": {
+          "n": 282,
+          "delivered": 167,
+          "derived_from_type": 183
+        },
+        "exception_comment": {
+          "n": 70,
+          "date_correct": 23,
+          "date_and_type_correct": 20
+        },
+        "exception_effective": {
+          "n": 38,
+          "date_correct": 7,
+          "date_and_type_correct": 6
+        }
+      },
+      "shared": {
+        "all": {
+          "n": 564,
+          "matches_type_pattern": 485,
+          "all_three": 425,
+          "correct": [
+            494,
+            554,
+            492
+          ],
+          "type_only_correct": [
+            496,
+            554,
+            518
+          ]
+        },
+        "typical": {
+          "n": 459,
+          "matches_type_pattern": 412,
+          "all_three": 411,
+          "correct": [
+            438,
+            455,
+            431
+          ],
+          "type_only_correct": [
+            455,
+            455,
+            455
+          ]
+        },
+        "exception": {
+          "n": 105,
+          "matches_type_pattern": 73,
+          "all_three": 14,
+          "correct": [
+            56,
+            99,
+            61
+          ],
+          "type_only_correct": [
+            41,
+            99,
+            63
+          ]
+        },
+        "date_reports": {
+          "n": 282,
+          "delivered": 175,
+          "derived_from_type": 190
+        },
+        "exception_comment": {
+          "n": 70,
+          "date_correct": 22,
+          "date_and_type_correct": 19
+        },
+        "exception_effective": {
+          "n": 38,
+          "date_correct": 6,
+          "date_and_type_correct": 5
+        }
+      },
+      "pool": {
+        "all": {
+          "n": 564,
+          "matches_type_pattern": 496,
+          "all_three": 413,
+          "correct": [
+            485,
+            550,
+            488
+          ],
+          "type_only_correct": [
+            494,
+            550,
+            514
+          ]
+        },
+        "typical": {
+          "n": 459,
+          "matches_type_pattern": 409,
+          "all_three": 409,
+          "correct": [
+            440,
+            452,
+            429
+          ],
+          "type_only_correct": [
+            452,
+            452,
+            452
+          ]
+        },
+        "exception": {
+          "n": 105,
+          "matches_type_pattern": 87,
+          "all_three": 4,
+          "correct": [
+            45,
+            98,
+            59
+          ],
+          "type_only_correct": [
+            42,
+            98,
+            62
+          ]
+        },
+        "date_reports": {
+          "n": 282,
+          "delivered": 171,
+          "derived_from_type": 185
+        },
+        "exception_comment": {
+          "n": 70,
+          "date_correct": 12,
+          "date_and_type_correct": 9
+        },
+        "exception_effective": {
+          "n": 38,
+          "date_correct": 1,
+          "date_and_type_correct": 0
+        }
+      },
+      "active": {
+        "all": {
+          "n": 564,
+          "matches_type_pattern": 504,
+          "all_three": 417,
+          "correct": [
+            482,
+            550,
+            496
+          ],
+          "type_only_correct": [
+            488,
+            550,
+            516
+          ]
+        },
+        "typical": {
+          "n": 459,
+          "matches_type_pattern": 415,
+          "all_three": 414,
+          "correct": [
+            441,
+            449,
+            435
+          ],
+          "type_only_correct": [
+            449,
+            449,
+            449
+          ]
+        },
+        "exception": {
+          "n": 105,
+          "matches_type_pattern": 89,
+          "all_three": 3,
+          "correct": [
+            41,
+            101,
+            61
+          ],
+          "type_only_correct": [
+            39,
+            101,
+            67
+          ]
+        },
+        "date_reports": {
+          "n": 282,
+          "delivered": 174,
+          "derived_from_type": 182
+        },
+        "exception_comment": {
+          "n": 70,
+          "date_correct": 8,
+          "date_and_type_correct": 6
+        },
+        "exception_effective": {
+          "n": 38,
+          "date_correct": 0,
+          "date_and_type_correct": 0
+        }
+      },
+      "soft": {
+        "all": {
+          "n": 564,
+          "matches_type_pattern": 427,
+          "all_three": 378,
+          "correct": [
+            472,
+            543,
+            466
+          ],
+          "type_only_correct": [
+            489,
+            543,
+            513
+          ]
+        },
+        "typical": {
+          "n": 459,
+          "matches_type_pattern": 361,
+          "all_three": 359,
+          "correct": [
+            414,
+            449,
+            398
+          ],
+          "type_only_correct": [
+            449,
+            449,
+            449
+          ]
+        },
+        "exception": {
+          "n": 105,
+          "matches_type_pattern": 66,
+          "all_three": 19,
+          "correct": [
+            58,
+            94,
+            68
+          ],
+          "type_only_correct": [
+            40,
+            94,
+            64
+          ]
+        },
+        "date_reports": {
+          "n": 282,
+          "delivered": 150,
+          "derived_from_type": 178
+        },
+        "exception_comment": {
+          "n": 70,
+          "date_correct": 26,
+          "date_and_type_correct": 20
+        },
+        "exception_effective": {
+          "n": 38,
+          "date_correct": 10,
+          "date_and_type_correct": 7
+        }
+      },
+      "frozen": {
+        "all": {
+          "n": 564,
+          "matches_type_pattern": 36,
+          "all_three": 58,
+          "correct": [
+            343,
+            456,
+            245
+          ],
+          "type_only_correct": [
+            422,
+            456,
+            428
+          ]
+        },
+        "typical": {
+          "n": 459,
+          "matches_type_pattern": 30,
+          "all_three": 26,
+          "correct": [
+            286,
+            373,
+            193
+          ],
+          "type_only_correct": [
+            373,
+            373,
+            373
+          ]
+        },
+        "exception": {
+          "n": 105,
+          "matches_type_pattern": 6,
+          "all_three": 32,
+          "correct": [
+            57,
+            83,
+            52
+          ],
+          "type_only_correct": [
+            49,
+            83,
+            55
+          ]
+        },
+        "date_reports": {
+          "n": 282,
+          "delivered": 22,
+          "derived_from_type": 88
+        },
+        "exception_comment": {
+          "n": 70,
+          "date_correct": 25,
+          "date_and_type_correct": 7
+        },
+        "exception_effective": {
+          "n": 38,
+          "date_correct": 28,
+          "date_and_type_correct": 28
+        }
+      }
+    }
   }
 }

@@ -54,9 +54,18 @@ def details(rows,docs,name):
 
 
 def report(phase):
-    assert phase in ("48","50")
+    assert phase in ("48","50","52")
     root=ROOT/("phase"+phase)/"recorded"
     rows=list(map(json.loads,(root/"decisions.jsonl").read_text().splitlines()))
+    if phase=="52":
+        # All single-entry answers in the final stage agreed with their executed sum.
+        rows=[r for r in rows if r["stage"]==3]
+        names=("bound","shared","pool","active","soft","frozen")
+        for r in rows:
+            assert r["choice"]["entry"]==r["op"]
+            r["values"]={a:r["runs"][a]["values"] for a in names}
+            r["delivered"]={a:r["runs"][a]["number"] for a in names}
+            assert all(r["delivered"][a]==sum(r["values"][a]) for a in names)
     docs=observations(rows)
     manifest=json.loads((root.parent/"manifest.json").read_text())
     assert set(docs)=={x["id"] for x in manifest}

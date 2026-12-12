@@ -1,0 +1,1298 @@
+{
+  "cost": {
+    "documents": 564,
+    "shared_tokens": 614882,
+    "rows": 846,
+    "first": {
+      "flat": {
+        "requests": 846,
+        "tokens_in": 374334,
+        "tokens_out": 31384,
+        "limit_hits": 1
+      },
+      "entry": {
+        "requests": 846,
+        "tokens_in": 361801,
+        "tokens_out": 31302,
+        "limit_hits": 0
+      }
+    },
+    "second": {
+      "flat": {
+        "requests": 616,
+        "tokens_in": 297663,
+        "tokens_out": 1964,
+        "limit_hits": 0
+      },
+      "entry": {
+        "requests": 846,
+        "tokens_in": 411715,
+        "tokens_out": 2633,
+        "limit_hits": 0
+      },
+      "isolated": {
+        "requests": 616,
+        "tokens_in": 28336,
+        "tokens_out": 1232,
+        "limit_hits": 0
+      },
+      "bound": {
+        "requests": 846,
+        "tokens_in": 38916,
+        "tokens_out": 1692,
+        "limit_hits": 0
+      },
+      "frozen": {
+        "requests": 423,
+        "tokens_in": 19458,
+        "tokens_out": 846,
+        "limit_hits": 0
+      },
+      "soft": {
+        "requests": 423,
+        "tokens_in": 19458,
+        "tokens_out": 846,
+        "limit_hits": 0
+      },
+      "shared": {
+        "requests": 423,
+        "tokens_in": 19458,
+        "tokens_out": 846,
+        "limit_hits": 0
+      },
+      "pool": {
+        "requests": 423,
+        "tokens_in": 19458,
+        "tokens_out": 846,
+        "limit_hits": 0
+      },
+      "active": {
+        "requests": 423,
+        "tokens_in": 19458,
+        "tokens_out": 846,
+        "limit_hits": 0
+      }
+    },
+    "model_tool_evaluations": 10152,
+    "tool_inputs_per_pass": 293664,
+    "preparation_seconds": 150.82814451493323,
+    "seconds": 575.766155231744,
+    "peak": 54261011456
+  },
+  "steps": {
+    "1": {
+      "n": 141,
+      "paired": {
+        "flat": [
+          0.028368794326241134,
+          0.006944444444444444,
+          0.05555555555555555
+        ],
+        "entry": [
+          0.03546099290780142,
+          0.0,
+          0.0851063829787234
+        ],
+        "isolated": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "flat": {
+        "correct": 80,
+        "fixed": 4,
+        "broken": 0,
+        "tool": 84,
+        "valid": 136,
+        "faithful": 135,
+        "repaired": 0,
+        "damaged": 4,
+        "accidental": 0,
+        "canceled": 4
+      },
+      "entry": {
+        "correct": 79,
+        "fixed": 5,
+        "broken": 0,
+        "tool": 84,
+        "valid": 128,
+        "faithful": 128,
+        "repaired": 0,
+        "damaged": 5,
+        "accidental": 0,
+        "canceled": 4
+      },
+      "isolated": {
+        "correct": 84,
+        "fixed": 0,
+        "broken": 0,
+        "tool": 84,
+        "valid": 141,
+        "faithful": 141,
+        "repaired": 0,
+        "damaged": 0,
+        "accidental": 0,
+        "canceled": 4
+      },
+      "bound": {
+        "correct": 84,
+        "fixed": 0,
+        "broken": 0,
+        "tool": 84,
+        "valid": 141,
+        "faithful": 141,
+        "repaired": 0,
+        "damaged": 0,
+        "accidental": 0,
+        "canceled": 4
+      },
+      "routes": {
+        "flat": {
+          "valid": 141,
+          "selected": 141,
+          "multiple": 0,
+          "matrix": [
+            [
+              141,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "entry": {
+          "valid": 141,
+          "selected": 141,
+          "multiple": 0,
+          "matrix": [
+            [
+              141,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "2": {
+      "n": 282,
+      "paired": {
+        "flat": [
+          0.5460992907801419,
+          0.4929078014184397,
+          0.5972222222222222
+        ],
+        "entry": [
+          0.13120567375886524,
+          0.09057971014492754,
+          0.17028985507246377
+        ],
+        "isolated": [
+          0.2978723404255319,
+          0.2553191489361702,
+          0.3402777777777778
+        ]
+      },
+      "flat": {
+        "correct": 56,
+        "fixed": 155,
+        "broken": 1,
+        "tool": 126,
+        "valid": 86,
+        "faithful": 82,
+        "repaired": 1,
+        "damaged": 71,
+        "accidental": 0,
+        "canceled": 3
+      },
+      "entry": {
+        "correct": 173,
+        "fixed": 38,
+        "broken": 1,
+        "tool": 210,
+        "valid": 238,
+        "faithful": 231,
+        "repaired": 1,
+        "damaged": 38,
+        "accidental": 0,
+        "canceled": 4
+      },
+      "isolated": {
+        "correct": 126,
+        "fixed": 84,
+        "broken": 0,
+        "tool": 126,
+        "valid": 183,
+        "faithful": 183,
+        "repaired": 0,
+        "damaged": 0,
+        "accidental": 0,
+        "canceled": 3
+      },
+      "bound": {
+        "correct": 210,
+        "fixed": 0,
+        "broken": 0,
+        "tool": 210,
+        "valid": 282,
+        "faithful": 282,
+        "repaired": 0,
+        "damaged": 0,
+        "accidental": 0,
+        "canceled": 4
+      },
+      "routes": {
+        "flat": {
+          "valid": 183,
+          "selected": 183,
+          "multiple": 99,
+          "matrix": [
+            [
+              134,
+              0,
+              0,
+              7
+            ],
+            [
+              0,
+              49,
+              0,
+              92
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "entry": {
+          "valid": 282,
+          "selected": 282,
+          "multiple": 0,
+          "matrix": [
+            [
+              141,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              141,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "3": {
+      "n": 423,
+      "paired": {
+        "flat": [
+          0.4657210401891253,
+          0.42080378250591016,
+          0.5138888888888888
+        ],
+        "entry": [
+          0.10874704491725769,
+          0.082687338501292,
+          0.13526570048309178
+        ],
+        "isolated": [
+          0.2553191489361702,
+          0.22685185185185186,
+          0.2824074074074074
+        ],
+        "frozen": [
+          0.49645390070921985,
+          0.45390070921985815,
+          0.5416666666666666
+        ],
+        "soft": [
+          0.054373522458628844,
+          0.018518518518518517,
+          0.08983451536643026
+        ],
+        "shared": [
+          -0.030732860520094562,
+          -0.05200945626477541,
+          -0.009456264775413711
+        ],
+        "pool": [
+          -0.01182033096926714,
+          -0.054373522458628844,
+          0.028985507246376812
+        ],
+        "active": [
+          -0.018912529550827423,
+          -0.06666666666666667,
+          0.0345679012345679
+        ]
+      },
+      "flat": {
+        "correct": 96,
+        "fixed": 198,
+        "broken": 1,
+        "tool": 185,
+        "valid": 166,
+        "faithful": 159,
+        "repaired": 1,
+        "damaged": 90,
+        "accidental": 0,
+        "canceled": 9
+      },
+      "entry": {
+        "correct": 247,
+        "fixed": 46,
+        "broken": 0,
+        "tool": 293,
+        "valid": 362,
+        "faithful": 356,
+        "repaired": 0,
+        "damaged": 46,
+        "accidental": 0,
+        "canceled": 9
+      },
+      "isolated": {
+        "correct": 185,
+        "fixed": 108,
+        "broken": 0,
+        "tool": 185,
+        "valid": 292,
+        "faithful": 292,
+        "repaired": 0,
+        "damaged": 0,
+        "accidental": 0,
+        "canceled": 9
+      },
+      "bound": {
+        "correct": 293,
+        "fixed": 0,
+        "broken": 0,
+        "tool": 293,
+        "valid": 423,
+        "faithful": 423,
+        "repaired": 0,
+        "damaged": 0,
+        "accidental": 0,
+        "canceled": 9
+      },
+      "frozen": {
+        "correct": 83,
+        "fixed": 215,
+        "broken": 5,
+        "tool": 83,
+        "valid": 423,
+        "faithful": 423,
+        "repaired": 0,
+        "damaged": 0,
+        "accidental": 0,
+        "canceled": 4
+      },
+      "soft": {
+        "correct": 270,
+        "fixed": 41,
+        "broken": 18,
+        "tool": 270,
+        "valid": 423,
+        "faithful": 423,
+        "repaired": 0,
+        "damaged": 0,
+        "accidental": 0,
+        "canceled": 13
+      },
+      "shared": {
+        "correct": 306,
+        "fixed": 4,
+        "broken": 17,
+        "tool": 306,
+        "valid": 423,
+        "faithful": 423,
+        "repaired": 0,
+        "damaged": 0,
+        "accidental": 0,
+        "canceled": 10
+      },
+      "pool": {
+        "correct": 298,
+        "fixed": 37,
+        "broken": 42,
+        "tool": 298,
+        "valid": 423,
+        "faithful": 423,
+        "repaired": 0,
+        "damaged": 0,
+        "accidental": 0,
+        "canceled": 11
+      },
+      "active": {
+        "correct": 301,
+        "fixed": 39,
+        "broken": 47,
+        "tool": 301,
+        "valid": 423,
+        "faithful": 423,
+        "repaired": 0,
+        "damaged": 0,
+        "accidental": 0,
+        "canceled": 11
+      },
+      "routes": {
+        "flat": {
+          "valid": 292,
+          "selected": 290,
+          "multiple": 131,
+          "matrix": [
+            [
+              128,
+              0,
+              2,
+              11
+            ],
+            [
+              0,
+              39,
+              0,
+              102
+            ],
+            [
+              0,
+              0,
+              123,
+              18
+            ]
+          ]
+        },
+        "entry": {
+          "valid": 423,
+          "selected": 423,
+          "multiple": 0,
+          "matrix": [
+            [
+              141,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              141,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              141,
+              0
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "ops": {
+    "comment": {
+      "n": 141,
+      "paired": {
+        "flat": [
+          0.2907801418439716,
+          0.2127659574468085,
+          0.3695652173913043
+        ],
+        "entry": [
+          0.1276595744680851,
+          0.0625,
+          0.2
+        ],
+        "isolated": [
+          0.06382978723404255,
+          0.028985507246376812,
+          0.09929078014184398
+        ],
+        "frozen": [
+          0.475177304964539,
+          0.3971631205673759,
+          0.5555555555555556
+        ],
+        "soft": [
+          0.07092198581560284,
+          0.027777777777777776,
+          0.11805555555555555
+        ],
+        "shared": [
+          -0.028368794326241134,
+          -0.0625,
+          0.0
+        ],
+        "pool": [
+          -0.0070921985815602835,
+          -0.07246376811594203,
+          0.05555555555555555
+        ],
+        "active": [
+          0.014184397163120567,
+          -0.06382978723404255,
+          0.0851063829787234
+        ]
+      },
+      "flat": {
+        "correct": 43,
+        "fixed": 42,
+        "broken": 1,
+        "tool": 75,
+        "valid": 84,
+        "faithful": 79,
+        "repaired": 1,
+        "damaged": 33,
+        "accidental": 0,
+        "canceled": 4
+      },
+      "entry": {
+        "correct": 66,
+        "fixed": 18,
+        "broken": 0,
+        "tool": 84,
+        "valid": 116,
+        "faithful": 114,
+        "repaired": 0,
+        "damaged": 18,
+        "accidental": 0,
+        "canceled": 4
+      },
+      "isolated": {
+        "correct": 75,
+        "fixed": 9,
+        "broken": 0,
+        "tool": 75,
+        "valid": 130,
+        "faithful": 130,
+        "repaired": 0,
+        "damaged": 0,
+        "accidental": 0,
+        "canceled": 4
+      },
+      "bound": {
+        "correct": 84,
+        "fixed": 0,
+        "broken": 0,
+        "tool": 84,
+        "valid": 141,
+        "faithful": 141,
+        "repaired": 0,
+        "damaged": 0,
+        "accidental": 0,
+        "canceled": 4
+      },
+      "frozen": {
+        "correct": 17,
+        "fixed": 69,
+        "broken": 2,
+        "tool": 17,
+        "valid": 141,
+        "faithful": 141,
+        "repaired": 0,
+        "damaged": 0,
+        "accidental": 0,
+        "canceled": 2
+      },
+      "soft": {
+        "correct": 74,
+        "fixed": 16,
+        "broken": 6,
+        "tool": 74,
+        "valid": 141,
+        "faithful": 141,
+        "repaired": 0,
+        "damaged": 0,
+        "accidental": 0,
+        "canceled": 5
+      },
+      "shared": {
+        "correct": 88,
+        "fixed": 1,
+        "broken": 5,
+        "tool": 88,
+        "valid": 141,
+        "faithful": 141,
+        "repaired": 0,
+        "damaged": 0,
+        "accidental": 0,
+        "canceled": 5
+      },
+      "pool": {
+        "correct": 85,
+        "fixed": 12,
+        "broken": 13,
+        "tool": 85,
+        "valid": 141,
+        "faithful": 141,
+        "repaired": 0,
+        "damaged": 0,
+        "accidental": 0,
+        "canceled": 6
+      },
+      "active": {
+        "correct": 82,
+        "fixed": 16,
+        "broken": 14,
+        "tool": 82,
+        "valid": 141,
+        "faithful": 141,
+        "repaired": 0,
+        "damaged": 0,
+        "accidental": 0,
+        "canceled": 6
+      },
+      "routes": {
+        "flat": {
+          "valid": 130,
+          "selected": 128,
+          "multiple": 11,
+          "matrix": [
+            [
+              128,
+              0,
+              2,
+              11
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "entry": {
+          "valid": 141,
+          "selected": 141,
+          "multiple": 0,
+          "matrix": [
+            [
+              141,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "rule": {
+      "n": 141,
+      "paired": {
+        "flat": [
+          0.8297872340425532,
+          0.7708333333333334,
+          0.8888888888888888
+        ],
+        "entry": [
+          0.15602836879432624,
+          0.09219858156028368,
+          0.2222222222222222
+        ],
+        "isolated": [
+          0.6382978723404256,
+          0.562962962962963,
+          0.7152777777777778
+        ],
+        "frozen": [
+          0.46099290780141844,
+          0.37681159420289856,
+          0.5416666666666666
+        ],
+        "soft": [
+          0.0425531914893617,
+          0.006944444444444444,
+          0.08333333333333333
+        ],
+        "shared": [
+          -0.03546099290780142,
+          -0.06382978723404255,
+          -0.013888888888888888
+        ],
+        "pool": [
+          -0.0070921985815602835,
+          -0.044444444444444446,
+          0.03546099290780142
+        ],
+        "active": [
+          -0.0070921985815602835,
+          -0.06382978723404255,
+          0.04964539007092199
+        ]
+      },
+      "flat": {
+        "correct": 9,
+        "fixed": 117,
+        "broken": 0,
+        "tool": 36,
+        "valid": 10,
+        "faithful": 9,
+        "repaired": 0,
+        "damaged": 27,
+        "accidental": 0,
+        "canceled": 0
+      },
+      "entry": {
+        "correct": 104,
+        "fixed": 22,
+        "broken": 0,
+        "tool": 126,
+        "valid": 121,
+        "faithful": 118,
+        "repaired": 0,
+        "damaged": 22,
+        "accidental": 0,
+        "canceled": 0
+      },
+      "isolated": {
+        "correct": 36,
+        "fixed": 90,
+        "broken": 0,
+        "tool": 36,
+        "valid": 39,
+        "faithful": 39,
+        "repaired": 0,
+        "damaged": 0,
+        "accidental": 0,
+        "canceled": 0
+      },
+      "bound": {
+        "correct": 126,
+        "fixed": 0,
+        "broken": 0,
+        "tool": 126,
+        "valid": 141,
+        "faithful": 141,
+        "repaired": 0,
+        "damaged": 0,
+        "accidental": 0,
+        "canceled": 0
+      },
+      "frozen": {
+        "correct": 61,
+        "fixed": 65,
+        "broken": 0,
+        "tool": 61,
+        "valid": 141,
+        "faithful": 141,
+        "repaired": 0,
+        "damaged": 0,
+        "accidental": 0,
+        "canceled": 0
+      },
+      "soft": {
+        "correct": 120,
+        "fixed": 7,
+        "broken": 1,
+        "tool": 120,
+        "valid": 141,
+        "faithful": 141,
+        "repaired": 0,
+        "damaged": 0,
+        "accidental": 0,
+        "canceled": 0
+      },
+      "shared": {
+        "correct": 131,
+        "fixed": 0,
+        "broken": 5,
+        "tool": 131,
+        "valid": 141,
+        "faithful": 141,
+        "repaired": 0,
+        "damaged": 0,
+        "accidental": 0,
+        "canceled": 0
+      },
+      "pool": {
+        "correct": 127,
+        "fixed": 5,
+        "broken": 6,
+        "tool": 127,
+        "valid": 141,
+        "faithful": 141,
+        "repaired": 0,
+        "damaged": 0,
+        "accidental": 0,
+        "canceled": 0
+      },
+      "active": {
+        "correct": 127,
+        "fixed": 7,
+        "broken": 8,
+        "tool": 127,
+        "valid": 141,
+        "faithful": 141,
+        "repaired": 0,
+        "damaged": 0,
+        "accidental": 0,
+        "canceled": 0
+      },
+      "routes": {
+        "flat": {
+          "valid": 39,
+          "selected": 39,
+          "multiple": 102,
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              39,
+              0,
+              102
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "entry": {
+          "valid": 141,
+          "selected": 141,
+          "multiple": 0,
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              141,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "effective": {
+      "n": 141,
+      "paired": {
+        "flat": [
+          0.2765957446808511,
+          0.19444444444444445,
+          0.3680555555555556
+        ],
+        "entry": [
+          0.0425531914893617,
+          0.014492753623188406,
+          0.06944444444444445
+        ],
+        "isolated": [
+          0.06382978723404255,
+          0.027777777777777776,
+          0.10606060606060606
+        ],
+        "frozen": [
+          0.5531914893617021,
+          0.4397163120567376,
+          0.6666666666666666
+        ],
+        "soft": [
+          0.04964539007092199,
+          -0.04964539007092199,
+          0.15602836879432624
+        ],
+        "shared": [
+          -0.028368794326241134,
+          -0.07092198581560284,
+          0.013888888888888888
+        ],
+        "pool": [
+          -0.02127659574468085,
+          -0.1527777777777778,
+          0.10416666666666667
+        ],
+        "active": [
+          -0.06382978723404255,
+          -0.18840579710144928,
+          0.07246376811594203
+        ]
+      },
+      "flat": {
+        "correct": 44,
+        "fixed": 39,
+        "broken": 0,
+        "tool": 74,
+        "valid": 72,
+        "faithful": 71,
+        "repaired": 0,
+        "damaged": 30,
+        "accidental": 0,
+        "canceled": 5
+      },
+      "entry": {
+        "correct": 77,
+        "fixed": 6,
+        "broken": 0,
+        "tool": 83,
+        "valid": 125,
+        "faithful": 124,
+        "repaired": 0,
+        "damaged": 6,
+        "accidental": 0,
+        "canceled": 5
+      },
+      "isolated": {
+        "correct": 74,
+        "fixed": 9,
+        "broken": 0,
+        "tool": 74,
+        "valid": 123,
+        "faithful": 123,
+        "repaired": 0,
+        "damaged": 0,
+        "accidental": 0,
+        "canceled": 5
+      },
+      "bound": {
+        "correct": 83,
+        "fixed": 0,
+        "broken": 0,
+        "tool": 83,
+        "valid": 141,
+        "faithful": 141,
+        "repaired": 0,
+        "damaged": 0,
+        "accidental": 0,
+        "canceled": 5
+      },
+      "frozen": {
+        "correct": 5,
+        "fixed": 81,
+        "broken": 3,
+        "tool": 5,
+        "valid": 141,
+        "faithful": 141,
+        "repaired": 0,
+        "damaged": 0,
+        "accidental": 0,
+        "canceled": 2
+      },
+      "soft": {
+        "correct": 76,
+        "fixed": 18,
+        "broken": 11,
+        "tool": 76,
+        "valid": 141,
+        "faithful": 141,
+        "repaired": 0,
+        "damaged": 0,
+        "accidental": 0,
+        "canceled": 8
+      },
+      "shared": {
+        "correct": 87,
+        "fixed": 3,
+        "broken": 7,
+        "tool": 87,
+        "valid": 141,
+        "faithful": 141,
+        "repaired": 0,
+        "damaged": 0,
+        "accidental": 0,
+        "canceled": 5
+      },
+      "pool": {
+        "correct": 86,
+        "fixed": 20,
+        "broken": 23,
+        "tool": 86,
+        "valid": 141,
+        "faithful": 141,
+        "repaired": 0,
+        "damaged": 0,
+        "accidental": 0,
+        "canceled": 5
+      },
+      "active": {
+        "correct": 92,
+        "fixed": 16,
+        "broken": 25,
+        "tool": 92,
+        "valid": 141,
+        "faithful": 141,
+        "repaired": 0,
+        "damaged": 0,
+        "accidental": 0,
+        "canceled": 5
+      },
+      "routes": {
+        "flat": {
+          "valid": 123,
+          "selected": 123,
+          "multiple": 18,
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              123,
+              18
+            ]
+          ]
+        },
+        "entry": {
+          "valid": 141,
+          "selected": 141,
+          "multiple": 0,
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              141,
+              0
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "retention": {
+    "flat": {
+      "n": 282,
+      "paired": {
+        "first": [
+          -0.12056737588652482,
+          -0.16666666666666666,
+          -0.0763888888888889
+        ]
+      },
+      "first": {
+        "correct": 86,
+        "fixed": 7,
+        "broken": 41
+      },
+      "final": {
+        "correct": 52,
+        "fixed": 0,
+        "broken": 0
+      },
+      "routes": [
+        190,
+        167
+      ]
+    },
+    "entry": {
+      "n": 282,
+      "paired": {
+        "first": [
+          -0.03546099290780142,
+          -0.06521739130434782,
+          -0.003472222222222222
+        ]
+      },
+      "first": {
+        "correct": 180,
+        "fixed": 21,
+        "broken": 31
+      },
+      "final": {
+        "correct": 170,
+        "fixed": 0,
+        "broken": 0
+      },
+      "routes": [
+        282,
+        282
+      ]
+    },
+    "isolated": {
+      "n": 282,
+      "paired": {
+        "first": [
+          -0.06382978723404255,
+          -0.09027777777777778,
+          -0.03819444444444445
+        ]
+      },
+      "first": {
+        "correct": 129,
+        "fixed": 6,
+        "broken": 24
+      },
+      "final": {
+        "correct": 111,
+        "fixed": 0,
+        "broken": 0
+      },
+      "routes": [
+        190,
+        167
+      ]
+    },
+    "bound": {
+      "n": 282,
+      "paired": {
+        "first": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "first": {
+        "correct": 210,
+        "fixed": 0,
+        "broken": 0
+      },
+      "final": {
+        "correct": 210,
+        "fixed": 0,
+        "broken": 0
+      },
+      "routes": [
+        282,
+        282
+      ]
+    }
+  },
+  "interaction": [
+    0.12056737588652482,
+    0.0763888888888889,
+    0.16666666666666666
+  ],
+  "active": {
+    "flat": [
+      0.4846335697399527,
+      0.408983451536643,
+      0.5578703703703703
+    ],
+    "entry": [
+      0.1276595744680851,
+      0.057971014492753624,
+      0.18981481481481483
+    ],
+    "isolated": [
+      0.27423167848699764,
+      0.22469135802469137,
+      0.31678486997635935
+    ],
+    "bound": [
+      0.018912529550827423,
+      -0.034722222222222224,
+      0.06619385342789598
+    ],
+    "frozen": [
+      0.5153664302600472,
+      0.4657210401891253,
+      0.5603864734299517
+    ],
+    "soft": [
+      0.07328605200945626,
+      0.02364066193853428,
+      0.12293144208037825
+    ],
+    "shared": [
+      -0.01182033096926714,
+      -0.06619385342789598,
+      0.036231884057971016
+    ],
+    "pool": [
+      0.0070921985815602835,
+      -0.03009259259259259,
+      0.03950617283950617
+    ]
+  },
+  "passed": {
+    "primary": true,
+    "both": true,
+    "update": true,
+    "interaction": true,
+    "experts": false
+  }
+}
