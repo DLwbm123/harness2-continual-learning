@@ -271,3 +271,7 @@ python phase1/evaluate.py runs/reproduction-01
 ## 第五十七阶段 · 反馈交集与处置方向
 
 整表全对从 816/1,536 提高至 1,015/1,536，单独合并回执有 996 个。两个保护下界不达标。方向翻转的行为虽然全部互补，但只有 268/384 对同时正确。[预先登记](phase57/README.md) · [评测](phase57/RESULTS.md)
+
+## 第 58 阶段 · 自然语言请求与动态队列
+
+在 924 条 [BANKING77](https://huggingface.co/datasets/PolyAI/banking77) 训练分区留出的开发请求上，等票记忆两版全对 786 条，冻结 684 条。候选集加权只达到 720 条，未通过对照。队列变更和粗粒度回执由程序模拟。[结果和失效诊断](phase58/RESULTS.md)。

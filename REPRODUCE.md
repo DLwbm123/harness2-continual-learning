@@ -279,3 +279,11 @@ python3 phase55/measure.py
 ## 第 57 阶段的回执合并与动作对称
 
 在项目根目录运行 `python3 phase57/measure.py replay`。本阶段区间以 16 个措辞为块。重新生成数据用 `python3 phase57/data57.py`。只传 inputs.json 及运行组件 normalize.py、experiment.py，按照第 56 阶段相同目录布局准备前置依赖。执行 `python phase57/experiment.py`，成功退出后把 decisions.jsonl 及 complete.json 移入评分侧 runs/phase57，再运行 `python3 phase57/measure.py`。
+
+## 第 58 阶段的自然请求流
+
+使用 Iñigo Casanueva、Tadas Temčinas、Daniela Gerz、Matthew Henderson、Ivan Vulić 等作者的 [BANKING77](https://huggingface.co/datasets/PolyAI/banking77) 官方训练集。作者的[研究](https://arxiv.org/abs/2003.04807)发表于 2020 年。数据依据 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 使用。这里将原任务改为带模拟队列与延迟回执的版本化流。没有真实队列变更。原文不随本仓库发布。匿名下标以固定的 Parquet 行顺序为准。训练时只向模型和记忆提供历史片段、已有表和实际队列编号。运行结束后，评分端才把细粒度类别和开发下标加到输出中。
+
+用 `python3 phase58/analysis58.py replay` 仅从数字选择复核，无需下载。其余步骤在独立副本中进行。安装了 PyArrow 的 Python 运行 `python3 phase58/prepare.py`，脚本固定训练分区与元数据的修订。只把 runs/phase58/inputs.json 传给计算侧 phase58。reference.json、原文分区和在线评分器留在准备侧。计算侧从项目根目录运行 `python phase58/experiment.py`，需要阶段 56 的 policy.py、rules.py 及其依赖。程序正常结束后，把 decisions.jsonl 和 complete.json 放回准备侧 runs/phase58。运行 `python3 phase58/analysis58.py` 生成可发布的匿名结果。请勿上传 runs 目录。
+
+77 种语义使用单词元代码。每轮先计算整段的当时预测，再把该段回执写入内存。最终开发评估在冻结的历史库上用真实模型前向独立运行各组。模型推断语义，程序按当前规则表执行。即使意图错了也可能碰巧仍被两版表送入正确的队列，两种指标不能混用。
