@@ -142,3 +142,30 @@ python phase47/analyze.py
 ```
 
 采集时各月数量由当时源站的可用记录决定。原运行的固定数量检查针对公开清单。若源站新增、撤回或更改记录，需要以同一文号清单取回对应材料并记录差异。不能将变动后的样本当作同一批。
+
+## 操作目录和结构信用
+
+第 48 阶段读取阶段 43、45 和 47 的原始保存参数及原始模型，操作目录和固定问题见 `phase48/experiment.py` 与 `phase48/questions.py`。工具选择顺序由固定随机源逐请求打乱。第 49 阶段仅复用阶段 40 的模板和增量。两项独立复核分别运行以下命令。
+
+```bash
+python3 phase48/analyze.py replay
+python phase49/analyze.py replay
+```
+
+重新推理时，只给模型脚本传递输入文档。阶段 48 的评分器以已保存的每份判断重新计算报表并核对请求、路由和缓存。阶段 49 的离线复核重新计算结构信用及每个站点后验，验证两种强制端点和上一轮实现完全一致，再执行数值程序。
+
+```bash
+set -e
+umask 077
+python phase48/collect.py runs/phase48
+cp runs/phase48/inputs.json phase48/inputs.json
+python phase48/experiment.py
+test -s phase48/complete.json
+cp runs/phase48/labels.json phase48/labels.json
+python phase48/analyze.py
+python phase49/experiment.py
+test -s phase49/complete.json
+python phase49/analyze.py
+```
+
+请在新的隔离副本中执行上述命令，沿用原有时间和空间守卫。阶段 48 需第 47 阶段使用过的排重输入和清单，网络变动需要按公开文号核对。阶段 49 的输入完全由新随机域生成，语义模型只能访问本轮已到访站点的通告，未访问状态仅由事后的评分生成器使用。

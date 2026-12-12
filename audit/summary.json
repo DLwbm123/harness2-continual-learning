@@ -1,0 +1,102 @@
+{
+  "41": {
+    "training": 1391,
+    "test": 1536,
+    "identical_prefix": 0,
+    "similar": 15,
+    "similar_group": {
+      "n": 15,
+      "correct": {
+        "base": 14,
+        "adam": 15,
+        "shared": 15,
+        "joint": 15
+      }
+    },
+    "other_group": {
+      "n": 1521,
+      "correct": {
+        "base": 1292,
+        "adam": 1410,
+        "shared": 1474,
+        "joint": 1472
+      }
+    }
+  },
+  "43": {
+    "training": 3385,
+    "test": 1152,
+    "identical_prefix": 0,
+    "similar": 15,
+    "similar_group": {
+      "n": 45,
+      "correct": {
+        "increment": 34,
+        "pca": 38,
+        "shared": 40,
+        "protect": 40,
+        "replay": 44
+      }
+    },
+    "other_group": {
+      "n": 3411,
+      "correct": {
+        "increment": 2308,
+        "pca": 2717,
+        "shared": 2767,
+        "protect": 2783,
+        "replay": 2936
+      }
+    }
+  },
+  "45": {
+    "training": 3385,
+    "test": 1056,
+    "identical_prefix": 0,
+    "similar": 9,
+    "similar_group": {
+      "n": 27,
+      "correct": {
+        "protect": 22,
+        "shared": 25,
+        "soft": 25,
+        "replay": 25
+      }
+    },
+    "other_group": {
+      "n": 3141,
+      "correct": {
+        "protect": 2538,
+        "shared": 2709,
+        "soft": 2690,
+        "replay": 2691
+      }
+    }
+  },
+  "47": {
+    "training": 3385,
+    "test": 733,
+    "identical_prefix": 0,
+    "similar": 19,
+    "similar_group": {
+      "n": 114,
+      "correct": {
+        "protect": 89,
+        "soft": 91,
+        "known": 87,
+        "lexical": 87,
+        "pair": 85
+      }
+    },
+    "other_group": {
+      "n": 4284,
+      "correct": {
+        "protect": 3130,
+        "soft": 3246,
+        "known": 3243,
+        "lexical": 3241,
+        "pair": 3196
+      }
+    }
+  }
+}
