@@ -369,3 +369,7 @@ python3 phase55/measure.py
 ## 第 77 阶段的交叉拟合与下一批预算
 
 用 experiment.py、plan77.py 和 regret.py，按原顺序读取第 58、69 阶段输入及第 60、64、69 阶段同一历史批次的缓存。训练时重建每个折的完整历史，不复用全量拟合的标签。运行上限六小时、预估 220 MB。完整退出后取回两个数字文件至 runs/phase77，运行 `python3 phase77/assess.py`。已有公开数据运行 `python3 phase77/assess.py replay`。
+
+## 第 86 阶段的按前缀合并工作区
+
+用 experiment.py、plan86.py、ablate.py 和 compile86.py 读取第 84 阶段的私有训练张量与原输入，不重新计算原历史，另外重跑三个首顺序做整模型核对。模型侧需保留第 84 阶段代码及其依赖。最多四小时，预估 180 MB。评分需第 84 阶段公开预测及第 58 阶段的匿名参考。完整退出后运行 `python3 phase86/assess.py`，需要从公开数字独立复核时用 `python3 phase86/assess.py replay`。复核包括从冻结代号和历史写入地址独立恢复前缀检验。
