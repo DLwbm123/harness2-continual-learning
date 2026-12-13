@@ -1,0 +1,334 @@
+{
+  "model": "Qwen3-Coder-30B-A3B-Instruct-FP8",
+  "device": "RTX PRO 5000 72GB",
+  "device_count": 1,
+  "before_bytes": 46360793088,
+  "after_bytes": 46534713344,
+  "additional_allocated_bytes": 173920256,
+  "calls": 67309,
+  "input_tokens": 6237647,
+  "min_free_bytes": 11008069398528,
+  "dialog_splits": [
+    [
+      0,
+      "Buses_1",
+      338,
+      94
+    ],
+    [
+      0,
+      "Calendar_1",
+      101,
+      48
+    ],
+    [
+      0,
+      "Events_2",
+      1546,
+      82
+    ],
+    [
+      0,
+      "Flights_1",
+      1499,
+      96
+    ],
+    [
+      0,
+      "Homes_1",
+      389,
+      91
+    ],
+    [
+      0,
+      "Media_1",
+      202,
+      70
+    ],
+    [
+      0,
+      "Movies_1",
+      735,
+      80
+    ],
+    [
+      0,
+      "RentalCars_2",
+      285,
+      96
+    ],
+    [
+      0,
+      "Restaurants_1",
+      901,
+      96
+    ],
+    [
+      0,
+      "Services_3",
+      400,
+      71
+    ],
+    [
+      0,
+      "Travel_1",
+      660,
+      77
+    ],
+    [
+      0,
+      "Weather_1",
+      311,
+      39
+    ],
+    [
+      1,
+      "Buses_1",
+      338,
+      92
+    ],
+    [
+      1,
+      "Events_2",
+      1546,
+      81
+    ],
+    [
+      1,
+      "Flights_1",
+      1499,
+      96
+    ],
+    [
+      1,
+      "Homes_1",
+      389,
+      93
+    ],
+    [
+      1,
+      "Media_1",
+      202,
+      70
+    ],
+    [
+      1,
+      "Movies_1",
+      735,
+      67
+    ],
+    [
+      1,
+      "RentalCars_2",
+      285,
+      96
+    ],
+    [
+      1,
+      "Restaurants_1",
+      901,
+      92
+    ],
+    [
+      1,
+      "Services_3",
+      400,
+      82
+    ],
+    [
+      1,
+      "Travel_1",
+      660,
+      72
+    ],
+    [
+      1,
+      "Weather_1",
+      311,
+      35
+    ]
+  ],
+  "runs": [
+    {
+      "step": "dialog_features",
+      "seconds": 193.55652146972716,
+      "peak_allocated": 51294442496,
+      "position_after_bytes": 46463574016,
+      "elapsed_s": 278.25257873535156,
+      "max_sample_bytes": 46463574016,
+      "min_free_bytes": 11008153755648,
+      "elapsed_guarded_s": 196.40415167808533,
+      "exit_status": 0,
+      "requests": 28717,
+      "tokens": 3150323,
+      "views": [
+        {
+          "calls": 12409,
+          "tokens": 796464
+        },
+        {
+          "calls": 12409,
+          "tokens": 1902615
+        },
+        {
+          "calls": 3899,
+          "tokens": 451244
+        }
+      ]
+    },
+    {
+      "step": "exam_features",
+      "seconds": 141.9751928448677,
+      "peak_allocated": 51278822400,
+      "position_after_bytes": 46513201152,
+      "elapsed_s": 458.3623857498169,
+      "max_sample_bytes": 46513139712,
+      "min_free_bytes": 11008104144896,
+      "elapsed_guarded_s": 144.96310019493103,
+      "exit_status": 0,
+      "requests": 24832,
+      "tokens": 1940307,
+      "views": [
+        {
+          "calls": 5824,
+          "tokens": 447113
+        },
+        {
+          "calls": 5824,
+          "tokens": 447113
+        },
+        {
+          "calls": 5824,
+          "tokens": 447113
+        },
+        {
+          "calls": 5824,
+          "tokens": 447113
+        },
+        {
+          "calls": 1536,
+          "tokens": 151855
+        }
+      ]
+    },
+    {
+      "step": "main_training",
+      "seconds": 11.328292288817465,
+      "peak_allocated": 760440320,
+      "position_after_bytes": 46514970624,
+      "elapsed_s": 480.86386489868164,
+      "max_sample_bytes": 46513242112,
+      "min_free_bytes": 11008104038400,
+      "elapsed_guarded_s": 13.66271710395813,
+      "exit_status": 0
+    },
+    {
+      "step": "native_check",
+      "seconds": 33.14802011754364,
+      "peak_allocated": 51279249920,
+      "position_after_bytes": 46515011584,
+      "elapsed_s": 570.2644243240356,
+      "max_sample_bytes": 46515015680,
+      "min_free_bytes": 11008090529792,
+      "elapsed_guarded_s": 36.22340989112854,
+      "exit_status": 0,
+      "dialog": {
+        "n": 768,
+        "equal": 766,
+        "tokens": 47468
+      },
+      "core": {
+        "n": 192,
+        "equal": 191,
+        "tokens": 14724
+      },
+      "requests": 960,
+      "tokens": 62192
+    },
+    {
+      "step": "extra_views",
+      "seconds": 90.03397483285517,
+      "peak_allocated": 51278822400,
+      "position_after_bytes": 46532878336,
+      "elapsed_s": 961.890038728714,
+      "max_sample_bytes": 46532861952,
+      "min_free_bytes": 11008069447680,
+      "elapsed_guarded_s": 93.49139523506165,
+      "exit_status": 0,
+      "requests": 12800,
+      "tokens": 1084825,
+      "views": [
+        {
+          "calls": 2048,
+          "tokens": 157315
+        },
+        {
+          "calls": 2048,
+          "tokens": 157315
+        },
+        {
+          "calls": 2048,
+          "tokens": 157315
+        },
+        {
+          "calls": 2048,
+          "tokens": 157315
+        },
+        {
+          "calls": 1536,
+          "tokens": 151855
+        },
+        {
+          "calls": 1536,
+          "tokens": 151855
+        },
+        {
+          "calls": 1536,
+          "tokens": 151855
+        }
+      ]
+    },
+    {
+      "step": "assessment_of_rotation",
+      "seconds": 4.119948395527899,
+      "peak_allocated": 446382080,
+      "position_after_bytes": 46534709248,
+      "elapsed_s": 971.2377970218658,
+      "max_sample_bytes": 46532902912,
+      "min_free_bytes": 11008069398528,
+      "elapsed_guarded_s": 6.042238712310791,
+      "exit_status": 0,
+      "position_check": {
+        "physical": [
+          [
+            1259,
+            108,
+            98,
+            71
+          ],
+          [
+            1246,
+            82,
+            88,
+            120
+          ],
+          [
+            1185,
+            79,
+            154,
+            118
+          ],
+          [
+            1208,
+            131,
+            129,
+            68
+          ]
+        ],
+        "same_letter": 917,
+        "same_content": 218,
+        "n": 1536
+      }
+    }
+  ]
+}
