@@ -389,3 +389,7 @@ python3 phase55/measure.py
 ## 第 90 阶段的小组接管和修订支持
 
 用本阶段 experiment.py、rules90.py、transfer90.py 读取第 87 阶段的目录和训练流。不处理开发探针，不使用任何旧评分。重跑冻结模型，按同样的长期地址更新历史。需保留第 87 阶段依赖。六小时、预估 220 MB。结束后运行 `python3 phase90/assess.py` 评分，已有公开数据用 `python3 phase90/assess.py replay`，依赖第 87 阶段的匿名记录。
+
+## 第 82 阶段的成对预测上层注意力
+
+用 experiment.py、paths82.py、reduced.py 和 plan82.py，读取第 58 阶段历史和开发输入，需要第 64 阶段依赖。历史前向从头计算，只有第 32 块决策位置和其之前的位置统计进入估计器。内存中学习的映射不落盘。四小时，预估 130 MB。用 `python3 phase82/assess.py` 评分或 `python3 phase82/assess.py replay` 复核第 58 阶段匿名参考下的公开数据。
