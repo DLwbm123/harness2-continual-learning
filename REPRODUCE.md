@@ -417,3 +417,7 @@ python3 phase55/measure.py
 ## 第 92 阶段的把遗漏的值写回训练目标
 
 保留服务器第 83 阶段历史输入与本次运行生成的私有决策位置，在模型端放置本阶段的 experiment.py 和 program92.py。沿用第 83 阶段实现依赖。只在交付历史一组后读取这组过去的提议和调用值。预估 130 MB，启动起至多 75 分钟。用 `python3 phase92/check.py` 验证合成例子。仅在完整退出后，评分端结合第 83 阶段位置与本地保留的参数和状态运行 `python3 phase92/assess.py`。私有结果含字符位置，不得公开。`python3 phase92/assess.py replay` 只需各阶段的匿名记录及代码。[衍生记录许可](phase92/recorded/NOTICE.md)。
+
+## 第 93 阶段的隐藏切换与全局检查
+
+准备端执行 `python3 phase93/material93.py`。使用第 88 阶段的历史与实现，部署顺序另外生成。给模型侧发送 inputs.json、experiment.py、policy93.py，保留第 88 阶段全部依赖。当前系列设置 SERIES_DEADLINE，并在官方测试前准备。单卡，自准备起至多一小时，预估 120 MB。CPU 上可用 `python3 phase93/check.py` 复核合成切换。成功退出后用 `python3 phase93/assess.py`，公开数字直接运行 `python3 phase93/assess.py replay`。 运行 `python3 phase93/details.py` 可从公开记录生成分组表。
