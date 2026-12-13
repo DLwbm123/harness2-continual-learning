@@ -445,3 +445,7 @@ python3 phase55/measure.py
 先具备第 94、95 阶段的运行依赖。独立复现输入用 `python3 phase96/material96.py 96 replicate` 和 `python3 phase96/material96.py 97 replicate` 准备。参数 replicate 表示在原运行日期过后按既定种子另行重建，仍要设置各自的运行上限。第 96 阶段只传入本轮 inputs.json、experiment.py、plan96.py、transfer96.py。运行端按训练流读取第 94 阶段的 decisions.jsonl，并用同一份表示依次恢复三个历史。第 97 阶段再发自己的 inputs.json 和 experiment.py，只采用第 96 阶段 decisions.jsonl 中选中的位置，独立执行长短分支。两阶段上限分别为 20、25 分钟，预计各新增 160 MB。
 
 两个输出文件的存放与前面相同。完整退出后在评分端用 `python3 phase96/assess.py` 和 `python3 phase97/assess.py` 合并评估。每一行依次是种子、批号、问题号、受教者自己的交付记录、分配时允许的短分差和变更信息、当批各提议的额外查询记录、上一批各提议的本批单用短预测。提议顺序为 plan96.py 中的 ARMS 或 MAIN。
+
+运行 `python3 audit/selection.py` 从第 94、95 阶段的公开记录重建两套实际名单，分别固定分差、固定名额和按请求对齐抽样次序。该脚本不重新训练模型。
+
+在第 94–97 阶段统计都存在时，安装 Matplotlib 和一种支持中文的字体，运行 `python3 audit/interventions.py` 可重绘四个阶段的配对差和区间。
