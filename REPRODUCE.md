@@ -461,3 +461,39 @@ python3 phase55/measure.py
 按第 94、95 阶段的环境准备。异日独立重建第 98 阶段时用 `python3 phase98/material98.py 98 replicate`。把当次 inputs.json、experiment.py、plan98.py、rebalance98.py 传给模型端。第 99 阶段若为两个分支，用 `python3 phase98/material98.py 99 pair`，三个分支时末尾改为 trio。第 99 阶段只发当次 inputs.json 和 experiment.py。上限分别为 15 和 20 分钟，预计服务器各新增不超过 190、140 MB。输入生成只依赖原历史及新排列表。
 
 模型运行结束后按前几阶段存放两个输出文件。先后使用 `python3 phase98/assess.py` 与 `python3 phase99/assess.py` 离线评分。每行按种子、批号、问题号和各策略记录排列，次序以 cost.arms 为准。策略的前六个数值和第 94 阶段相同。若使用原生推理则非首批附上短视图和实际查阅的长视图解析代号。第 2 批起，估计延迟价值的策略还带四份上次各撤去一种材料后的短预测。成对法的每份只删同样多的长视图，整组方法删去的数量由原名单决定。
+
+## 第 101–105 阶段的跨领域学习速度
+
+先在数值记录上重算。Python 3.11 或更高、NumPy 2.2.3 即可，无需 PyTorch、模型、远程账号、训练文本或原始 Parquet。回放读取第 69 阶段的数值参考以及各阶段的压缩预测，按来源领域重建配对和区间。用相同的 NumPy 版本可以避免小数末尾差异。
+
+```bash
+python3 phase101/measure101.py replay
+python3 phase102/measure102.py replay
+python3 phase103/measure103.py replay
+python3 phase104/measure104.py replay
+python3 phase105/measure105.py replay
+```
+
+用 `python3 phase101/tables101.py` 和 `python3 phase102/tables102.py` 重建前两张完整表。第 103、104 阶段分别用 `python3 phase103/tables103.py 103` 和 `python3 phase103/tables103.py 104`，第 105 阶段用 `python3 phase105/tables105.py`。
+
+### 重建 GPU 实验
+
+操作前按[第 69 阶段](phase69/README.md)生成相同的训练与验证次序、两套原始表示及数值记录，确认领域清单对应同一版本的 150 个意图。这里所用第 69 阶段 inputs.json 中名为 test 的字段实际来自 **validation**，不是后来第 79 阶段的官方测试。模型端仍使用此前的单卡离线环境。所有结果、日志、临时文件和缓存均使用数据盘。使用独立的空目录复现，避免覆盖原记录。
+
+各阶段的准备和评分均在模型进程之外。将下表中列出的文件从相应 phase 目录放入同一级的运行目录，路径布局须和前面使用的 phase 或 trial 系列一致。阶段间保留依赖程序和已完成的输出。制备端、评分端和录有目标的文件不交给学习器。每次只运行一个受保护的 experiment.py。使用第 64 阶段的进程树和存储保护，按实际环境更新计时和基线。具体数据划分、信号、判据、资源上限和停止条件见各阶段 README。
+
+|阶段|制备端|运行端程序|依赖的输出|
+|---|---|---|---|
+|101|运行 phase101/material101.py|plan101.py、read101.py、experiment.py|本轮 inputs.json 和第 69 阶段的十四个 record 文件|
+|102|运行 phase102/material102.py|plan102.py、live102.py、experiment.py|本轮 inputs.json、第 101 阶段的 probe.pt 和上行训练缓存|
+|103|复用第 101 阶段输入|plan103.py、relation.py、experiment.py|第 101 阶段的输入、查阅决策及 probe.pt|
+|104|运行 phase104/material104.py|plan104.py、calibrate.py、experiment.py|本轮 inputs.json 与第 101 阶段的 probe.pt|
+|105|运行 phase105/material105.py|plan105.py、experiment.py|本轮 inputs.json、第 101 阶段 probe.pt 和第 104 阶段 names.pt|
+
+模型端成功退出后，将 decisions.jsonl、complete.json 和存在的 series*.npz 放入对应的 runs/phase编号/。确认位于新的工作副本后，按顺序去掉上面命令中的 replay，生成对应的 recorded/。该步骤会写入本轮重算的公开数值记录。采用同一训练与评分环境仍可能因浮点舍入和实际批组产生小幅差异，不能把数值回放当作重新生成表示。
+
+### 预测文件的轴
+
+- 第 101、103、104 阶段每个种子一个 npz，pred 按轮转、检查点、分支、验证行排列。31 个检查点包括空历史和十个领域各三次学习。第 104 阶段末三个分支每个新领域都从相同空读出开始，其零反馈预测要取全局第 0 个检查点。
+- 第 102 阶段每个 JSON 行为一个种子与一条轮转。每个领域的 p 为四个时点的原生及缓存两列，last 为流末联合复测的两列，chosen 仅用于核实查阅位置。末个领域不重复计为旧领域。第 105 阶段 pred 的轴依次为目标在环上的位置、历史领域数条件、预算、分支、验证行。
+- 以上数字只含匿名位置和代号。语料许可见 [BENCHMARKS](BENCHMARKS.md)。旧任务变化按相同验证请求的前后配对计，按领域报告时采用等权，故不能直接从全体计数相减还原宏平均。
