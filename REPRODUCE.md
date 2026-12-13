@@ -381,3 +381,7 @@ python3 phase55/measure.py
 ## 第 87 阶段的自然领域与旧能力探针
 
 只有第 86 阶段的先决条件成立才可执行 `python3 phase87/material87.py`。从第 69 阶段保留的原输入中抽出文字和目录，按公开记录制作回执，测试分区不参与。模型侧只交付本次 inputs.json、experiment.py、read87.py 和 case87.py，需要在位的 69、84 和 86 阶段代码与依赖。六小时从准备起算，预估 240 MB。成功退出后将两个数字文件放入 runs/phase87，运行 `python3 phase87/assess.py`。仅用公开数字复核时运行 `python3 phase87/assess.py replay`。
+
+## 第 81 阶段的共享与隔离前缀
+
+放置 experiment.py、cached81.py、schedule81.py，复用第 80 阶段的输入与依赖。vLLM 0.10.2 开启前缀缓存，核对每个请求的缓存盐策略、预填充请求号、后缀词元、位置和命中计数。重置后从同一空起点开始。四小时，预估 200 MB。运行结果置于 runs/phase81，执行 `python3 phase81/assess.py` 或仅从公开文件复核时运行 `python3 phase81/assess.py replay`。
