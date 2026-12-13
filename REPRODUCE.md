@@ -453,3 +453,11 @@ python3 phase55/measure.py
 ## 第 100 阶段的材料一致与分歧
 
 使用 `python3 phase100/assess.py replay` 和 `python3 phase100/tables100.py` 在第 94 阶段的公开轨迹上复核分组和全部端点。完整运行还需第 94 阶段的 inputs.json、decisions.jsonl 和原有长短冻结表示。向运行端发送本阶段的 experiment.py、ablate100.py 和 plan100.py，不生成新表或新请求。使用单卡控制器，预计额外 70 MB，自准备计最多 6 分钟。执行完成后将 decisions.jsonl、complete.json 放入 runs/phase100，执行 `python3 phase100/assess.py`。公开记录由种子、批号、原位置及 plan100.py 中六种写入条件的短预测组成。含 PyTorch 的 CPU 环境可运行 `python3 phase100/check100.py` 检查一次性干预同第 94 阶段的端点一致。
+
+## 第 98、99 阶段的成对交换
+
+[第 98 阶段](phase98/README.md)是根据第 94 阶段观察到的分配变化设计的训练流实验。只用训练分区，在新的重排上比较。用 `python3 phase98/assess.py replay` 重新计算每批的初始名单、各组成对比较、可交换名额和实际选择。若执行第 99 阶段，`python3 phase99/assess.py replay` 同时核对同序列两种实现的预测。各自明细用 `python3 phase98/tables98.py 98` 或 `python3 phase98/tables98.py 99` 重建。CPU 上可运行 `python3 phase98/check98.py` 核对合成反例的交换方向、三种运行规模及回放。
+
+按第 94、95 阶段的环境准备。异日独立重建第 98 阶段时用 `python3 phase98/material98.py 98 replicate`。把当次 inputs.json、experiment.py、plan98.py、rebalance98.py 传给模型端。第 99 阶段若为两个分支，用 `python3 phase98/material98.py 99 pair`，三个分支时末尾改为 trio。第 99 阶段只发当次 inputs.json 和 experiment.py。上限分别为 15 和 20 分钟，预计服务器各新增不超过 190、140 MB。输入生成只依赖原历史及新排列表。
+
+模型运行结束后按前几阶段存放两个输出文件。先后使用 `python3 phase98/assess.py` 与 `python3 phase99/assess.py` 离线评分。每行按种子、批号、问题号和各策略记录排列，次序以 cost.arms 为准。策略的前六个数值和第 94 阶段相同。若使用原生推理则非首批附上短视图和实际查阅的长视图解析代号。第 2 批起，估计延迟价值的策略还带四份上次各撤去一种材料后的短预测。成对法的每份只删同样多的长视图，整组方法删去的数量由原名单决定。
