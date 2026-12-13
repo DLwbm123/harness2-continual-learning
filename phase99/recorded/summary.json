@@ -1,0 +1,3900 @@
+{
+  "worlds": {
+    "bank": {
+      "orders": [
+        {
+          "seed": 980,
+          "steps": [
+            {
+              "t": 0,
+              "n": 1292,
+              "correct": {
+                "swap": 923,
+                "current": 923
+              },
+              "short": {
+                "swap": 64,
+                "current": 64
+              },
+              "changed": {},
+              "activity": {}
+            },
+            {
+              "t": 1,
+              "n": 1293,
+              "correct": {
+                "swap": 1021,
+                "current": 1021
+              },
+              "short": {
+                "swap": 954,
+                "current": 954
+              },
+              "changed": {
+                "swap": {
+                  "m": 16,
+                  "source": null,
+                  "destination": null,
+                  "value": 0.0,
+                  "count": 0,
+                  "different": 0
+                },
+                "current": {
+                  "m": 16,
+                  "source": null,
+                  "destination": null,
+                  "value": 0.0,
+                  "count": 0,
+                  "different": 0
+                }
+              },
+              "activity": {
+                "swap": [
+                  129,
+                  97,
+                  16,
+                  16
+                ],
+                "current": [
+                  129,
+                  97,
+                  16,
+                  16
+                ]
+              }
+            },
+            {
+              "t": 2,
+              "n": 1292,
+              "correct": {
+                "swap": 1057,
+                "current": 1057
+              },
+              "short": {
+                "swap": 1020,
+                "current": 1020
+              },
+              "changed": {
+                "swap": {
+                  "m": 16,
+                  "source": null,
+                  "destination": null,
+                  "value": 0.0,
+                  "count": 0,
+                  "different": 0
+                },
+                "current": {
+                  "m": 16,
+                  "source": null,
+                  "destination": null,
+                  "value": 0.0,
+                  "count": 0,
+                  "different": 0
+                }
+              },
+              "activity": {
+                "swap": [
+                  129,
+                  16,
+                  97,
+                  16
+                ],
+                "current": [
+                  129,
+                  16,
+                  97,
+                  16
+                ]
+              }
+            },
+            {
+              "t": 3,
+              "n": 1293,
+              "correct": {
+                "swap": 1090,
+                "current": 1090
+              },
+              "short": {
+                "swap": 1059,
+                "current": 1059
+              },
+              "changed": {
+                "swap": {
+                  "m": 16,
+                  "source": null,
+                  "destination": null,
+                  "value": 0.0,
+                  "count": 0,
+                  "different": 0
+                },
+                "current": {
+                  "m": 16,
+                  "source": null,
+                  "destination": null,
+                  "value": 0.0,
+                  "count": 0,
+                  "different": 0
+                }
+              },
+              "activity": {
+                "swap": [
+                  129,
+                  97,
+                  16,
+                  16
+                ],
+                "current": [
+                  129,
+                  97,
+                  16,
+                  16
+                ]
+              }
+            },
+            {
+              "t": 4,
+              "n": 1292,
+              "correct": {
+                "swap": 1097,
+                "current": 1100
+              },
+              "short": {
+                "swap": 1082,
+                "current": 1082
+              },
+              "changed": {
+                "swap": {
+                  "m": 16,
+                  "source": 0,
+                  "destination": 1,
+                  "value": 0.009396716432223645,
+                  "count": 16,
+                  "different": 16
+                },
+                "current": {
+                  "m": 16,
+                  "source": null,
+                  "destination": null,
+                  "value": 0.0,
+                  "count": 0,
+                  "different": 0
+                }
+              },
+              "activity": {
+                "swap": [
+                  113,
+                  113,
+                  16,
+                  16
+                ],
+                "current": [
+                  129,
+                  97,
+                  16,
+                  16
+                ]
+              }
+            },
+            {
+              "t": 5,
+              "n": 1293,
+              "correct": {
+                "swap": 1108,
+                "current": 1106
+              },
+              "short": {
+                "swap": 1099,
+                "current": 1098
+              },
+              "changed": {
+                "swap": {
+                  "m": 16,
+                  "source": null,
+                  "destination": null,
+                  "value": 0.0,
+                  "count": 0,
+                  "different": 0
+                },
+                "current": {
+                  "m": 16,
+                  "source": null,
+                  "destination": null,
+                  "value": 0.0,
+                  "count": 0,
+                  "different": 0
+                }
+              },
+              "activity": {
+                "swap": [
+                  129,
+                  97,
+                  16,
+                  16
+                ],
+                "current": [
+                  129,
+                  97,
+                  16,
+                  16
+                ]
+              }
+            },
+            {
+              "t": 6,
+              "n": 1293,
+              "correct": {
+                "swap": 1137,
+                "current": 1126
+              },
+              "short": {
+                "swap": 1114,
+                "current": 1104
+              },
+              "changed": {
+                "swap": {
+                  "m": 16,
+                  "source": 0,
+                  "destination": 3,
+                  "value": 0.06711404085681372,
+                  "count": 16,
+                  "different": 16
+                },
+                "current": {
+                  "m": 16,
+                  "source": null,
+                  "destination": null,
+                  "value": 0.0,
+                  "count": 0,
+                  "different": 0
+                }
+              },
+              "activity": {
+                "swap": [
+                  113,
+                  97,
+                  16,
+                  32
+                ],
+                "current": [
+                  129,
+                  97,
+                  16,
+                  16
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "served": {
+          "n": 7756,
+          "clusters": 77,
+          "correct": {
+            "swap": 6510,
+            "current": 6500
+          },
+          "diff": {
+            "swap-current": [
+              0.0012893243940175349,
+              -0.0010057832537088258,
+              0.0041256321533138145
+            ]
+          },
+          "discordant": {
+            "swap-current_loss": 29,
+            "swap-current_win": 39
+          }
+        },
+        "fine": {
+          "n": 7756,
+          "clusters": 77,
+          "correct": {
+            "swap": 6392,
+            "current": 6377
+          },
+          "diff": {
+            "swap-current": [
+              0.0019339865910263023,
+              -0.0002618143736091111,
+              0.004684154175588865
+            ]
+          },
+          "discordant": {}
+        },
+        "solo": {
+          "n": 5171,
+          "clusters": 77,
+          "correct": {
+            "swap": 4354,
+            "current": 4343
+          },
+          "diff": {
+            "swap-current": [
+              0.0021272481144846258,
+              -0.00039154267815191856,
+              0.005625113409544547
+            ]
+          },
+          "discordant": {
+            "swap-current_loss": 6,
+            "swap-current_win": 17
+          }
+        },
+        "solo_fine": {
+          "n": 5171,
+          "clusters": 77,
+          "correct": {
+            "swap": 4305,
+            "current": 4292
+          },
+          "diff": {
+            "swap-current": [
+              0.0025140204989363758,
+              0.0,
+              0.005992654165861202
+            ]
+          },
+          "discordant": {}
+        },
+        "affected": {
+          "n": 3878,
+          "clusters": 77,
+          "correct": {
+            "swap": 3295,
+            "current": 3284
+          },
+          "diff": {
+            "swap-current": [
+              0.0028365136668385767,
+              -0.0005238344683080147,
+              0.0075090626618332474
+            ]
+          },
+          "discordant": {
+            "swap-current_loss": 6,
+            "swap-current_win": 17
+          }
+        }
+      },
+      "agreement": {
+        "swap": {
+          "n": 7756,
+          "agreement": 7323,
+          "short": 7472,
+          "short_same_state": 7734,
+          "long_same_state": 1545,
+          "queries": 1548,
+          "intersection": 1043,
+          "union": 2053,
+          "long": 953
+        },
+        "current": {
+          "n": 7756,
+          "agreement": 7311,
+          "short": 7448,
+          "short_same_state": 7736,
+          "long_same_state": 1545,
+          "queries": 1548,
+          "intersection": 1058,
+          "union": 2038,
+          "long": 978
+        }
+      },
+      "usage": {
+        "swap": {
+          "n": 9048,
+          "query": 2840,
+          "accepted": 2723,
+          "fit": 1.1542500546202064,
+          "controller": 0.08301176782697439,
+          "archive": 99425600,
+          "params": 315392,
+          "forward": 95.52275729551911,
+          "tokens": 1593108,
+          "short_tokens": 307013,
+          "long_tokens": 1286095,
+          "auxiliary": 3.4391904454678297,
+          "auxiliary_fits": 20,
+          "fallback": 0,
+          "warm_n": 7756,
+          "warm_q": 1548,
+          "warm_kept": 1431,
+          "replaced": 678,
+          "available": 1548,
+          "seconds": 100.19920956343412
+        },
+        "current": {
+          "n": 9048,
+          "query": 2840,
+          "accepted": 2735,
+          "fit": 1.136841418221593,
+          "controller": 0.028939354233443737,
+          "archive": 99425600,
+          "params": 315392,
+          "forward": 95.5493904594332,
+          "tokens": 1593095,
+          "short_tokens": 307013,
+          "long_tokens": 1286082,
+          "warm_n": 7756,
+          "warm_q": 1548,
+          "warm_kept": 1443,
+          "replaced": 702,
+          "available": 1548,
+          "seconds": 96.71517123188823
+        }
+      },
+      "passed": {
+        "protect": true,
+        "transfer": false,
+        "main": false,
+        "agreement": false
+      }
+    },
+    "moving": {
+      "orders": [
+        {
+          "seed": 984,
+          "steps": [
+            {
+              "t": 0,
+              "n": 2138,
+              "correct": {
+                "swap": 1785,
+                "current": 1785
+              },
+              "short": {
+                "swap": 113,
+                "current": 113
+              },
+              "changed": {},
+              "activity": {}
+            },
+            {
+              "t": 1,
+              "n": 2139,
+              "correct": {
+                "swap": 1847,
+                "current": 1847
+              },
+              "short": {
+                "swap": 1816,
+                "current": 1816
+              },
+              "changed": {
+                "swap": {
+                  "m": 26,
+                  "source": null,
+                  "destination": null,
+                  "value": 0.0,
+                  "count": 0,
+                  "different": 0
+                },
+                "current": {
+                  "m": 26,
+                  "source": null,
+                  "destination": null,
+                  "value": 0.0,
+                  "count": 0,
+                  "different": 0
+                }
+              },
+              "activity": {
+                "swap": [
+                  213,
+                  162,
+                  26,
+                  26
+                ],
+                "current": [
+                  213,
+                  162,
+                  26,
+                  26
+                ]
+              }
+            },
+            {
+              "t": 2,
+              "n": 2139,
+              "correct": {
+                "swap": 1843,
+                "current": 1843
+              },
+              "short": {
+                "swap": 1855,
+                "current": 1855
+              },
+              "changed": {
+                "swap": {
+                  "m": 26,
+                  "source": null,
+                  "destination": null,
+                  "value": 0.0,
+                  "count": 0,
+                  "different": 0
+                },
+                "current": {
+                  "m": 26,
+                  "source": null,
+                  "destination": null,
+                  "value": 0.0,
+                  "count": 0,
+                  "different": 0
+                }
+              },
+              "activity": {
+                "swap": [
+                  213,
+                  162,
+                  26,
+                  26
+                ],
+                "current": [
+                  213,
+                  162,
+                  26,
+                  26
+                ]
+              }
+            },
+            {
+              "t": 3,
+              "n": 2139,
+              "correct": {
+                "swap": 1917,
+                "current": 1920
+              },
+              "short": {
+                "swap": 1916,
+                "current": 1916
+              },
+              "changed": {
+                "swap": {
+                  "m": 26,
+                  "source": 0,
+                  "destination": 2,
+                  "value": 0.4845780173615776,
+                  "count": 26,
+                  "different": 26
+                },
+                "current": {
+                  "m": 26,
+                  "source": null,
+                  "destination": null,
+                  "value": 0.0,
+                  "count": 0,
+                  "different": 0
+                }
+              },
+              "activity": {
+                "swap": [
+                  187,
+                  26,
+                  188,
+                  26
+                ],
+                "current": [
+                  213,
+                  26,
+                  162,
+                  26
+                ]
+              }
+            },
+            {
+              "t": 4,
+              "n": 2139,
+              "correct": {
+                "swap": 1978,
+                "current": 1987
+              },
+              "short": {
+                "swap": 1995,
+                "current": 1992
+              },
+              "changed": {
+                "swap": {
+                  "m": 26,
+                  "source": 0,
+                  "destination": 1,
+                  "value": 0.3471378987292812,
+                  "count": 26,
+                  "different": 26
+                },
+                "current": {
+                  "m": 26,
+                  "source": null,
+                  "destination": null,
+                  "value": 0.0,
+                  "count": 0,
+                  "different": 0
+                }
+              },
+              "activity": {
+                "swap": [
+                  187,
+                  52,
+                  162,
+                  26
+                ],
+                "current": [
+                  213,
+                  26,
+                  162,
+                  26
+                ]
+              }
+            },
+            {
+              "t": 5,
+              "n": 2139,
+              "correct": {
+                "swap": 2005,
+                "current": 2018
+              },
+              "short": {
+                "swap": 2005,
+                "current": 2014
+              },
+              "changed": {
+                "swap": {
+                  "m": 26,
+                  "source": null,
+                  "destination": null,
+                  "value": 0.0,
+                  "count": 0,
+                  "different": 0
+                },
+                "current": {
+                  "m": 26,
+                  "source": null,
+                  "destination": null,
+                  "value": 0.0,
+                  "count": 0,
+                  "different": 0
+                }
+              },
+              "activity": {
+                "swap": [
+                  26,
+                  26,
+                  349,
+                  26
+                ],
+                "current": [
+                  213,
+                  26,
+                  162,
+                  26
+                ]
+              }
+            },
+            {
+              "t": 6,
+              "n": 2139,
+              "correct": {
+                "swap": 2044,
+                "current": 2035
+              },
+              "short": {
+                "swap": 2043,
+                "current": 2032
+              },
+              "changed": {
+                "swap": {
+                  "m": 26,
+                  "source": null,
+                  "destination": null,
+                  "value": 0.0,
+                  "count": 0,
+                  "different": 0
+                },
+                "current": {
+                  "m": 26,
+                  "source": null,
+                  "destination": null,
+                  "value": 0.0,
+                  "count": 0,
+                  "different": 0
+                }
+              },
+              "activity": {
+                "swap": [
+                  26,
+                  214,
+                  161,
+                  26
+                ],
+                "current": [
+                  161,
+                  214,
+                  26,
+                  26
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "served": {
+          "n": 12834,
+          "clusters": 10,
+          "correct": {
+            "swap": 11634,
+            "current": 11650
+          },
+          "diff": {
+            "swap-current": [
+              -0.0012466884837151317,
+              -0.002414330218068536,
+              -0.00015645779550966127
+            ]
+          },
+          "discordant": {
+            "swap-current_loss": 57,
+            "swap-current_win": 41
+          }
+        },
+        "fine": {
+          "n": 12834,
+          "clusters": 10,
+          "correct": {
+            "swap": 11412,
+            "current": 11432
+          },
+          "diff": {
+            "swap-current": [
+              -0.0015583606046439145,
+              -0.0028026469443363177,
+              -0.00046707146193367583
+            ]
+          },
+          "discordant": {}
+        },
+        "solo": {
+          "n": 8556,
+          "clusters": 10,
+          "correct": {
+            "swap": 7959,
+            "current": 7954
+          },
+          "diff": {
+            "swap-current": [
+              0.0005843852267414679,
+              -0.0009377564177704841,
+              0.0023618327822390174
+            ]
+          },
+          "discordant": {
+            "swap-current_win": 33,
+            "swap-current_loss": 28
+          }
+        },
+        "solo_fine": {
+          "n": 8556,
+          "clusters": 10,
+          "correct": {
+            "swap": 7874,
+            "current": 7878
+          },
+          "diff": {
+            "swap-current": [
+              -0.0004675081813931744,
+              -0.002011834319526627,
+              0.001292141430752966
+            ]
+          },
+          "discordant": {}
+        },
+        "affected": {
+          "n": 6417,
+          "clusters": 10,
+          "correct": {
+            "swap": 6043,
+            "current": 6038
+          },
+          "diff": {
+            "swap-current": [
+              0.0007791803023219573,
+              -0.001249024199843872,
+              0.003171079752655779
+            ]
+          },
+          "discordant": {
+            "swap-current_win": 33,
+            "swap-current_loss": 28
+          }
+        },
+        "served_intents": {
+          "n": 12834,
+          "clusters": 150,
+          "correct": {
+            "swap": 11634,
+            "current": 11650
+          },
+          "diff": {
+            "swap-current": [
+              -0.0012466884837151317,
+              -0.003956862440841027,
+              0.0013277100905966885
+            ]
+          },
+          "discordant": {
+            "swap-current_loss": 57,
+            "swap-current_win": 41
+          }
+        },
+        "solo_intents": {
+          "n": 8556,
+          "clusters": 150,
+          "correct": {
+            "swap": 7959,
+            "current": 7954
+          },
+          "diff": {
+            "swap-current": [
+              0.0005843852267414679,
+              -0.0030349013657056147,
+              0.00395165039516504
+            ]
+          },
+          "discordant": {
+            "swap-current_win": 33,
+            "swap-current_loss": 28
+          }
+        },
+        "affected_intents": {
+          "n": 6417,
+          "clusters": 150,
+          "correct": {
+            "swap": 6043,
+            "current": 6038
+          },
+          "diff": {
+            "swap-current": [
+              0.0007791803023219573,
+              -0.004058694973462379,
+              0.005242255758538522
+            ]
+          },
+          "discordant": {
+            "swap-current_win": 33,
+            "swap-current_loss": 28
+          }
+        }
+      },
+      "agreement": {
+        "swap": {
+          "n": 12834,
+          "agreement": 12429,
+          "short": 12533,
+          "short_same_state": 12822,
+          "long_same_state": 2560,
+          "queries": 2562,
+          "intersection": 1233,
+          "union": 3891,
+          "long": 1145
+        },
+        "current": {
+          "n": 12834,
+          "agreement": 12450,
+          "short": 12556,
+          "short_same_state": 12823,
+          "long_same_state": 2559,
+          "queries": 2562,
+          "intersection": 1311,
+          "union": 3813,
+          "long": 1192
+        }
+      },
+      "usage": {
+        "swap": {
+          "n": 14972,
+          "query": 4700,
+          "accepted": 3343,
+          "fit": 1.8611270459368825,
+          "controller": 0.07136493362486362,
+          "archive": 167337148,
+          "params": 614400,
+          "forward": 204.68088226765394,
+          "tokens": 3449965,
+          "short_tokens": 451249,
+          "long_tokens": 2998716,
+          "auxiliary": 5.557288867421448,
+          "auxiliary_fits": 20,
+          "fallback": 0,
+          "warm_n": 12834,
+          "warm_q": 2562,
+          "warm_kept": 1205,
+          "replaced": 410,
+          "available": 2562,
+          "seconds": 212.17066311463714
+        },
+        "current": {
+          "n": 14972,
+          "query": 4700,
+          "accepted": 3461,
+          "fit": 1.8775958325713873,
+          "controller": 0.04483693279325962,
+          "archive": 167337148,
+          "params": 614400,
+          "forward": 204.7998318830505,
+          "tokens": 3449772,
+          "short_tokens": 451249,
+          "long_tokens": 2998523,
+          "warm_n": 12834,
+          "warm_q": 2562,
+          "warm_kept": 1323,
+          "replaced": 456,
+          "available": 2562,
+          "seconds": 206.72226464841515
+        }
+      },
+      "passed": {
+        "protect": true,
+        "transfer": false,
+        "main": false,
+        "agreement": false
+      }
+    }
+  },
+  "passed": {
+    "protect": true,
+    "transfer": false,
+    "main": false,
+    "agreement": false
+  },
+  "cost": {
+    "parts": [
+      {
+        "name": "980_0_short",
+        "n": 1292,
+        "tokens": 44172,
+        "seconds": 5.154231680557132
+      },
+      {
+        "name": "980_0_long",
+        "n": 1292,
+        "tokens": 584228,
+        "seconds": 26.98426336981356
+      },
+      {
+        "name": "980_1_swap_short",
+        "n": 1293,
+        "tokens": 43627,
+        "seconds": 5.008815109729767
+      },
+      {
+        "name": "980_1_swap_long",
+        "n": 258,
+        "tokens": 116960,
+        "seconds": 5.51630580611527
+      },
+      {
+        "name": "980_1_current_short",
+        "n": 1293,
+        "tokens": 43627,
+        "seconds": 5.017976555973291
+      },
+      {
+        "name": "980_1_current_long",
+        "n": 258,
+        "tokens": 116960,
+        "seconds": 5.524454802274704
+      },
+      {
+        "name": "980_2_swap_short",
+        "n": 1292,
+        "tokens": 44005,
+        "seconds": 5.015532586723566
+      },
+      {
+        "name": "980_2_swap_long",
+        "n": 258,
+        "tokens": 117124,
+        "seconds": 5.537765298970044
+      },
+      {
+        "name": "980_2_current_short",
+        "n": 1292,
+        "tokens": 44005,
+        "seconds": 4.999625101685524
+      },
+      {
+        "name": "980_2_current_long",
+        "n": 258,
+        "tokens": 117124,
+        "seconds": 5.546494229696691
+      },
+      {
+        "name": "980_3_swap_short",
+        "n": 1293,
+        "tokens": 43653,
+        "seconds": 5.00995686929673
+      },
+      {
+        "name": "980_3_swap_long",
+        "n": 258,
+        "tokens": 116792,
+        "seconds": 5.5412863697856665
+      },
+      {
+        "name": "980_3_current_short",
+        "n": 1293,
+        "tokens": 43653,
+        "seconds": 4.991304699331522
+      },
+      {
+        "name": "980_3_current_long",
+        "n": 258,
+        "tokens": 116792,
+        "seconds": 5.557917549274862
+      },
+      {
+        "name": "980_4_swap_short",
+        "n": 1292,
+        "tokens": 43807,
+        "seconds": 4.996628221124411
+      },
+      {
+        "name": "980_4_swap_long",
+        "n": 258,
+        "tokens": 116985,
+        "seconds": 5.572051884606481
+      },
+      {
+        "name": "980_4_current_short",
+        "n": 1292,
+        "tokens": 43807,
+        "seconds": 4.986112242564559
+      },
+      {
+        "name": "980_4_current_long",
+        "n": 258,
+        "tokens": 116913,
+        "seconds": 5.582894280552864
+      },
+      {
+        "name": "980_5_swap_short",
+        "n": 1293,
+        "tokens": 43769,
+        "seconds": 4.995196787640452
+      },
+      {
+        "name": "980_5_swap_long",
+        "n": 258,
+        "tokens": 116989,
+        "seconds": 5.591212006285787
+      },
+      {
+        "name": "980_5_current_short",
+        "n": 1293,
+        "tokens": 43769,
+        "seconds": 4.991146178916097
+      },
+      {
+        "name": "980_5_current_long",
+        "n": 258,
+        "tokens": 117040,
+        "seconds": 5.606157695874572
+      },
+      {
+        "name": "980_6_swap_short",
+        "n": 1293,
+        "tokens": 43980,
+        "seconds": 4.995685147121549
+      },
+      {
+        "name": "980_6_swap_long",
+        "n": 258,
+        "tokens": 117017,
+        "seconds": 5.603826157748699
+      },
+      {
+        "name": "980_6_current_short",
+        "n": 1293,
+        "tokens": 43980,
+        "seconds": 4.992575590498745
+      },
+      {
+        "name": "980_6_current_long",
+        "n": 258,
+        "tokens": 117025,
+        "seconds": 5.614236482419074
+      },
+      {
+        "name": "984_0_short",
+        "n": 2138,
+        "tokens": 64384,
+        "seconds": 8.323870935477316
+      },
+      {
+        "name": "984_0_long",
+        "n": 2138,
+        "tokens": 1364288,
+        "seconds": 66.72538614738733
+      },
+      {
+        "name": "984_1_swap_short",
+        "n": 2139,
+        "tokens": 64463,
+        "seconds": 8.33901483565569
+      },
+      {
+        "name": "984_1_swap_long",
+        "n": 427,
+        "tokens": 272512,
+        "seconds": 13.241474262438715
+      },
+      {
+        "name": "984_1_current_short",
+        "n": 2139,
+        "tokens": 64463,
+        "seconds": 8.335169363766909
+      },
+      {
+        "name": "984_1_current_long",
+        "n": 427,
+        "tokens": 272512,
+        "seconds": 13.241690875962377
+      },
+      {
+        "name": "984_2_swap_short",
+        "n": 2139,
+        "tokens": 64259,
+        "seconds": 8.368337113410234
+      },
+      {
+        "name": "984_2_swap_long",
+        "n": 427,
+        "tokens": 272357,
+        "seconds": 13.228402149863541
+      },
+      {
+        "name": "984_2_current_short",
+        "n": 2139,
+        "tokens": 64259,
+        "seconds": 8.36703090928495
+      },
+      {
+        "name": "984_2_current_long",
+        "n": 427,
+        "tokens": 272357,
+        "seconds": 13.227355073206127
+      },
+      {
+        "name": "984_3_swap_short",
+        "n": 2139,
+        "tokens": 64432,
+        "seconds": 8.343388937413692
+      },
+      {
+        "name": "984_3_swap_long",
+        "n": 427,
+        "tokens": 272373,
+        "seconds": 13.221868883818388
+      },
+      {
+        "name": "984_3_current_short",
+        "n": 2139,
+        "tokens": 64432,
+        "seconds": 8.367711025290191
+      },
+      {
+        "name": "984_3_current_long",
+        "n": 427,
+        "tokens": 272365,
+        "seconds": 13.229306782595813
+      },
+      {
+        "name": "984_4_swap_short",
+        "n": 2139,
+        "tokens": 64526,
+        "seconds": 8.355278913863003
+      },
+      {
+        "name": "984_4_swap_long",
+        "n": 427,
+        "tokens": 272333,
+        "seconds": 13.2337212478742
+      },
+      {
+        "name": "984_4_current_short",
+        "n": 2139,
+        "tokens": 64526,
+        "seconds": 8.379534901119769
+      },
+      {
+        "name": "984_4_current_long",
+        "n": 427,
+        "tokens": 272321,
+        "seconds": 13.264365493319929
+      },
+      {
+        "name": "984_5_swap_short",
+        "n": 2139,
+        "tokens": 64702,
+        "seconds": 8.373827515169978
+      },
+      {
+        "name": "984_5_swap_long",
+        "n": 427,
+        "tokens": 272501,
+        "seconds": 13.278248125687242
+      },
+      {
+        "name": "984_5_current_short",
+        "n": 2139,
+        "tokens": 64702,
+        "seconds": 8.409998837858438
+      },
+      {
+        "name": "984_5_current_long",
+        "n": 427,
+        "tokens": 272368,
+        "seconds": 13.276055633090436
+      },
+      {
+        "name": "984_6_swap_short",
+        "n": 2139,
+        "tokens": 64483,
+        "seconds": 8.403785303235054
+      },
+      {
+        "name": "984_6_swap_long",
+        "n": 427,
+        "tokens": 272352,
+        "seconds": 13.244277896359563
+      },
+      {
+        "name": "984_6_current_short",
+        "n": 2139,
+        "tokens": 64483,
+        "seconds": 8.374914349988103
+      },
+      {
+        "name": "984_6_current_long",
+        "n": 427,
+        "tokens": 272312,
+        "seconds": 13.277441554702818
+      }
+    ],
+    "steps": [
+      [
+        {
+          "swap": {
+            "proposed": 0,
+            "high": 0,
+            "mass": 0.0,
+            "allocate": 0.0,
+            "learn": 0.06812399532645941,
+            "retained": 1292,
+            "archive": 21828956,
+            "params": 315392,
+            "control": {},
+            "checkpoints": [],
+            "overhead": 0.00017260294407606125
+          },
+          "current": {
+            "proposed": 0,
+            "high": 0,
+            "mass": 0.0,
+            "allocate": 0.0,
+            "learn": 0.048619492910802364,
+            "retained": 1292,
+            "archive": 21828956,
+            "params": 315392,
+            "control": {},
+            "checkpoints": [],
+            "overhead": 0.0001584356650710106
+          }
+        },
+        {
+          "swap": {
+            "proposed": 200,
+            "high": 53,
+            "mass": 55.92854499364145,
+            "allocate": 0.03641716670244932,
+            "learn": 0.12787439674139023,
+            "retained": 1550,
+            "archive": 34764492,
+            "params": 315392,
+            "control": {
+              "now": [
+                [
+                  129,
+                  53,
+                  14
+                ],
+                [
+                  97,
+                  25,
+                  5
+                ],
+                [
+                  16,
+                  6,
+                  0
+                ],
+                [
+                  16,
+                  0,
+                  0
+                ]
+              ],
+              "kept": [
+                127,
+                88,
+                16,
+                16
+              ],
+              "later": [],
+              "next": [
+                0.23887323432657015,
+                0.14971932396853957,
+                0.22190689107605138,
+                0.0
+              ],
+              "change": {
+                "m": 16,
+                "source": null,
+                "destination": null,
+                "value": 0.0,
+                "count": 0,
+                "different": 0
+              }
+            },
+            "checkpoints": [
+              {
+                "kept": 242,
+                "retained": 1534,
+                "seconds": 0.16936428099870682,
+                "fallback": false
+              },
+              {
+                "kept": 242,
+                "retained": 1534,
+                "seconds": 0.127128841355443,
+                "fallback": false
+              },
+              {
+                "kept": 242,
+                "retained": 1534,
+                "seconds": 0.1270157527178526,
+                "fallback": false
+              },
+              {
+                "kept": 242,
+                "retained": 1534,
+                "seconds": 0.12699412647634745,
+                "fallback": false
+              }
+            ],
+            "overhead": 0.04220537096261978
+          },
+          "current": {
+            "proposed": 200,
+            "high": 53,
+            "mass": 55.92854499364145,
+            "allocate": 0.03610400017350912,
+            "learn": 0.12738166097551584,
+            "retained": 1550,
+            "archive": 34764492,
+            "params": 315392,
+            "control": {
+              "now": [
+                [
+                  129,
+                  53,
+                  14
+                ],
+                [
+                  97,
+                  25,
+                  5
+                ],
+                [
+                  16,
+                  6,
+                  0
+                ],
+                [
+                  16,
+                  0,
+                  0
+                ]
+              ],
+              "kept": [
+                127,
+                88,
+                16,
+                16
+              ],
+              "later": [],
+              "next": [
+                0.23887323432657015,
+                0.14971932396853957,
+                0.22190689107605138,
+                0.0
+              ],
+              "change": {
+                "m": 16,
+                "source": null,
+                "destination": null,
+                "value": 0.0,
+                "count": 0,
+                "different": 0
+              }
+            },
+            "checkpoints": [],
+            "overhead": 0.004704389721155167
+          }
+        },
+        {
+          "swap": {
+            "proposed": 288,
+            "high": 97,
+            "mass": 97.30677583511854,
+            "allocate": 0.04029565677046776,
+            "learn": 0.14357328787446022,
+            "retained": 1808,
+            "archive": 47691742,
+            "params": 315392,
+            "control": {
+              "now": [
+                [
+                  129,
+                  45,
+                  13
+                ],
+                [
+                  16,
+                  5,
+                  0
+                ],
+                [
+                  97,
+                  14,
+                  10
+                ],
+                [
+                  16,
+                  0,
+                  1
+                ]
+              ],
+              "kept": [
+                128,
+                16,
+                87,
+                16
+              ],
+              "later": [],
+              "next": [
+                0.2318591477228723,
+                0.16888424970708305,
+                0.04002455243317114,
+                0.0
+              ],
+              "change": {
+                "m": 16,
+                "source": null,
+                "destination": null,
+                "value": 0.0,
+                "count": 0,
+                "different": 0
+              },
+              "comparison": [
+                [
+                  [
+                    16,
+                    0,
+                    0
+                  ],
+                  [
+                    16,
+                    3,
+                    4
+                  ],
+                  [
+                    16,
+                    8,
+                    10
+                  ],
+                  [
+                    16,
+                    5,
+                    6
+                  ]
+                ],
+                [
+                  [
+                    16,
+                    4,
+                    3
+                  ],
+                  [
+                    16,
+                    0,
+                    0
+                  ],
+                  [
+                    16,
+                    10,
+                    11
+                  ],
+                  [
+                    16,
+                    4,
+                    4
+                  ]
+                ],
+                [
+                  [
+                    16,
+                    10,
+                    8
+                  ],
+                  [
+                    16,
+                    11,
+                    10
+                  ],
+                  [
+                    16,
+                    0,
+                    0
+                  ],
+                  [
+                    16,
+                    13,
+                    12
+                  ]
+                ],
+                [
+                  [
+                    16,
+                    6,
+                    5
+                  ],
+                  [
+                    16,
+                    4,
+                    4
+                  ],
+                  [
+                    16,
+                    12,
+                    13
+                  ],
+                  [
+                    16,
+                    0,
+                    0
+                  ]
+                ]
+              ]
+            },
+            "checkpoints": [
+              {
+                "kept": 242,
+                "retained": 1792,
+                "seconds": 0.1451030932366848,
+                "fallback": false
+              },
+              {
+                "kept": 242,
+                "retained": 1792,
+                "seconds": 0.1442110426723957,
+                "fallback": false
+              },
+              {
+                "kept": 242,
+                "retained": 1792,
+                "seconds": 0.1446071034297347,
+                "fallback": false
+              },
+              {
+                "kept": 242,
+                "retained": 1792,
+                "seconds": 0.14422099757939577,
+                "fallback": false
+              }
+            ],
+            "overhead": 0.007894372567534447
+          },
+          "current": {
+            "proposed": 288,
+            "high": 97,
+            "mass": 97.30677583511854,
+            "allocate": 0.0402407506480813,
+            "learn": 0.1434939345344901,
+            "retained": 1808,
+            "archive": 47691742,
+            "params": 315392,
+            "control": {
+              "now": [
+                [
+                  129,
+                  45,
+                  13
+                ],
+                [
+                  16,
+                  5,
+                  0
+                ],
+                [
+                  97,
+                  14,
+                  10
+                ],
+                [
+                  16,
+                  0,
+                  1
+                ]
+              ],
+              "kept": [
+                128,
+                16,
+                87,
+                16
+              ],
+              "later": [],
+              "next": [
+                0.2318591477228723,
+                0.16888424970708305,
+                0.04002455243317114,
+                0.0
+              ],
+              "change": {
+                "m": 16,
+                "source": null,
+                "destination": null,
+                "value": 0.0,
+                "count": 0,
+                "different": 0
+              }
+            },
+            "checkpoints": [],
+            "overhead": 0.00489983893930912
+          }
+        },
+        {
+          "swap": {
+            "proposed": 392,
+            "high": 156,
+            "mass": 151.66723175952103,
+            "allocate": 0.0477554015815258,
+            "learn": 0.16813398152589798,
+            "retained": 2066,
+            "archive": 60627278,
+            "params": 315392,
+            "control": {
+              "now": [
+                [
+                  129,
+                  40,
+                  11
+                ],
+                [
+                  97,
+                  17,
+                  7
+                ],
+                [
+                  16,
+                  0,
+                  2
+                ],
+                [
+                  16,
+                  0,
+                  3
+                ]
+              ],
+              "kept": [
+                128,
+                92,
+                16,
+                16
+              ],
+              "later": [],
+              "next": [
+                0.2241175732263008,
+                0.13008978215300662,
+                0.01816392054657069,
+                -0.041666666666666664
+              ],
+              "change": {
+                "m": 16,
+                "source": null,
+                "destination": null,
+                "value": 0.0,
+                "count": 0,
+                "different": 0
+              },
+              "comparison": [
+                [
+                  [
+                    16,
+                    0,
+                    0
+                  ],
+                  [
+                    16,
+                    4,
+                    11
+                  ],
+                  [
+                    16,
+                    5,
+                    13
+                  ],
+                  [
+                    16,
+                    3,
+                    14
+                  ]
+                ],
+                [
+                  [
+                    16,
+                    11,
+                    4
+                  ],
+                  [
+                    16,
+                    0,
+                    0
+                  ],
+                  [
+                    16,
+                    4,
+                    5
+                  ],
+                  [
+                    16,
+                    3,
+                    7
+                  ]
+                ],
+                [
+                  [
+                    16,
+                    13,
+                    5
+                  ],
+                  [
+                    16,
+                    5,
+                    4
+                  ],
+                  [
+                    16,
+                    0,
+                    0
+                  ],
+                  [
+                    16,
+                    4,
+                    7
+                  ]
+                ],
+                [
+                  [
+                    16,
+                    14,
+                    3
+                  ],
+                  [
+                    16,
+                    7,
+                    3
+                  ],
+                  [
+                    16,
+                    7,
+                    4
+                  ],
+                  [
+                    16,
+                    0,
+                    0
+                  ]
+                ]
+              ]
+            },
+            "checkpoints": [
+              {
+                "kept": 242,
+                "retained": 2050,
+                "seconds": 0.1697859801352024,
+                "fallback": false
+              },
+              {
+                "kept": 242,
+                "retained": 2050,
+                "seconds": 0.16805158089846373,
+                "fallback": false
+              },
+              {
+                "kept": 242,
+                "retained": 2050,
+                "seconds": 0.16885836701840162,
+                "fallback": false
+              },
+              {
+                "kept": 242,
+                "retained": 2050,
+                "seconds": 0.1685601742938161,
+                "fallback": false
+              }
+            ],
+            "overhead": 0.007986290380358696
+          },
+          "current": {
+            "proposed": 392,
+            "high": 156,
+            "mass": 151.66723175952103,
+            "allocate": 0.04775586072355509,
+            "learn": 0.16810596734285355,
+            "retained": 2066,
+            "archive": 60627278,
+            "params": 315392,
+            "control": {
+              "now": [
+                [
+                  129,
+                  40,
+                  11
+                ],
+                [
+                  97,
+                  17,
+                  7
+                ],
+                [
+                  16,
+                  0,
+                  2
+                ],
+                [
+                  16,
+                  0,
+                  3
+                ]
+              ],
+              "kept": [
+                128,
+                92,
+                16,
+                16
+              ],
+              "later": [],
+              "next": [
+                0.2241175732263008,
+                0.13008978215300662,
+                0.01816392054657069,
+                -0.041666666666666664
+              ],
+              "change": {
+                "m": 16,
+                "source": null,
+                "destination": null,
+                "value": 0.0,
+                "count": 0,
+                "different": 0
+              }
+            },
+            "checkpoints": [],
+            "overhead": 0.004872574470937252
+          }
+        },
+        {
+          "swap": {
+            "proposed": 472,
+            "high": 214,
+            "mass": 211.20683572049535,
+            "allocate": 0.05390711687505245,
+            "learn": 0.19070986565202475,
+            "retained": 2324,
+            "archive": 73554528,
+            "params": 315392,
+            "control": {
+              "now": [
+                [
+                  113,
+                  28,
+                  17
+                ],
+                [
+                  113,
+                  16,
+                  12
+                ],
+                [
+                  16,
+                  0,
+                  0
+                ],
+                [
+                  16,
+                  0,
+                  0
+                ]
+              ],
+              "kept": [
+                110,
+                103,
+                14,
+                14
+              ],
+              "later": [],
+              "next": [
+                0.1606208257520462,
+                0.05066444940145686,
+                0.0,
+                -0.041666666666666664
+              ],
+              "change": {
+                "m": 16,
+                "source": 0,
+                "destination": 1,
+                "value": 0.009396716432223645,
+                "count": 16,
+                "different": 16
+              },
+              "comparison": [
+                [
+                  [
+                    16,
+                    0,
+                    0
+                  ],
+                  [
+                    16,
+                    7,
+                    8
+                  ],
+                  [
+                    16,
+                    8,
+                    6
+                  ],
+                  [
+                    16,
+                    7,
+                    8
+                  ]
+                ],
+                [
+                  [
+                    16,
+                    8,
+                    7
+                  ],
+                  [
+                    16,
+                    0,
+                    0
+                  ],
+                  [
+                    16,
+                    8,
+                    5
+                  ],
+                  [
+                    16,
+                    5,
+                    5
+                  ]
+                ],
+                [
+                  [
+                    16,
+                    6,
+                    8
+                  ],
+                  [
+                    16,
+                    5,
+                    8
+                  ],
+                  [
+                    16,
+                    0,
+                    0
+                  ],
+                  [
+                    16,
+                    5,
+                    8
+                  ]
+                ],
+                [
+                  [
+                    16,
+                    8,
+                    7
+                  ],
+                  [
+                    16,
+                    5,
+                    5
+                  ],
+                  [
+                    16,
+                    8,
+                    5
+                  ],
+                  [
+                    16,
+                    0,
+                    0
+                  ]
+                ]
+              ]
+            },
+            "checkpoints": [
+              {
+                "kept": 242,
+                "retained": 2308,
+                "seconds": 0.19207358080893755,
+                "fallback": false
+              },
+              {
+                "kept": 242,
+                "retained": 2308,
+                "seconds": 0.19174483139067888,
+                "fallback": false
+              },
+              {
+                "kept": 242,
+                "retained": 2308,
+                "seconds": 0.19173333421349525,
+                "fallback": false
+              },
+              {
+                "kept": 242,
+                "retained": 2308,
+                "seconds": 0.1917404867708683,
+                "fallback": false
+              }
+            ],
+            "overhead": 0.008146293461322784
+          },
+          "current": {
+            "proposed": 464,
+            "high": 211,
+            "mass": 211.51620385501212,
+            "allocate": 0.05386206228286028,
+            "learn": 0.1906008804216981,
+            "retained": 2324,
+            "archive": 73554528,
+            "params": 315392,
+            "control": {
+              "now": [
+                [
+                  129,
+                  33,
+                  20
+                ],
+                [
+                  97,
+                  14,
+                  9
+                ],
+                [
+                  16,
+                  0,
+                  0
+                ],
+                [
+                  16,
+                  0,
+                  0
+                ]
+              ],
+              "kept": [
+                124,
+                87,
+                14,
+                14
+              ],
+              "later": [],
+              "next": [
+                0.158325782787189,
+                0.06089951166224772,
+                0.0,
+                -0.041666666666666664
+              ],
+              "change": {
+                "m": 16,
+                "source": null,
+                "destination": null,
+                "value": 0.0,
+                "count": 0,
+                "different": 0
+              }
+            },
+            "checkpoints": [],
+            "overhead": 0.004727939143776894
+          }
+        },
+        {
+          "swap": {
+            "proposed": 543,
+            "high": 272,
+            "mass": 276.77344851766856,
+            "allocate": 0.06181447487324476,
+            "learn": 0.2156343413516879,
+            "retained": 2582,
+            "archive": 86490064,
+            "params": 315392,
+            "control": {
+              "now": [
+                [
+                  129,
+                  29,
+                  17
+                ],
+                [
+                  97,
+                  11,
+                  12
+                ],
+                [
+                  16,
+                  2,
+                  5
+                ],
+                [
+                  16,
+                  0,
+                  0
+                ]
+              ],
+              "kept": [
+                120,
+                83,
+                14,
+                13
+              ],
+              "later": [],
+              "next": [
+                0.10804211512718873,
+                0.014135980332754438,
+                -0.041666666666666664,
+                -0.026415608175648392
+              ],
+              "change": {
+                "m": 16,
+                "source": null,
+                "destination": null,
+                "value": 0.0,
+                "count": 0,
+                "different": 0
+              },
+              "comparison": [
+                [
+                  [
+                    16,
+                    0,
+                    0
+                  ],
+                  [
+                    16,
+                    3,
+                    5
+                  ],
+                  [
+                    16,
+                    2,
+                    7
+                  ],
+                  [
+                    16,
+                    2,
+                    6
+                  ]
+                ],
+                [
+                  [
+                    16,
+                    5,
+                    3
+                  ],
+                  [
+                    16,
+                    0,
+                    0
+                  ],
+                  [
+                    16,
+                    2,
+                    5
+                  ],
+                  [
+                    16,
+                    4,
+                    6
+                  ]
+                ],
+                [
+                  [
+                    16,
+                    7,
+                    2
+                  ],
+                  [
+                    16,
+                    5,
+                    2
+                  ],
+                  [
+                    16,
+                    0,
+                    0
+                  ],
+                  [
+                    16,
+                    4,
+                    3
+                  ]
+                ],
+                [
+                  [
+                    16,
+                    6,
+                    2
+                  ],
+                  [
+                    16,
+                    6,
+                    4
+                  ],
+                  [
+                    16,
+                    3,
+                    4
+                  ],
+                  [
+                    16,
+                    0,
+                    0
+                  ]
+                ]
+              ]
+            },
+            "checkpoints": [
+              {
+                "kept": 242,
+                "retained": 2566,
+                "seconds": 0.21667331364005804,
+                "fallback": false
+              },
+              {
+                "kept": 242,
+                "retained": 2566,
+                "seconds": 0.21713683102279902,
+                "fallback": false
+              },
+              {
+                "kept": 242,
+                "retained": 2566,
+                "seconds": 0.21675431076437235,
+                "fallback": false
+              },
+              {
+                "kept": 242,
+                "retained": 2566,
+                "seconds": 0.21743241604417562,
+                "fallback": false
+              }
+            ],
+            "overhead": 0.008066250011324883
+          },
+          "current": {
+            "proposed": 537,
+            "high": 267,
+            "mass": 272.9763165872724,
+            "allocate": 0.06193625368177891,
+            "learn": 0.21559335757046938,
+            "retained": 2582,
+            "archive": 86490064,
+            "params": 315392,
+            "control": {
+              "now": [
+                [
+                  129,
+                  30,
+                  20
+                ],
+                [
+                  97,
+                  11,
+                  11
+                ],
+                [
+                  16,
+                  1,
+                  3
+                ],
+                [
+                  16,
+                  0,
+                  0
+                ]
+              ],
+              "kept": [
+                125,
+                83,
+                15,
+                13
+              ],
+              "later": [],
+              "next": [
+                0.10230058489408048,
+                0.023001292567291838,
+                -0.03230229702535046,
+                -0.026415608175648392
+              ],
+              "change": {
+                "m": 16,
+                "source": null,
+                "destination": null,
+                "value": 0.0,
+                "count": 0,
+                "different": 0
+              }
+            },
+            "checkpoints": [],
+            "overhead": 0.004879694432020187
+          }
+        },
+        {
+          "swap": {
+            "proposed": 604,
+            "high": 337,
+            "mass": 336.6544387012003,
+            "allocate": 0.0690678171813488,
+            "learn": 0.24020018614828587,
+            "retained": 2840,
+            "archive": 99425600,
+            "params": 315392,
+            "control": {
+              "now": [
+                [
+                  113,
+                  31,
+                  18
+                ],
+                [
+                  97,
+                  10,
+                  1
+                ],
+                [
+                  16,
+                  1,
+                  1
+                ],
+                [
+                  32,
+                  0,
+                  0
+                ]
+              ],
+              "kept": [
+                107,
+                75,
+                14,
+                18
+              ],
+              "later": [],
+              "next": [
+                0.06807842375718527,
+                0.01343971376543384,
+                0.0,
+                0.0
+              ],
+              "change": {
+                "m": 16,
+                "source": 0,
+                "destination": 3,
+                "value": 0.06711404085681372,
+                "count": 16,
+                "different": 16
+              },
+              "comparison": [
+                [
+                  [
+                    16,
+                    0,
+                    0
+                  ],
+                  [
+                    16,
+                    4,
+                    8
+                  ],
+                  [
+                    16,
+                    3,
+                    3
+                  ],
+                  [
+                    16,
+                    1,
+                    1
+                  ]
+                ],
+                [
+                  [
+                    16,
+                    8,
+                    4
+                  ],
+                  [
+                    16,
+                    0,
+                    0
+                  ],
+                  [
+                    16,
+                    9,
+                    5
+                  ],
+                  [
+                    16,
+                    8,
+                    4
+                  ]
+                ],
+                [
+                  [
+                    16,
+                    3,
+                    3
+                  ],
+                  [
+                    16,
+                    5,
+                    9
+                  ],
+                  [
+                    16,
+                    0,
+                    0
+                  ],
+                  [
+                    16,
+                    4,
+                    4
+                  ]
+                ],
+                [
+                  [
+                    16,
+                    1,
+                    1
+                  ],
+                  [
+                    16,
+                    4,
+                    8
+                  ],
+                  [
+                    16,
+                    4,
+                    4
+                  ],
+                  [
+                    16,
+                    0,
+                    0
+                  ]
+                ]
+              ]
+            },
+            "checkpoints": [],
+            "overhead": 0.00854058749973774
+          },
+          "current": {
+            "proposed": 643,
+            "high": 345,
+            "mass": 335.3882428736896,
+            "allocate": 0.0721472417935729,
+            "learn": 0.24304612446576357,
+            "retained": 2840,
+            "archive": 99425600,
+            "params": 315392,
+            "control": {
+              "now": [
+                [
+                  129,
+                  34,
+                  19
+                ],
+                [
+                  97,
+                  14,
+                  6
+                ],
+                [
+                  16,
+                  0,
+                  0
+                ],
+                [
+                  16,
+                  0,
+                  0
+                ]
+              ],
+              "kept": [
+                117,
+                83,
+                11,
+                11
+              ],
+              "later": [],
+              "next": [
+                0.06591732300569303,
+                0.01696818643196375,
+                0.0,
+                0.0
+              ],
+              "change": {
+                "m": 16,
+                "source": null,
+                "destination": null,
+                "value": 0.0,
+                "count": 0,
+                "different": 0
+              }
+            },
+            "checkpoints": [],
+            "overhead": 0.004696481861174107
+          }
+        }
+      ],
+      [
+        {
+          "swap": {
+            "proposed": 0,
+            "high": 0,
+            "mass": 0.0,
+            "allocate": 0.0,
+            "learn": 0.0672639962285757,
+            "retained": 2138,
+            "archive": 37059154,
+            "params": 614400,
+            "control": {},
+            "checkpoints": [],
+            "overhead": 0.0002336464822292328
+          },
+          "current": {
+            "proposed": 0,
+            "high": 0,
+            "mass": 0.0,
+            "allocate": 0.0,
+            "learn": 0.06687352247536182,
+            "retained": 2138,
+            "archive": 37059154,
+            "params": 614400,
+            "control": {},
+            "checkpoints": [],
+            "overhead": 0.0001990078017115593
+          }
+        },
+        {
+          "swap": {
+            "proposed": 567,
+            "high": 137,
+            "mass": 156.97081460914598,
+            "allocate": 0.054359578527510166,
+            "learn": 0.1871198955923319,
+            "retained": 2565,
+            "archive": 58772153,
+            "params": 614400,
+            "control": {
+              "now": [
+                [
+                  213,
+                  41,
+                  20
+                ],
+                [
+                  162,
+                  16,
+                  12
+                ],
+                [
+                  26,
+                  0,
+                  0
+                ],
+                [
+                  26,
+                  1,
+                  0
+                ]
+              ],
+              "kept": [
+                199,
+                149,
+                24,
+                26
+              ],
+              "later": [],
+              "next": [
+                0.0619237104417528,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "change": {
+                "m": 26,
+                "source": null,
+                "destination": null,
+                "value": 0.0,
+                "count": 0,
+                "different": 0
+              }
+            },
+            "checkpoints": [
+              {
+                "kept": 401,
+                "retained": 2539,
+                "seconds": 0.18797431141138077,
+                "fallback": false
+              },
+              {
+                "kept": 401,
+                "retained": 2539,
+                "seconds": 0.18714152835309505,
+                "fallback": false
+              },
+              {
+                "kept": 401,
+                "retained": 2539,
+                "seconds": 0.18692183028906584,
+                "fallback": false
+              },
+              {
+                "kept": 401,
+                "retained": 2539,
+                "seconds": 0.18733272142708302,
+                "fallback": false
+              }
+            ],
+            "overhead": 0.007168409414589405
+          },
+          "current": {
+            "proposed": 567,
+            "high": 137,
+            "mass": 156.97081460914598,
+            "allocate": 0.05430416949093342,
+            "learn": 0.18701464589685202,
+            "retained": 2565,
+            "archive": 58772153,
+            "params": 614400,
+            "control": {
+              "now": [
+                [
+                  213,
+                  41,
+                  20
+                ],
+                [
+                  162,
+                  16,
+                  12
+                ],
+                [
+                  26,
+                  0,
+                  0
+                ],
+                [
+                  26,
+                  1,
+                  0
+                ]
+              ],
+              "kept": [
+                199,
+                149,
+                24,
+                26
+              ],
+              "later": [],
+              "next": [
+                0.0619237104417528,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "change": {
+                "m": 26,
+                "source": null,
+                "destination": null,
+                "value": 0.0,
+                "count": 0,
+                "different": 0
+              }
+            },
+            "checkpoints": [],
+            "overhead": 0.006885634735226631
+          }
+        },
+        {
+          "swap": {
+            "proposed": 930,
+            "high": 321,
+            "mass": 337.83634128379947,
+            "allocate": 0.0734399976208806,
+            "learn": 0.2302808053791523,
+            "retained": 2992,
+            "archive": 80485152,
+            "params": 614400,
+            "control": {
+              "now": [
+                [
+                  213,
+                  35,
+                  33
+                ],
+                [
+                  162,
+                  5,
+                  22
+                ],
+                [
+                  26,
+                  0,
+                  1
+                ],
+                [
+                  26,
+                  0,
+                  1
+                ]
+              ],
+              "kept": [
+                210,
+                144,
+                23,
+                25
+              ],
+              "later": [],
+              "next": [
+                0.027329068799059747,
+                -0.017233955286741782,
+                0.0,
+                0.0
+              ],
+              "change": {
+                "m": 26,
+                "source": null,
+                "destination": null,
+                "value": 0.0,
+                "count": 0,
+                "different": 0
+              },
+              "comparison": [
+                [
+                  [
+                    26,
+                    0,
+                    0
+                  ],
+                  [
+                    26,
+                    2,
+                    19
+                  ],
+                  [
+                    26,
+                    2,
+                    20
+                  ],
+                  [
+                    26,
+                    3,
+                    16
+                  ]
+                ],
+                [
+                  [
+                    26,
+                    19,
+                    2
+                  ],
+                  [
+                    26,
+                    0,
+                    0
+                  ],
+                  [
+                    26,
+                    4,
+                    5
+                  ],
+                  [
+                    26,
+                    6,
+                    2
+                  ]
+                ],
+                [
+                  [
+                    26,
+                    20,
+                    2
+                  ],
+                  [
+                    26,
+                    5,
+                    4
+                  ],
+                  [
+                    26,
+                    0,
+                    0
+                  ],
+                  [
+                    26,
+                    7,
+                    2
+                  ]
+                ],
+                [
+                  [
+                    26,
+                    16,
+                    3
+                  ],
+                  [
+                    26,
+                    2,
+                    6
+                  ],
+                  [
+                    26,
+                    2,
+                    7
+                  ],
+                  [
+                    26,
+                    0,
+                    0
+                  ]
+                ]
+              ]
+            },
+            "checkpoints": [
+              {
+                "kept": 401,
+                "retained": 2966,
+                "seconds": 0.2303379401564598,
+                "fallback": false
+              },
+              {
+                "kept": 401,
+                "retained": 2966,
+                "seconds": 0.23086586967110634,
+                "fallback": false
+              },
+              {
+                "kept": 401,
+                "retained": 2966,
+                "seconds": 0.23084657825529575,
+                "fallback": false
+              },
+              {
+                "kept": 401,
+                "retained": 2966,
+                "seconds": 0.23680961783975363,
+                "fallback": false
+              }
+            ],
+            "overhead": 0.012771624140441418
+          },
+          "current": {
+            "proposed": 930,
+            "high": 321,
+            "mass": 337.83634128379947,
+            "allocate": 0.07331480644643307,
+            "learn": 0.2299894168972969,
+            "retained": 2992,
+            "archive": 80485152,
+            "params": 614400,
+            "control": {
+              "now": [
+                [
+                  213,
+                  35,
+                  33
+                ],
+                [
+                  162,
+                  5,
+                  22
+                ],
+                [
+                  26,
+                  0,
+                  1
+                ],
+                [
+                  26,
+                  0,
+                  1
+                ]
+              ],
+              "kept": [
+                210,
+                144,
+                23,
+                25
+              ],
+              "later": [],
+              "next": [
+                0.027329068799059747,
+                -0.017233955286741782,
+                0.0,
+                0.0
+              ],
+              "change": {
+                "m": 26,
+                "source": null,
+                "destination": null,
+                "value": 0.0,
+                "count": 0,
+                "different": 0
+              }
+            },
+            "checkpoints": [],
+            "overhead": 0.007322258315980434
+          }
+        },
+        {
+          "swap": {
+            "proposed": 1046,
+            "high": 492,
+            "mass": 489.11181041010866,
+            "allocate": 0.08966115210205317,
+            "learn": 0.27637137472629547,
+            "retained": 3419,
+            "archive": 102198151,
+            "params": 614400,
+            "control": {
+              "now": [
+                [
+                  187,
+                  16,
+                  14
+                ],
+                [
+                  26,
+                  2,
+                  0
+                ],
+                [
+                  188,
+                  0,
+                  0
+                ],
+                [
+                  26,
+                  0,
+                  0
+                ]
+              ],
+              "kept": [
+                142,
+                15,
+                104,
+                1
+              ],
+              "later": [],
+              "next": [
+                0.020212854465059556,
+                -0.00985761589922643,
+                0.0,
+                0.0
+              ],
+              "change": {
+                "m": 26,
+                "source": 0,
+                "destination": 2,
+                "value": 0.4845780173615776,
+                "count": 26,
+                "different": 26
+              },
+              "comparison": [
+                [
+                  [
+                    26,
+                    0,
+                    0
+                  ],
+                  [
+                    26,
+                    0,
+                    8
+                  ],
+                  [
+                    26,
+                    0,
+                    5
+                  ],
+                  [
+                    26,
+                    15,
+                    24
+                  ]
+                ],
+                [
+                  [
+                    26,
+                    8,
+                    0
+                  ],
+                  [
+                    26,
+                    0,
+                    0
+                  ],
+                  [
+                    26,
+                    4,
+                    1
+                  ],
+                  [
+                    26,
+                    18,
+                    19
+                  ]
+                ],
+                [
+                  [
+                    26,
+                    5,
+                    0
+                  ],
+                  [
+                    26,
+                    1,
+                    4
+                  ],
+                  [
+                    26,
+                    0,
+                    0
+                  ],
+                  [
+                    26,
+                    15,
+                    19
+                  ]
+                ],
+                [
+                  [
+                    26,
+                    24,
+                    15
+                  ],
+                  [
+                    26,
+                    19,
+                    18
+                  ],
+                  [
+                    26,
+                    19,
+                    15
+                  ],
+                  [
+                    26,
+                    0,
+                    0
+                  ]
+                ]
+              ]
+            },
+            "checkpoints": [
+              {
+                "kept": 401,
+                "retained": 3393,
+                "seconds": 0.2785182995721698,
+                "fallback": false
+              },
+              {
+                "kept": 401,
+                "retained": 3393,
+                "seconds": 0.2783690597862005,
+                "fallback": false
+              },
+              {
+                "kept": 401,
+                "retained": 3393,
+                "seconds": 0.2781123137101531,
+                "fallback": false
+              },
+              {
+                "kept": 401,
+                "retained": 3393,
+                "seconds": 0.2780288867652416,
+                "fallback": false
+              }
+            ],
+            "overhead": 0.01262634340673685
+          },
+          "current": {
+            "proposed": 1081,
+            "high": 494,
+            "mass": 497.42271701390985,
+            "allocate": 0.09050282184034586,
+            "learn": 0.2771875886246562,
+            "retained": 3419,
+            "archive": 102198151,
+            "params": 614400,
+            "control": {
+              "now": [
+                [
+                  213,
+                  18,
+                  15
+                ],
+                [
+                  26,
+                  2,
+                  0
+                ],
+                [
+                  162,
+                  0,
+                  0
+                ],
+                [
+                  26,
+                  0,
+                  0
+                ]
+              ],
+              "kept": [
+                163,
+                15,
+                93,
+                1
+              ],
+              "later": [],
+              "next": [
+                0.02077007502134921,
+                -0.00985761589922643,
+                0.0,
+                0.0
+              ],
+              "change": {
+                "m": 26,
+                "source": null,
+                "destination": null,
+                "value": 0.0,
+                "count": 0,
+                "different": 0
+              }
+            },
+            "checkpoints": [],
+            "overhead": 0.007659141905605793
+          }
+        },
+        {
+          "swap": {
+            "proposed": 1142,
+            "high": 600,
+            "mass": 590.9003505295052,
+            "allocate": 0.10621560644358397,
+            "learn": 0.3229168839752674,
+            "retained": 3846,
+            "archive": 123911150,
+            "params": 614400,
+            "control": {
+              "now": [
+                [
+                  187,
+                  7,
+                  23
+                ],
+                [
+                  52,
+                  0,
+                  2
+                ],
+                [
+                  162,
+                  0,
+                  0
+                ],
+                [
+                  26,
+                  0,
+                  0
+                ]
+              ],
+              "kept": [
+                118,
+                14,
+                1,
+                0
+              ],
+              "later": [],
+              "next": [
+                -0.0011691507683394189,
+                -0.04763431515487491,
+                0.0,
+                0.0
+              ],
+              "change": {
+                "m": 26,
+                "source": 0,
+                "destination": 1,
+                "value": 0.3471378987292812,
+                "count": 26,
+                "different": 26
+              },
+              "comparison": [
+                [
+                  [
+                    26,
+                    0,
+                    0
+                  ],
+                  [
+                    26,
+                    7,
+                    2
+                  ],
+                  [
+                    26,
+                    7,
+                    2
+                  ],
+                  [
+                    26,
+                    9,
+                    0
+                  ]
+                ],
+                [
+                  [
+                    26,
+                    2,
+                    7
+                  ],
+                  [
+                    26,
+                    0,
+                    0
+                  ],
+                  [
+                    26,
+                    4,
+                    4
+                  ],
+                  [
+                    26,
+                    5,
+                    1
+                  ]
+                ],
+                [
+                  [
+                    26,
+                    2,
+                    7
+                  ],
+                  [
+                    26,
+                    4,
+                    4
+                  ],
+                  [
+                    26,
+                    0,
+                    0
+                  ],
+                  [
+                    26,
+                    5,
+                    1
+                  ]
+                ],
+                [
+                  [
+                    26,
+                    0,
+                    9
+                  ],
+                  [
+                    26,
+                    1,
+                    5
+                  ],
+                  [
+                    26,
+                    1,
+                    5
+                  ],
+                  [
+                    26,
+                    0,
+                    0
+                  ]
+                ]
+              ]
+            },
+            "checkpoints": [
+              {
+                "kept": 401,
+                "retained": 3820,
+                "seconds": 0.3237294955179095,
+                "fallback": false
+              },
+              {
+                "kept": 401,
+                "retained": 3820,
+                "seconds": 0.32337519247084856,
+                "fallback": false
+              },
+              {
+                "kept": 401,
+                "retained": 3820,
+                "seconds": 0.323230498470366,
+                "fallback": false
+              },
+              {
+                "kept": 401,
+                "retained": 3820,
+                "seconds": 0.32511639408767223,
+                "fallback": false
+              }
+            ],
+            "overhead": 0.012839488685131073
+          },
+          "current": {
+            "proposed": 1270,
+            "high": 641,
+            "mass": 638.6024182154729,
+            "allocate": 0.1090648677200079,
+            "learn": 0.32560920622199774,
+            "retained": 3846,
+            "archive": 123911150,
+            "params": 614400,
+            "control": {
+              "now": [
+                [
+                  213,
+                  13,
+                  18
+                ],
+                [
+                  26,
+                  0,
+                  0
+                ],
+                [
+                  162,
+                  0,
+                  0
+                ],
+                [
+                  26,
+                  0,
+                  0
+                ]
+              ],
+              "kept": [
+                132,
+                8,
+                4,
+                0
+              ],
+              "later": [],
+              "next": [
+                0.0,
+                -0.04492913641525932,
+                0.0,
+                0.0
+              ],
+              "change": {
+                "m": 26,
+                "source": null,
+                "destination": null,
+                "value": 0.0,
+                "count": 0,
+                "different": 0
+              }
+            },
+            "checkpoints": [],
+            "overhead": 0.0075860824435949326
+          }
+        },
+        {
+          "swap": {
+            "proposed": 1108,
+            "high": 705,
+            "mass": 692.3419109583697,
+            "allocate": 0.12032095342874527,
+            "learn": 0.3666318841278553,
+            "retained": 4273,
+            "archive": 145624149,
+            "params": 614400,
+            "control": {
+              "now": [
+                [
+                  26,
+                  2,
+                  2
+                ],
+                [
+                  26,
+                  0,
+                  0
+                ],
+                [
+                  349,
+                  0,
+                  0
+                ],
+                [
+                  26,
+                  0,
+                  0
+                ]
+              ],
+              "kept": [
+                9,
+                0,
+                0,
+                0
+              ],
+              "later": [],
+              "next": [
+                -0.015,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "change": {
+                "m": 26,
+                "source": null,
+                "destination": null,
+                "value": 0.0,
+                "count": 0,
+                "different": 0
+              },
+              "comparison": [
+                [
+                  [
+                    26,
+                    0,
+                    0
+                  ],
+                  [
+                    26,
+                    2,
+                    0
+                  ],
+                  [
+                    26,
+                    2,
+                    2
+                  ],
+                  [
+                    26,
+                    2,
+                    0
+                  ]
+                ],
+                [
+                  [
+                    26,
+                    0,
+                    2
+                  ],
+                  [
+                    26,
+                    0,
+                    0
+                  ],
+                  [
+                    26,
+                    0,
+                    2
+                  ],
+                  [
+                    26,
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  [
+                    26,
+                    2,
+                    2
+                  ],
+                  [
+                    26,
+                    2,
+                    0
+                  ],
+                  [
+                    26,
+                    0,
+                    0
+                  ],
+                  [
+                    26,
+                    2,
+                    0
+                  ]
+                ],
+                [
+                  [
+                    26,
+                    0,
+                    2
+                  ],
+                  [
+                    26,
+                    0,
+                    0
+                  ],
+                  [
+                    26,
+                    0,
+                    2
+                  ],
+                  [
+                    26,
+                    0,
+                    0
+                  ]
+                ]
+              ]
+            },
+            "checkpoints": [
+              {
+                "kept": 401,
+                "retained": 4247,
+                "seconds": 0.36487890873104334,
+                "fallback": false
+              },
+              {
+                "kept": 401,
+                "retained": 4247,
+                "seconds": 0.3694424033164978,
+                "fallback": false
+              },
+              {
+                "kept": 401,
+                "retained": 4247,
+                "seconds": 0.36803136859089136,
+                "fallback": false
+              },
+              {
+                "kept": 401,
+                "retained": 4247,
+                "seconds": 0.3682256489992142,
+                "fallback": false
+              }
+            ],
+            "overhead": 0.012946470640599728
+          },
+          "current": {
+            "proposed": 1261,
+            "high": 726,
+            "mass": 711.5705720677176,
+            "allocate": 0.12556458171457052,
+            "learn": 0.37190079782158136,
+            "retained": 4273,
+            "archive": 145624149,
+            "params": 614400,
+            "control": {
+              "now": [
+                [
+                  213,
+                  11,
+                  8
+                ],
+                [
+                  26,
+                  0,
+                  0
+                ],
+                [
+                  162,
+                  0,
+                  0
+                ],
+                [
+                  26,
+                  0,
+                  0
+                ]
+              ],
+              "kept": [
+                78,
+                0,
+                0,
+                0
+              ],
+              "later": [],
+              "next": [
+                0.0,
+                0.007510082533678268,
+                0.0,
+                0.0
+              ],
+              "change": {
+                "m": 26,
+                "source": null,
+                "destination": null,
+                "value": 0.0,
+                "count": 0,
+                "different": 0
+              }
+            },
+            "checkpoints": [],
+            "overhead": 0.007716868072748184
+          }
+        },
+        {
+          "swap": {
+            "proposed": 1133,
+            "high": 775,
+            "mass": 761.0176151088328,
+            "allocate": 0.13460817281156778,
+            "learn": 0.4105422059074044,
+            "retained": 4700,
+            "archive": 167337148,
+            "params": 614400,
+            "control": {
+              "now": [
+                [
+                  26,
+                  1,
+                  0
+                ],
+                [
+                  214,
+                  0,
+                  0
+                ],
+                [
+                  161,
+                  0,
+                  0
+                ],
+                [
+                  26,
+                  0,
+                  0
+                ]
+              ],
+              "kept": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "later": [],
+              "next": [
+                -0.038008034380336335,
+                -0.0020061179370784413,
+                0.0,
+                0.0
+              ],
+              "change": {
+                "m": 26,
+                "source": null,
+                "destination": null,
+                "value": 0.0,
+                "count": 0,
+                "different": 0
+              },
+              "comparison": [
+                [
+                  [
+                    26,
+                    0,
+                    0
+                  ],
+                  [
+                    26,
+                    5,
+                    4
+                  ],
+                  [
+                    26,
+                    6,
+                    2
+                  ],
+                  [
+                    26,
+                    6,
+                    6
+                  ]
+                ],
+                [
+                  [
+                    26,
+                    4,
+                    5
+                  ],
+                  [
+                    26,
+                    0,
+                    0
+                  ],
+                  [
+                    26,
+                    3,
+                    0
+                  ],
+                  [
+                    26,
+                    1,
+                    2
+                  ]
+                ],
+                [
+                  [
+                    26,
+                    2,
+                    6
+                  ],
+                  [
+                    26,
+                    0,
+                    3
+                  ],
+                  [
+                    26,
+                    0,
+                    0
+                  ],
+                  [
+                    26,
+                    0,
+                    4
+                  ]
+                ],
+                [
+                  [
+                    26,
+                    6,
+                    6
+                  ],
+                  [
+                    26,
+                    2,
+                    1
+                  ],
+                  [
+                    26,
+                    4,
+                    0
+                  ],
+                  [
+                    26,
+                    0,
+                    0
+                  ]
+                ]
+              ]
+            },
+            "checkpoints": [],
+            "overhead": 0.012778950855135918
+          },
+          "current": {
+            "proposed": 1343,
+            "high": 826,
+            "mass": 813.516393472119,
+            "allocate": 0.14342653844505548,
+            "learn": 0.41902065463364124,
+            "retained": 4700,
+            "archive": 167337148,
+            "params": 614400,
+            "control": {
+              "now": [
+                [
+                  161,
+                  6,
+                  2
+                ],
+                [
+                  214,
+                  0,
+                  0
+                ],
+                [
+                  26,
+                  0,
+                  0
+                ],
+                [
+                  26,
+                  0,
+                  0
+                ]
+              ],
+              "kept": [
+                29,
+                0,
+                0,
+                0
+              ],
+              "later": [],
+              "next": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "change": {
+                "m": 26,
+                "source": null,
+                "destination": null,
+                "value": 0.0,
+                "count": 0,
+                "different": 0
+              }
+            },
+            "checkpoints": [],
+            "overhead": 0.007467939518392086
+          }
+        }
+      ]
+    ],
+    "seeds": [
+      980,
+      984
+    ],
+    "arms": [
+      "swap",
+      "current"
+    ],
+    "native": true,
+    "seconds": 539.3169820485637,
+    "peak": 51742596608
+  }
+}
