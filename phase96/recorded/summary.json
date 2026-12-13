@@ -1,0 +1,5749 @@
+{
+  "worlds": {
+    "bank": {
+      "summary": {
+        "now": {
+          "n": 20680,
+          "clusters": 77,
+          "correct": {
+            "early": 17164,
+            "fresh": 17487,
+            "previous": 17291,
+            "instant": 17483,
+            "own": 17452,
+            "assigned": 17433,
+            "flip": 17389,
+            "random": 17046
+          },
+          "diff": {
+            "fresh-early": [
+              0.015618955512572533,
+              0.011358734723220704,
+              0.0202480846406421
+            ],
+            "fresh-previous": [
+              0.009477756286266924,
+              0.006492266564827191,
+              0.012661940845758984
+            ],
+            "fresh-own": [
+              0.0016924564796905223,
+              0.00010203040506070809,
+              0.003452078438893417
+            ],
+            "fresh-random": [
+              0.02132495164410058,
+              0.015184071049992838,
+              0.027805711987127918
+            ],
+            "fresh-instant": [
+              0.00019342359767891682,
+              -0.0001485148514851485,
+              0.0005648919644118063
+            ],
+            "flip-fresh": [
+              -0.004738878143133462,
+              -0.00730851685831222,
+              -0.0023295316670710994
+            ],
+            "assigned-fresh": [
+              -0.002611218568665377,
+              -0.00461403589719928,
+              -0.0007408870888076657
+            ]
+          },
+          "discordant": {
+            "fresh-random_loss": 469,
+            "flip-fresh_win": 161,
+            "fresh-early_win": 696,
+            "fresh-previous_win": 468,
+            "assigned-fresh_loss": 164,
+            "fresh-random_win": 910,
+            "fresh-early_loss": 373,
+            "fresh-previous_loss": 272,
+            "flip-fresh_loss": 259,
+            "assigned-fresh_win": 110,
+            "fresh-own_win": 150,
+            "fresh-own_loss": 115,
+            "fresh-instant_win": 12,
+            "fresh-instant_loss": 8
+          }
+        },
+        "future": {
+          "n": 20684,
+          "clusters": 77,
+          "correct": {
+            "early": 17429,
+            "fresh": 17398,
+            "previous": 17417,
+            "instant": 17402,
+            "own": 17395,
+            "assigned": 17432,
+            "flip": 17408,
+            "random": 17411
+          },
+          "diff": {
+            "fresh-early": [
+              -0.0014987429897505317,
+              -0.004835185271281789,
+              0.0023574480624723735
+            ],
+            "fresh-previous": [
+              -0.0009185844130729066,
+              -0.0031974420463629096,
+              0.0013055485814712528
+            ],
+            "fresh-own": [
+              0.0001450396441694063,
+              -0.0018393030009680542,
+              0.0019108873974645786
+            ],
+            "fresh-random": [
+              -0.0006285051247340939,
+              -0.0033292114524873964,
+              0.0021149778888675257
+            ],
+            "fresh-instant": [
+              -0.00019338619222587506,
+              -0.0006567978578285252,
+              0.0002694812485964518
+            ],
+            "flip-fresh": [
+              0.0004834654805646877,
+              -0.0022613312358666796,
+              0.003131821201480497
+            ],
+            "assigned-fresh": [
+              0.0016437826339199381,
+              -0.000497737556561086,
+              0.003988234707612543
+            ]
+          },
+          "discordant": {
+            "fresh-random_loss": 296,
+            "flip-fresh_win": 199,
+            "fresh-own_loss": 152,
+            "assigned-fresh_win": 162,
+            "fresh-early_win": 258,
+            "fresh-previous_win": 206,
+            "fresh-random_win": 283,
+            "assigned-fresh_loss": 128,
+            "fresh-own_win": 155,
+            "flip-fresh_loss": 189,
+            "fresh-early_loss": 289,
+            "fresh-previous_loss": 225,
+            "fresh-instant_win": 10,
+            "fresh-instant_loss": 14
+          }
+        },
+        "now_fine": {
+          "n": 20680,
+          "clusters": 77,
+          "correct": {
+            "early": 17022,
+            "fresh": 17354,
+            "previous": 17153,
+            "instant": 17350,
+            "own": 17315,
+            "assigned": 17293,
+            "flip": 17249,
+            "random": 16904
+          },
+          "diff": {
+            "fresh-early": [
+              0.016054158607350096,
+              0.01155404391537038,
+              0.02088001144110216
+            ],
+            "fresh-previous": [
+              0.00971953578336557,
+              0.006770015698587127,
+              0.012801932367149759
+            ],
+            "fresh-own": [
+              0.0018858800773694391,
+              0.000303060915243964,
+              0.003642270020180145
+            ],
+            "fresh-random": [
+              0.021760154738878143,
+              0.015343834429321506,
+              0.028448362215766805
+            ],
+            "fresh-instant": [
+              0.00019342359767891682,
+              -0.0001485148514851485,
+              0.0005648919644118063
+            ],
+            "flip-fresh": [
+              -0.005077369439071566,
+              -0.007636484371294408,
+              -0.002600078492935636
+            ],
+            "assigned-fresh": [
+              -0.0029497098646034817,
+              -0.004880170081175106,
+              -0.001115638339154055
+            ]
+          },
+          "discordant": {}
+        },
+        "future_fine": {
+          "n": 20684,
+          "clusters": 77,
+          "correct": {
+            "early": 17293,
+            "fresh": 17276,
+            "previous": 17269,
+            "instant": 17279,
+            "own": 17273,
+            "assigned": 17312,
+            "flip": 17270,
+            "random": 17279
+          },
+          "diff": {
+            "fresh-early": [
+              -0.0008218913169599691,
+              -0.004426519771788314,
+              0.003437945091105545
+            ],
+            "fresh-previous": [
+              0.0003384258363952814,
+              -0.0025176951213719064,
+              0.0032635554105086484
+            ],
+            "fresh-own": [
+              0.0001450396441694063,
+              -0.0019325538699391245,
+              0.0019560357675111775
+            ],
+            "fresh-random": [
+              -0.0001450396441694063,
+              -0.003069427527405603,
+              0.002886558260367555
+            ],
+            "fresh-instant": [
+              -0.0001450396441694063,
+              -0.0005672417868116284,
+              0.0002923406743324888
+            ],
+            "flip-fresh": [
+              -0.0002900792883388126,
+              -0.0034101477730701666,
+              0.0026192445547284257
+            ],
+            "assigned-fresh": [
+              0.0017404757300328757,
+              -0.0003601656762110571,
+              0.0040563937670046995
+            ]
+          },
+          "discordant": {}
+        },
+        "now_weak": {
+          "n": 20680,
+          "clusters": 77,
+          "correct": {
+            "early": 17387,
+            "fresh": 17691,
+            "previous": 17512,
+            "instant": 17690,
+            "own": 17666,
+            "assigned": 17640,
+            "flip": 17602,
+            "random": 17260
+          },
+          "diff": {
+            "fresh-early": [
+              0.014700193423597678,
+              0.010828315539138794,
+              0.01889838556505223
+            ],
+            "fresh-previous": [
+              0.008655705996131528,
+              0.005825518613242399,
+              0.011712536752301538
+            ],
+            "fresh-own": [
+              0.0012088974854932303,
+              -0.0005992808629644426,
+              0.003207817203770419
+            ],
+            "fresh-random": [
+              0.020841392649903288,
+              0.015208560388387991,
+              0.027025666834423756
+            ],
+            "fresh-instant": [
+              4.8355899419729206e-05,
+              -0.000282021151586369,
+              0.00035816618911174784
+            ],
+            "flip-fresh": [
+              -0.004303675048355899,
+              -0.007009232851549282,
+              -0.0018135476914028037
+            ],
+            "assigned-fresh": [
+              -0.0024661508704061897,
+              -0.004436892287359577,
+              -0.000649318215873333
+            ]
+          },
+          "discordant": {}
+        },
+        "future_weak": {
+          "n": 20684,
+          "clusters": 77,
+          "correct": {
+            "early": 17611,
+            "fresh": 17582,
+            "previous": 17595,
+            "instant": 17585,
+            "own": 17569,
+            "assigned": 17607,
+            "flip": 17607,
+            "random": 17584
+          },
+          "diff": {
+            "fresh-early": [
+              -0.0014020498936375943,
+              -0.004852668967932363,
+              0.002687646598905395
+            ],
+            "fresh-previous": [
+              -0.0006285051247340939,
+              -0.0028203859475507175,
+              0.0016068559185859668
+            ],
+            "fresh-own": [
+              0.0006285051247340939,
+              -0.001415070500833881,
+              0.0024517740667067585
+            ],
+            "fresh-random": [
+              -9.669309611293753e-05,
+              -0.0031790184780449036,
+              0.0030318578291897943
+            ],
+            "fresh-instant": [
+              -0.0001450396441694063,
+              -0.0006939625260235947,
+              0.00046153136105598377
+            ],
+            "flip-fresh": [
+              0.0012086637014117193,
+              -0.0010472699576331698,
+              0.003422933655491795
+            ],
+            "assigned-fresh": [
+              0.0012086637014117193,
+              -0.0009868745682423763,
+              0.0036043056840874776
+            ]
+          },
+          "discordant": {}
+        },
+        "late_now": {
+          "n": 10340,
+          "clusters": 77,
+          "correct": {
+            "early": 8797,
+            "fresh": 8961,
+            "previous": 8887,
+            "instant": 8957,
+            "own": 8940,
+            "assigned": 8946,
+            "flip": 8944,
+            "random": 8794
+          },
+          "diff": {
+            "fresh-early": [
+              0.01586073500967118,
+              0.010104974001765918,
+              0.021669493122291314
+            ],
+            "fresh-previous": [
+              0.007156673114119922,
+              0.0036456793772785497,
+              0.010824463287028685
+            ],
+            "fresh-own": [
+              0.002030947775628627,
+              -0.00037407649864397267,
+              0.0046064882877585025
+            ],
+            "fresh-random": [
+              0.016150870406189555,
+              0.009103641456582634,
+              0.023663038334122102
+            ],
+            "fresh-instant": [
+              0.00038684719535783365,
+              -0.00029824038174768865,
+              0.001125070316894806
+            ],
+            "flip-fresh": [
+              -0.0016441005802707931,
+              -0.00336417157275021,
+              -9.523809523809524e-05
+            ],
+            "assigned-fresh": [
+              -0.0014506769825918763,
+              -0.003821281599059377,
+              0.000892768574546176
+            ]
+          },
+          "discordant": {
+            "fresh-random_loss": 244,
+            "fresh-previous_win": 159,
+            "fresh-own_win": 69,
+            "fresh-random_win": 411,
+            "fresh-instant_win": 12,
+            "flip-fresh_loss": 40,
+            "assigned-fresh_loss": 56,
+            "fresh-early_win": 325,
+            "fresh-previous_loss": 85,
+            "fresh-early_loss": 161,
+            "assigned-fresh_win": 41,
+            "fresh-own_loss": 48,
+            "fresh-instant_loss": 8,
+            "flip-fresh_win": 23
+          }
+        },
+        "late_future": {
+          "n": 10344,
+          "clusters": 77,
+          "correct": {
+            "early": 8898,
+            "fresh": 8883,
+            "previous": 8881,
+            "instant": 8887,
+            "own": 8871,
+            "assigned": 8894,
+            "flip": 8889,
+            "random": 8872
+          },
+          "diff": {
+            "fresh-early": [
+              -0.0014501160092807424,
+              -0.004897639337839162,
+              0.0019197736687885218
+            ],
+            "fresh-previous": [
+              0.00019334880123743234,
+              -0.002018842530282638,
+              0.0023708386841845303
+            ],
+            "fresh-own": [
+              0.001160092807424594,
+              -0.001991465149359886,
+              0.0037295591469828824
+            ],
+            "fresh-random": [
+              0.0010634184068058778,
+              -0.0029192671632776324,
+              0.005157487566771045
+            ],
+            "fresh-instant": [
+              -0.0003866976024748647,
+              -0.0013060076351215592,
+              0.0005434290372248891
+            ],
+            "flip-fresh": [
+              0.000580046403712297,
+              -0.0012172284644194756,
+              0.0023199515836191246
+            ],
+            "assigned-fresh": [
+              0.0010634184068058778,
+              -0.0008926800238048007,
+              0.0031115125966074473
+            ]
+          },
+          "discordant": {
+            "fresh-early_win": 96,
+            "fresh-own_loss": 52,
+            "fresh-random_win": 117,
+            "flip-fresh_loss": 42,
+            "fresh-early_loss": 111,
+            "fresh-previous_loss": 69,
+            "assigned-fresh_win": 55,
+            "fresh-random_loss": 106,
+            "flip-fresh_win": 48,
+            "assigned-fresh_loss": 44,
+            "fresh-previous_win": 71,
+            "fresh-own_win": 64,
+            "fresh-instant_win": 10,
+            "fresh-instant_loss": 14
+          }
+        }
+      },
+      "orders": [
+        {
+          "seed": 940,
+          "steps": [
+            {
+              "t": 0,
+              "n": 1292,
+              "short": 64,
+              "now": {},
+              "future": {},
+              "intersection": {},
+              "changed": 0
+            },
+            {
+              "t": 1,
+              "n": 1293,
+              "short": 915,
+              "now": {},
+              "future": {},
+              "intersection": {},
+              "changed": 0
+            },
+            {
+              "t": 2,
+              "n": 1292,
+              "short": 997,
+              "now": {
+                "early": 1024,
+                "fresh": 1051,
+                "previous": 1024,
+                "instant": 1051,
+                "own": 1041,
+                "assigned": 1040,
+                "flip": 1036,
+                "random": 1009
+              },
+              "future": {},
+              "intersection": {
+                "early": 137,
+                "fresh": 258,
+                "previous": 137,
+                "instant": 258,
+                "own": 230,
+                "assigned": 145,
+                "flip": 160,
+                "random": 50
+              },
+              "changed": 243
+            },
+            {
+              "t": 3,
+              "n": 1293,
+              "short": 1040,
+              "now": {
+                "early": 1057,
+                "fresh": 1079,
+                "previous": 1074,
+                "instant": 1079,
+                "own": 1077,
+                "assigned": 1075,
+                "flip": 1079,
+                "random": 1049
+              },
+              "future": {
+                "early": 1031,
+                "fresh": 1035,
+                "previous": 1031,
+                "instant": 1035,
+                "own": 1040,
+                "assigned": 1036,
+                "flip": 1029,
+                "random": 1044
+              },
+              "intersection": {
+                "early": 114,
+                "fresh": 258,
+                "previous": 167,
+                "instant": 258,
+                "own": 222,
+                "assigned": 226,
+                "flip": 223,
+                "random": 56
+              },
+              "changed": 142
+            },
+            {
+              "t": 4,
+              "n": 1292,
+              "short": 1065,
+              "now": {
+                "early": 1076,
+                "fresh": 1099,
+                "previous": 1083,
+                "instant": 1096,
+                "own": 1097,
+                "assigned": 1096,
+                "flip": 1097,
+                "random": 1075
+              },
+              "future": {
+                "early": 1073,
+                "fresh": 1065,
+                "previous": 1063,
+                "instant": 1065,
+                "own": 1065,
+                "assigned": 1064,
+                "flip": 1076,
+                "random": 1079
+              },
+              "intersection": {
+                "early": 127,
+                "fresh": 258,
+                "previous": 191,
+                "instant": 244,
+                "own": 228,
+                "assigned": 226,
+                "flip": 240,
+                "random": 52
+              },
+              "changed": 96
+            },
+            {
+              "t": 5,
+              "n": 1293,
+              "short": 1107,
+              "now": {
+                "early": 1101,
+                "fresh": 1123,
+                "previous": 1120,
+                "instant": 1122,
+                "own": 1121,
+                "assigned": 1119,
+                "flip": 1119,
+                "random": 1109
+              },
+              "future": {
+                "early": 1113,
+                "fresh": 1105,
+                "previous": 1104,
+                "instant": 1107,
+                "own": 1107,
+                "assigned": 1107,
+                "flip": 1107,
+                "random": 1103
+              },
+              "intersection": {
+                "early": 114,
+                "fresh": 258,
+                "previous": 207,
+                "instant": 239,
+                "own": 228,
+                "assigned": 226,
+                "flip": 242,
+                "random": 58
+              },
+              "changed": 86
+            },
+            {
+              "t": 6,
+              "n": 1293,
+              "short": 1121,
+              "now": {},
+              "future": {
+                "early": 1124,
+                "fresh": 1120,
+                "previous": 1121,
+                "instant": 1122,
+                "own": 1121,
+                "assigned": 1119,
+                "flip": 1120,
+                "random": 1117
+              },
+              "intersection": {},
+              "changed": 0
+            }
+          ]
+        },
+        {
+          "seed": 941,
+          "steps": [
+            {
+              "t": 0,
+              "n": 1292,
+              "short": 61,
+              "now": {},
+              "future": {},
+              "intersection": {},
+              "changed": 0
+            },
+            {
+              "t": 1,
+              "n": 1293,
+              "short": 928,
+              "now": {},
+              "future": {},
+              "intersection": {},
+              "changed": 0
+            },
+            {
+              "t": 2,
+              "n": 1292,
+              "short": 1012,
+              "now": {
+                "early": 1037,
+                "fresh": 1049,
+                "previous": 1037,
+                "instant": 1049,
+                "own": 1049,
+                "assigned": 1044,
+                "flip": 1034,
+                "random": 1024
+              },
+              "future": {},
+              "intersection": {
+                "early": 122,
+                "fresh": 258,
+                "previous": 122,
+                "instant": 258,
+                "own": 233,
+                "assigned": 226,
+                "flip": 153,
+                "random": 58
+              },
+              "changed": 234
+            },
+            {
+              "t": 3,
+              "n": 1293,
+              "short": 1034,
+              "now": {
+                "early": 1069,
+                "fresh": 1082,
+                "previous": 1070,
+                "instant": 1082,
+                "own": 1079,
+                "assigned": 1077,
+                "flip": 1071,
+                "random": 1046
+              },
+              "future": {
+                "early": 1044,
+                "fresh": 1038,
+                "previous": 1044,
+                "instant": 1038,
+                "own": 1034,
+                "assigned": 1043,
+                "flip": 1037,
+                "random": 1033
+              },
+              "intersection": {
+                "early": 123,
+                "fresh": 258,
+                "previous": 162,
+                "instant": 258,
+                "own": 226,
+                "assigned": 226,
+                "flip": 199,
+                "random": 56
+              },
+              "changed": 175
+            },
+            {
+              "t": 4,
+              "n": 1292,
+              "short": 1103,
+              "now": {
+                "early": 1110,
+                "fresh": 1144,
+                "previous": 1127,
+                "instant": 1144,
+                "own": 1133,
+                "assigned": 1145,
+                "flip": 1144,
+                "random": 1106
+              },
+              "future": {
+                "early": 1114,
+                "fresh": 1105,
+                "previous": 1105,
+                "instant": 1105,
+                "own": 1103,
+                "assigned": 1104,
+                "flip": 1094,
+                "random": 1105
+              },
+              "intersection": {
+                "early": 124,
+                "fresh": 258,
+                "previous": 178,
+                "instant": 258,
+                "own": 227,
+                "assigned": 226,
+                "flip": 240,
+                "random": 43
+              },
+              "changed": 102
+            },
+            {
+              "t": 5,
+              "n": 1293,
+              "short": 1095,
+              "now": {
+                "early": 1104,
+                "fresh": 1122,
+                "previous": 1113,
+                "instant": 1122,
+                "own": 1121,
+                "assigned": 1123,
+                "flip": 1123,
+                "random": 1097
+              },
+              "future": {
+                "early": 1095,
+                "fresh": 1102,
+                "previous": 1099,
+                "instant": 1102,
+                "own": 1095,
+                "assigned": 1098,
+                "flip": 1100,
+                "random": 1097
+              },
+              "intersection": {
+                "early": 119,
+                "fresh": 258,
+                "previous": 211,
+                "instant": 258,
+                "own": 230,
+                "assigned": 226,
+                "flip": 256,
+                "random": 52
+              },
+              "changed": 58
+            },
+            {
+              "t": 6,
+              "n": 1293,
+              "short": 1100,
+              "now": {},
+              "future": {
+                "early": 1104,
+                "fresh": 1103,
+                "previous": 1105,
+                "instant": 1103,
+                "own": 1100,
+                "assigned": 1103,
+                "flip": 1102,
+                "random": 1105
+              },
+              "intersection": {},
+              "changed": 0
+            }
+          ]
+        },
+        {
+          "seed": 942,
+          "steps": [
+            {
+              "t": 0,
+              "n": 1292,
+              "short": 75,
+              "now": {},
+              "future": {},
+              "intersection": {},
+              "changed": 0
+            },
+            {
+              "t": 1,
+              "n": 1293,
+              "short": 886,
+              "now": {},
+              "future": {},
+              "intersection": {},
+              "changed": 0
+            },
+            {
+              "t": 2,
+              "n": 1292,
+              "short": 987,
+              "now": {
+                "early": 1013,
+                "fresh": 1034,
+                "previous": 1013,
+                "instant": 1034,
+                "own": 1031,
+                "assigned": 1031,
+                "flip": 1023,
+                "random": 987
+              },
+              "future": {},
+              "intersection": {
+                "early": 123,
+                "fresh": 258,
+                "previous": 123,
+                "instant": 258,
+                "own": 223,
+                "assigned": 226,
+                "flip": 143,
+                "random": 46
+              },
+              "changed": 302
+            },
+            {
+              "t": 3,
+              "n": 1293,
+              "short": 1060,
+              "now": {
+                "early": 1065,
+                "fresh": 1089,
+                "previous": 1068,
+                "instant": 1089,
+                "own": 1087,
+                "assigned": 1093,
+                "flip": 1084,
+                "random": 1061
+              },
+              "future": {
+                "early": 1077,
+                "fresh": 1062,
+                "previous": 1077,
+                "instant": 1062,
+                "own": 1060,
+                "assigned": 1068,
+                "flip": 1073,
+                "random": 1086
+              },
+              "intersection": {
+                "early": 117,
+                "fresh": 258,
+                "previous": 159,
+                "instant": 258,
+                "own": 217,
+                "assigned": 226,
+                "flip": 205,
+                "random": 54
+              },
+              "changed": 151
+            },
+            {
+              "t": 4,
+              "n": 1292,
+              "short": 1100,
+              "now": {
+                "early": 1104,
+                "fresh": 1115,
+                "previous": 1101,
+                "instant": 1115,
+                "own": 1120,
+                "assigned": 1110,
+                "flip": 1112,
+                "random": 1108
+              },
+              "future": {
+                "early": 1090,
+                "fresh": 1098,
+                "previous": 1099,
+                "instant": 1098,
+                "own": 1100,
+                "assigned": 1098,
+                "flip": 1097,
+                "random": 1092
+              },
+              "intersection": {
+                "early": 118,
+                "fresh": 258,
+                "previous": 175,
+                "instant": 258,
+                "own": 228,
+                "assigned": 226,
+                "flip": 223,
+                "random": 37
+              },
+              "changed": 105
+            },
+            {
+              "t": 5,
+              "n": 1293,
+              "short": 1116,
+              "now": {
+                "early": 1124,
+                "fresh": 1130,
+                "previous": 1127,
+                "instant": 1130,
+                "own": 1129,
+                "assigned": 1128,
+                "flip": 1128,
+                "random": 1120
+              },
+              "future": {
+                "early": 1121,
+                "fresh": 1119,
+                "previous": 1123,
+                "instant": 1119,
+                "own": 1116,
+                "assigned": 1123,
+                "flip": 1125,
+                "random": 1120
+              },
+              "intersection": {
+                "early": 109,
+                "fresh": 258,
+                "previous": 202,
+                "instant": 258,
+                "own": 223,
+                "assigned": 226,
+                "flip": 250,
+                "random": 46
+              },
+              "changed": 61
+            },
+            {
+              "t": 6,
+              "n": 1293,
+              "short": 1114,
+              "now": {},
+              "future": {
+                "early": 1112,
+                "fresh": 1113,
+                "previous": 1110,
+                "instant": 1113,
+                "own": 1114,
+                "assigned": 1113,
+                "flip": 1116,
+                "random": 1104
+              },
+              "intersection": {},
+              "changed": 0
+            }
+          ]
+        },
+        {
+          "seed": 943,
+          "steps": [
+            {
+              "t": 0,
+              "n": 1292,
+              "short": 69,
+              "now": {},
+              "future": {},
+              "intersection": {},
+              "changed": 0
+            },
+            {
+              "t": 1,
+              "n": 1293,
+              "short": 905,
+              "now": {},
+              "future": {},
+              "intersection": {},
+              "changed": 0
+            },
+            {
+              "t": 2,
+              "n": 1292,
+              "short": 1027,
+              "now": {
+                "early": 1040,
+                "fresh": 1066,
+                "previous": 1040,
+                "instant": 1066,
+                "own": 1064,
+                "assigned": 1061,
+                "flip": 1046,
+                "random": 1027
+              },
+              "future": {},
+              "intersection": {
+                "early": 126,
+                "fresh": 258,
+                "previous": 126,
+                "instant": 258,
+                "own": 232,
+                "assigned": 226,
+                "flip": 136,
+                "random": 50
+              },
+              "changed": 260
+            },
+            {
+              "t": 3,
+              "n": 1293,
+              "short": 1046,
+              "now": {
+                "early": 1062,
+                "fresh": 1076,
+                "previous": 1078,
+                "instant": 1076,
+                "own": 1084,
+                "assigned": 1066,
+                "flip": 1072,
+                "random": 1049
+              },
+              "future": {
+                "early": 1033,
+                "fresh": 1040,
+                "previous": 1033,
+                "instant": 1040,
+                "own": 1046,
+                "assigned": 1040,
+                "flip": 1045,
+                "random": 1033
+              },
+              "intersection": {
+                "early": 129,
+                "fresh": 258,
+                "previous": 167,
+                "instant": 258,
+                "own": 235,
+                "assigned": 226,
+                "flip": 206,
+                "random": 64
+              },
+              "changed": 160
+            },
+            {
+              "t": 4,
+              "n": 1292,
+              "short": 1076,
+              "now": {
+                "early": 1066,
+                "fresh": 1098,
+                "previous": 1088,
+                "instant": 1098,
+                "own": 1094,
+                "assigned": 1098,
+                "flip": 1095,
+                "random": 1072
+              },
+              "future": {
+                "early": 1069,
+                "fresh": 1072,
+                "previous": 1084,
+                "instant": 1072,
+                "own": 1076,
+                "assigned": 1085,
+                "flip": 1068,
+                "random": 1067
+              },
+              "intersection": {
+                "early": 106,
+                "fresh": 258,
+                "previous": 192,
+                "instant": 258,
+                "own": 234,
+                "assigned": 226,
+                "flip": 230,
+                "random": 50
+              },
+              "changed": 114
+            },
+            {
+              "t": 5,
+              "n": 1293,
+              "short": 1104,
+              "now": {
+                "early": 1112,
+                "fresh": 1130,
+                "previous": 1128,
+                "instant": 1130,
+                "own": 1125,
+                "assigned": 1127,
+                "flip": 1126,
+                "random": 1107
+              },
+              "future": {
+                "early": 1114,
+                "fresh": 1108,
+                "previous": 1102,
+                "instant": 1108,
+                "own": 1104,
+                "assigned": 1113,
+                "flip": 1109,
+                "random": 1110
+              },
+              "intersection": {
+                "early": 129,
+                "fresh": 258,
+                "previous": 211,
+                "instant": 258,
+                "own": 237,
+                "assigned": 145,
+                "flip": 252,
+                "random": 58
+              },
+              "changed": 73
+            },
+            {
+              "t": 6,
+              "n": 1293,
+              "short": 1114,
+              "now": {},
+              "future": {
+                "early": 1115,
+                "fresh": 1113,
+                "previous": 1117,
+                "instant": 1113,
+                "own": 1114,
+                "assigned": 1118,
+                "flip": 1110,
+                "random": 1116
+              },
+              "intersection": {},
+              "changed": 0
+            }
+          ]
+        }
+      ],
+      "overlap": {
+        "early": 1937,
+        "fresh": 4128,
+        "previous": 2730,
+        "instant": 4095,
+        "own": 3653,
+        "assigned": 3454,
+        "flip": 3358,
+        "random": 830
+      },
+      "usage": {
+        "history_own": {
+          "fit": 5.150600716471672
+        },
+        "history_fresh": {
+          "fit": 4.536303135566413
+        },
+        "history_instant": {
+          "fit": 4.53447162732482
+        },
+        "early": {
+          "fit": 2.982552004046738,
+          "updates": 16
+        },
+        "fresh": {
+          "fit": 2.9465098483487964,
+          "updates": 16
+        },
+        "previous": {
+          "fit": 2.944197019562125,
+          "updates": 16
+        },
+        "instant": {
+          "fit": 2.9469038378447294,
+          "updates": 16
+        },
+        "assigned": {
+          "fit": 2.9345855051651597,
+          "updates": 16
+        },
+        "flip": {
+          "fit": 2.9482064256444573,
+          "updates": 16
+        },
+        "random": {
+          "fit": 2.885809558443725,
+          "updates": 16
+        }
+      },
+      "agreement": {},
+      "passed": {
+        "fresh-early": {
+          "today": true,
+          "transfer": false,
+          "passed": false
+        },
+        "fresh-previous": {
+          "today": true,
+          "transfer": false,
+          "passed": false
+        },
+        "fresh-own": {
+          "today": true,
+          "transfer": false,
+          "passed": false
+        },
+        "fresh-random": {
+          "today": true,
+          "transfer": false,
+          "passed": false
+        },
+        "fresh-instant": {
+          "today": true,
+          "transfer": false,
+          "passed": false
+        },
+        "flip-fresh": {
+          "today": true,
+          "transfer": false,
+          "passed": false
+        },
+        "assigned-fresh": {
+          "today": true,
+          "transfer": false,
+          "passed": false
+        }
+      }
+    },
+    "moving": {
+      "summary": {
+        "now": {
+          "n": 34224,
+          "clusters": 10,
+          "correct": {
+            "early": 31293,
+            "fresh": 31282,
+            "previous": 31287,
+            "instant": 31285,
+            "own": 31278,
+            "assigned": 31286,
+            "flip": 31286,
+            "random": 31263
+          },
+          "diff": {
+            "fresh-early": [
+              -0.0003214118747078074,
+              -0.0018346486502227788,
+              0.0009673731422038519
+            ],
+            "fresh-previous": [
+              -0.00014609630668536698,
+              -0.001339857858557614,
+              0.0009342247394388813
+            ],
+            "fresh-own": [
+              0.0001168770453482936,
+              -0.00017607700434323277,
+              0.0004345055327037831
+            ],
+            "fresh-random": [
+              0.0005551659654043946,
+              -0.0019574045400099333,
+              0.003025851938895417
+            ],
+            "fresh-instant": [
+              -8.76577840112202e-05,
+              -0.00017633574325515782,
+              0.0
+            ],
+            "flip-fresh": [
+              0.0001168770453482936,
+              -0.00017473353136466887,
+              0.0004396248534583822
+            ],
+            "assigned-fresh": [
+              0.0001168770453482936,
+              -0.0009673447851322038,
+              0.0011087444927493945
+            ]
+          },
+          "discordant": {
+            "fresh-random_win": 333,
+            "fresh-early_win": 130,
+            "fresh-previous_win": 88,
+            "fresh-random_loss": 314,
+            "fresh-own_win": 26,
+            "flip-fresh_loss": 32,
+            "fresh-early_loss": 141,
+            "fresh-previous_loss": 93,
+            "assigned-fresh_win": 74,
+            "flip-fresh_win": 36,
+            "fresh-own_loss": 22,
+            "assigned-fresh_loss": 70,
+            "fresh-instant_win": 1,
+            "fresh-instant_loss": 4
+          }
+        },
+        "future": {
+          "n": 34224,
+          "clusters": 10,
+          "correct": {
+            "early": 31925,
+            "fresh": 32056,
+            "previous": 31914,
+            "instant": 32079,
+            "own": 32047,
+            "assigned": 32069,
+            "flip": 32067,
+            "random": 32068
+          },
+          "diff": {
+            "fresh-early": [
+              0.0038277232351566154,
+              0.00011712344811431249,
+              0.008307342524849156
+            ],
+            "fresh-previous": [
+              0.004149135109864422,
+              0.00035024225089019904,
+              0.008880060758310451
+            ],
+            "fresh-own": [
+              0.0002629733520336606,
+              -0.001841190051728673,
+              0.0030955231726192216
+            ],
+            "fresh-random": [
+              -0.0003506311360448808,
+              -0.0026855825086843565,
+              0.002109704641350211
+            ],
+            "fresh-instant": [
+              -0.0006720430107526882,
+              -0.0020757806104549177,
+              0.00023316817254444768
+            ],
+            "flip-fresh": [
+              0.0003214118747078074,
+              -0.0004955112510201703,
+              0.001137789188085305
+            ],
+            "assigned-fresh": [
+              0.0003798503973819542,
+              -0.0010213014298220018,
+              0.0015500248588892463
+            ]
+          },
+          "discordant": {
+            "fresh-early_win": 317,
+            "fresh-previous_win": 278,
+            "fresh-random_loss": 323,
+            "flip-fresh_win": 100,
+            "fresh-random_win": 311,
+            "flip-fresh_loss": 89,
+            "fresh-early_loss": 186,
+            "fresh-previous_loss": 136,
+            "assigned-fresh_win": 157,
+            "fresh-own_loss": 91,
+            "assigned-fresh_loss": 144,
+            "fresh-own_win": 100,
+            "fresh-instant_loss": 57,
+            "fresh-instant_win": 34
+          }
+        },
+        "now_fine": {
+          "n": 34224,
+          "clusters": 10,
+          "correct": {
+            "early": 30878,
+            "fresh": 30863,
+            "previous": 30861,
+            "instant": 30867,
+            "own": 30864,
+            "assigned": 30871,
+            "flip": 30868,
+            "random": 30839
+          },
+          "diff": {
+            "fresh-early": [
+              -0.00043828892005610097,
+              -0.001994485833284449,
+              0.0009109073812881993
+            ],
+            "fresh-previous": [
+              5.84385226741468e-05,
+              -0.0010765515435421456,
+              0.001076958900919781
+            ],
+            "fresh-own": [
+              -2.92192613370734e-05,
+              -0.00037928519328956966,
+              0.0003774351827657289
+            ],
+            "fresh-random": [
+              0.0007012622720897616,
+              -0.002251198690211671,
+              0.0033341132428638277
+            ],
+            "fresh-instant": [
+              -0.0001168770453482936,
+              -0.0002641620193718814,
+              2.9089216627396223e-05
+            ],
+            "flip-fresh": [
+              0.00014609630668536698,
+              -0.00014465499783017504,
+              0.0004710870333294076
+            ],
+            "assigned-fresh": [
+              0.0002337540906965872,
+              -0.0009061412995820058,
+              0.0012774729262840054
+            ]
+          },
+          "discordant": {}
+        },
+        "future_fine": {
+          "n": 34224,
+          "clusters": 10,
+          "correct": {
+            "early": 31706,
+            "fresh": 31822,
+            "previous": 31682,
+            "instant": 31845,
+            "own": 31802,
+            "assigned": 31833,
+            "flip": 31833,
+            "random": 31862
+          },
+          "diff": {
+            "fresh-early": [
+              0.0033894343151005145,
+              5.837370848169984e-05,
+              0.007431369120475608
+            ],
+            "fresh-previous": [
+              0.004090696587190276,
+              0.00038065120637151555,
+              0.00890875102231569
+            ],
+            "fresh-own": [
+              0.0005843852267414679,
+              -0.0014322459955571146,
+              0.0033645406670567584
+            ],
+            "fresh-random": [
+              -0.0011687704534829358,
+              -0.0040630206658677035,
+              0.0010821561229563336
+            ],
+            "fresh-instant": [
+              -0.0006720430107526882,
+              -0.002076144803789695,
+              0.00020396864710510212
+            ],
+            "flip-fresh": [
+              0.0003214118747078074,
+              -0.000585120388519938,
+              0.0011981997778946754
+            ],
+            "assigned-fresh": [
+              0.0003214118747078074,
+              -0.001400764584002101,
+              0.002285111618913693
+            ]
+          },
+          "discordant": {}
+        },
+        "now_weak": {
+          "n": 34224,
+          "clusters": 10,
+          "correct": {
+            "early": 31917,
+            "fresh": 31886,
+            "previous": 31908,
+            "instant": 31889,
+            "own": 31887,
+            "assigned": 31902,
+            "flip": 31892,
+            "random": 31883
+          },
+          "diff": {
+            "fresh-early": [
+              -0.0009057971014492754,
+              -0.0025155025155025154,
+              0.00044292210476584183
+            ],
+            "fresh-previous": [
+              -0.0006428237494156148,
+              -0.0019562614966860347,
+              0.000613299845214801
+            ],
+            "fresh-own": [
+              -2.92192613370734e-05,
+              -0.00023575870096955766,
+              0.00023210607247512114
+            ],
+            "fresh-random": [
+              8.76577840112202e-05,
+              -0.0019783269849706206,
+              0.0021470434631230776
+            ],
+            "fresh-instant": [
+              -8.76577840112202e-05,
+              -0.00017633574325515782,
+              0.0
+            ],
+            "flip-fresh": [
+              0.0001753155680224404,
+              -8.726003490401397e-05,
+              0.0004426998789953664
+            ],
+            "assigned-fresh": [
+              0.0004675081813931744,
+              -0.00041076196344218524,
+              0.0012745495625977638
+            ]
+          },
+          "discordant": {}
+        },
+        "future_weak": {
+          "n": 34224,
+          "clusters": 10,
+          "correct": {
+            "early": 32278,
+            "fresh": 32454,
+            "previous": 32281,
+            "instant": 32448,
+            "own": 32419,
+            "assigned": 32436,
+            "flip": 32452,
+            "random": 32404
+          },
+          "diff": {
+            "fresh-early": [
+              0.005142589995324918,
+              0.0009938614440222157,
+              0.010051568918800805
+            ],
+            "fresh-previous": [
+              0.005054932211313698,
+              0.0009078396345213343,
+              0.010260894913277948
+            ],
+            "fresh-own": [
+              0.001022674146797569,
+              -0.0006125306265313265,
+              0.0035929193199742944
+            ],
+            "fresh-random": [
+              0.00146096306685367,
+              -8.767059236096905e-05,
+              0.0038489575739903774
+            ],
+            "fresh-instant": [
+              0.0001753155680224404,
+              -0.000350109409190372,
+              0.0007561436672967864
+            ],
+            "flip-fresh": [
+              -5.84385226741468e-05,
+              -0.0011924497571474276,
+              0.0009090109374541829
+            ],
+            "assigned-fresh": [
+              -0.0005259467040673212,
+              -0.002065214229616917,
+              0.0007038742411355838
+            ]
+          },
+          "discordant": {}
+        },
+        "late_now": {
+          "n": 17112,
+          "clusters": 10,
+          "correct": {
+            "early": 16087,
+            "fresh": 16090,
+            "previous": 16086,
+            "instant": 16093,
+            "own": 16086,
+            "assigned": 16080,
+            "flip": 16094,
+            "random": 16088
+          },
+          "diff": {
+            "fresh-early": [
+              0.0001753155680224404,
+              -0.0004681100058513751,
+              0.0007051771757654111
+            ],
+            "fresh-previous": [
+              0.0002337540906965872,
+              -0.0002898718766305293,
+              0.0005821060597240817
+            ],
+            "fresh-own": [
+              0.0002337540906965872,
+              -0.00017454037700721434,
+              0.0007015492546039169
+            ],
+            "fresh-random": [
+              0.0001168770453482936,
+              -0.0018718923661889442,
+              0.0019271198318149966
+            ],
+            "fresh-instant": [
+              -0.0001753155680224404,
+              -0.00034960960261041835,
+              0.0
+            ],
+            "flip-fresh": [
+              0.0002337540906965872,
+              5.8139534883720933e-05,
+              0.0004116436342252279
+            ],
+            "assigned-fresh": [
+              -0.0005843852267414679,
+              -0.002318840579710145,
+              0.0009391324763749487
+            ]
+          },
+          "discordant": {
+            "fresh-early_loss": 35,
+            "fresh-own_loss": 7,
+            "fresh-random_loss": 87,
+            "assigned-fresh_win": 41,
+            "fresh-random_win": 89,
+            "assigned-fresh_loss": 51,
+            "fresh-early_win": 38,
+            "fresh-previous_loss": 9,
+            "fresh-own_win": 11,
+            "fresh-previous_win": 13,
+            "fresh-instant_win": 1,
+            "flip-fresh_loss": 1,
+            "fresh-instant_loss": 4,
+            "flip-fresh_win": 5
+          }
+        },
+        "late_future": {
+          "n": 17112,
+          "clusters": 10,
+          "correct": {
+            "early": 16284,
+            "fresh": 16326,
+            "previous": 16275,
+            "instant": 16349,
+            "own": 16337,
+            "assigned": 16319,
+            "flip": 16342,
+            "random": 16351
+          },
+          "diff": {
+            "fresh-early": [
+              0.0024544179523141654,
+              -0.0009352349777881693,
+              0.0064901199513241
+            ],
+            "fresh-previous": [
+              0.0029803646563814866,
+              0.0,
+              0.007275478726500204
+            ],
+            "fresh-own": [
+              -0.0006428237494156148,
+              -0.004375218760938047,
+              0.0036538684607354136
+            ],
+            "fresh-random": [
+              -0.00146096306685367,
+              -0.0034772529701535787,
+              0.0004683292354525231
+            ],
+            "fresh-instant": [
+              -0.0013440860215053765,
+              -0.004139700309019882,
+              0.0004660375160200396
+            ],
+            "flip-fresh": [
+              0.0009350163627863488,
+              0.00023398654577361802,
+              0.001868394931978747
+            ],
+            "assigned-fresh": [
+              -0.0004090696587190276,
+              -0.002682685017787368,
+              0.0016390563718316454
+            ]
+          },
+          "discordant": {
+            "fresh-early_loss": 74,
+            "fresh-random_loss": 137,
+            "flip-fresh_win": 31,
+            "assigned-fresh_win": 80,
+            "fresh-own_loss": 59,
+            "fresh-early_win": 116,
+            "fresh-previous_win": 80,
+            "fresh-random_win": 112,
+            "assigned-fresh_loss": 87,
+            "fresh-own_win": 48,
+            "flip-fresh_loss": 15,
+            "fresh-previous_loss": 29,
+            "fresh-instant_loss": 57,
+            "fresh-instant_win": 34
+          }
+        },
+        "now_intents": {
+          "n": 34224,
+          "clusters": 150,
+          "correct": {
+            "early": 31293,
+            "fresh": 31282,
+            "previous": 31287,
+            "instant": 31285,
+            "own": 31278,
+            "assigned": 31286,
+            "flip": 31286,
+            "random": 31263
+          },
+          "diff": {
+            "fresh-early": [
+              -0.0003214118747078074,
+              -0.0016284750494358496,
+              0.0009396564381148143
+            ],
+            "fresh-previous": [
+              -0.00014609630668536698,
+              -0.0011958582470468135,
+              0.0009027373325567851
+            ],
+            "fresh-own": [
+              0.0001168770453482936,
+              -0.0002913243605430286,
+              0.0005835837880423682
+            ],
+            "fresh-random": [
+              0.0005551659654043946,
+              -0.0019569471624266144,
+              0.003263458089553994
+            ],
+            "fresh-instant": [
+              -8.76577840112202e-05,
+              -0.00020395676116663266,
+              0.0
+            ],
+            "flip-fresh": [
+              0.0001168770453482936,
+              -0.00038311917953554167,
+              0.0006168125477295424
+            ],
+            "assigned-fresh": [
+              0.0001168770453482936,
+              -0.0006984662844503944,
+              0.0009299081715680576
+            ]
+          },
+          "discordant": {
+            "fresh-random_win": 333,
+            "fresh-early_win": 130,
+            "fresh-previous_win": 88,
+            "fresh-random_loss": 314,
+            "fresh-own_win": 26,
+            "flip-fresh_loss": 32,
+            "fresh-early_loss": 141,
+            "fresh-previous_loss": 93,
+            "assigned-fresh_win": 74,
+            "flip-fresh_win": 36,
+            "fresh-own_loss": 22,
+            "assigned-fresh_loss": 70,
+            "fresh-instant_win": 1,
+            "fresh-instant_loss": 4
+          }
+        },
+        "future_intents": {
+          "n": 34224,
+          "clusters": 150,
+          "correct": {
+            "early": 31925,
+            "fresh": 32056,
+            "previous": 31914,
+            "instant": 32079,
+            "own": 32047,
+            "assigned": 32069,
+            "flip": 32067,
+            "random": 32068
+          },
+          "diff": {
+            "fresh-early": [
+              0.0038277232351566154,
+              0.0006130670870555263,
+              0.007612295891684584
+            ],
+            "fresh-previous": [
+              0.004149135109864422,
+              0.0012310217480508822,
+              0.007515279118051291
+            ],
+            "fresh-own": [
+              0.0002629733520336606,
+              -0.0018449103900667681,
+              0.0022182656665012696
+            ],
+            "fresh-random": [
+              -0.0003506311360448808,
+              -0.0031620553359683794,
+              0.0023153575615474796
+            ],
+            "fresh-instant": [
+              -0.0006720430107526882,
+              -0.0023077821921009584,
+              0.0004402958788305741
+            ],
+            "flip-fresh": [
+              0.0003214118747078074,
+              -0.0009028950894157395,
+              0.001607059373539037
+            ],
+            "assigned-fresh": [
+              0.0003798503973819542,
+              -0.0011151216362942748,
+              0.0019801403570076583
+            ]
+          },
+          "discordant": {
+            "fresh-early_win": 317,
+            "fresh-previous_win": 278,
+            "fresh-random_loss": 323,
+            "flip-fresh_win": 100,
+            "fresh-random_win": 311,
+            "flip-fresh_loss": 89,
+            "fresh-early_loss": 186,
+            "fresh-previous_loss": 136,
+            "assigned-fresh_win": 157,
+            "fresh-own_loss": 91,
+            "assigned-fresh_loss": 144,
+            "fresh-own_win": 100,
+            "fresh-instant_loss": 57,
+            "fresh-instant_win": 34
+          }
+        },
+        "late_now_intents": {
+          "n": 17112,
+          "clusters": 150,
+          "correct": {
+            "early": 16087,
+            "fresh": 16090,
+            "previous": 16086,
+            "instant": 16093,
+            "own": 16086,
+            "assigned": 16080,
+            "flip": 16094,
+            "random": 16088
+          },
+          "diff": {
+            "fresh-early": [
+              0.0001753155680224404,
+              -0.0010636411983690835,
+              0.0013908205841446453
+            ],
+            "fresh-previous": [
+              0.0002337540906965872,
+              -0.00023424689622862497,
+              0.0007681399196407468
+            ],
+            "fresh-own": [
+              0.0002337540906965872,
+              -0.00034766485108355543,
+              0.0009274824647846502
+            ],
+            "fresh-random": [
+              0.0001168770453482936,
+              -0.0015518133226047474,
+              0.0018627393911170615
+            ],
+            "fresh-instant": [
+              -0.0001753155680224404,
+              -0.00040669300488031606,
+              0.0
+            ],
+            "flip-fresh": [
+              0.0002337540906965872,
+              -5.79575750550597e-05,
+              0.000524995625036458
+            ],
+            "assigned-fresh": [
+              -0.0005843852267414679,
+              -0.001799083047994893,
+              0.000528169014084507
+            ]
+          },
+          "discordant": {
+            "fresh-early_loss": 35,
+            "fresh-own_loss": 7,
+            "fresh-random_loss": 87,
+            "assigned-fresh_win": 41,
+            "fresh-random_win": 89,
+            "assigned-fresh_loss": 51,
+            "fresh-early_win": 38,
+            "fresh-previous_loss": 9,
+            "fresh-own_win": 11,
+            "fresh-previous_win": 13,
+            "fresh-instant_win": 1,
+            "flip-fresh_loss": 1,
+            "fresh-instant_loss": 4,
+            "flip-fresh_win": 5
+          }
+        },
+        "late_future_intents": {
+          "n": 17112,
+          "clusters": 150,
+          "correct": {
+            "early": 16284,
+            "fresh": 16326,
+            "previous": 16275,
+            "instant": 16349,
+            "own": 16337,
+            "assigned": 16319,
+            "flip": 16342,
+            "random": 16351
+          },
+          "diff": {
+            "fresh-early": [
+              0.0024544179523141654,
+              -0.001232249735946485,
+              0.007027818448023426
+            ],
+            "fresh-previous": [
+              0.0029803646563814866,
+              0.0,
+              0.006639100809504397
+            ],
+            "fresh-own": [
+              -0.0006428237494156148,
+              -0.004224112643003814,
+              0.0023471423541837812
+            ],
+            "fresh-random": [
+              -0.00146096306685367,
+              -0.005104735081851787,
+              0.0015321154979375368
+            ],
+            "fresh-instant": [
+              -0.0013440860215053765,
+              -0.004622315838745538,
+              0.0008887835515790721
+            ],
+            "flip-fresh": [
+              0.0009350163627863488,
+              -0.0002300304790384726,
+              0.0023393180887771215
+            ],
+            "assigned-fresh": [
+              -0.0004090696587190276,
+              -0.0033835025084587565,
+              0.002617953342253767
+            ]
+          },
+          "discordant": {
+            "fresh-early_loss": 74,
+            "fresh-random_loss": 137,
+            "flip-fresh_win": 31,
+            "assigned-fresh_win": 80,
+            "fresh-own_loss": 59,
+            "fresh-early_win": 116,
+            "fresh-previous_win": 80,
+            "fresh-random_win": 112,
+            "assigned-fresh_loss": 87,
+            "fresh-own_win": 48,
+            "flip-fresh_loss": 15,
+            "fresh-previous_loss": 29,
+            "fresh-instant_loss": 57,
+            "fresh-instant_win": 34
+          }
+        }
+      },
+      "orders": [
+        {
+          "seed": 944,
+          "steps": [
+            {
+              "t": 0,
+              "n": 2138,
+              "short": 101,
+              "now": {},
+              "future": {},
+              "intersection": {},
+              "changed": 0
+            },
+            {
+              "t": 1,
+              "n": 2139,
+              "short": 1792,
+              "now": {},
+              "future": {},
+              "intersection": {},
+              "changed": 0
+            },
+            {
+              "t": 2,
+              "n": 2139,
+              "short": 1839,
+              "now": {
+                "early": 1833,
+                "fresh": 1817,
+                "previous": 1833,
+                "instant": 1817,
+                "own": 1818,
+                "assigned": 1821,
+                "flip": 1821,
+                "random": 1839
+              },
+              "future": {},
+              "intersection": {
+                "early": 289,
+                "fresh": 427,
+                "previous": 289,
+                "instant": 427,
+                "own": 403,
+                "assigned": 375,
+                "flip": 354,
+                "random": 97
+              },
+              "changed": 230
+            },
+            {
+              "t": 3,
+              "n": 2139,
+              "short": 1934,
+              "now": {
+                "early": 1925,
+                "fresh": 1914,
+                "previous": 1918,
+                "instant": 1914,
+                "own": 1913,
+                "assigned": 1921,
+                "flip": 1916,
+                "random": 1930
+              },
+              "future": {
+                "early": 1903,
+                "fresh": 1930,
+                "previous": 1903,
+                "instant": 1930,
+                "own": 1934,
+                "assigned": 1940,
+                "flip": 1936,
+                "random": 1936
+              },
+              "intersection": {
+                "early": 255,
+                "fresh": 427,
+                "previous": 325,
+                "instant": 427,
+                "own": 390,
+                "assigned": 239,
+                "flip": 363,
+                "random": 72
+              },
+              "changed": 186
+            },
+            {
+              "t": 4,
+              "n": 2139,
+              "short": 1984,
+              "now": {
+                "early": 1985,
+                "fresh": 1984,
+                "previous": 1985,
+                "instant": 1984,
+                "own": 1987,
+                "assigned": 1985,
+                "flip": 1984,
+                "random": 1985
+              },
+              "future": {
+                "early": 1989,
+                "fresh": 1999,
+                "previous": 1979,
+                "instant": 1999,
+                "own": 1984,
+                "assigned": 1996,
+                "flip": 1988,
+                "random": 2004
+              },
+              "intersection": {
+                "early": 274,
+                "fresh": 427,
+                "previous": 353,
+                "instant": 410,
+                "own": 374,
+                "assigned": 52,
+                "flip": 372,
+                "random": 85
+              },
+              "changed": 155
+            },
+            {
+              "t": 5,
+              "n": 2139,
+              "short": 2052,
+              "now": {
+                "early": 2053,
+                "fresh": 2054,
+                "previous": 2053,
+                "instant": 2053,
+                "own": 2053,
+                "assigned": 2052,
+                "flip": 2053,
+                "random": 2051
+              },
+              "future": {
+                "early": 2046,
+                "fresh": 2042,
+                "previous": 2039,
+                "instant": 2041,
+                "own": 2052,
+                "assigned": 2046,
+                "flip": 2051,
+                "random": 2050
+              },
+              "intersection": {
+                "early": 269,
+                "fresh": 427,
+                "previous": 387,
+                "instant": 388,
+                "own": 384,
+                "assigned": 52,
+                "flip": 410,
+                "random": 78
+              },
+              "changed": 67
+            },
+            {
+              "t": 6,
+              "n": 2139,
+              "short": 2069,
+              "now": {},
+              "future": {
+                "early": 2066,
+                "fresh": 2067,
+                "previous": 2065,
+                "instant": 2068,
+                "own": 2069,
+                "assigned": 2066,
+                "flip": 2066,
+                "random": 2067
+              },
+              "intersection": {},
+              "changed": 0
+            }
+          ]
+        },
+        {
+          "seed": 945,
+          "steps": [
+            {
+              "t": 0,
+              "n": 2138,
+              "short": 110,
+              "now": {},
+              "future": {},
+              "intersection": {},
+              "changed": 0
+            },
+            {
+              "t": 1,
+              "n": 2139,
+              "short": 1776,
+              "now": {},
+              "future": {},
+              "intersection": {},
+              "changed": 0
+            },
+            {
+              "t": 2,
+              "n": 2139,
+              "short": 1817,
+              "now": {
+                "early": 1820,
+                "fresh": 1821,
+                "previous": 1820,
+                "instant": 1821,
+                "own": 1820,
+                "assigned": 1823,
+                "flip": 1820,
+                "random": 1817
+              },
+              "future": {},
+              "intersection": {
+                "early": 283,
+                "fresh": 427,
+                "previous": 283,
+                "instant": 427,
+                "own": 405,
+                "assigned": 375,
+                "flip": 339,
+                "random": 77
+              },
+              "changed": 208
+            },
+            {
+              "t": 3,
+              "n": 2139,
+              "short": 1942,
+              "now": {
+                "early": 1951,
+                "fresh": 1950,
+                "previous": 1949,
+                "instant": 1950,
+                "own": 1951,
+                "assigned": 1950,
+                "flip": 1951,
+                "random": 1948
+              },
+              "future": {
+                "early": 1956,
+                "fresh": 1947,
+                "previous": 1956,
+                "instant": 1947,
+                "own": 1942,
+                "assigned": 1953,
+                "flip": 1957,
+                "random": 1965
+              },
+              "intersection": {
+                "early": 250,
+                "fresh": 427,
+                "previous": 309,
+                "instant": 427,
+                "own": 402,
+                "assigned": 375,
+                "flip": 344,
+                "random": 91
+              },
+              "changed": 180
+            },
+            {
+              "t": 4,
+              "n": 2139,
+              "short": 2050,
+              "now": {
+                "early": 2046,
+                "fresh": 2049,
+                "previous": 2049,
+                "instant": 2049,
+                "own": 2049,
+                "assigned": 2049,
+                "flip": 2049,
+                "random": 2053
+              },
+              "future": {
+                "early": 2021,
+                "fresh": 2049,
+                "previous": 2007,
+                "instant": 2049,
+                "own": 2050,
+                "assigned": 2052,
+                "flip": 2035,
+                "random": 2015
+              },
+              "intersection": {
+                "early": 229,
+                "fresh": 427,
+                "previous": 355,
+                "instant": 427,
+                "own": 404,
+                "assigned": 52,
+                "flip": 392,
+                "random": 84
+              },
+              "changed": 130
+            },
+            {
+              "t": 5,
+              "n": 2139,
+              "short": 2044,
+              "now": {
+                "early": 2049,
+                "fresh": 2049,
+                "previous": 2049,
+                "instant": 2049,
+                "own": 2049,
+                "assigned": 2046,
+                "flip": 2049,
+                "random": 2044
+              },
+              "future": {
+                "early": 2041,
+                "fresh": 2047,
+                "previous": 2049,
+                "instant": 2047,
+                "own": 2044,
+                "assigned": 2037,
+                "flip": 2051,
+                "random": 2047
+              },
+              "intersection": {
+                "early": 240,
+                "fresh": 427,
+                "previous": 388,
+                "instant": 387,
+                "own": 386,
+                "assigned": 52,
+                "flip": 424,
+                "random": 75
+              },
+              "changed": 31
+            },
+            {
+              "t": 6,
+              "n": 2139,
+              "short": 2073,
+              "now": {},
+              "future": {
+                "early": 2023,
+                "fresh": 2050,
+                "previous": 2051,
+                "instant": 2059,
+                "own": 2073,
+                "assigned": 2054,
+                "flip": 2050,
+                "random": 2060
+              },
+              "intersection": {},
+              "changed": 0
+            }
+          ]
+        },
+        {
+          "seed": 946,
+          "steps": [
+            {
+              "t": 0,
+              "n": 2138,
+              "short": 116,
+              "now": {},
+              "future": {},
+              "intersection": {},
+              "changed": 0
+            },
+            {
+              "t": 1,
+              "n": 2139,
+              "short": 1802,
+              "now": {},
+              "future": {},
+              "intersection": {},
+              "changed": 0
+            },
+            {
+              "t": 2,
+              "n": 2139,
+              "short": 1828,
+              "now": {
+                "early": 1839,
+                "fresh": 1847,
+                "previous": 1839,
+                "instant": 1847,
+                "own": 1847,
+                "assigned": 1845,
+                "flip": 1841,
+                "random": 1830
+              },
+              "future": {},
+              "intersection": {
+                "early": 268,
+                "fresh": 427,
+                "previous": 268,
+                "instant": 427,
+                "own": 403,
+                "assigned": 375,
+                "flip": 340,
+                "random": 72
+              },
+              "changed": 218
+            },
+            {
+              "t": 3,
+              "n": 2139,
+              "short": 1897,
+              "now": {
+                "early": 1902,
+                "fresh": 1909,
+                "previous": 1907,
+                "instant": 1909,
+                "own": 1909,
+                "assigned": 1912,
+                "flip": 1908,
+                "random": 1896
+              },
+              "future": {
+                "early": 1903,
+                "fresh": 1905,
+                "previous": 1903,
+                "instant": 1905,
+                "own": 1897,
+                "assigned": 1902,
+                "flip": 1906,
+                "random": 1912
+              },
+              "intersection": {
+                "early": 256,
+                "fresh": 427,
+                "previous": 340,
+                "instant": 427,
+                "own": 396,
+                "assigned": 375,
+                "flip": 398,
+                "random": 86
+              },
+              "changed": 142
+            },
+            {
+              "t": 4,
+              "n": 2139,
+              "short": 1967,
+              "now": {
+                "early": 1953,
+                "fresh": 1950,
+                "previous": 1947,
+                "instant": 1954,
+                "own": 1949,
+                "assigned": 1947,
+                "flip": 1955,
+                "random": 1960
+              },
+              "future": {
+                "early": 1951,
+                "fresh": 1962,
+                "previous": 1971,
+                "instant": 1962,
+                "own": 1967,
+                "assigned": 1981,
+                "flip": 1965,
+                "random": 1971
+              },
+              "intersection": {
+                "early": 239,
+                "fresh": 427,
+                "previous": 346,
+                "instant": 408,
+                "own": 401,
+                "assigned": 375,
+                "flip": 389,
+                "random": 96
+              },
+              "changed": 133
+            },
+            {
+              "t": 5,
+              "n": 2139,
+              "short": 2009,
+              "now": {
+                "early": 2014,
+                "fresh": 2008,
+                "previous": 2008,
+                "instant": 2008,
+                "own": 2008,
+                "assigned": 2005,
+                "flip": 2008,
+                "random": 2006
+              },
+              "future": {
+                "early": 2008,
+                "fresh": 2007,
+                "previous": 1986,
+                "instant": 2007,
+                "own": 2009,
+                "assigned": 2014,
+                "flip": 2010,
+                "random": 2034
+              },
+              "intersection": {
+                "early": 233,
+                "fresh": 427,
+                "previous": 374,
+                "instant": 384,
+                "own": 401,
+                "assigned": 52,
+                "flip": 402,
+                "random": 74
+              },
+              "changed": 91
+            },
+            {
+              "t": 6,
+              "n": 2139,
+              "short": 2050,
+              "now": {},
+              "future": {
+                "early": 2045,
+                "fresh": 2048,
+                "previous": 2045,
+                "instant": 2049,
+                "own": 2050,
+                "assigned": 2046,
+                "flip": 2051,
+                "random": 2030
+              },
+              "intersection": {},
+              "changed": 0
+            }
+          ]
+        },
+        {
+          "seed": 947,
+          "steps": [
+            {
+              "t": 0,
+              "n": 2138,
+              "short": 115,
+              "now": {},
+              "future": {},
+              "intersection": {},
+              "changed": 0
+            },
+            {
+              "t": 1,
+              "n": 2139,
+              "short": 1839,
+              "now": {},
+              "future": {},
+              "intersection": {},
+              "changed": 0
+            },
+            {
+              "t": 2,
+              "n": 2139,
+              "short": 1955,
+              "now": {
+                "early": 1967,
+                "fresh": 1967,
+                "previous": 1967,
+                "instant": 1967,
+                "own": 1967,
+                "assigned": 1966,
+                "flip": 1968,
+                "random": 1954
+              },
+              "future": {},
+              "intersection": {
+                "early": 287,
+                "fresh": 427,
+                "previous": 287,
+                "instant": 427,
+                "own": 408,
+                "assigned": 375,
+                "flip": 344,
+                "random": 89
+              },
+              "changed": 222
+            },
+            {
+              "t": 3,
+              "n": 2139,
+              "short": 1959,
+              "now": {
+                "early": 1969,
+                "fresh": 1967,
+                "previous": 1968,
+                "instant": 1967,
+                "own": 1967,
+                "assigned": 1968,
+                "flip": 1967,
+                "random": 1961
+              },
+              "future": {
+                "early": 1949,
+                "fresh": 1960,
+                "previous": 1949,
+                "instant": 1960,
+                "own": 1959,
+                "assigned": 1955,
+                "flip": 1962,
+                "random": 1941
+              },
+              "intersection": {
+                "early": 267,
+                "fresh": 427,
+                "previous": 320,
+                "instant": 427,
+                "own": 401,
+                "assigned": 239,
+                "flip": 389,
+                "random": 85
+              },
+              "changed": 142
+            },
+            {
+              "t": 4,
+              "n": 2139,
+              "short": 1977,
+              "now": {
+                "early": 1979,
+                "fresh": 1980,
+                "previous": 1980,
+                "instant": 1980,
+                "own": 1976,
+                "assigned": 1980,
+                "flip": 1980,
+                "random": 1980
+              },
+              "future": {
+                "early": 1969,
+                "fresh": 1978,
+                "previous": 1971,
+                "instant": 1978,
+                "own": 1977,
+                "assigned": 1971,
+                "flip": 1976,
+                "random": 1973
+              },
+              "intersection": {
+                "early": 268,
+                "fresh": 427,
+                "previous": 370,
+                "instant": 427,
+                "own": 402,
+                "assigned": 375,
+                "flip": 425,
+                "random": 85
+              },
+              "changed": 67
+            },
+            {
+              "t": 5,
+              "n": 2139,
+              "short": 2008,
+              "now": {
+                "early": 2008,
+                "fresh": 2016,
+                "previous": 2015,
+                "instant": 2016,
+                "own": 2015,
+                "assigned": 2016,
+                "flip": 2016,
+                "random": 2009
+              },
+              "future": {
+                "early": 2020,
+                "fresh": 2011,
+                "previous": 2009,
+                "instant": 2011,
+                "own": 2008,
+                "assigned": 2002,
+                "flip": 2011,
+                "random": 2021
+              },
+              "intersection": {
+                "early": 237,
+                "fresh": 427,
+                "previous": 362,
+                "instant": 393,
+                "own": 400,
+                "assigned": 375,
+                "flip": 413,
+                "random": 90
+              },
+              "changed": 79
+            },
+            {
+              "t": 6,
+              "n": 2139,
+              "short": 2032,
+              "now": {},
+              "future": {
+                "early": 2035,
+                "fresh": 2054,
+                "previous": 2031,
+                "instant": 2067,
+                "own": 2032,
+                "assigned": 2054,
+                "flip": 2052,
+                "random": 2042
+              },
+              "intersection": {},
+              "changed": 0
+            }
+          ]
+        }
+      ],
+      "overlap": {
+        "early": 4144,
+        "fresh": 6832,
+        "previous": 5356,
+        "instant": 6640,
+        "own": 6360,
+        "assigned": 4113,
+        "flip": 6098,
+        "random": 1336
+      },
+      "usage": {
+        "history_own": {
+          "fit": 7.588110298849642
+        },
+        "history_fresh": {
+          "fit": 7.269879350438714
+        },
+        "history_instant": {
+          "fit": 7.348357281647623
+        },
+        "early": {
+          "fit": 4.918041342869401,
+          "updates": 16
+        },
+        "fresh": {
+          "fit": 4.890639616176486,
+          "updates": 16
+        },
+        "previous": {
+          "fit": 4.904291461221874,
+          "updates": 16
+        },
+        "instant": {
+          "fit": 4.888227577321231,
+          "updates": 16
+        },
+        "assigned": {
+          "fit": 4.767283064313233,
+          "updates": 16
+        },
+        "flip": {
+          "fit": 4.9027174254879355,
+          "updates": 16
+        },
+        "random": {
+          "fit": 4.675958489999175,
+          "updates": 16
+        }
+      },
+      "agreement": {},
+      "passed": {
+        "fresh-early": {
+          "today": true,
+          "transfer": true,
+          "passed": true
+        },
+        "fresh-previous": {
+          "today": true,
+          "transfer": true,
+          "passed": true
+        },
+        "fresh-own": {
+          "today": true,
+          "transfer": false,
+          "passed": false
+        },
+        "fresh-random": {
+          "today": true,
+          "transfer": false,
+          "passed": false
+        },
+        "fresh-instant": {
+          "today": true,
+          "transfer": false,
+          "passed": false
+        },
+        "flip-fresh": {
+          "today": true,
+          "transfer": false,
+          "passed": false
+        },
+        "assigned-fresh": {
+          "today": true,
+          "transfer": false,
+          "passed": false
+        }
+      }
+    }
+  },
+  "passed": {
+    "fresh-early": false,
+    "fresh-previous": false,
+    "fresh-own": false,
+    "fresh-random": false,
+    "fresh-instant": false,
+    "flip-fresh": false,
+    "assigned-fresh": false
+  },
+  "cost": {
+    "parts": [],
+    "steps": [
+      [
+        {
+          "history": {
+            "own": {
+              "proposed": 0,
+              "high": 0,
+              "mass": 0.0,
+              "allocate": 0.0,
+              "learn": 0.4314038809388876,
+              "retained": 1292,
+              "archive": 21828956,
+              "params": 315392
+            },
+            "fresh": {
+              "proposed": 0,
+              "high": 0,
+              "mass": 0.0,
+              "allocate": 0.0,
+              "learn": 0.04914714489132166,
+              "retained": 1292,
+              "archive": 21828956,
+              "params": 315392
+            },
+            "instant": {
+              "proposed": 0,
+              "high": 0,
+              "mass": 0.0,
+              "allocate": 0.0,
+              "learn": 0.048682029359042645,
+              "retained": 1292,
+              "archive": 21828956,
+              "params": 315392
+            }
+          },
+          "offers": {}
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 295,
+              "high": 74,
+              "mass": 79.12962713499907,
+              "allocate": 0.10745163448154926,
+              "learn": 0.2676632460206747,
+              "retained": 1550,
+              "archive": 34764492,
+              "params": 315392
+            },
+            "fresh": {
+              "proposed": 237,
+              "high": 72,
+              "mass": 74.9700723920663,
+              "allocate": 0.034084929153323174,
+              "learn": 0.12063589226454496,
+              "retained": 1550,
+              "archive": 34764492,
+              "params": 315392
+            },
+            "instant": {
+              "proposed": 237,
+              "high": 72,
+              "mass": 74.9700723920663,
+              "allocate": 0.03402927704155445,
+              "learn": 0.12069215904921293,
+              "retained": 1550,
+              "archive": 34764492,
+              "params": 315392
+            }
+          },
+          "offers": {}
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 463,
+              "high": 134,
+              "mass": 146.77955555827808,
+              "allocate": 0.04274321626871824,
+              "learn": 0.14615303464233875,
+              "retained": 1808,
+              "archive": 47691742,
+              "params": 315392
+            },
+            "fresh": {
+              "proposed": 404,
+              "high": 139,
+              "mass": 146.22407159405327,
+              "allocate": 0.04061030596494675,
+              "learn": 0.1436932310461998,
+              "retained": 1808,
+              "archive": 47691742,
+              "params": 315392
+            },
+            "instant": {
+              "proposed": 404,
+              "high": 139,
+              "mass": 146.22407159405327,
+              "allocate": 0.04041702952235937,
+              "learn": 0.14344034250825644,
+              "retained": 1808,
+              "archive": 47691742,
+              "params": 315392
+            }
+          },
+          "offers": {
+            "early": {
+              "retained": 1808,
+              "seconds": 0.15068428870290518
+            },
+            "fresh": {
+              "retained": 1808,
+              "seconds": 0.14681109320372343
+            },
+            "previous": {
+              "retained": 1808,
+              "seconds": 0.14701666496694088
+            },
+            "instant": {
+              "retained": 1808,
+              "seconds": 0.1467011133208871
+            },
+            "assigned": {
+              "retained": 1808,
+              "seconds": 0.14666461572051048
+            },
+            "flip": {
+              "retained": 1808,
+              "seconds": 0.14708594139665365
+            },
+            "random": {
+              "retained": 1808,
+              "seconds": 0.1433477457612753
+            }
+          }
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 550,
+              "high": 177,
+              "mass": 192.67340640348834,
+              "allocate": 0.05052901152521372,
+              "learn": 0.17061376199126244,
+              "retained": 2066,
+              "archive": 60627278,
+              "params": 315392
+            },
+            "fresh": {
+              "proposed": 468,
+              "high": 180,
+              "mass": 184.53822737231548,
+              "allocate": 0.04930069576948881,
+              "learn": 0.16936530452221632,
+              "retained": 2066,
+              "archive": 60627278,
+              "params": 315392
+            },
+            "instant": {
+              "proposed": 450,
+              "high": 180,
+              "mass": 179.41416520647482,
+              "allocate": 0.04942223150283098,
+              "learn": 0.1695944368839264,
+              "retained": 2066,
+              "archive": 60627278,
+              "params": 315392
+            }
+          },
+          "offers": {
+            "early": {
+              "retained": 2066,
+              "seconds": 0.205252543091774
+            },
+            "fresh": {
+              "retained": 2066,
+              "seconds": 0.17081275209784508
+            },
+            "previous": {
+              "retained": 2066,
+              "seconds": 0.17153532337397337
+            },
+            "instant": {
+              "retained": 2066,
+              "seconds": 0.17069331742823124
+            },
+            "assigned": {
+              "retained": 2066,
+              "seconds": 0.17149304505437613
+            },
+            "flip": {
+              "retained": 2066,
+              "seconds": 0.17210045456886292
+            },
+            "random": {
+              "retained": 2066,
+              "seconds": 0.16623655706644058
+            }
+          }
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 653,
+              "high": 257,
+              "mass": 265.15045921246065,
+              "allocate": 0.05811520293354988,
+              "learn": 0.19467827025800943,
+              "retained": 2324,
+              "archive": 73554528,
+              "params": 315392
+            },
+            "fresh": {
+              "proposed": 512,
+              "high": 250,
+              "mass": 249.16774829420564,
+              "allocate": 0.05374572612345219,
+              "learn": 0.19039069395512342,
+              "retained": 2324,
+              "archive": 73554528,
+              "params": 315392
+            },
+            "instant": {
+              "proposed": 515,
+              "high": 245,
+              "mass": 249.45621942294486,
+              "allocate": 0.05569715239107609,
+              "learn": 0.1923553217202425,
+              "retained": 2324,
+              "archive": 73554528,
+              "params": 315392
+            }
+          },
+          "offers": {
+            "early": {
+              "retained": 2324,
+              "seconds": 0.19991648197174072
+            },
+            "fresh": {
+              "retained": 2324,
+              "seconds": 0.196334820240736
+            },
+            "previous": {
+              "retained": 2324,
+              "seconds": 0.19573467876762152
+            },
+            "instant": {
+              "retained": 2324,
+              "seconds": 0.19656892959028482
+            },
+            "assigned": {
+              "retained": 2324,
+              "seconds": 0.19474697951227427
+            },
+            "flip": {
+              "retained": 2324,
+              "seconds": 0.19656161405146122
+            },
+            "random": {
+              "retained": 2324,
+              "seconds": 0.19190993625670671
+            }
+          }
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 693,
+              "high": 326,
+              "mass": 313.148367000643,
+              "allocate": 0.06568176113069057,
+              "learn": 0.21925545297563076,
+              "retained": 2582,
+              "archive": 86490064,
+              "params": 315392
+            },
+            "fresh": {
+              "proposed": 600,
+              "high": 322,
+              "mass": 318.7770514651302,
+              "allocate": 0.06270416639745235,
+              "learn": 0.21625295467674732,
+              "retained": 2582,
+              "archive": 86490064,
+              "params": 315392
+            },
+            "instant": {
+              "proposed": 611,
+              "high": 317,
+              "mass": 312.84857179997664,
+              "allocate": 0.06308711972087622,
+              "learn": 0.2166555868461728,
+              "retained": 2582,
+              "archive": 86490064,
+              "params": 315392
+            }
+          },
+          "offers": {
+            "early": {
+              "retained": 2582,
+              "seconds": 0.22028252109885216
+            },
+            "fresh": {
+              "retained": 2582,
+              "seconds": 0.22044317796826363
+            },
+            "previous": {
+              "retained": 2582,
+              "seconds": 0.22045383974909782
+            },
+            "instant": {
+              "retained": 2582,
+              "seconds": 0.22086605057120323
+            },
+            "assigned": {
+              "retained": 2582,
+              "seconds": 0.22037235461175442
+            },
+            "flip": {
+              "retained": 2582,
+              "seconds": 0.22138886991888285
+            },
+            "random": {
+              "retained": 2582,
+              "seconds": 0.21821739431470633
+            }
+          }
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 773,
+              "high": 367,
+              "mass": 377.20199604559554,
+              "allocate": 0.07451129890978336,
+              "learn": 0.2839512163773179,
+              "retained": 2840,
+              "archive": 99425600,
+              "params": 315392
+            },
+            "fresh": {
+              "proposed": 710,
+              "high": 384,
+              "mass": 380.2486392423642,
+              "allocate": 0.07326788734644651,
+              "learn": 0.2434655074030161,
+              "retained": 2840,
+              "archive": 99425600,
+              "params": 315392
+            },
+            "instant": {
+              "proposed": 664,
+              "high": 376,
+              "mass": 370.07035156437104,
+              "allocate": 0.07155431620776653,
+              "learn": 0.24168406333774328,
+              "retained": 2840,
+              "archive": 99425600,
+              "params": 315392
+            }
+          },
+          "offers": {}
+        }
+      ],
+      [
+        {
+          "history": {
+            "own": {
+              "proposed": 0,
+              "high": 0,
+              "mass": 0.0,
+              "allocate": 0.0,
+              "learn": 0.04540011938661337,
+              "retained": 1292,
+              "archive": 21828956,
+              "params": 315392
+            },
+            "fresh": {
+              "proposed": 0,
+              "high": 0,
+              "mass": 0.0,
+              "allocate": 0.0,
+              "learn": 0.04527149070054293,
+              "retained": 1292,
+              "archive": 21828956,
+              "params": 315392
+            },
+            "instant": {
+              "proposed": 0,
+              "high": 0,
+              "mass": 0.0,
+              "allocate": 0.0,
+              "learn": 0.045208840630948544,
+              "retained": 1292,
+              "archive": 21828956,
+              "params": 315392
+            }
+          },
+          "offers": {}
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 285,
+              "high": 88,
+              "mass": 88.46018487269782,
+              "allocate": 0.03408477455377579,
+              "learn": 0.12060234509408474,
+              "retained": 1550,
+              "archive": 34764492,
+              "params": 315392
+            },
+            "fresh": {
+              "proposed": 275,
+              "high": 87,
+              "mass": 90.52312222317717,
+              "allocate": 0.034055037423968315,
+              "learn": 0.12054551765322685,
+              "retained": 1550,
+              "archive": 34764492,
+              "params": 315392
+            },
+            "instant": {
+              "proposed": 275,
+              "high": 87,
+              "mass": 90.52312222317717,
+              "allocate": 0.03401476517319679,
+              "learn": 0.12038868851959705,
+              "retained": 1550,
+              "archive": 34764492,
+              "params": 315392
+            }
+          },
+          "offers": {}
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 525,
+              "high": 190,
+              "mass": 189.97008443639618,
+              "allocate": 0.0442564794793725,
+              "learn": 0.1473317239433527,
+              "retained": 1808,
+              "archive": 47691742,
+              "params": 315392
+            },
+            "fresh": {
+              "proposed": 442,
+              "high": 169,
+              "mass": 172.0472738173072,
+              "allocate": 0.04274103790521622,
+              "learn": 0.14581677690148354,
+              "retained": 1808,
+              "archive": 47691742,
+              "params": 315392
+            },
+            "instant": {
+              "proposed": 442,
+              "high": 169,
+              "mass": 172.0472738173072,
+              "allocate": 0.04277328681200743,
+              "learn": 0.14583188109099865,
+              "retained": 1808,
+              "archive": 47691742,
+              "params": 315392
+            }
+          },
+          "offers": {
+            "early": {
+              "retained": 1808,
+              "seconds": 0.14704294316470623
+            },
+            "fresh": {
+              "retained": 1808,
+              "seconds": 0.1489377710968256
+            },
+            "previous": {
+              "retained": 1808,
+              "seconds": 0.14677578024566174
+            },
+            "instant": {
+              "retained": 1808,
+              "seconds": 0.14895013067871332
+            },
+            "assigned": {
+              "retained": 1808,
+              "seconds": 0.14680146612226963
+            },
+            "flip": {
+              "retained": 1808,
+              "seconds": 0.14671814814209938
+            },
+            "random": {
+              "retained": 1808,
+              "seconds": 0.1435209447517991
+            }
+          }
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 615,
+              "high": 238,
+              "mass": 236.65094209021564,
+              "allocate": 0.05146575905382633,
+              "learn": 0.17170570977032185,
+              "retained": 2066,
+              "archive": 60627278,
+              "params": 315392
+            },
+            "fresh": {
+              "proposed": 481,
+              "high": 213,
+              "mass": 214.82391965438515,
+              "allocate": 0.04886882845312357,
+              "learn": 0.1690734438598156,
+              "retained": 2066,
+              "archive": 60627278,
+              "params": 315392
+            },
+            "instant": {
+              "proposed": 481,
+              "high": 213,
+              "mass": 214.82391965438515,
+              "allocate": 0.04887363873422146,
+              "learn": 0.16900177486240864,
+              "retained": 2066,
+              "archive": 60627278,
+              "params": 315392
+            }
+          },
+          "offers": {
+            "early": {
+              "retained": 2066,
+              "seconds": 0.17290924675762653
+            },
+            "fresh": {
+              "retained": 2066,
+              "seconds": 0.17209576908499002
+            },
+            "previous": {
+              "retained": 2066,
+              "seconds": 0.17214143369346857
+            },
+            "instant": {
+              "retained": 2066,
+              "seconds": 0.17209349386394024
+            },
+            "assigned": {
+              "retained": 2066,
+              "seconds": 0.17149240616708994
+            },
+            "flip": {
+              "retained": 2066,
+              "seconds": 0.17197302170097828
+            },
+            "random": {
+              "retained": 2066,
+              "seconds": 0.1695599015802145
+            }
+          }
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 751,
+              "high": 306,
+              "mass": 309.94274707601875,
+              "allocate": 0.05989714525640011,
+              "learn": 0.19645234663039446,
+              "retained": 2324,
+              "archive": 73554528,
+              "params": 315392
+            },
+            "fresh": {
+              "proposed": 617,
+              "high": 284,
+              "mass": 279.2739806269344,
+              "allocate": 0.05676394980400801,
+              "learn": 0.19336738344281912,
+              "retained": 2324,
+              "archive": 73554528,
+              "params": 315392
+            },
+            "instant": {
+              "proposed": 617,
+              "high": 284,
+              "mass": 279.2739806269344,
+              "allocate": 0.05684481933712959,
+              "learn": 0.19346314948052168,
+              "retained": 2324,
+              "archive": 73554528,
+              "params": 315392
+            }
+          },
+          "offers": {
+            "early": {
+              "retained": 2324,
+              "seconds": 0.19753345753997564
+            },
+            "fresh": {
+              "retained": 2324,
+              "seconds": 0.19849474541842937
+            },
+            "previous": {
+              "retained": 2324,
+              "seconds": 0.19829053804278374
+            },
+            "instant": {
+              "retained": 2324,
+              "seconds": 0.19833040609955788
+            },
+            "assigned": {
+              "retained": 2324,
+              "seconds": 0.1968488274142146
+            },
+            "flip": {
+              "retained": 2324,
+              "seconds": 0.1982426280155778
+            },
+            "random": {
+              "retained": 2324,
+              "seconds": 0.19371181819587946
+            }
+          }
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 790,
+              "high": 345,
+              "mass": 349.04722269809514,
+              "allocate": 0.06833382602781057,
+              "learn": 0.22189967427402735,
+              "retained": 2582,
+              "archive": 86490064,
+              "params": 315392
+            },
+            "fresh": {
+              "proposed": 667,
+              "high": 337,
+              "mass": 331.1917646840226,
+              "allocate": 0.06544293370097876,
+              "learn": 0.21898008417338133,
+              "retained": 2582,
+              "archive": 86490064,
+              "params": 315392
+            },
+            "instant": {
+              "proposed": 667,
+              "high": 337,
+              "mass": 331.1917646840226,
+              "allocate": 0.06546729896217585,
+              "learn": 0.2189401900395751,
+              "retained": 2582,
+              "archive": 86490064,
+              "params": 315392
+            }
+          },
+          "offers": {
+            "early": {
+              "retained": 2582,
+              "seconds": 0.22323865722864866
+            },
+            "fresh": {
+              "retained": 2582,
+              "seconds": 0.22339989431202412
+            },
+            "previous": {
+              "retained": 2582,
+              "seconds": 0.22330520953983068
+            },
+            "instant": {
+              "retained": 2582,
+              "seconds": 0.22334572859108448
+            },
+            "assigned": {
+              "retained": 2582,
+              "seconds": 0.22317098826169968
+            },
+            "flip": {
+              "retained": 2582,
+              "seconds": 0.22330047190189362
+            },
+            "random": {
+              "retained": 2582,
+              "seconds": 0.21780609991401434
+            }
+          }
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 821,
+              "high": 398,
+              "mass": 406.3732608039944,
+              "allocate": 0.07439096365123987,
+              "learn": 0.24462115298956633,
+              "retained": 2840,
+              "archive": 99425600,
+              "params": 315392
+            },
+            "fresh": {
+              "proposed": 684,
+              "high": 388,
+              "mass": 382.4599155303521,
+              "allocate": 0.07139632198959589,
+              "learn": 0.24167808052152395,
+              "retained": 2840,
+              "archive": 99425600,
+              "params": 315392
+            },
+            "instant": {
+              "proposed": 684,
+              "high": 388,
+              "mass": 382.4599155303521,
+              "allocate": 0.07125180028378963,
+              "learn": 0.24137792270630598,
+              "retained": 2840,
+              "archive": 99425600,
+              "params": 315392
+            }
+          },
+          "offers": {}
+        }
+      ],
+      [
+        {
+          "history": {
+            "own": {
+              "proposed": 0,
+              "high": 0,
+              "mass": 0.0,
+              "allocate": 0.0,
+              "learn": 0.045520161278545856,
+              "retained": 1292,
+              "archive": 21828956,
+              "params": 315392
+            },
+            "fresh": {
+              "proposed": 0,
+              "high": 0,
+              "mass": 0.0,
+              "allocate": 0.0,
+              "learn": 0.04523463826626539,
+              "retained": 1292,
+              "archive": 21828956,
+              "params": 315392
+            },
+            "instant": {
+              "proposed": 0,
+              "high": 0,
+              "mass": 0.0,
+              "allocate": 0.0,
+              "learn": 0.04523881245404482,
+              "retained": 1292,
+              "archive": 21828956,
+              "params": 315392
+            }
+          },
+          "offers": {}
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 352,
+              "high": 119,
+              "mass": 127.95119914344299,
+              "allocate": 0.034615157172083855,
+              "learn": 0.1211577421054244,
+              "retained": 1550,
+              "archive": 34764492,
+              "params": 315392
+            },
+            "fresh": {
+              "proposed": 293,
+              "high": 106,
+              "mass": 110.60683086076497,
+              "allocate": 0.034091115929186344,
+              "learn": 0.1206114124506712,
+              "retained": 1550,
+              "archive": 34764492,
+              "params": 315392
+            },
+            "instant": {
+              "proposed": 293,
+              "high": 106,
+              "mass": 110.60683086076497,
+              "allocate": 0.03404115233570337,
+              "learn": 0.12050420884042978,
+              "retained": 1550,
+              "archive": 34764492,
+              "params": 315392
+            }
+          },
+          "offers": {}
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 460,
+              "high": 182,
+              "mass": 188.20716055772093,
+              "allocate": 0.042793783359229565,
+              "learn": 0.14592222962528467,
+              "retained": 1808,
+              "archive": 47691742,
+              "params": 315392
+            },
+            "fresh": {
+              "proposed": 360,
+              "high": 162,
+              "mass": 165.52378323196984,
+              "allocate": 0.039512066170573235,
+              "learn": 0.1425816072151065,
+              "retained": 1808,
+              "archive": 47691742,
+              "params": 315392
+            },
+            "instant": {
+              "proposed": 360,
+              "high": 162,
+              "mass": 165.52378323196984,
+              "allocate": 0.039486704394221306,
+              "learn": 0.1425983477383852,
+              "retained": 1808,
+              "archive": 47691742,
+              "params": 315392
+            }
+          },
+          "offers": {
+            "early": {
+              "retained": 1808,
+              "seconds": 0.14443167857825756
+            },
+            "fresh": {
+              "retained": 1808,
+              "seconds": 0.14340072683990002
+            },
+            "previous": {
+              "retained": 1808,
+              "seconds": 0.14423694275319576
+            },
+            "instant": {
+              "retained": 1808,
+              "seconds": 0.1434467090293765
+            },
+            "assigned": {
+              "retained": 1808,
+              "seconds": 0.14352376107126474
+            },
+            "flip": {
+              "retained": 1808,
+              "seconds": 0.14439117722213268
+            },
+            "random": {
+              "retained": 1808,
+              "seconds": 0.14255560003221035
+            }
+          }
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 571,
+              "high": 255,
+              "mass": 261.17229726464666,
+              "allocate": 0.0508744353428483,
+              "learn": 0.1709286868572235,
+              "retained": 2066,
+              "archive": 60627278,
+              "params": 315392
+            },
+            "fresh": {
+              "proposed": 541,
+              "high": 269,
+              "mass": 269.0743555092548,
+              "allocate": 0.05034956056624651,
+              "learn": 0.17044216953217983,
+              "retained": 2066,
+              "archive": 60627278,
+              "params": 315392
+            },
+            "instant": {
+              "proposed": 541,
+              "high": 269,
+              "mass": 269.0743555092548,
+              "allocate": 0.05035933293402195,
+              "learn": 0.1704054642468691,
+              "retained": 2066,
+              "archive": 60627278,
+              "params": 315392
+            }
+          },
+          "offers": {
+            "early": {
+              "retained": 2066,
+              "seconds": 0.17249886505305767
+            },
+            "fresh": {
+              "retained": 2066,
+              "seconds": 0.17294901609420776
+            },
+            "previous": {
+              "retained": 2066,
+              "seconds": 0.17217598762363195
+            },
+            "instant": {
+              "retained": 2066,
+              "seconds": 0.17274082265794277
+            },
+            "assigned": {
+              "retained": 2066,
+              "seconds": 0.17159075662493706
+            },
+            "flip": {
+              "retained": 2066,
+              "seconds": 0.17244946956634521
+            },
+            "random": {
+              "retained": 2066,
+              "seconds": 0.16944389883428812
+            }
+          }
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 671,
+              "high": 324,
+              "mass": 326.25757016969806,
+              "allocate": 0.058066786266863346,
+              "learn": 0.19463771861046553,
+              "retained": 2324,
+              "archive": 73554528,
+              "params": 315392
+            },
+            "fresh": {
+              "proposed": 613,
+              "high": 312,
+              "mass": 314.19585767463093,
+              "allocate": 0.05693029519170523,
+              "learn": 0.1934862695634365,
+              "retained": 2324,
+              "archive": 73554528,
+              "params": 315392
+            },
+            "instant": {
+              "proposed": 613,
+              "high": 312,
+              "mass": 314.19585767463093,
+              "allocate": 0.05695027578622103,
+              "learn": 0.19348040781915188,
+              "retained": 2324,
+              "archive": 73554528,
+              "params": 315392
+            }
+          },
+          "offers": {
+            "early": {
+              "retained": 2324,
+              "seconds": 0.19631613697856665
+            },
+            "fresh": {
+              "retained": 2324,
+              "seconds": 0.19584976695477962
+            },
+            "previous": {
+              "retained": 2324,
+              "seconds": 0.19669613987207413
+            },
+            "instant": {
+              "retained": 2324,
+              "seconds": 0.195886611007154
+            },
+            "assigned": {
+              "retained": 2324,
+              "seconds": 0.19451065454632044
+            },
+            "flip": {
+              "retained": 2324,
+              "seconds": 0.19638656545430422
+            },
+            "random": {
+              "retained": 2324,
+              "seconds": 0.1936786910519004
+            }
+          }
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 758,
+              "high": 350,
+              "mass": 342.9704982177754,
+              "allocate": 0.06638855300843716,
+              "learn": 0.21984913293272257,
+              "retained": 2582,
+              "archive": 86490064,
+              "params": 315392
+            },
+            "fresh": {
+              "proposed": 669,
+              "high": 338,
+              "mass": 330.1469490313442,
+              "allocate": 0.0654586860910058,
+              "learn": 0.21892458107322454,
+              "retained": 2582,
+              "archive": 86490064,
+              "params": 315392
+            },
+            "instant": {
+              "proposed": 669,
+              "high": 338,
+              "mass": 330.1469490313442,
+              "allocate": 0.06540094502270222,
+              "learn": 0.21881521865725517,
+              "retained": 2582,
+              "archive": 86490064,
+              "params": 315392
+            }
+          },
+          "offers": {
+            "early": {
+              "retained": 2582,
+              "seconds": 0.22123896796256304
+            },
+            "fresh": {
+              "retained": 2582,
+              "seconds": 0.221323206089437
+            },
+            "previous": {
+              "retained": 2582,
+              "seconds": 0.22121041268110275
+            },
+            "instant": {
+              "retained": 2582,
+              "seconds": 0.22123010735958815
+            },
+            "assigned": {
+              "retained": 2582,
+              "seconds": 0.22130993474274874
+            },
+            "flip": {
+              "retained": 2582,
+              "seconds": 0.22039331775158644
+            },
+            "random": {
+              "retained": 2582,
+              "seconds": 0.21757902950048447
+            }
+          }
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 802,
+              "high": 393,
+              "mass": 384.332960338108,
+              "allocate": 0.07439264748245478,
+              "learn": 0.24454492051154375,
+              "retained": 2840,
+              "archive": 99425600,
+              "params": 315392
+            },
+            "fresh": {
+              "proposed": 770,
+              "high": 395,
+              "mass": 386.12789848678256,
+              "allocate": 0.07439626753330231,
+              "learn": 0.24448594637215137,
+              "retained": 2840,
+              "archive": 99425600,
+              "params": 315392
+            },
+            "instant": {
+              "proposed": 770,
+              "high": 395,
+              "mass": 386.12789848678256,
+              "allocate": 0.07444197032600641,
+              "learn": 0.2444979613646865,
+              "retained": 2840,
+              "archive": 99425600,
+              "params": 315392
+            }
+          },
+          "offers": {}
+        }
+      ],
+      [
+        {
+          "history": {
+            "own": {
+              "proposed": 0,
+              "high": 0,
+              "mass": 0.0,
+              "allocate": 0.0,
+              "learn": 0.045306059531867504,
+              "retained": 1292,
+              "archive": 21828956,
+              "params": 315392
+            },
+            "fresh": {
+              "proposed": 0,
+              "high": 0,
+              "mass": 0.0,
+              "allocate": 0.0,
+              "learn": 0.045208778232336044,
+              "retained": 1292,
+              "archive": 21828956,
+              "params": 315392
+            },
+            "instant": {
+              "proposed": 0,
+              "high": 0,
+              "mass": 0.0,
+              "allocate": 0.0,
+              "learn": 0.0451750997453928,
+              "retained": 1292,
+              "archive": 21828956,
+              "params": 315392
+            }
+          },
+          "offers": {}
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 293,
+              "high": 86,
+              "mass": 87.10275422342954,
+              "allocate": 0.03413085173815489,
+              "learn": 0.1207019155845046,
+              "retained": 1550,
+              "archive": 34764492,
+              "params": 315392
+            },
+            "fresh": {
+              "proposed": 301,
+              "high": 87,
+              "mass": 91.76124331746345,
+              "allocate": 0.034025304950773716,
+              "learn": 0.12047295551747084,
+              "retained": 1550,
+              "archive": 34764492,
+              "params": 315392
+            },
+            "instant": {
+              "proposed": 301,
+              "high": 87,
+              "mass": 91.76124331746345,
+              "allocate": 0.034020901657640934,
+              "learn": 0.12039326503872871,
+              "retained": 1550,
+              "archive": 34764492,
+              "params": 315392
+            }
+          },
+          "offers": {}
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 363,
+              "high": 129,
+              "mass": 135.10869326757341,
+              "allocate": 0.039459576830267906,
+              "learn": 0.14248523022979498,
+              "retained": 1808,
+              "archive": 47691742,
+              "params": 315392
+            },
+            "fresh": {
+              "proposed": 354,
+              "high": 136,
+              "mass": 141.65702126772138,
+              "allocate": 0.03944925032556057,
+              "learn": 0.14245791733264923,
+              "retained": 1808,
+              "archive": 47691742,
+              "params": 315392
+            },
+            "instant": {
+              "proposed": 354,
+              "high": 136,
+              "mass": 141.65702126772138,
+              "allocate": 0.03944693971425295,
+              "learn": 0.14245493989437819,
+              "retained": 1808,
+              "archive": 47691742,
+              "params": 315392
+            }
+          },
+          "offers": {
+            "early": {
+              "retained": 1808,
+              "seconds": 0.14343808591365814
+            },
+            "fresh": {
+              "retained": 1808,
+              "seconds": 0.1442701844498515
+            },
+            "previous": {
+              "retained": 1808,
+              "seconds": 0.14349785074591637
+            },
+            "instant": {
+              "retained": 1808,
+              "seconds": 0.14461739920079708
+            },
+            "assigned": {
+              "retained": 1808,
+              "seconds": 0.1433132439851761
+            },
+            "flip": {
+              "retained": 1808,
+              "seconds": 0.14331613201647997
+            },
+            "random": {
+              "retained": 1808,
+              "seconds": 0.14243879821151495
+            }
+          }
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 547,
+              "high": 220,
+              "mass": 217.9887395563632,
+              "allocate": 0.05121902655810118,
+              "learn": 0.17137517221271992,
+              "retained": 2066,
+              "archive": 60627278,
+              "params": 315392
+            },
+            "fresh": {
+              "proposed": 505,
+              "high": 230,
+              "mass": 223.70311008545738,
+              "allocate": 0.04880344495177269,
+              "learn": 0.16885800752788782,
+              "retained": 2066,
+              "archive": 60627278,
+              "params": 315392
+            },
+            "instant": {
+              "proposed": 505,
+              "high": 230,
+              "mass": 223.70311008545738,
+              "allocate": 0.048803999088704586,
+              "learn": 0.16884722746908665,
+              "retained": 2066,
+              "archive": 60627278,
+              "params": 315392
+            }
+          },
+          "offers": {
+            "early": {
+              "retained": 2066,
+              "seconds": 0.17161728907376528
+            },
+            "fresh": {
+              "retained": 2066,
+              "seconds": 0.17151110991835594
+            },
+            "previous": {
+              "retained": 2066,
+              "seconds": 0.17174529936164618
+            },
+            "instant": {
+              "retained": 2066,
+              "seconds": 0.17154725641012192
+            },
+            "assigned": {
+              "retained": 2066,
+              "seconds": 0.17216935008764267
+            },
+            "flip": {
+              "retained": 2066,
+              "seconds": 0.17226177174597979
+            },
+            "random": {
+              "retained": 2066,
+              "seconds": 0.16676760744303465
+            }
+          }
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 684,
+              "high": 283,
+              "mass": 286.5227550023667,
+              "allocate": 0.05859390366822481,
+              "learn": 0.19516904465854168,
+              "retained": 2324,
+              "archive": 73554528,
+              "params": 315392
+            },
+            "fresh": {
+              "proposed": 629,
+              "high": 299,
+              "mass": 290.5420484359986,
+              "allocate": 0.05723707936704159,
+              "learn": 0.19374823197722435,
+              "retained": 2324,
+              "archive": 73554528,
+              "params": 315392
+            },
+            "instant": {
+              "proposed": 629,
+              "high": 299,
+              "mass": 290.5420484359986,
+              "allocate": 0.056936800479888916,
+              "learn": 0.19350229855626822,
+              "retained": 2324,
+              "archive": 73554528,
+              "params": 315392
+            }
+          },
+          "offers": {
+            "early": {
+              "retained": 2324,
+              "seconds": 0.19495059456676245
+            },
+            "fresh": {
+              "retained": 2324,
+              "seconds": 0.19640435557812452
+            },
+            "previous": {
+              "retained": 2324,
+              "seconds": 0.1964659634977579
+            },
+            "instant": {
+              "retained": 2324,
+              "seconds": 0.1964278882369399
+            },
+            "assigned": {
+              "retained": 2324,
+              "seconds": 0.19590925239026546
+            },
+            "flip": {
+              "retained": 2324,
+              "seconds": 0.19835183303803205
+            },
+            "random": {
+              "retained": 2324,
+              "seconds": 0.1910091070458293
+            }
+          }
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 801,
+              "high": 379,
+              "mass": 366.420861421489,
+              "allocate": 0.06873253080993891,
+              "learn": 0.22222067788243294,
+              "retained": 2582,
+              "archive": 86490064,
+              "params": 315392
+            },
+            "fresh": {
+              "proposed": 652,
+              "high": 359,
+              "mass": 355.82828649766066,
+              "allocate": 0.06538321264088154,
+              "learn": 0.21879675704985857,
+              "retained": 2582,
+              "archive": 86490064,
+              "params": 315392
+            },
+            "instant": {
+              "proposed": 688,
+              "high": 366,
+              "mass": 360.1840146533527,
+              "allocate": 0.06457007396966219,
+              "learn": 0.21797642763704062,
+              "retained": 2582,
+              "archive": 86490064,
+              "params": 315392
+            }
+          },
+          "offers": {
+            "early": {
+              "retained": 2582,
+              "seconds": 0.22120024636387825
+            },
+            "fresh": {
+              "retained": 2582,
+              "seconds": 0.22347145900130272
+            },
+            "previous": {
+              "retained": 2582,
+              "seconds": 0.22291495464742184
+            },
+            "instant": {
+              "retained": 2582,
+              "seconds": 0.2234578737989068
+            },
+            "assigned": {
+              "retained": 2582,
+              "seconds": 0.22066786885261536
+            },
+            "flip": {
+              "retained": 2582,
+              "seconds": 0.22328500915318727
+            },
+            "random": {
+              "retained": 2582,
+              "seconds": 0.21802642848342657
+            }
+          }
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 879,
+              "high": 436,
+              "mass": 420.81717228813534,
+              "allocate": 0.07896465621888638,
+              "learn": 0.24905008915811777,
+              "retained": 2840,
+              "archive": 99425600,
+              "params": 315392
+            },
+            "fresh": {
+              "proposed": 758,
+              "high": 395,
+              "mass": 395.09000466620495,
+              "allocate": 0.07321887649595737,
+              "learn": 0.24331035744398832,
+              "retained": 2840,
+              "archive": 99425600,
+              "params": 315392
+            },
+            "instant": {
+              "proposed": 763,
+              "high": 430,
+              "mass": 415.0821959394641,
+              "allocate": 0.07315499987453222,
+              "learn": 0.24326556082814932,
+              "retained": 2840,
+              "archive": 99425600,
+              "params": 315392
+            }
+          },
+          "offers": {}
+        }
+      ],
+      [
+        {
+          "history": {
+            "own": {
+              "proposed": 0,
+              "high": 0,
+              "mass": 0.0,
+              "allocate": 0.0,
+              "learn": 0.06701225321739912,
+              "retained": 2138,
+              "archive": 37059154,
+              "params": 614400
+            },
+            "fresh": {
+              "proposed": 0,
+              "high": 0,
+              "mass": 0.0,
+              "allocate": 0.0,
+              "learn": 0.06669119745492935,
+              "retained": 2138,
+              "archive": 37059154,
+              "params": 614400
+            },
+            "instant": {
+              "proposed": 0,
+              "high": 0,
+              "mass": 0.0,
+              "allocate": 0.0,
+              "learn": 0.06660992000252008,
+              "retained": 2138,
+              "archive": 37059154,
+              "params": 614400
+            }
+          },
+          "offers": {}
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 560,
+              "high": 162,
+              "mass": 171.62937707775927,
+              "allocate": 0.05390817392617464,
+              "learn": 0.18687166273593903,
+              "retained": 2565,
+              "archive": 58772153,
+              "params": 614400
+            },
+            "fresh": {
+              "proposed": 499,
+              "high": 144,
+              "mass": 152.9437344141163,
+              "allocate": 0.05254332348704338,
+              "learn": 0.18500735983252525,
+              "retained": 2565,
+              "archive": 58772153,
+              "params": 614400
+            },
+            "instant": {
+              "proposed": 499,
+              "high": 144,
+              "mass": 152.9437344141163,
+              "allocate": 0.05250775907188654,
+              "learn": 0.1849873559549451,
+              "retained": 2565,
+              "archive": 58772153,
+              "params": 614400
+            }
+          },
+          "offers": {}
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 896,
+              "high": 303,
+              "mass": 321.33827401695794,
+              "allocate": 0.07113035023212433,
+              "learn": 0.22759852185845375,
+              "retained": 2992,
+              "archive": 80485152,
+              "params": 614400
+            },
+            "fresh": {
+              "proposed": 780,
+              "high": 290,
+              "mass": 306.2046127699092,
+              "allocate": 0.0666028531268239,
+              "learn": 0.2231418313458562,
+              "retained": 2992,
+              "archive": 80485152,
+              "params": 614400
+            },
+            "instant": {
+              "proposed": 780,
+              "high": 290,
+              "mass": 306.2046127699092,
+              "allocate": 0.06660748273134232,
+              "learn": 0.22304390277713537,
+              "retained": 2992,
+              "archive": 80485152,
+              "params": 614400
+            }
+          },
+          "offers": {
+            "early": {
+              "retained": 2992,
+              "seconds": 0.2315203035250306
+            },
+            "fresh": {
+              "retained": 2992,
+              "seconds": 0.22794703673571348
+            },
+            "previous": {
+              "retained": 2992,
+              "seconds": 0.2317151054739952
+            },
+            "instant": {
+              "retained": 2992,
+              "seconds": 0.22797201666980982
+            },
+            "assigned": {
+              "retained": 2992,
+              "seconds": 0.2279323423281312
+            },
+            "flip": {
+              "retained": 2992,
+              "seconds": 0.23037235531955957
+            },
+            "random": {
+              "retained": 2992,
+              "seconds": 0.21938389632850885
+            }
+          }
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 1227,
+              "high": 475,
+              "mass": 485.3241735785482,
+              "allocate": 0.09514806047081947,
+              "learn": 0.2811415633186698,
+              "retained": 3419,
+              "archive": 102198151,
+              "params": 614400
+            },
+            "fresh": {
+              "proposed": 887,
+              "high": 477,
+              "mass": 470.87286890032374,
+              "allocate": 0.08488342259079218,
+              "learn": 0.27075544372200966,
+              "retained": 3419,
+              "archive": 102198151,
+              "params": 614400
+            },
+            "instant": {
+              "proposed": 1043,
+              "high": 473,
+              "mass": 469.57018261198357,
+              "allocate": 0.09064286574721336,
+              "learn": 0.27653407491743565,
+              "retained": 3419,
+              "archive": 102198151,
+              "params": 614400
+            }
+          },
+          "offers": {
+            "early": {
+              "retained": 3419,
+              "seconds": 0.2842778004705906
+            },
+            "fresh": {
+              "retained": 3419,
+              "seconds": 0.27996826358139515
+            },
+            "previous": {
+              "retained": 3419,
+              "seconds": 0.28211745992302895
+            },
+            "instant": {
+              "retained": 3419,
+              "seconds": 0.28006290923804045
+            },
+            "assigned": {
+              "retained": 3419,
+              "seconds": 0.2746836245059967
+            },
+            "flip": {
+              "retained": 3419,
+              "seconds": 0.2834630571305752
+            },
+            "random": {
+              "retained": 3419,
+              "seconds": 0.26470979023724794
+            }
+          }
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 1445,
+              "high": 619,
+              "mass": 623.4642987235277,
+              "allocate": 0.1161834616214037,
+              "learn": 0.33124561700969934,
+              "retained": 3846,
+              "archive": 123911150,
+              "params": 614400
+            },
+            "fresh": {
+              "proposed": 797,
+              "high": 531,
+              "mass": 521.4809178879883,
+              "allocate": 0.0893759848549962,
+              "learn": 0.3043980337679386,
+              "retained": 3846,
+              "archive": 123911150,
+              "params": 614400
+            },
+            "instant": {
+              "proposed": 1231,
+              "high": 622,
+              "mass": 619.9257848334721,
+              "allocate": 0.10904721729457378,
+              "learn": 0.32407798804342747,
+              "retained": 3846,
+              "archive": 123911150,
+              "params": 614400
+            }
+          },
+          "offers": {
+            "early": {
+              "retained": 3846,
+              "seconds": 0.3308760402724147
+            },
+            "fresh": {
+              "retained": 3846,
+              "seconds": 0.3325079707428813
+            },
+            "previous": {
+              "retained": 3846,
+              "seconds": 0.33160119503736496
+            },
+            "instant": {
+              "retained": 3846,
+              "seconds": 0.3314395807683468
+            },
+            "assigned": {
+              "retained": 3846,
+              "seconds": 0.315171898342669
+            },
+            "flip": {
+              "retained": 3846,
+              "seconds": 0.3323666416108608
+            },
+            "random": {
+              "retained": 3846,
+              "seconds": 0.3165149549022317
+            }
+          }
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 1456,
+              "high": 754,
+              "mass": 752.2869037463752,
+              "allocate": 0.13165132701396942,
+              "learn": 0.3762128874659538,
+              "retained": 4273,
+              "archive": 145624149,
+              "params": 614400
+            },
+            "fresh": {
+              "proposed": 806,
+              "high": 616,
+              "mass": 594.8702950380765,
+              "allocate": 0.10237830877304077,
+              "learn": 0.3469341639429331,
+              "retained": 4273,
+              "archive": 145624149,
+              "params": 614400
+            },
+            "instant": {
+              "proposed": 1103,
+              "high": 707,
+              "mass": 692.3159505515332,
+              "allocate": 0.11921517457813025,
+              "learn": 0.36375075951218605,
+              "retained": 4273,
+              "archive": 145624149,
+              "params": 614400
+            }
+          },
+          "offers": {
+            "early": {
+              "retained": 4273,
+              "seconds": 0.3899944704025984
+            },
+            "fresh": {
+              "retained": 4273,
+              "seconds": 0.37764453422278166
+            },
+            "previous": {
+              "retained": 4273,
+              "seconds": 0.3796918224543333
+            },
+            "instant": {
+              "retained": 4273,
+              "seconds": 0.3784313444048166
+            },
+            "assigned": {
+              "retained": 4273,
+              "seconds": 0.36553540360182524
+            },
+            "flip": {
+              "retained": 4273,
+              "seconds": 0.3785040145739913
+            },
+            "random": {
+              "retained": 4273,
+              "seconds": 0.36960641108453274
+            }
+          }
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 1616,
+              "high": 880,
+              "mass": 882.9824002260075,
+              "allocate": 0.1556104114279151,
+              "learn": 0.436164490878582,
+              "retained": 4700,
+              "archive": 167337148,
+              "params": 614400
+            },
+            "fresh": {
+              "proposed": 898,
+              "high": 732,
+              "mass": 706.1279213096454,
+              "allocate": 0.12344505731016397,
+              "learn": 0.3971583768725395,
+              "retained": 4700,
+              "archive": 167337148,
+              "params": 614400
+            },
+            "instant": {
+              "proposed": 1164,
+              "high": 820,
+              "mass": 796.7739986408754,
+              "allocate": 0.13544033374637365,
+              "learn": 0.40918118320405483,
+              "retained": 4700,
+              "archive": 167337148,
+              "params": 614400
+            }
+          },
+          "offers": {}
+        }
+      ],
+      [
+        {
+          "history": {
+            "own": {
+              "proposed": 0,
+              "high": 0,
+              "mass": 0.0,
+              "allocate": 0.0,
+              "learn": 0.06672879680991173,
+              "retained": 2138,
+              "archive": 37059154,
+              "params": 614400
+            },
+            "fresh": {
+              "proposed": 0,
+              "high": 0,
+              "mass": 0.0,
+              "allocate": 0.0,
+              "learn": 0.06659511476755142,
+              "retained": 2138,
+              "archive": 37059154,
+              "params": 614400
+            },
+            "instant": {
+              "proposed": 0,
+              "high": 0,
+              "mass": 0.0,
+              "allocate": 0.0,
+              "learn": 0.06665061973035336,
+              "retained": 2138,
+              "archive": 37059154,
+              "params": 614400
+            }
+          },
+          "offers": {}
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 572,
+              "high": 165,
+              "mass": 173.18190992621982,
+              "allocate": 0.054435393773019314,
+              "learn": 0.18197476863861084,
+              "retained": 2565,
+              "archive": 58772153,
+              "params": 614400
+            },
+            "fresh": {
+              "proposed": 552,
+              "high": 160,
+              "mass": 168.96591281888934,
+              "allocate": 0.054433129727840424,
+              "learn": 0.18658753018826246,
+              "retained": 2565,
+              "archive": 58772153,
+              "params": 614400
+            },
+            "instant": {
+              "proposed": 552,
+              "high": 160,
+              "mass": 168.96591281888934,
+              "allocate": 0.05447800364345312,
+              "learn": 0.18664006050676107,
+              "retained": 2565,
+              "archive": 58772153,
+              "params": 614400
+            }
+          },
+          "offers": {}
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 989,
+              "high": 372,
+              "mass": 377.7220438835495,
+              "allocate": 0.07481834013015032,
+              "learn": 0.2356858029961586,
+              "retained": 2992,
+              "archive": 80485152,
+              "params": 614400
+            },
+            "fresh": {
+              "proposed": 824,
+              "high": 348,
+              "mass": 349.4261826518489,
+              "allocate": 0.06804946158081293,
+              "learn": 0.22409581765532494,
+              "retained": 2992,
+              "archive": 80485152,
+              "params": 614400
+            },
+            "instant": {
+              "proposed": 824,
+              "high": 348,
+              "mass": 349.4261826518489,
+              "allocate": 0.068049730733037,
+              "learn": 0.22407699469476938,
+              "retained": 2992,
+              "archive": 80485152,
+              "params": 614400
+            }
+          },
+          "offers": {
+            "early": {
+              "retained": 2992,
+              "seconds": 0.2360279280692339
+            },
+            "fresh": {
+              "retained": 2992,
+              "seconds": 0.23703779838979244
+            },
+            "previous": {
+              "retained": 2992,
+              "seconds": 0.23555556405335665
+            },
+            "instant": {
+              "retained": 2992,
+              "seconds": 0.23695850279182196
+            },
+            "assigned": {
+              "retained": 2992,
+              "seconds": 0.23056499753147364
+            },
+            "flip": {
+              "retained": 2992,
+              "seconds": 0.23212337587028742
+            },
+            "random": {
+              "retained": 2992,
+              "seconds": 0.21889400389045477
+            }
+          }
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 1259,
+              "high": 525,
+              "mass": 542.7655083035007,
+              "allocate": 0.0944112753495574,
+              "learn": 0.2797596696764231,
+              "retained": 3419,
+              "archive": 102198151,
+              "params": 614400
+            },
+            "fresh": {
+              "proposed": 1080,
+              "high": 491,
+              "mass": 497.13279006915684,
+              "allocate": 0.08887258265167475,
+              "learn": 0.2742231460288167,
+              "retained": 3419,
+              "archive": 102198151,
+              "params": 614400
+            },
+            "instant": {
+              "proposed": 1080,
+              "high": 491,
+              "mass": 497.13279006915684,
+              "allocate": 0.08898306172341108,
+              "learn": 0.27437453530728817,
+              "retained": 3419,
+              "archive": 102198151,
+              "params": 614400
+            }
+          },
+          "offers": {
+            "early": {
+              "retained": 3419,
+              "seconds": 0.286045148037374
+            },
+            "fresh": {
+              "retained": 3419,
+              "seconds": 0.2808078480884433
+            },
+            "previous": {
+              "retained": 3419,
+              "seconds": 0.28107498306781054
+            },
+            "instant": {
+              "retained": 3419,
+              "seconds": 0.2812120746821165
+            },
+            "assigned": {
+              "retained": 3419,
+              "seconds": 0.27918617706745863
+            },
+            "flip": {
+              "retained": 3419,
+              "seconds": 0.2808798896148801
+            },
+            "random": {
+              "retained": 3419,
+              "seconds": 0.2706205202266574
+            }
+          }
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 1314,
+              "high": 642,
+              "mass": 632.3326353248373,
+              "allocate": 0.11180397029966116,
+              "learn": 0.3269727611914277,
+              "retained": 3846,
+              "archive": 123911150,
+              "params": 614400
+            },
+            "fresh": {
+              "proposed": 859,
+              "high": 562,
+              "mass": 543.0365244007021,
+              "allocate": 0.09220617730170488,
+              "learn": 0.3072820594534278,
+              "retained": 3846,
+              "archive": 123911150,
+              "params": 614400
+            },
+            "instant": {
+              "proposed": 1179,
+              "high": 618,
+              "mass": 606.0215163917667,
+              "allocate": 0.10724066849797964,
+              "learn": 0.3222437184303999,
+              "retained": 3846,
+              "archive": 123911150,
+              "params": 614400
+            }
+          },
+          "offers": {
+            "early": {
+              "retained": 3846,
+              "seconds": 0.3297468675300479
+            },
+            "fresh": {
+              "retained": 3846,
+              "seconds": 0.3276957655325532
+            },
+            "previous": {
+              "retained": 3846,
+              "seconds": 0.32993209175765514
+            },
+            "instant": {
+              "retained": 3846,
+              "seconds": 0.32776473090052605
+            },
+            "assigned": {
+              "retained": 3846,
+              "seconds": 0.31477201264351606
+            },
+            "flip": {
+              "retained": 3846,
+              "seconds": 0.3309667706489563
+            },
+            "random": {
+              "retained": 3846,
+              "seconds": 0.3189641470089555
+            }
+          }
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 1411,
+              "high": 750,
+              "mass": 739.9706743843401,
+              "allocate": 0.1337691443040967,
+              "learn": 0.37829081527888775,
+              "retained": 4273,
+              "archive": 145624149,
+              "params": 614400
+            },
+            "fresh": {
+              "proposed": 816,
+              "high": 602,
+              "mass": 590.3138159691312,
+              "allocate": 0.10146749578416348,
+              "learn": 0.34603851940482855,
+              "retained": 4273,
+              "archive": 145624149,
+              "params": 614400
+            },
+            "instant": {
+              "proposed": 1243,
+              "high": 723,
+              "mass": 714.138054796502,
+              "allocate": 0.12468569073826075,
+              "learn": 0.3691950673237443,
+              "retained": 4273,
+              "archive": 145624149,
+              "params": 614400
+            }
+          },
+          "offers": {
+            "early": {
+              "retained": 4273,
+              "seconds": 0.37935521081089973
+            },
+            "fresh": {
+              "retained": 4273,
+              "seconds": 0.3789290161803365
+            },
+            "previous": {
+              "retained": 4273,
+              "seconds": 0.38003394193947315
+            },
+            "instant": {
+              "retained": 4273,
+              "seconds": 0.37567554134875536
+            },
+            "assigned": {
+              "retained": 4273,
+              "seconds": 0.3623193558305502
+            },
+            "flip": {
+              "retained": 4273,
+              "seconds": 0.3784132031723857
+            },
+            "random": {
+              "retained": 4273,
+              "seconds": 0.3654424799606204
+            }
+          }
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 1466,
+              "high": 857,
+              "mass": 831.297997810596,
+              "allocate": 0.14794097375124693,
+              "learn": 0.42158961296081543,
+              "retained": 4700,
+              "archive": 167337148,
+              "params": 614400
+            },
+            "fresh": {
+              "proposed": 979,
+              "high": 740,
+              "mass": 719.2637559549559,
+              "allocate": 0.1271795779466629,
+              "learn": 0.40090563241392374,
+              "retained": 4700,
+              "archive": 167337148,
+              "params": 614400
+            },
+            "instant": {
+              "proposed": 1220,
+              "high": 803,
+              "mass": 785.1682321638381,
+              "allocate": 0.1385435378178954,
+              "learn": 0.41248054802417755,
+              "retained": 4700,
+              "archive": 167337148,
+              "params": 614400
+            }
+          },
+          "offers": {}
+        }
+      ],
+      [
+        {
+          "history": {
+            "own": {
+              "proposed": 0,
+              "high": 0,
+              "mass": 0.0,
+              "allocate": 0.0,
+              "learn": 0.06678619049489498,
+              "retained": 2138,
+              "archive": 37059154,
+              "params": 614400
+            },
+            "fresh": {
+              "proposed": 0,
+              "high": 0,
+              "mass": 0.0,
+              "allocate": 0.0,
+              "learn": 0.06664071790874004,
+              "retained": 2138,
+              "archive": 37059154,
+              "params": 614400
+            },
+            "instant": {
+              "proposed": 0,
+              "high": 0,
+              "mass": 0.0,
+              "allocate": 0.0,
+              "learn": 0.06668801512569189,
+              "retained": 2138,
+              "archive": 37059154,
+              "params": 614400
+            }
+          },
+          "offers": {}
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 582,
+              "high": 152,
+              "mass": 169.89485667110245,
+              "allocate": 0.054590854793787,
+              "learn": 0.1820068135857582,
+              "retained": 2565,
+              "archive": 58772153,
+              "params": 614400
+            },
+            "fresh": {
+              "proposed": 554,
+              "high": 143,
+              "mass": 158.16961098573123,
+              "allocate": 0.054402523674070835,
+              "learn": 0.1865997863933444,
+              "retained": 2565,
+              "archive": 58772153,
+              "params": 614400
+            },
+            "instant": {
+              "proposed": 554,
+              "high": 143,
+              "mass": 158.16961098573123,
+              "allocate": 0.05438787769526243,
+              "learn": 0.1865503927692771,
+              "retained": 2565,
+              "archive": 58772153,
+              "params": 614400
+            }
+          },
+          "offers": {}
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 857,
+              "high": 247,
+              "mass": 268.45929195056453,
+              "allocate": 0.06695185322314501,
+              "learn": 0.2230306826531887,
+              "retained": 2992,
+              "archive": 80485152,
+              "params": 614400
+            },
+            "fresh": {
+              "proposed": 772,
+              "high": 231,
+              "mass": 242.83836765635263,
+              "allocate": 0.06671113148331642,
+              "learn": 0.22279077302664518,
+              "retained": 2992,
+              "archive": 80485152,
+              "params": 614400
+            },
+            "instant": {
+              "proposed": 772,
+              "high": 231,
+              "mass": 242.83836765635263,
+              "allocate": 0.06669912580400705,
+              "learn": 0.22272176947444677,
+              "retained": 2992,
+              "archive": 80485152,
+              "params": 614400
+            }
+          },
+          "offers": {
+            "early": {
+              "retained": 2992,
+              "seconds": 0.23112166300415993
+            },
+            "fresh": {
+              "retained": 2992,
+              "seconds": 0.22874878160655499
+            },
+            "previous": {
+              "retained": 2992,
+              "seconds": 0.23088589031249285
+            },
+            "instant": {
+              "retained": 2992,
+              "seconds": 0.2287389189004898
+            },
+            "assigned": {
+              "retained": 2992,
+              "seconds": 0.2236269749701023
+            },
+            "flip": {
+              "retained": 2992,
+              "seconds": 0.23021902050822973
+            },
+            "random": {
+              "retained": 2992,
+              "seconds": 0.22315211314707994
+            }
+          }
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 1101,
+              "high": 396,
+              "mass": 405.1323266831664,
+              "allocate": 0.09171816520392895,
+              "learn": 0.28192793671041727,
+              "retained": 3419,
+              "archive": 102198151,
+              "params": 614400
+            },
+            "fresh": {
+              "proposed": 1069,
+              "high": 400,
+              "mass": 414.70170893918123,
+              "allocate": 0.08986446540802717,
+              "learn": 0.2753300592303276,
+              "retained": 3419,
+              "archive": 102198151,
+              "params": 614400
+            },
+            "instant": {
+              "proposed": 867,
+              "high": 386,
+              "mass": 395.7225625757723,
+              "allocate": 0.08367120008915663,
+              "learn": 0.26908597350120544,
+              "retained": 3419,
+              "archive": 102198151,
+              "params": 614400
+            }
+          },
+          "offers": {
+            "early": {
+              "retained": 3419,
+              "seconds": 0.28320848010480404
+            },
+            "fresh": {
+              "retained": 3419,
+              "seconds": 0.2834377307444811
+            },
+            "previous": {
+              "retained": 3419,
+              "seconds": 0.2830186178907752
+            },
+            "instant": {
+              "retained": 3419,
+              "seconds": 0.28373638167977333
+            },
+            "assigned": {
+              "retained": 3419,
+              "seconds": 0.27829855866730213
+            },
+            "flip": {
+              "retained": 3419,
+              "seconds": 0.282942277379334
+            },
+            "random": {
+              "retained": 3419,
+              "seconds": 0.2641710275784135
+            }
+          }
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 1343,
+              "high": 563,
+              "mass": 557.1244947909709,
+              "allocate": 0.1122523220255971,
+              "learn": 0.3273950843140483,
+              "retained": 3846,
+              "archive": 123911150,
+              "params": 614400
+            },
+            "fresh": {
+              "proposed": 1208,
+              "high": 539,
+              "mass": 541.6503930161657,
+              "allocate": 0.1063862657174468,
+              "learn": 0.32152974512428045,
+              "retained": 3846,
+              "archive": 123911150,
+              "params": 614400
+            },
+            "instant": {
+              "proposed": 930,
+              "high": 524,
+              "mass": 524.0593379221978,
+              "allocate": 0.09876860305666924,
+              "learn": 0.3137585874646902,
+              "retained": 3846,
+              "archive": 123911150,
+              "params": 614400
+            }
+          },
+          "offers": {
+            "early": {
+              "retained": 3846,
+              "seconds": 0.32747060991823673
+            },
+            "fresh": {
+              "retained": 3846,
+              "seconds": 0.3297558883205056
+            },
+            "previous": {
+              "retained": 3846,
+              "seconds": 0.33041262440383434
+            },
+            "instant": {
+              "retained": 3846,
+              "seconds": 0.3268612949177623
+            },
+            "assigned": {
+              "retained": 3846,
+              "seconds": 0.3272081194445491
+            },
+            "flip": {
+              "retained": 3846,
+              "seconds": 0.329793025739491
+            },
+            "random": {
+              "retained": 3846,
+              "seconds": 0.3172028660774231
+            }
+          }
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 1623,
+              "high": 724,
+              "mass": 719.6580023016356,
+              "allocate": 0.14008260052651167,
+              "learn": 0.3847286906093359,
+              "retained": 4273,
+              "archive": 145624149,
+              "params": 614400
+            },
+            "fresh": {
+              "proposed": 1058,
+              "high": 650,
+              "mass": 632.676907676562,
+              "allocate": 0.11669837217777967,
+              "learn": 0.36123389285057783,
+              "retained": 4273,
+              "archive": 145624149,
+              "params": 614400
+            },
+            "instant": {
+              "proposed": 1050,
+              "high": 680,
+              "mass": 666.1076203167304,
+              "allocate": 0.1163020571693778,
+              "learn": 0.3608218189328909,
+              "retained": 4273,
+              "archive": 145624149,
+              "params": 614400
+            }
+          },
+          "offers": {
+            "early": {
+              "retained": 4273,
+              "seconds": 0.3841964341700077
+            },
+            "fresh": {
+              "retained": 4273,
+              "seconds": 0.38620726950466633
+            },
+            "previous": {
+              "retained": 4273,
+              "seconds": 0.3860332574695349
+            },
+            "instant": {
+              "retained": 4273,
+              "seconds": 0.385950549505651
+            },
+            "assigned": {
+              "retained": 4273,
+              "seconds": 0.36514788307249546
+            },
+            "flip": {
+              "retained": 4273,
+              "seconds": 0.3850583340972662
+            },
+            "random": {
+              "retained": 4273,
+              "seconds": 0.36801674868911505
+            }
+          }
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 1684,
+              "high": 816,
+              "mass": 829.1726903810203,
+              "allocate": 0.15943537466228008,
+              "learn": 0.4331918200477958,
+              "retained": 4700,
+              "archive": 167337148,
+              "params": 614400
+            },
+            "fresh": {
+              "proposed": 1019,
+              "high": 706,
+              "mass": 693.4478292352012,
+              "allocate": 0.12676628679037094,
+              "learn": 0.40050783567130566,
+              "retained": 4700,
+              "archive": 167337148,
+              "params": 614400
+            },
+            "instant": {
+              "proposed": 1164,
+              "high": 784,
+              "mass": 768.7225620064752,
+              "allocate": 0.13544965628534555,
+              "learn": 0.4092191271483898,
+              "retained": 4700,
+              "archive": 167337148,
+              "params": 614400
+            }
+          },
+          "offers": {}
+        }
+      ],
+      [
+        {
+          "history": {
+            "own": {
+              "proposed": 0,
+              "high": 0,
+              "mass": 0.0,
+              "allocate": 0.0,
+              "learn": 0.0667231185361743,
+              "retained": 2138,
+              "archive": 37059154,
+              "params": 614400
+            },
+            "fresh": {
+              "proposed": 0,
+              "high": 0,
+              "mass": 0.0,
+              "allocate": 0.0,
+              "learn": 0.06659058202058077,
+              "retained": 2138,
+              "archive": 37059154,
+              "params": 614400
+            },
+            "instant": {
+              "proposed": 0,
+              "high": 0,
+              "mass": 0.0,
+              "allocate": 0.0,
+              "learn": 0.06664211954921484,
+              "retained": 2138,
+              "archive": 37059154,
+              "params": 614400
+            }
+          },
+          "offers": {}
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 718,
+              "high": 185,
+              "mass": 202.0073400497389,
+              "allocate": 0.05619633849710226,
+              "learn": 0.18368977401405573,
+              "retained": 2565,
+              "archive": 58772153,
+              "params": 614400
+            },
+            "fresh": {
+              "proposed": 654,
+              "high": 189,
+              "mass": 198.44235500153493,
+              "allocate": 0.05622870661318302,
+              "learn": 0.18366828002035618,
+              "retained": 2565,
+              "archive": 58772153,
+              "params": 614400
+            },
+            "instant": {
+              "proposed": 654,
+              "high": 189,
+              "mass": 198.44235500153493,
+              "allocate": 0.05619439296424389,
+              "learn": 0.1836529541760683,
+              "retained": 2565,
+              "archive": 58772153,
+              "params": 614400
+            }
+          },
+          "offers": {}
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 1006,
+              "high": 316,
+              "mass": 328.3133541139604,
+              "allocate": 0.07358026877045631,
+              "learn": 0.229586036875844,
+              "retained": 2992,
+              "archive": 80485152,
+              "params": 614400
+            },
+            "fresh": {
+              "proposed": 971,
+              "high": 312,
+              "mass": 328.08651533760263,
+              "allocate": 0.07317849528044462,
+              "learn": 0.2292001461610198,
+              "retained": 2992,
+              "archive": 80485152,
+              "params": 614400
+            },
+            "instant": {
+              "proposed": 971,
+              "high": 312,
+              "mass": 328.08651533760263,
+              "allocate": 0.07321000006049871,
+              "learn": 0.22926444187760353,
+              "retained": 2992,
+              "archive": 80485152,
+              "params": 614400
+            }
+          },
+          "offers": {
+            "early": {
+              "retained": 2992,
+              "seconds": 0.23616192396730185
+            },
+            "fresh": {
+              "retained": 2992,
+              "seconds": 0.23075217846781015
+            },
+            "previous": {
+              "retained": 2992,
+              "seconds": 0.23573782667517662
+            },
+            "instant": {
+              "retained": 2992,
+              "seconds": 0.23058594204485416
+            },
+            "assigned": {
+              "retained": 2992,
+              "seconds": 0.23236578609794378
+            },
+            "flip": {
+              "retained": 2992,
+              "seconds": 0.23380842711776495
+            },
+            "random": {
+              "retained": 2992,
+              "seconds": 0.21878092922270298
+            }
+          }
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 1080,
+              "high": 370,
+              "mass": 379.02557258495443,
+              "allocate": 0.08889395371079445,
+              "learn": 0.2743095587939024,
+              "retained": 3419,
+              "archive": 102198151,
+              "params": 614400
+            },
+            "fresh": {
+              "proposed": 788,
+              "high": 341,
+              "mass": 346.30809489628837,
+              "allocate": 0.07959145307540894,
+              "learn": 0.2650504419580102,
+              "retained": 3419,
+              "archive": 102198151,
+              "params": 614400
+            },
+            "instant": {
+              "proposed": 788,
+              "high": 341,
+              "mass": 346.30809489628837,
+              "allocate": 0.07958285696804523,
+              "learn": 0.26505205035209656,
+              "retained": 3419,
+              "archive": 102198151,
+              "params": 614400
+            }
+          },
+          "offers": {
+            "early": {
+              "retained": 3419,
+              "seconds": 0.27976091764867306
+            },
+            "fresh": {
+              "retained": 3419,
+              "seconds": 0.2780157243832946
+            },
+            "previous": {
+              "retained": 3419,
+              "seconds": 0.2794365603476763
+            },
+            "instant": {
+              "retained": 3419,
+              "seconds": 0.2780807735398412
+            },
+            "assigned": {
+              "retained": 3419,
+              "seconds": 0.26606845017522573
+            },
+            "flip": {
+              "retained": 3419,
+              "seconds": 0.2782565038651228
+            },
+            "random": {
+              "retained": 3419,
+              "seconds": 0.2632202161476016
+            }
+          }
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 1337,
+              "high": 537,
+              "mass": 545.9091748402525,
+              "allocate": 0.11231850925832987,
+              "learn": 0.3275603987276554,
+              "retained": 3846,
+              "archive": 123911150,
+              "params": 614400
+            },
+            "fresh": {
+              "proposed": 1024,
+              "high": 504,
+              "mass": 502.63172595225865,
+              "allocate": 0.0995223680511117,
+              "learn": 0.31462121196091175,
+              "retained": 3846,
+              "archive": 123911150,
+              "params": 614400
+            },
+            "instant": {
+              "proposed": 886,
+              "high": 518,
+              "mass": 514.8759405790632,
+              "allocate": 0.0963508952409029,
+              "learn": 0.31142157688736916,
+              "retained": 3846,
+              "archive": 123911150,
+              "params": 614400
+            }
+          },
+          "offers": {
+            "early": {
+              "retained": 3846,
+              "seconds": 0.32736929040402174
+            },
+            "fresh": {
+              "retained": 3846,
+              "seconds": 0.33082573767751455
+            },
+            "previous": {
+              "retained": 3846,
+              "seconds": 0.32667545322328806
+            },
+            "instant": {
+              "retained": 3846,
+              "seconds": 0.3307228730991483
+            },
+            "assigned": {
+              "retained": 3846,
+              "seconds": 0.32572007458657026
+            },
+            "flip": {
+              "retained": 3846,
+              "seconds": 0.33102076407521963
+            },
+            "random": {
+              "retained": 3846,
+              "seconds": 0.31488909386098385
+            }
+          }
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 1462,
+              "high": 667,
+              "mass": 660.8884848757289,
+              "allocate": 0.13265838474035263,
+              "learn": 0.3774425871670246,
+              "retained": 4273,
+              "archive": 145624149,
+              "params": 614400
+            },
+            "fresh": {
+              "proposed": 1131,
+              "high": 659,
+              "mass": 643.0639541274605,
+              "allocate": 0.1193300997838378,
+              "learn": 0.3641328988596797,
+              "retained": 4273,
+              "archive": 145624149,
+              "params": 614400
+            },
+            "instant": {
+              "proposed": 953,
+              "high": 663,
+              "mass": 640.5990547369283,
+              "allocate": 0.11221774853765965,
+              "learn": 0.3568316902965307,
+              "retained": 4273,
+              "archive": 145624149,
+              "params": 614400
+            }
+          },
+          "offers": {
+            "early": {
+              "retained": 4273,
+              "seconds": 0.3809082545340061
+            },
+            "fresh": {
+              "retained": 4273,
+              "seconds": 0.3803580719977617
+            },
+            "previous": {
+              "retained": 4273,
+              "seconds": 0.38036906719207764
+            },
+            "instant": {
+              "retained": 4273,
+              "seconds": 0.3840341428294778
+            },
+            "assigned": {
+              "retained": 4273,
+              "seconds": 0.37868140544742346
+            },
+            "flip": {
+              "retained": 4273,
+              "seconds": 0.3845297647640109
+            },
+            "random": {
+              "retained": 4273,
+              "seconds": 0.3623892916366458
+            }
+          }
+        },
+        {
+          "history": {
+            "own": {
+              "proposed": 1601,
+              "high": 808,
+              "mass": 801.5151646830784,
+              "allocate": 0.15876717027276754,
+              "learn": 0.4324823822826147,
+              "retained": 4700,
+              "archive": 167337148,
+              "params": 614400
+            },
+            "fresh": {
+              "proposed": 1268,
+              "high": 806,
+              "mass": 779.1123859434501,
+              "allocate": 0.13853082433342934,
+              "learn": 0.4121687524020672,
+              "retained": 4700,
+              "archive": 167337148,
+              "params": 614400
+            },
+            "instant": {
+              "proposed": 1083,
+              "high": 808,
+              "mass": 771.7693387855014,
+              "allocate": 0.1291695823892951,
+              "learn": 0.4028000356629491,
+              "retained": 4700,
+              "archive": 167337148,
+              "params": 614400
+            }
+          },
+          "offers": {}
+        }
+      ]
+    ],
+    "seeds": [
+      940,
+      941,
+      942,
+      943,
+      944,
+      945,
+      946,
+      947
+    ],
+    "native": false,
+    "seconds": 96.29759364202619,
+    "peak": 1373009920
+  }
+}

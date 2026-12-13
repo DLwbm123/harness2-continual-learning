@@ -437,3 +437,11 @@ python3 phase55/measure.py
 每阶段完全退出后，分别将 decisions.jsonl 与 complete.json 从模型端放进对应的 runs/phaseNN 中。按编号先后用 `python3 phase94/assess.py` 和 `python3 phase95/assess.py` 评分。两阶段的每行依次为种子、批号、问题号、各个方法的记录以及可选的交叉部署记录。方法次序取自 plan94.py 的 ARMS 或 ACTIVE。每个基础记录含短代号、已查长代号、两个分差、选长标志和交付。真实推理的非首批另有两个解析代号。第 2 批起，使用延迟信息的方法还记录从上批分组撤去长材料的短预测，主方法多记录只保留采用项的短预测。
 
 执行 `python3 audit/teaching.py` 可从第 94、95 阶段已经回放的数字记录区分未采用和答案不同，逐个去除来源组并核验首个得失样例。
+
+## 第 96、97 阶段的提议与执行分开
+
+两阶段[登记](https://github.com/DLwbm123/harness2-continual-learning/commit/7fafb823117a5d5d3415f0b1856a6b0c44bf0483)和[程序](https://github.com/DLwbm123/harness2-continual-learning/commit/f6e2877f9b40c628ccfc286ba2b3c9832fd42c70)在评分前固定。顺序运行 `python3 phase96/assess.py replay`、`python3 phase97/assess.py replay`，前者读取第 94 阶段的数字轨迹，后者从第 96 阶段公开数字中恢复两套名单。表格分别用 `python3 phase96/tables96.py 96` 和 `python3 phase96/tables96.py 97` 生成。合成数据上的 CPU 检验为 `python3 phase96/check96.py`。
+
+先具备第 94、95 阶段的运行依赖。独立复现输入用 `python3 phase96/material96.py 96 replicate` 和 `python3 phase96/material96.py 97 replicate` 准备。参数 replicate 表示在原运行日期过后按既定种子另行重建，仍要设置各自的运行上限。第 96 阶段只传入本轮 inputs.json、experiment.py、plan96.py、transfer96.py。运行端按训练流读取第 94 阶段的 decisions.jsonl，并用同一份表示依次恢复三个历史。第 97 阶段再发自己的 inputs.json 和 experiment.py，只采用第 96 阶段 decisions.jsonl 中选中的位置，独立执行长短分支。两阶段上限分别为 20、25 分钟，预计各新增 160 MB。
+
+两个输出文件的存放与前面相同。完整退出后在评分端用 `python3 phase96/assess.py` 和 `python3 phase97/assess.py` 合并评估。每一行依次是种子、批号、问题号、受教者自己的交付记录、分配时允许的短分差和变更信息、当批各提议的额外查询记录、上一批各提议的本批单用短预测。提议顺序为 plan96.py 中的 ARMS 或 MAIN。
