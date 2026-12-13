@@ -462,7 +462,7 @@ python3 phase55/measure.py
 
 模型运行结束后按前几阶段存放两个输出文件。先后使用 `python3 phase98/assess.py` 与 `python3 phase99/assess.py` 离线评分。每行按种子、批号、问题号和各策略记录排列，次序以 cost.arms 为准。策略的前六个数值和第 94 阶段相同。若使用原生推理则非首批附上短视图和实际查阅的长视图解析代号。第 2 批起，估计延迟价值的策略还带四份上次各撤去一种材料后的短预测。成对法的每份只删同样多的长视图，整组方法删去的数量由原名单决定。
 
-## 第 101–105 阶段的跨领域学习速度
+## 第 101–106 阶段的跨领域学习速度
 
 先在数值记录上重算。Python 3.11 或更高、NumPy 2.2.3 即可，无需 PyTorch、模型、远程账号、训练文本或原始 Parquet。回放读取第 69 阶段的数值参考以及各阶段的压缩预测，按来源领域重建配对和区间。用相同的 NumPy 版本可以避免小数末尾差异。
 
@@ -472,9 +472,10 @@ python3 phase102/measure102.py replay
 python3 phase103/measure103.py replay
 python3 phase104/measure104.py replay
 python3 phase105/measure105.py replay
+python3 phase106/measure106.py replay
 ```
 
-用 `python3 phase101/tables101.py` 和 `python3 phase102/tables102.py` 重建前两张完整表。第 103、104 阶段分别用 `python3 phase103/tables103.py 103` 和 `python3 phase103/tables103.py 104`，第 105 阶段用 `python3 phase105/tables105.py`。
+用 `python3 phase101/tables101.py` 和 `python3 phase102/tables102.py` 重建前两张完整表。第 103、104 阶段分别用 `python3 phase103/tables103.py 103` 和 `python3 phase103/tables103.py 104`，第 105、106 阶段分别用 `python3 phase105/tables105.py` 和 `python3 phase106/tables106.py`。
 
 ### 重建 GPU 实验
 
@@ -489,6 +490,7 @@ python3 phase105/measure105.py replay
 |103|复用第 101 阶段输入|plan103.py、relation.py、experiment.py|第 101 阶段的输入、查阅决策及 probe.pt|
 |104|运行 phase104/material104.py|plan104.py、calibrate.py、experiment.py|本轮 inputs.json 与第 101 阶段的 probe.pt|
 |105|运行 phase105/material105.py|plan105.py、experiment.py|本轮 inputs.json、第 101 阶段 probe.pt 和第 104 阶段 names.pt|
+|106|运行 phase106/material106.py|plan106.py、route.py、experiment.py|本轮 inputs.json、第 101 阶段 probe.pt 和第 104 阶段 names.pt|
 
 模型端成功退出后，将 decisions.jsonl、complete.json 和存在的 series*.npz 放入对应的 runs/phase编号/。确认位于新的工作副本后，按顺序去掉上面命令中的 replay，生成对应的 recorded/。该步骤会写入本轮重算的公开数值记录。采用同一训练与评分环境仍可能因浮点舍入和实际批组产生小幅差异，不能把数值回放当作重新生成表示。
 
@@ -499,3 +501,5 @@ python3 phase105/measure105.py replay
 - 以上数字只含匿名位置和代号。语料许可见 [BENCHMARKS](BENCHMARKS.md)。旧任务变化按相同验证请求的前后配对计，按领域报告时采用等权，故不能直接从全体计数相减还原宏平均。
 
 第 102 阶段另用 `python3 phase102/paired102.py` 计算用户级首次持续答对的描述性对照，`python3 phase102/figure.py` 生成实际代号的学习与复测图。制图使用 Matplotlib 和可用的中文字体。图中连续横轴为学完该领域至流末之间又学过的领域数。
+
+第 106 阶段的 pred 仍是轮转、检查点、方法、验证位置。which 记录各个选择器选了第几个学习单元，首时点用 255 标记。active 记录各自使用当前局部读出时的预测。离线复核可以重建主方案及四个改变选择方式的对照。用 `python3 audit/task_curves.py` 从阶段汇总生成三档预算的紧凑 CSV，所有分数在 0 到 1 的比例尺度上，变化有符号，最后一列为每种条件的整体旧域变化。

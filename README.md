@@ -1,5 +1,7 @@
 # Harness² 持续学习实验
 
+[跨任务学习速度与遗忘](CROSS_TASK.md) · [原控制器的实际输出](phase102/RESULTS.md) · [固定总量的历史多样性对照](phase105/RESULTS.md)
+
 [模型和外部控制器怎样相互影响](COEVOLUTION.md) · [独立测试与归因](phase79/RESULTS.md) · [三个 benchmark 与计分例子](BENCHMARKS.md) · [参数怎样更新](UPDATES.md) · [规则修订和知识巩固](CONSOLIDATION.md)
 
 本项目从 Google Research 的 [Harness²](https://github.com/google-research/harness2/tree/6868817518876de8fd170c6a8354daca273b6191) 出发，研究本地模型怎样在连续请求之间保留可执行的修复、决定修订影响哪些工作区，以及如何通过弱监督学习可安装的模型参数。早期实验使用冻结模型，后续实验在只读 MoE 上训练输出增量。原始 Harness² 仓库与本仓库分开维护。
@@ -441,3 +443,7 @@ CLINC150 双域重访由 89.40% 升到 91.44%，比相同历史与接管下的�
 ## 第 99 阶段 · 真实模型复核交换后的新请求
 
 [同预算单卡复核](phase99/RESULTS.md)中，银行和动态 CLINC150 的短预测分别净多对 11、5 次，差值均未达到严格正下界。动态当批交付净少对 16 次。两套语料的实际分配与缓存近似仍有差异。[本组问题、干预与证据](COEVOLUTION.md)。
+
+## 第 101–106 阶段 · 跨领域学习
+
+[十个自然领域轮转](CROSS_TASK.md)。[原控制器](phase102/RESULTS.md)在长历史下适应新领域变慢，平均遗忘 3.63 点。[限制旧任务重判](phase103/RESULTS.md)减轻遗忘。[只传写入规则](phase104/RESULTS.md)给一份空读出时出现正向迁移。在[同量历史](phase105/RESULTS.md)下，收益主要集中在 1 个到 3 个旧领域。保留独立读出后，[选择旧知识的方式](phase106/RESULTS.md)影响能否在连续或打散的用户流中保持表现。
