@@ -435,3 +435,5 @@ python3 phase55/measure.py
 完整运行采用第 85 阶段的模型环境。第 94 阶段复用第 60、64 和 69 阶段在原始历史顺序保留的长短表示。准备端用 `python3 phase94/material94.py`，只给模型端传入当次 inputs.json、experiment.py、plan94.py、loop94.py。第 95 阶段沿用第 94 阶段的脚本依赖，改用第 58 和 69 阶段原始训练输入进行实际推理。此次规模按最初的系列截止时间确定。独立复现时用 `python3 phase94/material94.py 95 full` 产生四个种子，或用 `python3 phase94/material94.py 95 one` 产生一对，按第 95 阶段公开记录 cost.seeds 选相同规模。只传本阶段的 inputs.json 和 experiment.py，各自的计时上限为 45、60 分钟，预估各 200 MB。
 
 每阶段完全退出后，分别将 decisions.jsonl 与 complete.json 从模型端放进对应的 runs/phaseNN 中。按编号先后用 `python3 phase94/assess.py` 和 `python3 phase95/assess.py` 评分。两阶段的每行依次为种子、批号、问题号、各个方法的记录以及可选的交叉部署记录。方法次序取自 plan94.py 的 ARMS 或 ACTIVE。每个基础记录含短代号、已查长代号、两个分差、选长标志和交付。真实推理的非首批另有两个解析代号。第 2 批起，使用延迟信息的方法还记录从上批分组撤去长材料的短预测，主方法多记录只保留采用项的短预测。
+
+执行 `python3 audit/teaching.py` 可从第 94、95 阶段已经回放的数字记录区分未采用和答案不同，逐个去除来源组并核验首个得失样例。
