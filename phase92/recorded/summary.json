@@ -1,0 +1,3082 @@
+{
+  "summary": {
+    "joint": {
+      "n": 1040,
+      "correct": {
+        "extract": 429,
+        "long": 496,
+        "previous": 487,
+        "gated": 484,
+        "copy": 350,
+        "anchored": 370,
+        "point": 346,
+        "equal": 350,
+        "limited": 348,
+        "repair": 350,
+        "first": 349
+      },
+      "diff": {
+        "repair-extract": [
+          -0.07596153846153846,
+          -0.1605769230769231,
+          0.008653846153846154
+        ],
+        "repair-long": [
+          -0.14038461538461539,
+          -0.2125,
+          -0.06826923076923076
+        ],
+        "repair-previous": [
+          -0.13173076923076923,
+          -0.20865384615384616,
+          -0.057692307692307696
+        ],
+        "repair-gated": [
+          -0.12884615384615383,
+          -0.1971153846153846,
+          -0.058653846153846154
+        ],
+        "repair-copy": [
+          0.0,
+          -0.013461538461538462,
+          0.01730769230769231
+        ],
+        "repair-anchored": [
+          -0.019230769230769232,
+          -0.046153846153846156,
+          0.007692307692307693
+        ],
+        "repair-point": [
+          0.0038461538461538464,
+          0.0,
+          0.008653846153846154
+        ],
+        "repair-equal": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "repair-limited": [
+          0.0019230769230769232,
+          -0.011538461538461539,
+          0.019230769230769232
+        ],
+        "repair-first": [
+          0.0009615384615384616,
+          -0.0038461538461538464,
+          0.006730769230769231
+        ]
+      }
+    },
+    "final": {
+      "n": 1040,
+      "correct": {
+        "extract": 487,
+        "long": 522,
+        "previous": 519,
+        "gated": 498,
+        "copy": 362,
+        "anchored": 378,
+        "point": 355,
+        "equal": 360,
+        "limited": 360,
+        "repair": 360,
+        "first": 352
+      },
+      "diff": {
+        "repair-extract": [
+          -0.12211538461538461,
+          -0.20384615384615384,
+          -0.04423076923076923
+        ],
+        "repair-long": [
+          -0.15576923076923077,
+          -0.2298076923076923,
+          -0.08365384615384615
+        ],
+        "repair-previous": [
+          -0.1528846153846154,
+          -0.23076923076923078,
+          -0.07596153846153846
+        ],
+        "repair-gated": [
+          -0.1326923076923077,
+          -0.20288461538461539,
+          -0.06057692307692308
+        ],
+        "repair-copy": [
+          -0.0019230769230769232,
+          -0.01826923076923077,
+          0.016346153846153847
+        ],
+        "repair-anchored": [
+          -0.01730769230769231,
+          -0.04423076923076923,
+          0.009615384615384616
+        ],
+        "repair-point": [
+          0.004807692307692308,
+          0.0009615384615384616,
+          0.009615384615384616
+        ],
+        "repair-equal": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "repair-limited": [
+          0.0,
+          -0.016346153846153847,
+          0.01826923076923077
+        ],
+        "repair-first": [
+          0.007692307692307693,
+          -0.0009615384615384616,
+          0.01730769230769231
+        ]
+      }
+    },
+    "keys": {
+      "n": 1040,
+      "correct": {
+        "extract": 616,
+        "long": 686,
+        "previous": 672,
+        "gated": 681,
+        "copy": 816,
+        "anchored": 816,
+        "point": 816,
+        "equal": 816,
+        "limited": 816,
+        "repair": 816,
+        "first": 816
+      },
+      "diff": {
+        "repair-extract": [
+          0.19230769230769232,
+          0.09326923076923077,
+          0.30096153846153845
+        ],
+        "repair-long": [
+          0.125,
+          0.04807692307692308,
+          0.2153846153846154
+        ],
+        "repair-previous": [
+          0.13846153846153847,
+          0.057692307692307696,
+          0.23461538461538461
+        ],
+        "repair-gated": [
+          0.12980769230769232,
+          0.058653846153846154,
+          0.21826923076923077
+        ],
+        "repair-copy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "repair-anchored": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "repair-point": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "repair-equal": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "repair-limited": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "repair-first": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "call": {
+      "n": 1040,
+      "correct": {
+        "extract": 316,
+        "long": 331,
+        "previous": 330,
+        "gated": 321,
+        "copy": 278,
+        "anchored": 322,
+        "point": 282,
+        "equal": 286,
+        "limited": 276,
+        "repair": 286,
+        "first": 277
+      },
+      "diff": {
+        "repair-extract": [
+          -0.028846153846153848,
+          -0.11057692307692307,
+          0.046153846153846156
+        ],
+        "repair-long": [
+          -0.04326923076923077,
+          -0.11923076923076924,
+          0.026923076923076925
+        ],
+        "repair-previous": [
+          -0.04230769230769231,
+          -0.11730769230769231,
+          0.027884615384615386
+        ],
+        "repair-gated": [
+          -0.03365384615384615,
+          -0.10384615384615385,
+          0.032692307692307694
+        ],
+        "repair-copy": [
+          0.007692307692307693,
+          -0.004807692307692308,
+          0.025
+        ],
+        "repair-anchored": [
+          -0.03461538461538462,
+          -0.05576923076923077,
+          -0.016346153846153847
+        ],
+        "repair-point": [
+          0.0038461538461538464,
+          0.0009615384615384616,
+          0.007692307692307693
+        ],
+        "repair-equal": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "repair-limited": [
+          0.009615384615384616,
+          -0.0019230769230769232,
+          0.025961538461538463
+        ],
+        "repair-first": [
+          0.008653846153846154,
+          0.0,
+          0.019230769230769232
+        ]
+      }
+    },
+    "arrival": {
+      "n": 4899,
+      "correct": {
+        "extract": 2175,
+        "long": 2505,
+        "previous": 1944,
+        "gated": 2482,
+        "copy": 1893,
+        "anchored": 1821,
+        "point": 1809,
+        "equal": 1828,
+        "limited": 1881,
+        "repair": 1830,
+        "first": 1837
+      },
+      "diff": {
+        "repair-extract": [
+          -0.07042253521126761,
+          -0.14288707311963125,
+          0.002556610664718773
+        ],
+        "repair-long": [
+          -0.13778322106552357,
+          -0.20482699700982487,
+          -0.060090237899917964
+        ],
+        "repair-previous": [
+          -0.023270055113288425,
+          -0.11684558216350124,
+          0.08234806056834681
+        ],
+        "repair-gated": [
+          -0.1330883853847724,
+          -0.20182394924662966,
+          -0.054953413196425174
+        ],
+        "repair-copy": [
+          -0.012859767299448868,
+          -0.02646002646002646,
+          0.0017218289649894778
+        ],
+        "repair-anchored": [
+          0.001837109614206981,
+          -0.02431485678961467,
+          0.03052608789781338
+        ],
+        "repair-point": [
+          0.004286589099816289,
+          0.0020881186051367718,
+          0.006680584551148226
+        ],
+        "repair-equal": [
+          0.0004082465809348847,
+          -0.00046146746654360867,
+          0.001442406758705955
+        ],
+        "repair-limited": [
+          -0.010410287813839559,
+          -0.024310245031834845,
+          0.0032686859882327304
+        ],
+        "repair-first": [
+          -0.0014288630332720963,
+          -0.005259383217786278,
+          0.0026333113890717576
+        ]
+      }
+    },
+    "immediate": {
+      "n": 1040,
+      "correct": {
+        "extract": 429,
+        "long": 496,
+        "previous": 492,
+        "gated": 484,
+        "copy": 356,
+        "anchored": 362,
+        "point": 347,
+        "equal": 349,
+        "limited": 355,
+        "repair": 349,
+        "first": 349
+      },
+      "diff": {
+        "repair-extract": [
+          -0.07692307692307693,
+          -0.16346153846153846,
+          0.007692307692307693
+        ],
+        "repair-long": [
+          -0.14134615384615384,
+          -0.21634615384615385,
+          -0.06923076923076923
+        ],
+        "repair-previous": [
+          -0.1375,
+          -0.2153846153846154,
+          -0.06346153846153846
+        ],
+        "repair-gated": [
+          -0.12980769230769232,
+          -0.2,
+          -0.05961538461538462
+        ],
+        "repair-copy": [
+          -0.006730769230769231,
+          -0.025961538461538463,
+          0.01826923076923077
+        ],
+        "repair-anchored": [
+          -0.0125,
+          -0.03942307692307692,
+          0.013461538461538462
+        ],
+        "repair-point": [
+          0.0019230769230769232,
+          -0.0028846153846153848,
+          0.006730769230769231
+        ],
+        "repair-equal": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "repair-limited": [
+          -0.0057692307692307696,
+          -0.025961538461538463,
+          0.019230769230769232
+        ],
+        "repair-first": [
+          0.0,
+          -0.004807692307692308,
+          0.0057692307692307696
+        ]
+      }
+    }
+  },
+  "final": {
+    "counts": {
+      "fields": 2335,
+      "turns": 2647,
+      "slots": 6899,
+      "positive": 4586,
+      "gates": 2485,
+      "old_possible": 552,
+      "rescued": 50,
+      "missed": 252,
+      "added": 66,
+      "lost": 203
+    },
+    "n": 1040,
+    "joint": {
+      "extract": 429,
+      "long": 496,
+      "previous": 487,
+      "gated": 484,
+      "copy": 350,
+      "anchored": 370,
+      "point": 346,
+      "equal": 350,
+      "limited": 348,
+      "repair": 350,
+      "first": 349
+    },
+    "filled": {
+      "extract": 616,
+      "long": 686,
+      "previous": 672,
+      "gated": 681,
+      "copy": 816,
+      "anchored": 816,
+      "point": 816,
+      "equal": 816,
+      "limited": 816,
+      "repair": 816,
+      "first": 816
+    },
+    "turn": {
+      "extract": 1292,
+      "long": 1447,
+      "previous": 1437,
+      "gated": 1447,
+      "copy": 1198,
+      "anchored": 1211,
+      "point": 1179,
+      "equal": 1186,
+      "limited": 1195,
+      "repair": 1186,
+      "first": 1162
+    },
+    "final": {
+      "extract": 487,
+      "long": 522,
+      "previous": 519,
+      "gated": 498,
+      "copy": 362,
+      "anchored": 378,
+      "point": 355,
+      "equal": 360,
+      "limited": 360,
+      "repair": 360,
+      "first": 352
+    },
+    "values": {
+      "extract": 2709,
+      "long": 2884,
+      "previous": 2876,
+      "gated": 2819,
+      "copy": 2316,
+      "anchored": 2076,
+      "point": 2211,
+      "equal": 2230,
+      "limited": 2299,
+      "repair": 2235,
+      "first": 2133
+    },
+    "unit": {
+      "extract": 4687,
+      "long": 5078,
+      "previous": 5031,
+      "gated": 5063,
+      "copy": 4522,
+      "anchored": 4282,
+      "point": 4417,
+      "equal": 4436,
+      "limited": 4505,
+      "repair": 4441,
+      "first": 4339
+    },
+    "call": {
+      "extract": 316,
+      "long": 331,
+      "previous": 330,
+      "gated": 321,
+      "copy": 278,
+      "anchored": 322,
+      "point": 282,
+      "equal": 286,
+      "limited": 276,
+      "repair": 286,
+      "first": 277
+    }
+  },
+  "arrival": {
+    "counts": {
+      "fields": 10408,
+      "turns": 11750,
+      "slots": 29553,
+      "positive": 18921,
+      "gates": 10867,
+      "old_possible": 2820,
+      "rescued": 277,
+      "missed": 1267,
+      "added": 694,
+      "lost": 808
+    },
+    "n": 4899,
+    "joint": {
+      "extract": 2175,
+      "long": 2505,
+      "previous": 1944,
+      "gated": 2482,
+      "copy": 1893,
+      "anchored": 1821,
+      "point": 1809,
+      "equal": 1828,
+      "limited": 1881,
+      "repair": 1830,
+      "first": 1837
+    },
+    "filled": {
+      "extract": 3137,
+      "long": 3467,
+      "previous": 2812,
+      "gated": 3476,
+      "copy": 4023,
+      "anchored": 4023,
+      "point": 4023,
+      "equal": 4023,
+      "limited": 4023,
+      "repair": 4023,
+      "first": 4023
+    },
+    "turn": {
+      "extract": 6295,
+      "long": 7021,
+      "previous": 6165,
+      "gated": 7024,
+      "copy": 6049,
+      "anchored": 5783,
+      "point": 5890,
+      "equal": 5925,
+      "limited": 6027,
+      "repair": 5930,
+      "first": 5886
+    },
+    "final": {
+      "extract": 2468,
+      "long": 2616,
+      "previous": 2133,
+      "gated": 2542,
+      "copy": 1935,
+      "anchored": 1849,
+      "point": 1846,
+      "equal": 1865,
+      "limited": 1922,
+      "repair": 1867,
+      "first": 1851
+    },
+    "values": {
+      "extract": 11460,
+      "long": 12210,
+      "previous": 11329,
+      "gated": 11999,
+      "copy": 9897,
+      "anchored": 8410,
+      "point": 9501,
+      "equal": 9553,
+      "limited": 9875,
+      "repair": 9560,
+      "first": 9309
+    },
+    "unit": {
+      "extract": 20585,
+      "long": 22305,
+      "previous": 21024,
+      "gated": 22363,
+      "copy": 20153,
+      "anchored": 18666,
+      "point": 19757,
+      "equal": 19809,
+      "limited": 20131,
+      "repair": 19816,
+      "first": 19565
+    },
+    "call": {
+      "extract": 1564,
+      "long": 1605,
+      "previous": 1337,
+      "gated": 1566,
+      "copy": 1449,
+      "anchored": 1616,
+      "point": 1458,
+      "equal": 1466,
+      "limited": 1446,
+      "repair": 1467,
+      "first": 1457
+    }
+  },
+  "retention": {
+    "n": 880,
+    "correct": {
+      "extract_before": 336,
+      "extract_after": 336,
+      "long_before": 402,
+      "long_after": 402,
+      "previous_before": 398,
+      "previous_after": 393,
+      "gated_before": 389,
+      "gated_after": 389,
+      "copy_before": 294,
+      "copy_after": 288,
+      "anchored_before": 295,
+      "anchored_after": 303,
+      "point_before": 287,
+      "point_after": 286,
+      "equal_before": 288,
+      "equal_after": 289,
+      "limited_before": 293,
+      "limited_after": 286,
+      "repair_before": 288,
+      "repair_after": 289,
+      "first_before": 287,
+      "first_after": 287
+    },
+    "diff": {
+      "extract_after-extract_before": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "long_after-long_before": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "previous_after-previous_before": [
+        -0.005681818181818182,
+        -0.013636363636363636,
+        0.003409090909090909
+      ],
+      "gated_after-gated_before": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "copy_after-copy_before": [
+        -0.006818181818181818,
+        -0.017045454545454544,
+        0.004545454545454545
+      ],
+      "anchored_after-anchored_before": [
+        0.00909090909090909,
+        0.0022727272727272726,
+        0.015909090909090907
+      ],
+      "point_after-point_before": [
+        -0.0011363636363636363,
+        -0.005681818181818182,
+        0.0022727272727272726
+      ],
+      "equal_after-equal_before": [
+        0.0011363636363636363,
+        -0.004545454545454545,
+        0.006818181818181818
+      ],
+      "limited_after-limited_before": [
+        -0.007954545454545454,
+        -0.01818181818181818,
+        0.003409090909090909
+      ],
+      "repair_after-repair_before": [
+        0.0011363636363636363,
+        -0.004545454545454545,
+        0.006818181818181818
+      ],
+      "first_after-first_before": [
+        0.0,
+        -0.004545454545454545,
+        0.004545454545454545
+      ]
+    }
+  },
+  "passed": {
+    "outcome": false,
+    "new": false,
+    "retention": true,
+    "main": false,
+    "limited": false,
+    "anchored": false,
+    "point": false,
+    "equal": false,
+    "first": false
+  },
+  "groups": {
+    "arrival0": {
+      "counts": {
+        "fields": 1943,
+        "turns": 1785,
+        "slots": 6296,
+        "positive": 4193,
+        "gates": 2130,
+        "old_possible": 85,
+        "rescued": 0,
+        "missed": 54,
+        "added": 7,
+        "lost": 29
+      },
+      "n": 578,
+      "joint": {
+        "extract": 31,
+        "long": 53,
+        "previous": 53,
+        "gated": 45,
+        "copy": 31,
+        "anchored": 31,
+        "point": 31,
+        "equal": 31,
+        "limited": 31,
+        "repair": 31,
+        "first": 39
+      },
+      "filled": {
+        "extract": 180,
+        "long": 218,
+        "previous": 218,
+        "gated": 183,
+        "copy": 180,
+        "anchored": 180,
+        "point": 180,
+        "equal": 180,
+        "limited": 180,
+        "repair": 180,
+        "first": 180
+      },
+      "turn": {
+        "extract": 468,
+        "long": 556,
+        "previous": 556,
+        "gated": 541,
+        "copy": 468,
+        "anchored": 468,
+        "point": 468,
+        "equal": 468,
+        "limited": 468,
+        "repair": 468,
+        "first": 444
+      },
+      "final": {
+        "extract": 57,
+        "long": 65,
+        "previous": 65,
+        "gated": 52,
+        "copy": 57,
+        "anchored": 57,
+        "point": 57,
+        "equal": 57,
+        "limited": 57,
+        "repair": 57,
+        "first": 40
+      },
+      "values": {
+        "extract": 2234,
+        "long": 2347,
+        "previous": 2347,
+        "gated": 2270,
+        "copy": 2234,
+        "anchored": 2234,
+        "point": 2234,
+        "equal": 2234,
+        "limited": 2234,
+        "repair": 2234,
+        "first": 2140
+      },
+      "unit": {
+        "extract": 4084,
+        "long": 4327,
+        "previous": 4327,
+        "gated": 4289,
+        "copy": 4084,
+        "anchored": 4084,
+        "point": 4084,
+        "equal": 4084,
+        "limited": 4084,
+        "repair": 4084,
+        "first": 3990
+      },
+      "call": {
+        "extract": 26,
+        "long": 22,
+        "previous": 22,
+        "gated": 17,
+        "copy": 26,
+        "anchored": 26,
+        "point": 26,
+        "equal": 26,
+        "limited": 26,
+        "repair": 26,
+        "first": 15
+      }
+    },
+    "arrival1": {
+      "counts": {
+        "fields": 2528,
+        "turns": 2486,
+        "slots": 7765,
+        "positive": 4832,
+        "gates": 2751,
+        "old_possible": 473,
+        "rescued": 14,
+        "missed": 206,
+        "added": 236,
+        "lost": 69
+      },
+      "n": 944,
+      "joint": {
+        "extract": 300,
+        "long": 413,
+        "previous": 114,
+        "gated": 417,
+        "copy": 287,
+        "anchored": 270,
+        "point": 274,
+        "equal": 280,
+        "limited": 285,
+        "repair": 281,
+        "first": 281
+      },
+      "filled": {
+        "extract": 427,
+        "long": 597,
+        "previous": 264,
+        "gated": 603,
+        "copy": 673,
+        "anchored": 673,
+        "point": 673,
+        "equal": 673,
+        "limited": 673,
+        "repair": 673,
+        "first": 673
+      },
+      "turn": {
+        "extract": 979,
+        "long": 1246,
+        "previous": 872,
+        "gated": 1253,
+        "copy": 1054,
+        "anchored": 969,
+        "point": 1036,
+        "equal": 1045,
+        "limited": 1054,
+        "repair": 1046,
+        "first": 1044
+      },
+      "final": {
+        "extract": 396,
+        "long": 433,
+        "previous": 131,
+        "gated": 420,
+        "copy": 293,
+        "anchored": 272,
+        "point": 281,
+        "equal": 286,
+        "limited": 291,
+        "repair": 287,
+        "first": 285
+      },
+      "values": {
+        "extract": 2633,
+        "long": 2887,
+        "previous": 2386,
+        "gated": 2788,
+        "copy": 2277,
+        "anchored": 1687,
+        "point": 2229,
+        "equal": 2219,
+        "limited": 2275,
+        "repair": 2220,
+        "first": 2190
+      },
+      "unit": {
+        "extract": 4979,
+        "long": 5591,
+        "previous": 5086,
+        "gated": 5603,
+        "copy": 5030,
+        "anchored": 4440,
+        "point": 4982,
+        "equal": 4972,
+        "limited": 5028,
+        "repair": 4973,
+        "first": 4943
+      },
+      "call": {
+        "extract": 239,
+        "long": 239,
+        "previous": 51,
+        "gated": 239,
+        "copy": 194,
+        "anchored": 214,
+        "point": 188,
+        "equal": 189,
+        "limited": 194,
+        "repair": 189,
+        "first": 189
+      }
+    },
+    "arrival2": {
+      "counts": {
+        "fields": 1296,
+        "turns": 1716,
+        "slots": 4454,
+        "positive": 3151,
+        "gates": 1466,
+        "old_possible": 326,
+        "rescued": 73,
+        "missed": 165,
+        "added": 84,
+        "lost": 106
+      },
+      "n": 602,
+      "joint": {
+        "extract": 254,
+        "long": 275,
+        "previous": 256,
+        "gated": 272,
+        "copy": 235,
+        "anchored": 239,
+        "point": 229,
+        "equal": 232,
+        "limited": 229,
+        "repair": 234,
+        "first": 238
+      },
+      "filled": {
+        "extract": 426,
+        "long": 460,
+        "previous": 430,
+        "gated": 465,
+        "copy": 500,
+        "anchored": 500,
+        "point": 500,
+        "equal": 500,
+        "limited": 500,
+        "repair": 500,
+        "first": 500
+      },
+      "turn": {
+        "extract": 843,
+        "long": 917,
+        "previous": 852,
+        "gated": 930,
+        "copy": 777,
+        "anchored": 777,
+        "point": 764,
+        "equal": 778,
+        "limited": 760,
+        "repair": 782,
+        "first": 766
+      },
+      "final": {
+        "extract": 287,
+        "long": 290,
+        "previous": 281,
+        "gated": 292,
+        "copy": 244,
+        "anchored": 244,
+        "point": 238,
+        "equal": 241,
+        "limited": 238,
+        "repair": 243,
+        "first": 240
+      },
+      "values": {
+        "extract": 2017,
+        "long": 2047,
+        "previous": 2054,
+        "gated": 2086,
+        "copy": 1698,
+        "anchored": 1581,
+        "point": 1659,
+        "equal": 1692,
+        "limited": 1678,
+        "repair": 1698,
+        "first": 1607
+      },
+      "unit": {
+        "extract": 3135,
+        "long": 3280,
+        "previous": 3188,
+        "gated": 3335,
+        "copy": 2938,
+        "anchored": 2821,
+        "point": 2899,
+        "equal": 2932,
+        "limited": 2918,
+        "repair": 2938,
+        "first": 2847
+      },
+      "call": {
+        "extract": 187,
+        "long": 192,
+        "previous": 190,
+        "gated": 191,
+        "copy": 254,
+        "anchored": 279,
+        "point": 258,
+        "equal": 259,
+        "limited": 250,
+        "repair": 260,
+        "first": 258
+      }
+    },
+    "arrival3": {
+      "counts": {
+        "fields": 1215,
+        "turns": 1518,
+        "slots": 2629,
+        "positive": 1612,
+        "gates": 1233,
+        "old_possible": 404,
+        "rescued": 107,
+        "missed": 169,
+        "added": 150,
+        "lost": 121
+      },
+      "n": 720,
+      "joint": {
+        "extract": 327,
+        "long": 374,
+        "previous": 313,
+        "gated": 367,
+        "copy": 339,
+        "anchored": 355,
+        "point": 340,
+        "equal": 342,
+        "limited": 344,
+        "repair": 342,
+        "first": 337
+      },
+      "filled": {
+        "extract": 413,
+        "long": 423,
+        "previous": 391,
+        "gated": 417,
+        "copy": 672,
+        "anchored": 672,
+        "point": 672,
+        "equal": 672,
+        "limited": 672,
+        "repair": 672,
+        "first": 672
+      },
+      "turn": {
+        "extract": 943,
+        "long": 998,
+        "previous": 917,
+        "gated": 998,
+        "copy": 1007,
+        "anchored": 1009,
+        "point": 994,
+        "equal": 997,
+        "limited": 1010,
+        "repair": 997,
+        "first": 980
+      },
+      "final": {
+        "extract": 359,
+        "long": 381,
+        "previous": 355,
+        "gated": 369,
+        "copy": 342,
+        "anchored": 356,
+        "point": 342,
+        "equal": 344,
+        "limited": 347,
+        "repair": 344,
+        "first": 337
+      },
+      "values": {
+        "extract": 859,
+        "long": 871,
+        "previous": 827,
+        "gated": 866,
+        "copy": 1025,
+        "anchored": 991,
+        "point": 989,
+        "equal": 996,
+        "limited": 1025,
+        "repair": 996,
+        "first": 964
+      },
+      "unit": {
+        "extract": 1828,
+        "long": 1874,
+        "previous": 1771,
+        "gated": 1882,
+        "copy": 2037,
+        "anchored": 2003,
+        "point": 2001,
+        "equal": 2008,
+        "limited": 2037,
+        "repair": 2008,
+        "first": 1976
+      },
+      "call": {
+        "extract": 279,
+        "long": 311,
+        "previous": 278,
+        "gated": 294,
+        "copy": 280,
+        "anchored": 303,
+        "point": 286,
+        "equal": 287,
+        "limited": 283,
+        "repair": 287,
+        "first": 284
+      }
+    },
+    "arrival4": {
+      "counts": {
+        "fields": 2394,
+        "turns": 2404,
+        "slots": 6914,
+        "positive": 4385,
+        "gates": 2430,
+        "old_possible": 474,
+        "rescued": 54,
+        "missed": 266,
+        "added": 132,
+        "lost": 134
+      },
+      "n": 960,
+      "joint": {
+        "extract": 281,
+        "long": 403,
+        "previous": 264,
+        "gated": 392,
+        "copy": 287,
+        "anchored": 192,
+        "point": 259,
+        "equal": 261,
+        "limited": 284,
+        "repair": 262,
+        "first": 267
+      },
+      "filled": {
+        "extract": 484,
+        "long": 604,
+        "previous": 397,
+        "gated": 622,
+        "copy": 756,
+        "anchored": 756,
+        "point": 756,
+        "equal": 756,
+        "limited": 756,
+        "repair": 756,
+        "first": 756
+      },
+      "turn": {
+        "extract": 1094,
+        "long": 1396,
+        "previous": 1137,
+        "gated": 1394,
+        "copy": 1167,
+        "anchored": 1005,
+        "point": 1116,
+        "equal": 1115,
+        "limited": 1166,
+        "repair": 1117,
+        "first": 1116
+      },
+      "final": {
+        "extract": 324,
+        "long": 423,
+        "previous": 316,
+        "gated": 400,
+        "copy": 290,
+        "anchored": 194,
+        "point": 262,
+        "equal": 264,
+        "limited": 287,
+        "repair": 265,
+        "first": 267
+      },
+      "values": {
+        "extract": 2555,
+        "long": 3027,
+        "previous": 2791,
+        "gated": 2992,
+        "copy": 2380,
+        "anchored": 1949,
+        "point": 2243,
+        "equal": 2245,
+        "limited": 2376,
+        "repair": 2246,
+        "first": 2215
+      },
+      "unit": {
+        "extract": 4598,
+        "long": 5447,
+        "previous": 5025,
+        "gated": 5477,
+        "copy": 4854,
+        "anchored": 4423,
+        "point": 4717,
+        "equal": 4719,
+        "limited": 4850,
+        "repair": 4720,
+        "first": 4689
+      },
+      "call": {
+        "extract": 41,
+        "long": 45,
+        "previous": 32,
+        "gated": 42,
+        "copy": 32,
+        "anchored": 37,
+        "point": 32,
+        "equal": 33,
+        "limited": 32,
+        "repair": 33,
+        "first": 32
+      }
+    },
+    "arrival5": {
+      "counts": {
+        "fields": 1166,
+        "turns": 1531,
+        "slots": 2597,
+        "positive": 1696,
+        "gates": 1119,
+        "old_possible": 533,
+        "rescued": 20,
+        "missed": 187,
+        "added": 70,
+        "lost": 138
+      },
+      "n": 780,
+      "joint": {
+        "extract": 457,
+        "long": 480,
+        "previous": 434,
+        "gated": 465,
+        "copy": 377,
+        "anchored": 392,
+        "point": 364,
+        "equal": 367,
+        "limited": 371,
+        "repair": 366,
+        "first": 369
+      },
+      "filled": {
+        "extract": 658,
+        "long": 665,
+        "previous": 608,
+        "gated": 634,
+        "copy": 653,
+        "anchored": 653,
+        "point": 653,
+        "equal": 653,
+        "limited": 653,
+        "repair": 653,
+        "first": 653
+      },
+      "turn": {
+        "extract": 1068,
+        "long": 1095,
+        "previous": 1032,
+        "gated": 1069,
+        "copy": 935,
+        "anchored": 944,
+        "point": 907,
+        "equal": 912,
+        "limited": 925,
+        "repair": 911,
+        "first": 905
+      },
+      "final": {
+        "extract": 518,
+        "long": 516,
+        "previous": 474,
+        "gated": 485,
+        "copy": 395,
+        "anchored": 410,
+        "point": 379,
+        "equal": 382,
+        "limited": 388,
+        "repair": 381,
+        "first": 376
+      },
+      "values": {
+        "extract": 1215,
+        "long": 1210,
+        "previous": 1137,
+        "gated": 1149,
+        "copy": 951,
+        "anchored": 948,
+        "point": 901,
+        "equal": 915,
+        "limited": 941,
+        "repair": 914,
+        "first": 905
+      },
+      "unit": {
+        "extract": 2029,
+        "long": 2072,
+        "previous": 1970,
+        "gated": 2027,
+        "copy": 1826,
+        "anchored": 1823,
+        "point": 1776,
+        "equal": 1790,
+        "limited": 1816,
+        "repair": 1789,
+        "first": 1780
+      },
+      "call": {
+        "extract": 474,
+        "long": 476,
+        "previous": 445,
+        "gated": 458,
+        "copy": 377,
+        "anchored": 412,
+        "point": 372,
+        "equal": 374,
+        "limited": 374,
+        "repair": 374,
+        "first": 370
+      }
+    },
+    "arrival6": {
+      "counts": {
+        "fields": 1809,
+        "turns": 2095,
+        "slots": 5194,
+        "positive": 3245,
+        "gates": 1868,
+        "old_possible": 610,
+        "rescued": 9,
+        "missed": 274,
+        "added": 22,
+        "lost": 240
+      },
+      "n": 893,
+      "joint": {
+        "extract": 556,
+        "long": 560,
+        "previous": 563,
+        "gated": 569,
+        "copy": 368,
+        "anchored": 373,
+        "point": 343,
+        "equal": 346,
+        "limited": 368,
+        "repair": 345,
+        "first": 345
+      },
+      "filled": {
+        "extract": 729,
+        "long": 718,
+        "previous": 722,
+        "gated": 735,
+        "copy": 769,
+        "anchored": 769,
+        "point": 769,
+        "equal": 769,
+        "limited": 769,
+        "repair": 769,
+        "first": 769
+      },
+      "turn": {
+        "extract": 1368,
+        "long": 1369,
+        "previous": 1355,
+        "gated": 1380,
+        "copy": 1109,
+        "anchored": 1079,
+        "point": 1073,
+        "equal": 1078,
+        "limited": 1112,
+        "repair": 1077,
+        "first": 1075
+      },
+      "final": {
+        "extract": 584,
+        "long": 573,
+        "previous": 576,
+        "gated": 576,
+        "copy": 371,
+        "anchored": 373,
+        "point": 344,
+        "equal": 348,
+        "limited": 371,
+        "repair": 347,
+        "first": 346
+      },
+      "values": {
+        "extract": 2181,
+        "long": 2168,
+        "previous": 2134,
+        "gated": 2118,
+        "copy": 1566,
+        "anchored": 1254,
+        "point": 1480,
+        "equal": 1486,
+        "limited": 1580,
+        "repair": 1486,
+        "first": 1428
+      },
+      "unit": {
+        "extract": 4016,
+        "long": 4041,
+        "previous": 3984,
+        "gated": 4039,
+        "copy": 3468,
+        "anchored": 3156,
+        "point": 3382,
+        "equal": 3388,
+        "limited": 3482,
+        "repair": 3388,
+        "first": 3330
+      },
+      "call": {
+        "extract": 344,
+        "long": 342,
+        "previous": 341,
+        "gated": 342,
+        "copy": 312,
+        "anchored": 371,
+        "point": 322,
+        "equal": 324,
+        "limited": 313,
+        "repair": 324,
+        "first": 324
+      }
+    },
+    "dev0": {
+      "counts": {
+        "fields": 395,
+        "turns": 377,
+        "slots": 1271,
+        "positive": 882,
+        "gates": 451,
+        "old_possible": 10,
+        "rescued": 1,
+        "missed": 8,
+        "added": 1,
+        "lost": 6
+      },
+      "n": 120,
+      "joint": {
+        "extract": 7,
+        "long": 8,
+        "previous": 8,
+        "gated": 3,
+        "copy": 3,
+        "anchored": 3,
+        "point": 3,
+        "equal": 3,
+        "limited": 3,
+        "repair": 3,
+        "first": 3
+      },
+      "filled": {
+        "extract": 26,
+        "long": 37,
+        "previous": 37,
+        "gated": 25,
+        "copy": 65,
+        "anchored": 65,
+        "point": 65,
+        "equal": 65,
+        "limited": 65,
+        "repair": 65,
+        "first": 65
+      },
+      "turn": {
+        "extract": 80,
+        "long": 92,
+        "previous": 92,
+        "gated": 85,
+        "copy": 76,
+        "anchored": 75,
+        "point": 76,
+        "equal": 76,
+        "limited": 76,
+        "repair": 76,
+        "first": 76
+      },
+      "final": {
+        "extract": 8,
+        "long": 8,
+        "previous": 8,
+        "gated": 3,
+        "copy": 3,
+        "anchored": 3,
+        "point": 3,
+        "equal": 3,
+        "limited": 3,
+        "repair": 3,
+        "first": 3
+      },
+      "values": {
+        "extract": 426,
+        "long": 445,
+        "previous": 435,
+        "gated": 424,
+        "copy": 345,
+        "anchored": 315,
+        "point": 336,
+        "equal": 347,
+        "limited": 342,
+        "repair": 347,
+        "first": 335
+      },
+      "unit": {
+        "extract": 767,
+        "long": 812,
+        "previous": 802,
+        "gated": 798,
+        "copy": 697,
+        "anchored": 667,
+        "point": 688,
+        "equal": 699,
+        "limited": 694,
+        "repair": 699,
+        "first": 687
+      },
+      "call": {
+        "extract": 5,
+        "long": 5,
+        "previous": 5,
+        "gated": 4,
+        "copy": 3,
+        "anchored": 4,
+        "point": 4,
+        "equal": 4,
+        "limited": 3,
+        "repair": 4,
+        "first": 3
+      }
+    },
+    "last0": {
+      "counts": {
+        "fields": 395,
+        "turns": 377,
+        "slots": 1271,
+        "positive": 882,
+        "gates": 451,
+        "old_possible": 10,
+        "rescued": 1,
+        "missed": 8,
+        "added": 1,
+        "lost": 3
+      },
+      "n": 120,
+      "joint": {
+        "extract": 7,
+        "long": 8,
+        "previous": 5,
+        "gated": 3,
+        "copy": 3,
+        "anchored": 3,
+        "point": 3,
+        "equal": 3,
+        "limited": 3,
+        "repair": 3,
+        "first": 3
+      },
+      "filled": {
+        "extract": 26,
+        "long": 37,
+        "previous": 31,
+        "gated": 25,
+        "copy": 65,
+        "anchored": 65,
+        "point": 65,
+        "equal": 65,
+        "limited": 65,
+        "repair": 65,
+        "first": 65
+      },
+      "turn": {
+        "extract": 80,
+        "long": 92,
+        "previous": 88,
+        "gated": 85,
+        "copy": 75,
+        "anchored": 77,
+        "point": 75,
+        "equal": 75,
+        "limited": 75,
+        "repair": 75,
+        "first": 75
+      },
+      "final": {
+        "extract": 8,
+        "long": 8,
+        "previous": 5,
+        "gated": 3,
+        "copy": 3,
+        "anchored": 3,
+        "point": 3,
+        "equal": 3,
+        "limited": 3,
+        "repair": 3,
+        "first": 3
+      },
+      "values": {
+        "extract": 426,
+        "long": 445,
+        "previous": 431,
+        "gated": 424,
+        "copy": 351,
+        "anchored": 316,
+        "point": 337,
+        "equal": 340,
+        "limited": 341,
+        "repair": 340,
+        "first": 320
+      },
+      "unit": {
+        "extract": 767,
+        "long": 812,
+        "previous": 792,
+        "gated": 798,
+        "copy": 703,
+        "anchored": 668,
+        "point": 689,
+        "equal": 692,
+        "limited": 693,
+        "repair": 692,
+        "first": 672
+      },
+      "call": {
+        "extract": 5,
+        "long": 5,
+        "previous": 4,
+        "gated": 4,
+        "copy": 3,
+        "anchored": 3,
+        "point": 3,
+        "equal": 3,
+        "limited": 3,
+        "repair": 3,
+        "first": 3
+      }
+    },
+    "dev1": {
+      "counts": {
+        "fields": 433,
+        "turns": 416,
+        "slots": 1306,
+        "positive": 837,
+        "gates": 469,
+        "old_possible": 79,
+        "rescued": 3,
+        "missed": 38,
+        "added": 5,
+        "lost": 25
+      },
+      "n": 160,
+      "joint": {
+        "extract": 44,
+        "long": 71,
+        "previous": 64,
+        "gated": 72,
+        "copy": 49,
+        "anchored": 42,
+        "point": 44,
+        "equal": 44,
+        "limited": 48,
+        "repair": 44,
+        "first": 44
+      },
+      "filled": {
+        "extract": 72,
+        "long": 99,
+        "previous": 95,
+        "gated": 108,
+        "copy": 122,
+        "anchored": 122,
+        "point": 122,
+        "equal": 122,
+        "limited": 122,
+        "repair": 122,
+        "first": 122
+      },
+      "turn": {
+        "extract": 157,
+        "long": 207,
+        "previous": 198,
+        "gated": 213,
+        "copy": 170,
+        "anchored": 159,
+        "point": 161,
+        "equal": 160,
+        "limited": 169,
+        "repair": 160,
+        "first": 159
+      },
+      "final": {
+        "extract": 64,
+        "long": 76,
+        "previous": 70,
+        "gated": 72,
+        "copy": 50,
+        "anchored": 43,
+        "point": 44,
+        "equal": 44,
+        "limited": 49,
+        "repair": 44,
+        "first": 44
+      },
+      "values": {
+        "extract": 476,
+        "long": 517,
+        "previous": 515,
+        "gated": 523,
+        "copy": 408,
+        "anchored": 337,
+        "point": 399,
+        "equal": 393,
+        "limited": 407,
+        "repair": 393,
+        "first": 385
+      },
+      "unit": {
+        "extract": 854,
+        "long": 947,
+        "previous": 945,
+        "gated": 976,
+        "copy": 856,
+        "anchored": 785,
+        "point": 847,
+        "equal": 841,
+        "limited": 855,
+        "repair": 841,
+        "first": 833
+      },
+      "call": {
+        "extract": 37,
+        "long": 37,
+        "previous": 37,
+        "gated": 37,
+        "copy": 30,
+        "anchored": 36,
+        "point": 30,
+        "equal": 30,
+        "limited": 29,
+        "repair": 30,
+        "first": 30
+      }
+    },
+    "last1": {
+      "counts": {
+        "fields": 433,
+        "turns": 416,
+        "slots": 1306,
+        "positive": 837,
+        "gates": 469,
+        "old_possible": 79,
+        "rescued": 3,
+        "missed": 38,
+        "added": 5,
+        "lost": 26
+      },
+      "n": 160,
+      "joint": {
+        "extract": 44,
+        "long": 71,
+        "previous": 65,
+        "gated": 72,
+        "copy": 46,
+        "anchored": 45,
+        "point": 43,
+        "equal": 44,
+        "limited": 45,
+        "repair": 44,
+        "first": 44
+      },
+      "filled": {
+        "extract": 72,
+        "long": 99,
+        "previous": 93,
+        "gated": 108,
+        "copy": 122,
+        "anchored": 122,
+        "point": 122,
+        "equal": 122,
+        "limited": 122,
+        "repair": 122,
+        "first": 122
+      },
+      "turn": {
+        "extract": 157,
+        "long": 207,
+        "previous": 196,
+        "gated": 213,
+        "copy": 169,
+        "anchored": 158,
+        "point": 158,
+        "equal": 159,
+        "limited": 167,
+        "repair": 159,
+        "first": 159
+      },
+      "final": {
+        "extract": 64,
+        "long": 76,
+        "previous": 69,
+        "gated": 72,
+        "copy": 46,
+        "anchored": 45,
+        "point": 43,
+        "equal": 44,
+        "limited": 45,
+        "repair": 44,
+        "first": 44
+      },
+      "values": {
+        "extract": 476,
+        "long": 517,
+        "previous": 499,
+        "gated": 523,
+        "copy": 418,
+        "anchored": 314,
+        "point": 379,
+        "equal": 380,
+        "limited": 416,
+        "repair": 385,
+        "first": 382
+      },
+      "unit": {
+        "extract": 854,
+        "long": 947,
+        "previous": 920,
+        "gated": 976,
+        "copy": 866,
+        "anchored": 762,
+        "point": 827,
+        "equal": 828,
+        "limited": 864,
+        "repair": 833,
+        "first": 830
+      },
+      "call": {
+        "extract": 37,
+        "long": 37,
+        "previous": 37,
+        "gated": 37,
+        "copy": 30,
+        "anchored": 37,
+        "point": 30,
+        "equal": 30,
+        "limited": 29,
+        "repair": 30,
+        "first": 30
+      }
+    },
+    "dev2": {
+      "counts": {
+        "fields": 310,
+        "turns": 463,
+        "slots": 1042,
+        "positive": 756,
+        "gates": 344,
+        "old_possible": 100,
+        "rescued": 12,
+        "missed": 51,
+        "added": 14,
+        "lost": 44
+      },
+      "n": 160,
+      "joint": {
+        "extract": 83,
+        "long": 89,
+        "previous": 91,
+        "gated": 88,
+        "copy": 62,
+        "anchored": 66,
+        "point": 61,
+        "equal": 61,
+        "limited": 62,
+        "repair": 61,
+        "first": 60
+      },
+      "filled": {
+        "extract": 111,
+        "long": 126,
+        "previous": 126,
+        "gated": 120,
+        "copy": 129,
+        "anchored": 129,
+        "point": 129,
+        "equal": 129,
+        "limited": 129,
+        "repair": 129,
+        "first": 129
+      },
+      "turn": {
+        "extract": 257,
+        "long": 287,
+        "previous": 293,
+        "gated": 289,
+        "copy": 226,
+        "anchored": 238,
+        "point": 224,
+        "equal": 228,
+        "limited": 230,
+        "repair": 228,
+        "first": 214
+      },
+      "final": {
+        "extract": 92,
+        "long": 96,
+        "previous": 98,
+        "gated": 94,
+        "copy": 67,
+        "anchored": 70,
+        "point": 64,
+        "equal": 66,
+        "limited": 67,
+        "repair": 66,
+        "first": 62
+      },
+      "values": {
+        "extract": 524,
+        "long": 535,
+        "previous": 554,
+        "gated": 526,
+        "copy": 426,
+        "anchored": 428,
+        "point": 422,
+        "equal": 435,
+        "limited": 437,
+        "repair": 432,
+        "first": 398
+      },
+      "unit": {
+        "extract": 753,
+        "long": 810,
+        "previous": 826,
+        "gated": 801,
+        "copy": 699,
+        "anchored": 701,
+        "point": 695,
+        "equal": 708,
+        "limited": 710,
+        "repair": 705,
+        "first": 671
+      },
+      "call": {
+        "extract": 73,
+        "long": 75,
+        "previous": 75,
+        "gated": 75,
+        "copy": 68,
+        "anchored": 74,
+        "point": 70,
+        "equal": 71,
+        "limited": 68,
+        "repair": 71,
+        "first": 68
+      }
+    },
+    "last2": {
+      "counts": {
+        "fields": 310,
+        "turns": 463,
+        "slots": 1042,
+        "positive": 756,
+        "gates": 344,
+        "old_possible": 100,
+        "rescued": 13,
+        "missed": 52,
+        "added": 14,
+        "lost": 42
+      },
+      "n": 160,
+      "joint": {
+        "extract": 83,
+        "long": 89,
+        "previous": 89,
+        "gated": 88,
+        "copy": 59,
+        "anchored": 67,
+        "point": 60,
+        "equal": 61,
+        "limited": 58,
+        "repair": 61,
+        "first": 59
+      },
+      "filled": {
+        "extract": 111,
+        "long": 126,
+        "previous": 126,
+        "gated": 120,
+        "copy": 129,
+        "anchored": 129,
+        "point": 129,
+        "equal": 129,
+        "limited": 129,
+        "repair": 129,
+        "first": 129
+      },
+      "turn": {
+        "extract": 257,
+        "long": 287,
+        "previous": 292,
+        "gated": 289,
+        "copy": 217,
+        "anchored": 238,
+        "point": 218,
+        "equal": 223,
+        "limited": 215,
+        "repair": 223,
+        "first": 210
+      },
+      "final": {
+        "extract": 92,
+        "long": 96,
+        "previous": 97,
+        "gated": 94,
+        "copy": 63,
+        "anchored": 71,
+        "point": 63,
+        "equal": 65,
+        "limited": 62,
+        "repair": 65,
+        "first": 61
+      },
+      "values": {
+        "extract": 524,
+        "long": 535,
+        "previous": 561,
+        "gated": 526,
+        "copy": 418,
+        "anchored": 428,
+        "point": 401,
+        "equal": 419,
+        "limited": 413,
+        "repair": 419,
+        "first": 386
+      },
+      "unit": {
+        "extract": 753,
+        "long": 810,
+        "previous": 831,
+        "gated": 801,
+        "copy": 691,
+        "anchored": 701,
+        "point": 674,
+        "equal": 692,
+        "limited": 686,
+        "repair": 692,
+        "first": 659
+      },
+      "call": {
+        "extract": 73,
+        "long": 75,
+        "previous": 76,
+        "gated": 75,
+        "copy": 68,
+        "anchored": 75,
+        "point": 69,
+        "equal": 71,
+        "limited": 67,
+        "repair": 71,
+        "first": 67
+      }
+    },
+    "dev3": {
+      "counts": {
+        "fields": 201,
+        "turns": 255,
+        "slots": 442,
+        "positive": 261,
+        "gates": 197,
+        "old_possible": 69,
+        "rescued": 23,
+        "missed": 20,
+        "added": 25,
+        "lost": 18
+      },
+      "n": 120,
+      "joint": {
+        "extract": 51,
+        "long": 66,
+        "previous": 65,
+        "gated": 60,
+        "copy": 66,
+        "anchored": 76,
+        "point": 72,
+        "equal": 72,
+        "limited": 66,
+        "repair": 72,
+        "first": 70
+      },
+      "filled": {
+        "extract": 66,
+        "long": 73,
+        "previous": 71,
+        "gated": 68,
+        "copy": 111,
+        "anchored": 111,
+        "point": 111,
+        "equal": 111,
+        "limited": 111,
+        "repair": 111,
+        "first": 111
+      },
+      "turn": {
+        "extract": 148,
+        "long": 167,
+        "previous": 167,
+        "gated": 163,
+        "copy": 184,
+        "anchored": 195,
+        "point": 189,
+        "equal": 189,
+        "limited": 184,
+        "repair": 189,
+        "first": 186
+      },
+      "final": {
+        "extract": 56,
+        "long": 67,
+        "previous": 68,
+        "gated": 61,
+        "copy": 67,
+        "anchored": 77,
+        "point": 73,
+        "equal": 73,
+        "limited": 67,
+        "repair": 73,
+        "first": 70
+      },
+      "values": {
+        "extract": 125,
+        "long": 137,
+        "previous": 136,
+        "gated": 131,
+        "copy": 179,
+        "anchored": 193,
+        "point": 186,
+        "equal": 186,
+        "limited": 179,
+        "repair": 186,
+        "first": 183
+      },
+      "unit": {
+        "extract": 295,
+        "long": 315,
+        "previous": 313,
+        "gated": 311,
+        "copy": 359,
+        "anchored": 373,
+        "point": 366,
+        "equal": 366,
+        "limited": 359,
+        "repair": 366,
+        "first": 363
+      },
+      "call": {
+        "extract": 42,
+        "long": 52,
+        "previous": 54,
+        "gated": 49,
+        "copy": 55,
+        "anchored": 66,
+        "point": 61,
+        "equal": 61,
+        "limited": 55,
+        "repair": 61,
+        "first": 57
+      }
+    },
+    "last3": {
+      "counts": {
+        "fields": 201,
+        "turns": 255,
+        "slots": 442,
+        "positive": 261,
+        "gates": 197,
+        "old_possible": 69,
+        "rescued": 23,
+        "missed": 19,
+        "added": 24,
+        "lost": 17
+      },
+      "n": 120,
+      "joint": {
+        "extract": 51,
+        "long": 66,
+        "previous": 66,
+        "gated": 60,
+        "copy": 67,
+        "anchored": 79,
+        "point": 73,
+        "equal": 73,
+        "limited": 67,
+        "repair": 73,
+        "first": 71
+      },
+      "filled": {
+        "extract": 66,
+        "long": 73,
+        "previous": 72,
+        "gated": 68,
+        "copy": 111,
+        "anchored": 111,
+        "point": 111,
+        "equal": 111,
+        "limited": 111,
+        "repair": 111,
+        "first": 111
+      },
+      "turn": {
+        "extract": 148,
+        "long": 167,
+        "previous": 168,
+        "gated": 163,
+        "copy": 184,
+        "anchored": 199,
+        "point": 191,
+        "equal": 191,
+        "limited": 184,
+        "repair": 191,
+        "first": 188
+      },
+      "final": {
+        "extract": 56,
+        "long": 67,
+        "previous": 68,
+        "gated": 61,
+        "copy": 68,
+        "anchored": 80,
+        "point": 74,
+        "equal": 74,
+        "limited": 68,
+        "repair": 74,
+        "first": 71
+      },
+      "values": {
+        "extract": 125,
+        "long": 137,
+        "previous": 136,
+        "gated": 131,
+        "copy": 178,
+        "anchored": 198,
+        "point": 187,
+        "equal": 187,
+        "limited": 178,
+        "repair": 187,
+        "first": 184
+      },
+      "unit": {
+        "extract": 295,
+        "long": 315,
+        "previous": 314,
+        "gated": 311,
+        "copy": 358,
+        "anchored": 378,
+        "point": 367,
+        "equal": 367,
+        "limited": 358,
+        "repair": 367,
+        "first": 364
+      },
+      "call": {
+        "extract": 42,
+        "long": 52,
+        "previous": 54,
+        "gated": 49,
+        "copy": 56,
+        "anchored": 68,
+        "point": 62,
+        "equal": 62,
+        "limited": 56,
+        "repair": 62,
+        "first": 58
+      }
+    },
+    "dev4": {
+      "counts": {
+        "fields": 404,
+        "turns": 394,
+        "slots": 1123,
+        "positive": 726,
+        "gates": 408,
+        "old_possible": 75,
+        "rescued": 7,
+        "missed": 45,
+        "added": 10,
+        "lost": 37
+      },
+      "n": 160,
+      "joint": {
+        "extract": 46,
+        "long": 61,
+        "previous": 64,
+        "gated": 63,
+        "copy": 41,
+        "anchored": 30,
+        "point": 37,
+        "equal": 37,
+        "limited": 42,
+        "repair": 37,
+        "first": 38
+      },
+      "filled": {
+        "extract": 81,
+        "long": 91,
+        "previous": 94,
+        "gated": 107,
+        "copy": 127,
+        "anchored": 127,
+        "point": 127,
+        "equal": 127,
+        "limited": 127,
+        "repair": 127,
+        "first": 127
+      },
+      "turn": {
+        "extract": 179,
+        "long": 221,
+        "previous": 221,
+        "gated": 224,
+        "copy": 182,
+        "anchored": 157,
+        "point": 170,
+        "equal": 170,
+        "limited": 183,
+        "repair": 170,
+        "first": 165
+      },
+      "final": {
+        "extract": 56,
+        "long": 67,
+        "previous": 70,
+        "gated": 65,
+        "copy": 44,
+        "anchored": 30,
+        "point": 38,
+        "equal": 38,
+        "limited": 45,
+        "repair": 38,
+        "first": 38
+      },
+      "values": {
+        "extract": 424,
+        "long": 504,
+        "previous": 510,
+        "gated": 503,
+        "copy": 429,
+        "anchored": 329,
+        "point": 384,
+        "equal": 376,
+        "limited": 428,
+        "repair": 376,
+        "first": 361
+      },
+      "unit": {
+        "extract": 739,
+        "long": 880,
+        "previous": 880,
+        "gated": 890,
+        "copy": 815,
+        "anchored": 715,
+        "point": 770,
+        "equal": 762,
+        "limited": 814,
+        "repair": 762,
+        "first": 747
+      },
+      "call": {
+        "extract": 7,
+        "long": 10,
+        "previous": 9,
+        "gated": 10,
+        "copy": 5,
+        "anchored": 8,
+        "point": 5,
+        "equal": 5,
+        "limited": 5,
+        "repair": 5,
+        "first": 5
+      }
+    },
+    "last4": {
+      "counts": {
+        "fields": 404,
+        "turns": 394,
+        "slots": 1123,
+        "positive": 726,
+        "gates": 408,
+        "old_possible": 75,
+        "rescued": 7,
+        "missed": 45,
+        "added": 11,
+        "lost": 36
+      },
+      "n": 160,
+      "joint": {
+        "extract": 46,
+        "long": 61,
+        "previous": 62,
+        "gated": 63,
+        "copy": 41,
+        "anchored": 30,
+        "point": 37,
+        "equal": 37,
+        "limited": 41,
+        "repair": 37,
+        "first": 38
+      },
+      "filled": {
+        "extract": 81,
+        "long": 91,
+        "previous": 92,
+        "gated": 107,
+        "copy": 127,
+        "anchored": 127,
+        "point": 127,
+        "equal": 127,
+        "limited": 127,
+        "repair": 127,
+        "first": 127
+      },
+      "turn": {
+        "extract": 179,
+        "long": 221,
+        "previous": 219,
+        "gated": 224,
+        "copy": 179,
+        "anchored": 158,
+        "point": 168,
+        "equal": 169,
+        "limited": 180,
+        "repair": 169,
+        "first": 165
+      },
+      "final": {
+        "extract": 56,
+        "long": 67,
+        "previous": 69,
+        "gated": 65,
+        "copy": 44,
+        "anchored": 30,
+        "point": 38,
+        "equal": 38,
+        "limited": 44,
+        "repair": 38,
+        "first": 38
+      },
+      "values": {
+        "extract": 424,
+        "long": 504,
+        "previous": 507,
+        "gated": 503,
+        "copy": 407,
+        "anchored": 330,
+        "point": 377,
+        "equal": 376,
+        "limited": 412,
+        "repair": 376,
+        "first": 361
+      },
+      "unit": {
+        "extract": 739,
+        "long": 880,
+        "previous": 876,
+        "gated": 890,
+        "copy": 793,
+        "anchored": 716,
+        "point": 763,
+        "equal": 762,
+        "limited": 798,
+        "repair": 762,
+        "first": 747
+      },
+      "call": {
+        "extract": 7,
+        "long": 10,
+        "previous": 9,
+        "gated": 10,
+        "copy": 5,
+        "anchored": 8,
+        "point": 5,
+        "equal": 5,
+        "limited": 5,
+        "repair": 5,
+        "first": 5
+      }
+    },
+    "dev5": {
+      "counts": {
+        "fields": 238,
+        "turns": 332,
+        "slots": 576,
+        "positive": 397,
+        "gates": 239,
+        "old_possible": 116,
+        "rescued": 2,
+        "missed": 47,
+        "added": 8,
+        "lost": 43
+      },
+      "n": 160,
+      "joint": {
+        "extract": 105,
+        "long": 107,
+        "previous": 106,
+        "gated": 103,
+        "copy": 73,
+        "anchored": 78,
+        "point": 70,
+        "equal": 71,
+        "limited": 72,
+        "repair": 71,
+        "first": 72
+      },
+      "filled": {
+        "extract": 138,
+        "long": 138,
+        "previous": 135,
+        "gated": 129,
+        "copy": 129,
+        "anchored": 129,
+        "point": 129,
+        "equal": 129,
+        "limited": 129,
+        "repair": 129,
+        "first": 129
+      },
+      "turn": {
+        "extract": 231,
+        "long": 235,
+        "previous": 233,
+        "gated": 227,
+        "copy": 187,
+        "anchored": 192,
+        "point": 178,
+        "equal": 181,
+        "limited": 185,
+        "repair": 181,
+        "first": 177
+      },
+      "final": {
+        "extract": 113,
+        "long": 112,
+        "previous": 113,
+        "gated": 106,
+        "copy": 77,
+        "anchored": 81,
+        "point": 74,
+        "equal": 75,
+        "limited": 76,
+        "repair": 75,
+        "first": 73
+      },
+      "values": {
+        "extract": 284,
+        "long": 288,
+        "previous": 283,
+        "gated": 263,
+        "copy": 209,
+        "anchored": 212,
+        "point": 198,
+        "equal": 202,
+        "limited": 206,
+        "repair": 202,
+        "first": 190
+      },
+      "unit": {
+        "extract": 447,
+        "long": 459,
+        "previous": 451,
+        "gated": 436,
+        "copy": 382,
+        "anchored": 385,
+        "point": 371,
+        "equal": 375,
+        "limited": 379,
+        "repair": 375,
+        "first": 363
+      },
+      "call": {
+        "extract": 100,
+        "long": 100,
+        "previous": 98,
+        "gated": 94,
+        "copy": 71,
+        "anchored": 73,
+        "point": 68,
+        "equal": 68,
+        "limited": 70,
+        "repair": 68,
+        "first": 67
+      }
+    },
+    "last5": {
+      "counts": {
+        "fields": 238,
+        "turns": 332,
+        "slots": 576,
+        "positive": 397,
+        "gates": 239,
+        "old_possible": 116,
+        "rescued": 2,
+        "missed": 47,
+        "added": 8,
+        "lost": 43
+      },
+      "n": 160,
+      "joint": {
+        "extract": 105,
+        "long": 107,
+        "previous": 106,
+        "gated": 103,
+        "copy": 72,
+        "anchored": 79,
+        "point": 70,
+        "equal": 71,
+        "limited": 72,
+        "repair": 71,
+        "first": 72
+      },
+      "filled": {
+        "extract": 138,
+        "long": 138,
+        "previous": 135,
+        "gated": 129,
+        "copy": 129,
+        "anchored": 129,
+        "point": 129,
+        "equal": 129,
+        "limited": 129,
+        "repair": 129,
+        "first": 129
+      },
+      "turn": {
+        "extract": 231,
+        "long": 235,
+        "previous": 233,
+        "gated": 227,
+        "copy": 184,
+        "anchored": 193,
+        "point": 181,
+        "equal": 181,
+        "limited": 184,
+        "repair": 181,
+        "first": 177
+      },
+      "final": {
+        "extract": 113,
+        "long": 112,
+        "previous": 113,
+        "gated": 106,
+        "copy": 76,
+        "anchored": 82,
+        "point": 74,
+        "equal": 75,
+        "limited": 76,
+        "repair": 75,
+        "first": 73
+      },
+      "values": {
+        "extract": 284,
+        "long": 288,
+        "previous": 281,
+        "gated": 263,
+        "copy": 205,
+        "anchored": 213,
+        "point": 200,
+        "equal": 203,
+        "limited": 204,
+        "repair": 203,
+        "first": 191
+      },
+      "unit": {
+        "extract": 447,
+        "long": 459,
+        "previous": 449,
+        "gated": 436,
+        "copy": 378,
+        "anchored": 386,
+        "point": 373,
+        "equal": 376,
+        "limited": 377,
+        "repair": 376,
+        "first": 364
+      },
+      "call": {
+        "extract": 100,
+        "long": 100,
+        "previous": 98,
+        "gated": 94,
+        "copy": 70,
+        "anchored": 74,
+        "point": 67,
+        "equal": 68,
+        "limited": 70,
+        "repair": 68,
+        "first": 67
+      }
+    },
+    "dev6": {
+      "counts": {
+        "fields": 354,
+        "turns": 410,
+        "slots": 1139,
+        "positive": 727,
+        "gates": 377,
+        "old_possible": 103,
+        "rescued": 1,
+        "missed": 43,
+        "added": 3,
+        "lost": 36
+      },
+      "n": 160,
+      "joint": {
+        "extract": 93,
+        "long": 94,
+        "previous": 94,
+        "gated": 95,
+        "copy": 62,
+        "anchored": 67,
+        "point": 60,
+        "equal": 61,
+        "limited": 62,
+        "repair": 61,
+        "first": 62
+      },
+      "filled": {
+        "extract": 122,
+        "long": 122,
+        "previous": 123,
+        "gated": 124,
+        "copy": 133,
+        "anchored": 133,
+        "point": 133,
+        "equal": 133,
+        "limited": 133,
+        "repair": 133,
+        "first": 133
+      },
+      "turn": {
+        "extract": 240,
+        "long": 238,
+        "previous": 241,
+        "gated": 246,
+        "copy": 190,
+        "anchored": 188,
+        "point": 188,
+        "equal": 188,
+        "limited": 190,
+        "repair": 188,
+        "first": 188
+      },
+      "final": {
+        "extract": 98,
+        "long": 96,
+        "previous": 98,
+        "gated": 97,
+        "copy": 62,
+        "anchored": 67,
+        "point": 60,
+        "equal": 61,
+        "limited": 62,
+        "repair": 61,
+        "first": 62
+      },
+      "values": {
+        "extract": 450,
+        "long": 458,
+        "previous": 461,
+        "gated": 449,
+        "copy": 339,
+        "anchored": 277,
+        "point": 330,
+        "equal": 325,
+        "limited": 335,
+        "repair": 325,
+        "first": 309
+      },
+      "unit": {
+        "extract": 832,
+        "long": 855,
+        "previous": 849,
+        "gated": 851,
+        "copy": 733,
+        "anchored": 671,
+        "point": 724,
+        "equal": 719,
+        "limited": 729,
+        "repair": 719,
+        "first": 703
+      },
+      "call": {
+        "extract": 52,
+        "long": 52,
+        "previous": 52,
+        "gated": 52,
+        "copy": 46,
+        "anchored": 57,
+        "point": 46,
+        "equal": 47,
+        "limited": 46,
+        "repair": 47,
+        "first": 47
+      }
+    }
+  },
+  "usage": {
+    "final": {
+      "seconds": 45.457044104114175,
+      "tokens": 865764,
+      "units": 82024,
+      "readout": 0.5092431120574474,
+      "n": 6899
+    },
+    "history": {
+      "seconds": 237.9032253185287,
+      "tokens": 4503756,
+      "units": 435947,
+      "readout": 2.2108417889103293,
+      "n": 35849
+    }
+  },
+  "cost": {
+    "parts": [
+      {
+        "name": "arrival0",
+        "n": 6296,
+        "tokens": 807328,
+        "units": 78431,
+        "seconds": 42.159069979563355,
+        "readout": 0.004968948662281036
+      },
+      {
+        "name": "dev0",
+        "n": 1271,
+        "tokens": 162538,
+        "units": 15425,
+        "seconds": 8.456987079232931,
+        "readout": 0.09490748587995768
+      },
+      {
+        "name": "arrival1",
+        "n": 7765,
+        "tokens": 999511,
+        "units": 101688,
+        "seconds": 52.813492668792605,
+        "readout": 0.6578333526849747
+      },
+      {
+        "name": "dev1",
+        "n": 1306,
+        "tokens": 167175,
+        "units": 16990,
+        "seconds": 8.766340423375368,
+        "readout": 0.10979035589843988
+      },
+      {
+        "name": "arrival2",
+        "n": 4454,
+        "tokens": 561889,
+        "units": 49969,
+        "seconds": 29.752366011030972,
+        "readout": 0.2997360685840249
+      },
+      {
+        "name": "dev2",
+        "n": 1042,
+        "tokens": 130808,
+        "units": 11405,
+        "seconds": 6.937152695842087,
+        "readout": 0.06682282127439976
+      },
+      {
+        "name": "arrival3",
+        "n": 2629,
+        "tokens": 305361,
+        "units": 26970,
+        "seconds": 16.4491306534037,
+        "readout": 0.15168852172791958
+      },
+      {
+        "name": "dev3",
+        "n": 442,
+        "tokens": 49860,
+        "units": 4023,
+        "seconds": 2.689988138154149,
+        "readout": 0.022711760364472866
+      },
+      {
+        "name": "arrival4",
+        "n": 6914,
+        "tokens": 848771,
+        "units": 80222,
+        "seconds": 45.112046676687896,
+        "readout": 0.47506178729236126
+      },
+      {
+        "name": "dev4",
+        "n": 1123,
+        "tokens": 140104,
+        "units": 13535,
+        "seconds": 7.398998728021979,
+        "readout": 0.08257881458848715
+      },
+      {
+        "name": "arrival5",
+        "n": 2597,
+        "tokens": 310618,
+        "units": 29865,
+        "seconds": 16.605286676436663,
+        "readout": 0.1822298988699913
+      },
+      {
+        "name": "dev5",
+        "n": 576,
+        "tokens": 68989,
+        "units": 6359,
+        "seconds": 3.631129235960543,
+        "readout": 0.03692066390067339
+      },
+      {
+        "name": "arrival6",
+        "n": 5194,
+        "tokens": 670278,
+        "units": 68802,
+        "seconds": 35.01183265261352,
+        "readout": 0.4393232110887766
+      },
+      {
+        "name": "dev6",
+        "n": 1139,
+        "tokens": 146290,
+        "units": 14287,
+        "seconds": 7.650504277087748,
+        "readout": 0.09219463914632797
+      },
+      {
+        "name": "last0",
+        "n": 1271,
+        "tokens": 162538,
+        "units": 15425,
+        "seconds": 8.467988451942801,
+        "readout": 0.09448892716318369
+      },
+      {
+        "name": "last1",
+        "n": 1306,
+        "tokens": 167175,
+        "units": 16990,
+        "seconds": 8.710773819126189,
+        "readout": 0.10855147708207369
+      },
+      {
+        "name": "last2",
+        "n": 1042,
+        "tokens": 130808,
+        "units": 11405,
+        "seconds": 6.8918799282982945,
+        "readout": 0.06565934792160988
+      },
+      {
+        "name": "last3",
+        "n": 442,
+        "tokens": 49860,
+        "units": 4023,
+        "seconds": 2.6639265175908804,
+        "readout": 0.02189288567751646
+      },
+      {
+        "name": "last4",
+        "n": 1123,
+        "tokens": 140104,
+        "units": 13535,
+        "seconds": 7.381141437217593,
+        "readout": 0.08035395573824644
+      },
+      {
+        "name": "last5",
+        "n": 576,
+        "tokens": 68989,
+        "units": 6359,
+        "seconds": 3.6908296728506684,
+        "readout": 0.046101879328489304
+      }
+    ],
+    "updates": [
+      {
+        "fields": 1943,
+        "aligned": 750,
+        "echoes": 667,
+        "added": 83,
+        "multiple": 1,
+        "seconds": 2.3199909944087267
+      },
+      {
+        "fields": 2528,
+        "aligned": 1024,
+        "echoes": 768,
+        "added": 256,
+        "multiple": 29,
+        "seconds": 3.1983225187286735
+      },
+      {
+        "fields": 1296,
+        "aligned": 889,
+        "echoes": 604,
+        "added": 285,
+        "multiple": 40,
+        "seconds": 1.4599621901288629
+      },
+      {
+        "fields": 1215,
+        "aligned": 947,
+        "echoes": 573,
+        "added": 374,
+        "multiple": 12,
+        "seconds": 0.9834460578858852
+      },
+      {
+        "fields": 2394,
+        "aligned": 1040,
+        "echoes": 757,
+        "added": 283,
+        "multiple": 7,
+        "seconds": 2.451138289645314
+      },
+      {
+        "fields": 1166,
+        "aligned": 859,
+        "echoes": 776,
+        "added": 83,
+        "multiple": 11,
+        "seconds": 1.029143844731152
+      },
+      {
+        "fields": 1809,
+        "aligned": 901,
+        "echoes": 727,
+        "added": 174,
+        "multiple": 3,
+        "seconds": 2.2208000980317593
+      }
+    ],
+    "moment_bytes": 67551232,
+    "seconds": 368.34118530899286,
+    "peak": 53632725504
+  }
+}

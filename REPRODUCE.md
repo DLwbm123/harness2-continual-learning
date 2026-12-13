@@ -413,3 +413,7 @@ python3 phase55/measure.py
 ## 第 91 阶段的让跨版本证据解除修订保护
 
 先执行 `python3 phase91/material.py`，使用现有第 69 阶段的训练输入和第 87 阶段的重排器。在本系列中设置 SERIES_DEADLINE 且第 79 阶段不能开始。只给运行侧本阶段的 inputs.json、experiment.py、plan91.py、admission.py。沿用第 90 阶段和更早的依赖。预估 190 MB、准备起两小时上限。`python3 phase91/check.py` 使用 CPU 张量检验不平衡计数和读出。成功退出后运行 `python3 phase91/assess.py`，公开数字直接运行 `python3 phase91/assess.py replay`。
+
+## 第 92 阶段的把遗漏的值写回训练目标
+
+保留服务器第 83 阶段历史输入与本次运行生成的私有决策位置，在模型端放置本阶段的 experiment.py 和 program92.py。沿用第 83 阶段实现依赖。只在交付历史一组后读取这组过去的提议和调用值。预估 130 MB，启动起至多 75 分钟。用 `python3 phase92/check.py` 验证合成例子。仅在完整退出后，评分端结合第 83 阶段位置与本地保留的参数和状态运行 `python3 phase92/assess.py`。私有结果含字符位置，不得公开。`python3 phase92/assess.py replay` 只需各阶段的匿名记录及代码。[衍生记录许可](phase92/recorded/NOTICE.md)。
