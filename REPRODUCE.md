@@ -409,3 +409,7 @@ python3 phase55/measure.py
 ## 第 89 阶段的字段释义与同轮调整
 
 把 experiment.py、temporary.py 和 design89.py 放在模型端，使用原第 71 阶段的输入及第 78 阶段代码和依赖。没有使用结构化追问标注。单卡最多四小时，预估 200 MB。成功退出后将数字记录置于 runs/phase89。运行 `python3 phase89/assess.py` 复核每次回查与交付，公开复核仅需 `python3 phase89/assess.py replay` 和先前的匿名参考。参见[数字记录许可](phase89/recorded/NOTICE.md)。
+
+## 第 91 阶段的让跨版本证据解除修订保护
+
+先执行 `python3 phase91/material.py`，使用现有第 69 阶段的训练输入和第 87 阶段的重排器。在本系列中设置 SERIES_DEADLINE 且第 79 阶段不能开始。只给运行侧本阶段的 inputs.json、experiment.py、plan91.py、admission.py。沿用第 90 阶段和更早的依赖。预估 190 MB、准备起两小时上限。`python3 phase91/check.py` 使用 CPU 张量检验不平衡计数和读出。成功退出后运行 `python3 phase91/assess.py`，公开数字直接运行 `python3 phase91/assess.py replay`。
