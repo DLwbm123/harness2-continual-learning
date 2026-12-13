@@ -427,3 +427,11 @@ python3 phase55/measure.py
 本阶段在第 93 阶段结束后执行，方法与判据在未读取官方测试前已由 [26c9f3b](https://github.com/DLwbm123/harness2-continual-learning/commit/26c9f3b98afbb0d759a9c6446db1aed6d8e757db) 和 [4947f2a](https://github.com/DLwbm123/harness2-continual-learning/commit/4947f2a1a051fc0f5dbd2d3452c5aff809a11719) 锁定。公开记录可只用 Python 标准库从项目根目录运行 `python3 phase79/assess.py replay` 和 `python3 phase79/tables.py` 核对所有判断、名单和分组表。不必重新获取测试文本。
 
 完整复现需要第 77 阶段的依赖和训练分区的冻结表示。保留第 58、69 阶段的数据准备目录。在准备端设置 HTTPS_PROXY，令 NO_PROXY、no_proxy 为空。用有 PyArrow 的 Python 执行 `python3 phase79/holdout.py` 准备两套官方测试分区。仅将 inputs.json、experiment.py、confirm.py 和 plan79.py 发到运行端。reference.json 留在评分侧，测试材料不参与学习。从首次获取起计最多八小时，预计服务器新增 400 MB。所有运行成功退出后才将数字决策 decisions.jsonl 和计时文件 complete.json 放到准备端的 runs/phase79，与参考文件一起用 `python3 phase79/assess.py` 一次性合并。公开识别标签和预测均为去除原文后重新编号或重排的数字记录，见[来源和许可](BENCHMARKS.md)。
+
+## 第 94、95 阶段的双向选择和一次性撤去长视图
+
+两阶段[事先登记](https://github.com/DLwbm123/harness2-continual-learning/commit/c7ba885c984ec617569c232c8a138b93065a0763)及[冻结运行代码](https://github.com/DLwbm123/harness2-continual-learning/commit/14f16c44eba116d8fdd0b2c5af5077bde6791d1b)均在第 79 阶段评分前。两者只使用训练历史。第 79 阶段的任何文件都不作输入。公开复核依次执行 `python3 phase94/assess.py replay` 和 `python3 phase95/assess.py replay`，只需要 Python 标准库，依赖第 64、69、94 阶段的公开数字记录。分别运行 `python3 phase94/tables94.py 94` 和 `python3 phase94/tables94.py 95` 重建两组明细。带 PyTorch 的 CPU 环境用 `python3 phase94/check.py` 测试改变当前回执、全部拒绝、全部采用和两种日志的对应。
+
+完整运行采用第 85 阶段的模型环境。第 94 阶段复用第 60、64 和 69 阶段在原始历史顺序保留的长短表示。准备端用 `python3 phase94/material94.py`，只给模型端传入当次 inputs.json、experiment.py、plan94.py、loop94.py。第 95 阶段沿用第 94 阶段的脚本依赖，改用第 58 和 69 阶段原始训练输入进行实际推理。此次规模按最初的系列截止时间确定。独立复现时用 `python3 phase94/material94.py 95 full` 产生四个种子，或用 `python3 phase94/material94.py 95 one` 产生一对，按第 95 阶段公开记录 cost.seeds 选相同规模。只传本阶段的 inputs.json 和 experiment.py，各自的计时上限为 45、60 分钟，预估各 200 MB。
+
+每阶段完全退出后，分别将 decisions.jsonl 与 complete.json 从模型端放进对应的 runs/phaseNN 中。按编号先后用 `python3 phase94/assess.py` 和 `python3 phase95/assess.py` 评分。两阶段的每行依次为种子、批号、问题号、各个方法的记录以及可选的交叉部署记录。方法次序取自 plan94.py 的 ARMS 或 ACTIVE。每个基础记录含短代号、已查长代号、两个分差、选长标志和交付。真实推理的非首批另有两个解析代号。第 2 批起，使用延迟信息的方法还记录从上批分组撤去长材料的短预测，主方法多记录只保留采用项的短预测。
