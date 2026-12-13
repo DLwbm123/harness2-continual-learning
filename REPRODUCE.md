@@ -449,3 +449,7 @@ python3 phase55/measure.py
 运行 `python3 audit/selection.py` 从第 94、95 阶段的公开记录重建两套实际名单，分别固定分差、固定名额和按请求对齐抽样次序。该脚本不重新训练模型。
 
 在第 94–97 阶段统计都存在时，安装 Matplotlib 和一种支持中文的字体，运行 `python3 audit/interventions.py` 可重绘四个阶段的配对差和区间。
+
+## 第 100 阶段的材料一致与分歧
+
+使用 `python3 phase100/assess.py replay` 和 `python3 phase100/tables100.py` 在第 94 阶段的公开轨迹上复核分组和全部端点。完整运行还需第 94 阶段的 inputs.json、decisions.jsonl 和原有长短冻结表示。向运行端发送本阶段的 experiment.py、ablate100.py 和 plan100.py，不生成新表或新请求。使用单卡控制器，预计额外 70 MB，自准备计最多 6 分钟。执行完成后将 decisions.jsonl、complete.json 放入 runs/phase100，执行 `python3 phase100/assess.py`。公开记录由种子、批号、原位置及 plan100.py 中六种写入条件的短预测组成。含 PyTorch 的 CPU 环境可运行 `python3 phase100/check100.py` 检查一次性干预同第 94 阶段的端点一致。
