@@ -401,3 +401,7 @@ python3 phase55/measure.py
 ## 第 85 阶段的预算分配与实际交付的分离
 
 运行 `python3 phase85/material.py` 按训练历史重建八种反馈流。只把 inputs.json 与本轮的 experiment.py、plan85.py 传入，复用第 80 阶段代码及其依赖。各自独立查阅，只有在相同查阅路径且不影响参数时才共享不同答复政策的调用。六小时，从准备起计，预估 240 MB。模型端成功退出后 `python3 phase85/assess.py` 重新计算每个时点的门槛权重及真实选择。公开文件仅需 `python3 phase85/assess.py replay`。
+
+## 第 88 阶段的批内隐藏切换
+
+在本地用 `python3 phase88/material88.py` 生成只有前十四批回执的历史及四种用户次序。模型侧放本轮 inputs.json、experiment.py、plan88.py、switch88.py，沿用第 84 阶段的单组流张量及第 86 阶段程序。后七批的原张量不用于交付。另重跑全部整模型原始到达和第一个重排的四组核对。四小时，从准备起计，预估 180 MB。数字记录放回 runs/phase88，运行 `python3 phase88/assess.py`，公开数据复核可用 `python3 phase88/assess.py replay`，依赖第 86 阶段公开记录。
