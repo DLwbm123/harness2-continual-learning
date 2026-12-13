@@ -1,0 +1,46 @@
+{
+ "validation": [
+  {
+   "single": 147,
+   "eligible": 138,
+   "unique": 137
+  },
+  {
+   "single": 122,
+   "eligible": 116,
+   "unique": 116
+  },
+  {
+   "single": 845,
+   "eligible": 806,
+   "unique": 801
+  },
+  {
+   "single": 179,
+   "eligible": 171,
+   "unique": 163
+  }
+ ],
+ "train": [
+  {
+   "single": 9238,
+   "eligible": 8700,
+   "unique": 7174
+  },
+  {
+   "single": 5981,
+   "eligible": 5617,
+   "unique": 4456
+  },
+  {
+   "single": 5733,
+   "eligible": 5425,
+   "unique": 5102
+  },
+  {
+   "single": 9415,
+   "eligible": 8889,
+   "unique": 6410
+  }
+ ]
+}
