@@ -385,3 +385,7 @@ python3 phase55/measure.py
 ## 第 81 阶段的共享与隔离前缀
 
 放置 experiment.py、cached81.py、schedule81.py，复用第 80 阶段的输入与依赖。vLLM 0.10.2 开启前缀缓存，核对每个请求的缓存盐策略、预填充请求号、后缀词元、位置和命中计数。重置后从同一空起点开始。四小时，预估 200 MB。运行结果置于 runs/phase81，执行 `python3 phase81/assess.py` 或仅从公开文件复核时运行 `python3 phase81/assess.py replay`。
+
+## 第 90 阶段的小组接管和修订支持
+
+用本阶段 experiment.py、rules90.py、transfer90.py 读取第 87 阶段的目录和训练流。不处理开发探针，不使用任何旧评分。重跑冻结模型，按同样的长期地址更新历史。需保留第 87 阶段依赖。六小时、预估 220 MB。结束后运行 `python3 phase90/assess.py` 评分，已有公开数据用 `python3 phase90/assess.py replay`，依赖第 87 阶段的匿名记录。
