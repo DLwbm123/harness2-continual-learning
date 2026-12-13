@@ -397,3 +397,7 @@ python3 phase55/measure.py
 ## 第 83 阶段的自由提取和调用值反馈
 
 需保留第 71 阶段原训练分区的本地缓存及原有输入和参考。用 `python3 phase83/material.py` 在评分侧重建对话行对应关系，将不含逐轮用户状态及开发反馈的 inputs.json 与 experiment.py、backward.py、plan83.py 交付到模型端。复用第 66、71、78 阶段实现及其依赖。六小时，自制备开始计，预估 240 MB。生成的私有临时决策文件含原文位置，仅放入 runs/phase83。`python3 phase83/assess.py` 在本地按对话编号、去掉位置和所有文本，合并参考状态。`python3 phase83/assess.py replay` 只复核匿名数字。衍生记录按 [CC BY-SA 4.0](phase83/recorded/NOTICE.md) 提供。
+
+## 第 85 阶段的预算分配与实际交付的分离
+
+运行 `python3 phase85/material.py` 按训练历史重建八种反馈流。只把 inputs.json 与本轮的 experiment.py、plan85.py 传入，复用第 80 阶段代码及其依赖。各自独立查阅，只有在相同查阅路径且不影响参数时才共享不同答复政策的调用。六小时，从准备起计，预估 240 MB。模型端成功退出后 `python3 phase85/assess.py` 重新计算每个时点的门槛权重及真实选择。公开文件仅需 `python3 phase85/assess.py replay`。
