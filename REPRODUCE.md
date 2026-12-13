@@ -405,3 +405,7 @@ python3 phase55/measure.py
 ## 第 88 阶段的批内隐藏切换
 
 在本地用 `python3 phase88/material88.py` 生成只有前十四批回执的历史及四种用户次序。模型侧放本轮 inputs.json、experiment.py、plan88.py、switch88.py，沿用第 84 阶段的单组流张量及第 86 阶段程序。后七批的原张量不用于交付。另重跑全部整模型原始到达和第一个重排的四组核对。四小时，从准备起计，预估 180 MB。数字记录放回 runs/phase88，运行 `python3 phase88/assess.py`，公开数据复核可用 `python3 phase88/assess.py replay`，依赖第 86 阶段公开记录。
+
+## 第 89 阶段的字段释义与同轮调整
+
+把 experiment.py、temporary.py 和 design89.py 放在模型端，使用原第 71 阶段的输入及第 78 阶段代码和依赖。没有使用结构化追问标注。单卡最多四小时，预估 200 MB。成功退出后将数字记录置于 runs/phase89。运行 `python3 phase89/assess.py` 复核每次回查与交付，公开复核仅需 `python3 phase89/assess.py replay` 和先前的匿名参考。参见[数字记录许可](phase89/recorded/NOTICE.md)。
