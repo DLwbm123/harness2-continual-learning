@@ -421,3 +421,9 @@ python3 phase55/measure.py
 ## 第 93 阶段的隐藏切换与全局检查
 
 准备端执行 `python3 phase93/material93.py`。使用第 88 阶段的历史与实现，部署顺序另外生成。给模型侧发送 inputs.json、experiment.py、policy93.py，保留第 88 阶段全部依赖。当前系列设置 SERIES_DEADLINE，并在官方测试前准备。单卡，自准备起至多一小时，预估 120 MB。CPU 上可用 `python3 phase93/check.py` 复核合成切换。成功退出后用 `python3 phase93/assess.py`，公开数字直接运行 `python3 phase93/assess.py replay`。 运行 `python3 phase93/details.py` 可从公开记录生成分组表。
+
+## 第 79 阶段的独立留出验收
+
+本阶段在第 93 阶段结束后执行，方法与判据在未读取官方测试前已由 [26c9f3b](https://github.com/DLwbm123/harness2-continual-learning/commit/26c9f3b98afbb0d759a9c6446db1aed6d8e757db) 和 [4947f2a](https://github.com/DLwbm123/harness2-continual-learning/commit/4947f2a1a051fc0f5dbd2d3452c5aff809a11719) 锁定。公开记录可只用 Python 标准库从项目根目录运行 `python3 phase79/assess.py replay` 和 `python3 phase79/tables.py` 核对所有判断、名单和分组表。不必重新获取测试文本。
+
+完整复现需要第 77 阶段的依赖和训练分区的冻结表示。保留第 58、69 阶段的数据准备目录。在准备端设置 HTTPS_PROXY，令 NO_PROXY、no_proxy 为空。用有 PyArrow 的 Python 执行 `python3 phase79/holdout.py` 准备两套官方测试分区。仅将 inputs.json、experiment.py、confirm.py 和 plan79.py 发到运行端。reference.json 留在评分侧，测试材料不参与学习。从首次获取起计最多八小时，预计服务器新增 400 MB。所有运行成功退出后才将数字决策 decisions.jsonl 和计时文件 complete.json 放到准备端的 runs/phase79，与参考文件一起用 `python3 phase79/assess.py` 一次性合并。公开识别标签和预测均为去除原文后重新编号或重排的数字记录，见[来源和许可](BENCHMARKS.md)。

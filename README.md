@@ -1,10 +1,10 @@
 # Harness² 持续学习实验
 
-[当前使用的三个 benchmark 与实际计分例子](BENCHMARKS.md) · [参数究竟怎样更新](UPDATES.md) · [新系列 · 规则修订和知识巩固](CONSOLIDATION.md)
+[独立测试与归因](phase79/RESULTS.md) · [当前使用的三个 benchmark 与实际计分例子](BENCHMARKS.md) · [参数究竟怎样更新](UPDATES.md) · [新系列 · 规则修订和知识巩固](CONSOLIDATION.md)
 
 本项目从 Google Research 的 [Harness²](https://github.com/google-research/harness2/tree/6868817518876de8fd170c6a8354daca273b6191) 出发，研究本地模型怎样在连续请求之间保留可执行的修复、决定修订影响哪些工作区，以及如何通过弱监督学习可安装的模型参数。早期实验使用冻结模型，后续实验在只读 MoE 上训练输出增量。原始 Harness² 仓库与本仓库分开维护。
 
-[本轮研究结论](STUDY.md) · [最终对照](phase52/RESULTS.md) · [三段调用记录](phase52/CASES.md) · [用时与存储](RESOURCES.md) · [复核指南](REPRODUCE.md) · [相关研究和证据边界](SCOPE.md) · [数据与措辞诊断](audit/README.md)
+[早期实验总结](STUDY.md) · [第 52 阶段的对照](phase52/RESULTS.md) · [三段调用记录](phase52/CASES.md) · [早期资源](RESOURCES.md) · [第 53 阶段起的资源](RESOURCES_53.md) · [复核指南](REPRODUCE.md) · [相关研究和证据边界](SCOPE.md) · [数据与措辞诊断](audit/README.md)
 
 如果希望从真实记录开始，可先看[一次正确传播和一次误改](phase42/CASES.md)、[两份四文档统计请求](phase48/RESULTS.md)及[专家路由对照](phase50/RESULTS.md)。各阶段使用的任务、保留样本和判断规则有差异，完整时间线按顺序列在下方。
 
@@ -407,3 +407,7 @@ CLINC150 双域重访由 89.40% 升到 91.44%，比相同历史与接管下的�
 ## 第 93 阶段 · 切换首条和其他位置的方向相反
 
 在几何切段参数为 48 时，用全局读出检查当前选择，切换首条从 53.80% 提高到 82.28%，全程却从 91.87% 降到 88.34%。参数为 3 时全程净增 72 次。整组未通过。[损失来源与四种顺序](phase93/RESULTS.md)。
+
+## 第七十九阶段 · 两个官方测试分区的独立验收
+
+[统一回查策略通过预设判据](phase79/RESULTS.md)。在 3,051 条银行和 4,477 条闭集 CLINC150 新请求上评估七个历史前缀，银行两版都对 86.74%，稳定领域精确意图 81.56%，动态分派两版都对 93.10%。银行相对已学长目录差值区间跨零，达到 −1 点非劣要求。部署输入合计为始终使用已学长目录的 9.67%。固定用短提示交付时，跨版本修订相对只保留最初兼容判断，在两个动态条件下分别多对 3.30 和 3.40 个百分点。[完整表格及限制](phase79/TABLES.md)。
