@@ -377,3 +377,7 @@ python3 phase55/measure.py
 ## 第 78 阶段的去掉结构化提示后的对话重放
 
 用 experiment.py、clocks.py、spec78.py 及第 71 阶段的输入和依赖。追问位置仅用于独立的特权对照。六小时、预估 200 MB。取回数字记录后 `python3 phase78/assess.py`，复核已发布数据只需 `python3 phase78/assess.py replay` 和第 71 阶段匿名结果。由原语料衍生的记录适用 [CC BY-SA 4.0](phase78/recorded/NOTICE.md)。
+
+## 第 87 阶段的自然领域与旧能力探针
+
+只有第 86 阶段的先决条件成立才可执行 `python3 phase87/material87.py`。从第 69 阶段保留的原输入中抽出文字和目录，按公开记录制作回执，测试分区不参与。模型侧只交付本次 inputs.json、experiment.py、read87.py 和 case87.py，需要在位的 69、84 和 86 阶段代码与依赖。六小时从准备起算，预估 240 MB。成功退出后将两个数字文件放入 runs/phase87，运行 `python3 phase87/assess.py`。仅用公开数字复核时运行 `python3 phase87/assess.py replay`。
