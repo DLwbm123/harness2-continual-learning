@@ -504,7 +504,7 @@ python3 phase106/measure106.py replay
 
 第 106 阶段的 pred 仍是轮转、检查点、方法、验证位置。which 记录各个选择器选了第几个学习单元，首时点用 255 标记。active 记录各自使用当前局部读出时的预测。离线复核可以重建主方案及四个改变选择方式的对照。用 `python3 audit/task_curves.py` 从阶段汇总生成三档预算的紧凑 CSV，准确率与达标率采用 0 到 1 的比例尺度，变化有符号。overall_old_final_minus_initial 为每个设置的整体旧域变化，不能跨历史长度求和。最后四列为截断至 128 条的平均反馈量和对应达标率，仅有加密测量的第 108、109、111 阶段填写。空白表示未测量。
 
-## 第 107–110 阶段的原生输出和达标时间
+## 第 107–111 阶段的原生输出和达标时间
 
 同样从项目根目录进行数值复核。独立执行每个命令，避免将前一阶段的模块搜索路径留给下一阶段。程序校验决策序列与已发布的 summary.json 一致，数值回放不需要 GPU。
 
@@ -513,9 +513,10 @@ python3 phase107/measure107.py replay
 python3 phase108/measure108.py replay
 python3 phase109/measure109.py replay
 python3 phase110/measure110.py replay
+python3 phase111/measure111.py replay
 ```
 
-按同样的编号执行 `python3 phase107/tables107.py` 到 `python3 phase110/tables110.py` 重建表格。另用 `python3 audit/task_robustness.py` 重算先前领域数 1–3、3–9 的分段斜率和顺序敏感性。两组原生对照与达标时间图由 `python3 audit/task_figure.py` 从汇总和实际逐条记录重算，需 Matplotlib 和中文字体。汇总表使用 `python3 audit/task_curves.py`，等量历史的完整拆解见第 109 阶段专表。第 107 阶段顶层的 selection_verified 指是否像第 102 阶段那样与另一条旧轨迹逐点对照。本阶段的样本是新抽取的，查阅位置与本阶段规定名单的核对见 extra.queries_verified。
+按同样的编号执行 `python3 phase107/tables107.py` 到 `python3 phase111/tables111.py` 重建表格。另用 `python3 audit/task_robustness.py` 重算先前领域数 1–3、3–9 的分段斜率和顺序敏感性。原生对照、达标时间图和三十次新抽样的复核图由 `python3 audit/task_figure.py` 从汇总和实际逐条记录重算，需 Matplotlib 和中文字体。汇总表使用 `python3 audit/task_curves.py`，等量历史的完整拆解见第 109 阶段专表。第 107 阶段顶层的 selection_verified 指是否像第 102 阶段那样与另一条旧轨迹逐点对照。本阶段的样本是新抽取的，查阅位置与本阶段规定名单的核对见 extra.queries_verified。
 
 ### 单卡重建
 
@@ -527,8 +528,9 @@ python3 phase110/measure110.py replay
 |108|phase108/material108.py|plan108.py、fit108.py、terminal.py、experiment.py|第 107 阶段的窗口和逐条读出安装|
 |109|phase109/material109.py|plan109.py、experiment.py|第 105 阶段的历史组合和第 108 阶段的前缀学习与末层重算|
 |110|phase110/material110.py|plan110.py、focus.py、experiment.py|第 107 阶段的窗口、第 108 阶段的末层重算|
+|111|phase111/material111.py|plan111.py、experiment.py|第 107 阶段的窗口和第 108 阶段的 plan108.py、fit108.py、terminal.py 及其依赖|
 
-第 107 阶段的 item 文件是每条完整流的就地恢复记录。先取回 decisions.jsonl、complete.json 和 series*.npz。若出现单独乘法与堆叠乘法的末位差异，按[补核步骤](phase107/recheck/README.md)在同卡读取原记录，并把补核产生的 complete.json 以 trace107.json 文件名一同放到 runs/phase107/。本次原始记录有 23 个位置需要补核。在另一环境重算时，若差异出现在新轮转，应相应检查实际涉及的轮转，不可直接复用其他运行的补核记录。第 108–110 阶段也仅将这三类文件送回对应的本地 runs 子目录，在新的工作副本中去掉 replay 生成新记录。任何阶段均不需要使用第 79 阶段的测试或答案。
+第 107 阶段的 item 文件是每条完整流的就地恢复记录。先取回 decisions.jsonl、complete.json 和 series*.npz。若出现单独乘法与堆叠乘法的末位差异，按[补核步骤](phase107/recheck/README.md)在同卡读取原记录，并把补核产生的 complete.json 以 trace107.json 文件名一同放到 runs/phase107/。本次原始记录有 23 个位置需要补核。在另一环境重算时，若差异出现在新轮转，应相应检查实际涉及的轮转，不可直接复用其他运行的补核记录。第 108–111 阶段也仅将这三类文件送回对应的本地 runs 子目录，在新的工作副本中去掉 replay 生成新记录。任何阶段均不需要使用第 79 阶段的测试或答案。
 
 ### 记录解释
 
@@ -536,3 +538,4 @@ python3 phase110/measure110.py replay
 - 第 108 阶段的 local、route 前三维为轮转、历史位置和反馈档。route 后两维为部署方式和验证行。固定写法没有先前校准，fixed 按原始环位置、反馈档、验证行保存。完整旧读出的预测从所在单元最后一档取得。末层投影使用相同的候选词元次序和模型归一化。
 - 第 109 阶段的 local 与 old 前两维均为目标在环上的位置和历史种类。local 仅含收到新反馈后的十六个预算，old 含 0 条起点。old 的 255 表示启用目标领域读出，此时用对应 local 填入。真实对照只用相同的种类，交叉分析可将选择固定后替换写入系数的来源。
 - 第 110 阶段完整记录各单元当前的 local 和全历史的 shared。两者都不含冷启动时点。route 记录无条件采用窗口时的选择，use 表示是否通过局部启用条件。旧读出仍取相应单元的第 128 条输出。三个时序排列与第 106 阶段使用同一生成函数。
+- 第 111 阶段的 local 和 route 轴为轮转、历史位置、反馈档及验证行。编号 0–9 对应第 107 阶段旧抽样，10–39 对应新抽样。计分时需要同一仓库下的 phase107/recorded/decisions.jsonl 核实原生抽样，旧、新两组独立计分。summary.json 的顶层 arms、checks、criteria 只对应三十轮新抽样。replication 包含十轮原顺序的全量重算，matched 是原先每域六十行的重算，identity 是重算与当时实际代号的逐点一致数。

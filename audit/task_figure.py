@@ -105,8 +105,39 @@ def efficiency():
     plt.close(fig)
 
 
+def confirmation():
+    z=read(111)
+    a=z["arms"]["last16"]
+    stable=a["until"]["50"]["stable"]
+    count=np.array(stable["count"]["means"])
+    rate=np.array(stable["achieved"]["means"])
+    assert np.isclose(count[7:].mean()-count[1:4].mean(),z["checks"]["time50"]["long_short"]["interval"][0])
+    old=100*np.array([v["interval"] for v in a["by_lag"]])
+    fig=start("学新任务要多少反馈，旧任务又忘了多少？",
+          "CLINC150  ·  30 次新抽样，每次 10 条轮转顺序  ·  2,984 个开发请求  ·  连续时段，按最近 16 条请求选择读出")
+    new=panel(fig,.045,"新领域达到 50% 准确率后保持达标","平均所需的反馈条数，越低越快")
+    prev=panel(fig,.526,"学过其他领域后，回头复测旧领域","相对刚学完的准确率变化，单位为百分点")
+    x=np.arange(10)
+    line(new,x,count,teal,"o",False)
+    new.set(xlim=(-.37,9.37),xticks=x)
+    new.margins(y=.14)
+    new.set_xlabel("学习新领域之前已学过几个领域",labelpad=8,color=slate,fontsize=10.6)
+    prev.set(xlim=(.72,9.28),xticks=x[1:])
+    prev.axhline(0,color=slate,lw=.95)
+    line(prev,x[1:],old,red,"s")
+    prev.set_xlabel("学完一个领域后又经历几个领域",labelpad=8,color=slate,fontsize=10.6)
+    fig.text(.045,.112,f"先学 1–3 域平均需 {count[1:4].mean():.2f} 条，7–9 域需 {count[7:].mean():.2f} 条。",color=teal,weight="bold",size=10.7)
+    tail=f"{old[-1,0]:+.2f}".replace("-","−")
+    fig.text(.526,.112,f"最早学的领域在九域后变化 {tail} 点。",color=red,weight="bold",size=10.7)
+    fig.text(.045,.044,f"每 8 条测一次，未达标计 128 条。两组达标率分别为 {rate[1:4].mean():.2%} 和 {rate[7:].mean():.2%}。右图阴影为按领域配对重抽的 95% 区间。",color=slate,size=10.1)
+    fig.savefig(ROOT/"audit/task_confirmation.png",dpi=150,facecolor="white")
+    plt.close(fig)
+
+
 if __name__=="__main__":
     dark,slate,rule,red,teal=colors()
     controls()
     if (ROOT/"phase109/recorded/summary.json").exists():
         efficiency()
+    if (ROOT/"phase111/recorded/summary.json").exists():
+        confirmation()
