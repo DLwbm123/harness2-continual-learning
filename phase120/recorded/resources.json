@@ -1,0 +1,61 @@
+{
+  "before": 46534713344,
+  "after": 46636642304,
+  "allocated_delta": 101928960,
+  "limit_added": 50000000000,
+  "limit_working_tree": 48000000000,
+  "free_floor": 250000000000,
+  "interval_seconds": 15,
+  "cohort_limit_seconds": 5400,
+  "elapsed_seconds": 407.943,
+  "parts": [
+    {
+      "stage": 120,
+      "seconds": 193.767,
+      "device": "NVIDIA RTX PRO 5000 72GB Blackwell",
+      "gpu": 2,
+      "initial": 46535168000,
+      "exit_bytes": 46633840640,
+      "min_observed_free": 11007925997568,
+      "max_observed_usage": 46633840640,
+      "app_seconds": 190.269,
+      "peak_torch_bytes": 51294394880,
+      "exit": 0,
+      "forwards": [
+        11972,
+        11972,
+        3707
+      ],
+      "input_tokens": 3052162
+    },
+    {
+      "stage": 121,
+      "seconds": 8.54,
+      "device": "NVIDIA RTX PRO 5000 72GB Blackwell",
+      "gpu": 2,
+      "initial": 46633869312,
+      "exit_bytes": 46636023808,
+      "min_observed_free": 11007925829632,
+      "max_observed_usage": 46636023808,
+      "app_seconds": 6.015,
+      "peak_torch_bytes": 242742272,
+      "exit": 0,
+      "orders": 36,
+      "max_absolute_weight_error": 1.9981793997203567e-12
+    },
+    {
+      "stage": 122,
+      "seconds": 3.995,
+      "device": "NVIDIA RTX PRO 5000 72GB Blackwell",
+      "gpu": 2,
+      "initial": 46636044288,
+      "exit_bytes": 46636638208,
+      "min_observed_free": 11007922765824,
+      "max_observed_usage": 46636638208,
+      "app_seconds": 1.843,
+      "peak_torch_bytes": 248411648,
+      "exit": 0,
+      "rechecked_binary_outputs": 409794
+    }
+  ]
+}
