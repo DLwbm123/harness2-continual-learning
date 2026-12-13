@@ -89,11 +89,16 @@ def identities(row, c):
     assert (row["paired"][:,:,1,25] == row["final"][:,0].sum(-1)[:,None]).all()
     assert np.array_equal(row["paired"][:,-1,0],row["paired"][:,-1,1])
     assert np.array_equal(row["stopped"][:,10],row["final"][:,10,6:])
-    # The all-write and skip fits use the same rows in every ordering.
+    # Skip always sees the same 64 anchors. All-write admits only the first
+    # five sources, so match the eligible source set before comparing orders.
     for k in (10,11):
         perm = np.argsort(row["order"],axis=1)
         by_task = row["final"][np.arange(len(perm))[:,None],k,perm]
-        assert np.array_equal(by_task,np.broadcast_to(by_task[0],by_task.shape))
+        reference = {}
+        for order, outcomes in zip(row["order"],by_task):
+            key = tuple(sorted(order[:5])) if k == 11 else ()
+            expected = reference.setdefault(key, outcomes)
+            assert np.array_equal(outcomes,expected)
 
 
 def attribution(row):
