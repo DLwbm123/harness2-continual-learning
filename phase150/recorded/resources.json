@@ -1,0 +1,54 @@
+{
+  "gpu": 2,
+  "device": "NVIDIA RTX PRO 5000 72GB Blackwell",
+  "baseline_bytes": 47215599616,
+  "final_bytes": 47727816704,
+  "delta_bytes": 512217088,
+  "stages": [
+    {
+      "stage": 150,
+      "peak_pytorch_bytes": 51325497856,
+      "seconds": 98.56196308135986,
+      "wall_seconds": 101.59377098083496,
+      "status": 0
+    },
+    {
+      "stage": 151,
+      "peak_pytorch_bytes": 1890854400,
+      "seconds": 17.87466812133789,
+      "wall_seconds": 34.611021518707275,
+      "status": 0
+    },
+    {
+      "stage": 152,
+      "peak_pytorch_bytes": 51807278592,
+      "seconds": 45.74190354347229,
+      "wall_seconds": 48.57711863517761,
+      "status": 0
+    }
+  ],
+  "stage_bytes": [
+    508145664,
+    4030464,
+    40960
+  ],
+  "high_bytes": 47727816704,
+  "limit_added_bytes": 50000000000,
+  "root_limit_bytes": 48000000000,
+  "lowest_free_bytes": 11004768759808,
+  "checks": 14,
+  "max_seconds": 5400,
+  "seconds_to_last_exit": 331.9059545993805,
+  "failed_setup": 1,
+  "positions": 15470,
+  "tokens": 1251051,
+  "base_mismatch": 1,
+  "role_lessons": 33,
+  "recheck": {
+    "checks": 85760,
+    "different": 0,
+    "live": 1024,
+    "live_different": 0,
+    "sampled_different": 3
+  }
+}
