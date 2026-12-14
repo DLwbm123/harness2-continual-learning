@@ -1,0 +1,67 @@
+{
+  "new": {
+    "absent_frames": 0,
+    "dialogues": 254,
+    "terminal_mismatch": 6,
+    "not_monotone": 0,
+    "fields_by_turn": 1337
+  },
+  "previous": {
+    "absent_frames": 0,
+    "dialogues": 370,
+    "terminal_mismatch": 0,
+    "not_monotone": 0,
+    "fields_by_turn": 2184
+  },
+  "matched": {
+    "absent_frames": 0,
+    "dialogues": 448,
+    "terminal_mismatch": 0,
+    "not_monotone": 0,
+    "fields_by_turn": 4078
+  },
+  "validation": {
+    "138": {
+      "clean": {
+        "fresh": 513408,
+        "same": 419328,
+        "final": 782976,
+        "mismatches": 0
+      },
+      "modes": [
+        "N"
+      ],
+      "checks": [
+        4.283240429003854e-13,
+        5.908606937055083e-13
+      ]
+    },
+    "139": {
+      "clean": {
+        "fresh": 1540224,
+        "same": 1257984,
+        "final": 2348928,
+        "mismatches": 0
+      },
+      "modes": [
+        "O",
+        "S",
+        "G"
+      ],
+      "checks": [
+        4.283240429003854e-13,
+        4.972966483052232e-13,
+        3.0907221226783577e-13,
+        6.044054146059352e-13,
+        5.351691312327489e-13,
+        4.605205106145149e-13
+      ]
+    }
+  },
+  "training_cases": 384,
+  "evaluation_after_all_sealed": true,
+  "N_sealed_before_supervised_run": true,
+  "train_test_id_overlap": 0,
+  "previous_pool_fresh_text_overlap": 0,
+  "previous_base_and_all_prediction_mismatches": 0
+}

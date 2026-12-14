@@ -1,5 +1,7 @@
 # Harness² 持续学习实验
 
+[当经验与模型冲突时，能否拒绝错误纠正并提高迁移？](phase137/RESULTS.md) · [分组对照](phase137/TABLES.md) · [事前方案](phase137/README.md) · [复算](phase137/REPLAY.md)
+
 [R/P 选段后，纠错样本和直接更新能否留下收益？](phase134/RESULTS.md) · [分组与对照](phase134/TABLES.md) · [事前方案](phase134/README.md) · [复算](phase134/REPLAY.md)
 
 [R/P 筛选后的经验教学与撤掉经验的最终表现](phase131/RESULTS.md) · [逐项结果与随机对照](phase131/TABLES.md) · [事前方案](phase131/README.md) · [复算](phase131/REPLAY.md)
