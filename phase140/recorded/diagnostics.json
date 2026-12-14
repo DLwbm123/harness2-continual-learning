@@ -1,0 +1,144 @@
+{
+  "selected": [
+    {
+      "positive_tasks": [
+        0,
+        97,
+        15,
+        1
+      ],
+      "negative_tasks": [
+        113,
+        0,
+        0,
+        0
+      ],
+      "gt_on_improved_probe_ops": 0.7051282051282052,
+      "gt_on_unchanged_probe_ops": 0.11463317384370016,
+      "common_with_rp": 31,
+      "eligible": {
+        "writes": 1412,
+        "distinct_positions": 65,
+        "valid": 1412,
+        "conflicts": 66,
+        "negative_targets": 1238
+      },
+      "rp": {
+        "writes": 192,
+        "distinct_positions": 29,
+        "valid": 192,
+        "conflicts": 8,
+        "negative_targets": 162
+      },
+      "gt": {
+        "writes": 160,
+        "distinct_positions": 48,
+        "valid": 160,
+        "conflicts": 6,
+        "negative_targets": 140
+      },
+      "draw0": {
+        "writes": 160,
+        "distinct_positions": 54,
+        "valid": 160,
+        "conflicts": 6,
+        "negative_targets": 140
+      },
+      "draw1": {
+        "writes": 160,
+        "distinct_positions": 50,
+        "valid": 160,
+        "conflicts": 6,
+        "negative_targets": 142
+      },
+      "draw2": {
+        "writes": 160,
+        "distinct_positions": 53,
+        "valid": 160,
+        "conflicts": 6,
+        "negative_targets": 134
+      },
+      "draw3": {
+        "writes": 160,
+        "distinct_positions": 50,
+        "valid": 160,
+        "conflicts": 4,
+        "negative_targets": 144
+      }
+    },
+    {
+      "positive_tasks": [
+        0,
+        66,
+        14,
+        0
+      ],
+      "negative_tasks": [
+        79,
+        1,
+        0,
+        0
+      ],
+      "gt_on_improved_probe_ops": 0.18838652482269505,
+      "gt_on_unchanged_probe_ops": -0.12212643678160924,
+      "common_with_rp": 27,
+      "eligible": {
+        "writes": 1302,
+        "distinct_positions": 58,
+        "valid": 1273,
+        "conflicts": 64,
+        "negative_targets": 1075
+      },
+      "rp": {
+        "writes": 224,
+        "distinct_positions": 39,
+        "valid": 219,
+        "conflicts": 19,
+        "negative_targets": 168
+      },
+      "gt": {
+        "writes": 106,
+        "distinct_positions": 33,
+        "valid": 104,
+        "conflicts": 7,
+        "negative_targets": 86
+      },
+      "draw0": {
+        "writes": 106,
+        "distinct_positions": 46,
+        "valid": 104,
+        "conflicts": 7,
+        "negative_targets": 88
+      },
+      "draw1": {
+        "writes": 106,
+        "distinct_positions": 41,
+        "valid": 103,
+        "conflicts": 11,
+        "negative_targets": 83
+      },
+      "draw2": {
+        "writes": 106,
+        "distinct_positions": 40,
+        "valid": 104,
+        "conflicts": 5,
+        "negative_targets": 90
+      },
+      "draw3": {
+        "writes": 106,
+        "distinct_positions": 38,
+        "valid": 105,
+        "conflicts": 6,
+        "negative_targets": 81
+      }
+    }
+  ],
+  "fresh": {
+    "terminal": {
+      "Hotels_3.ReserveHotel.location": 12
+    },
+    "also_missing_in_call": 12,
+    "initial_overlap": 0,
+    "identical_field_turn_prompts": 0
+  }
+}

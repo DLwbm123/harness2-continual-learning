@@ -1,0 +1,86 @@
+{
+  "fresh": {
+    "absent_frames": 0,
+    "dialogues": 89,
+    "terminal_mismatch": 12,
+    "not_monotone": 0,
+    "fields_by_turn": 1115
+  },
+  "prior": {
+    "absent_frames": 0,
+    "dialogues": 254,
+    "terminal_mismatch": 6,
+    "not_monotone": 0,
+    "fields_by_turn": 1337
+  },
+  "same": {
+    "absent_frames": 0,
+    "dialogues": 370,
+    "terminal_mismatch": 0,
+    "not_monotone": 0,
+    "fields_by_turn": 2184
+  },
+  "old": {
+    "absent_frames": 0,
+    "dialogues": 448,
+    "terminal_mismatch": 0,
+    "not_monotone": 0,
+    "fields_by_turn": 4078
+  },
+  "names": [
+    "RentalCars_1.GetCarsAvailable",
+    "Services_2.BookAppointment",
+    "Hotels_3.ReserveHotel",
+    "Services_2.FindProvider",
+    "Services_3.BookAppointment",
+    "Flights_1.ReserveRoundtripFlights",
+    "Media_1.FindMovies",
+    "Services_1.BookAppointment"
+  ],
+  "distinct_conversations": 1545,
+  "overlap_train_evaluation": 0,
+  "operation_overlap_train_fresh": 0,
+  "blind_first": true,
+  "reference_prediction_mismatches": 0,
+  "verified": [
+    {
+      "clean": {
+        "fresh": 285440,
+        "prior": 342272,
+        "same": 279552,
+        "final": 521984,
+        "mismatches": 0
+      },
+      "checks": [
+        9.678924328682115e-13,
+        5.908606937055083e-13
+      ],
+      "arms": [
+        "base",
+        "rp"
+      ],
+      "has_probe": false
+    },
+    {
+      "clean": {
+        "fresh": 713600,
+        "prior": 855680,
+        "same": 698880,
+        "final": 1304960,
+        "mismatches": 0
+      },
+      "checks": [
+        1.0888512314011223e-12,
+        2.416955524608966e-13
+      ],
+      "arms": [
+        "gt",
+        "draw0",
+        "draw1",
+        "draw2",
+        "draw3"
+      ],
+      "has_probe": true
+    }
+  ]
+}
