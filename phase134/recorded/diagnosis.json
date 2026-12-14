@@ -1,0 +1,662 @@
+{
+  "N0": {
+    "fields": 443,
+    "missing_at_first": 359,
+    "rates": {
+      "base": {
+        "early_per_order": 22.0,
+        "late_or_missed_per_order": 23.0,
+        "first_false_positive_rate": 3.8997214484679668
+      },
+      "pairs": {
+        "early_per_order": 21.78125,
+        "late_or_missed_per_order": 24.84375,
+        "first_false_positive_rate": 3.647284122562674
+      },
+      "step": {
+        "early_per_order": 22.203125,
+        "late_or_missed_per_order": 24.265625,
+        "first_false_positive_rate": 3.799616991643454
+      },
+      "soft": {
+        "early_per_order": 22.71875,
+        "late_or_missed_per_order": 22.84375,
+        "first_false_positive_rate": 3.904073816155989
+      },
+      "replay": {
+        "early_per_order": 21.375,
+        "late_or_missed_per_order": 25.8125,
+        "first_false_positive_rate": 3.564589136490251
+      },
+      "unprojected": {
+        "early_per_order": 21.09375,
+        "late_or_missed_per_order": 128.953125,
+        "first_false_positive_rate": 4.6483286908078
+      }
+    },
+    "pairs": [
+      {
+        "changed": 5,
+        "up": 2,
+        "down": 3,
+        "fixed": 62,
+        "lost": 47
+      },
+      {
+        "changed": 11,
+        "up": 4,
+        "down": 7,
+        "fixed": 58,
+        "lost": 140
+      },
+      {
+        "changed": 0,
+        "up": 0,
+        "down": 0,
+        "fixed": 0,
+        "lost": 0
+      },
+      {
+        "changed": 0,
+        "up": 0,
+        "down": 0,
+        "fixed": 0,
+        "lost": 0
+      },
+      {
+        "changed": 11,
+        "up": 4,
+        "down": 7,
+        "fixed": 73,
+        "lost": 108
+      }
+    ],
+    "step": [
+      {
+        "changed": 5,
+        "up": 2,
+        "down": 3,
+        "fixed": 42,
+        "lost": 31
+      },
+      {
+        "changed": 6,
+        "up": 2,
+        "down": 4,
+        "fixed": 34,
+        "lost": 82
+      },
+      {
+        "changed": 0,
+        "up": 0,
+        "down": 0,
+        "fixed": 0,
+        "lost": 0
+      },
+      {
+        "changed": 0,
+        "up": 0,
+        "down": 0,
+        "fixed": 0,
+        "lost": 0
+      },
+      {
+        "changed": 9,
+        "up": 4,
+        "down": 5,
+        "fixed": 13,
+        "lost": 49
+      }
+    ]
+  },
+  "N1": {
+    "fields": 443,
+    "missing_at_first": 358,
+    "rates": {
+      "base": {
+        "early_per_order": 18.0,
+        "late_or_missed_per_order": 15.0,
+        "first_false_positive_rate": 3.0726256983240225
+      },
+      "pairs": {
+        "early_per_order": 18.5625,
+        "late_or_missed_per_order": 14.09375,
+        "first_false_positive_rate": 3.2079259776536313
+      },
+      "step": {
+        "early_per_order": 18.328125,
+        "late_or_missed_per_order": 15.03125,
+        "first_false_positive_rate": 3.164280726256983
+      },
+      "soft": {
+        "early_per_order": 18.140625,
+        "late_or_missed_per_order": 15.078125,
+        "first_false_positive_rate": 3.076990223463687
+      },
+      "replay": {
+        "early_per_order": 18.578125,
+        "late_or_missed_per_order": 14.796875,
+        "first_false_positive_rate": 3.2079259776536313
+      },
+      "unprojected": {
+        "early_per_order": 48.546875,
+        "late_or_missed_per_order": 128.65625,
+        "first_false_positive_rate": 12.892807262569832
+      }
+    },
+    "pairs": [
+      {
+        "changed": 6,
+        "up": 4,
+        "down": 2,
+        "fixed": 94,
+        "lost": 25
+      },
+      {
+        "changed": 9,
+        "up": 3,
+        "down": 6,
+        "fixed": 52,
+        "lost": 103
+      },
+      {
+        "changed": 2,
+        "up": 1,
+        "down": 1,
+        "fixed": 3,
+        "lost": 9
+      },
+      {
+        "changed": 1,
+        "up": 1,
+        "down": 0,
+        "fixed": 2,
+        "lost": 0
+      },
+      {
+        "changed": 5,
+        "up": 3,
+        "down": 2,
+        "fixed": 23,
+        "lost": 11
+      }
+    ],
+    "step": [
+      {
+        "changed": 3,
+        "up": 2,
+        "down": 1,
+        "fixed": 9,
+        "lost": 8
+      },
+      {
+        "changed": 4,
+        "up": 1,
+        "down": 3,
+        "fixed": 22,
+        "lost": 30
+      },
+      {
+        "changed": 0,
+        "up": 0,
+        "down": 0,
+        "fixed": 0,
+        "lost": 0
+      },
+      {
+        "changed": 1,
+        "up": 1,
+        "down": 0,
+        "fixed": 3,
+        "lost": 0
+      },
+      {
+        "changed": 2,
+        "up": 1,
+        "down": 1,
+        "fixed": 2,
+        "lost": 21
+      }
+    ]
+  },
+  "S0": {
+    "fields": 443,
+    "missing_at_first": 359,
+    "rates": {
+      "base": {
+        "early_per_order": 22.0,
+        "late_or_missed_per_order": 23.0,
+        "first_false_positive_rate": 3.8997214484679668
+      },
+      "pairs": {
+        "early_per_order": 21.390625,
+        "late_or_missed_per_order": 24.375,
+        "first_false_positive_rate": 3.6516364902506964
+      },
+      "step": {
+        "early_per_order": 22.109375,
+        "late_or_missed_per_order": 23.84375,
+        "first_false_positive_rate": 3.8039693593314765
+      },
+      "soft": {
+        "early_per_order": 22.640625,
+        "late_or_missed_per_order": 22.640625,
+        "first_false_positive_rate": 3.891016713091922
+      },
+      "replay": {
+        "early_per_order": 21.421875,
+        "late_or_missed_per_order": 24.6875,
+        "first_false_positive_rate": 3.6733983286908076
+      },
+      "unprojected": {
+        "early_per_order": 19.96875,
+        "late_or_missed_per_order": 86.265625,
+        "first_false_positive_rate": 4.104282729805014
+      }
+    },
+    "pairs": [
+      {
+        "changed": 8,
+        "up": 4,
+        "down": 4,
+        "fixed": 71,
+        "lost": 56
+      },
+      {
+        "changed": 8,
+        "up": 3,
+        "down": 5,
+        "fixed": 53,
+        "lost": 109
+      },
+      {
+        "changed": 0,
+        "up": 0,
+        "down": 0,
+        "fixed": 0,
+        "lost": 0
+      },
+      {
+        "changed": 1,
+        "up": 1,
+        "down": 0,
+        "fixed": 7,
+        "lost": 0
+      },
+      {
+        "changed": 9,
+        "up": 4,
+        "down": 5,
+        "fixed": 97,
+        "lost": 107
+      }
+    ],
+    "step": [
+      {
+        "changed": 6,
+        "up": 2,
+        "down": 4,
+        "fixed": 50,
+        "lost": 28
+      },
+      {
+        "changed": 7,
+        "up": 2,
+        "down": 5,
+        "fixed": 36,
+        "lost": 71
+      },
+      {
+        "changed": 0,
+        "up": 0,
+        "down": 0,
+        "fixed": 0,
+        "lost": 0
+      },
+      {
+        "changed": 0,
+        "up": 0,
+        "down": 0,
+        "fixed": 0,
+        "lost": 0
+      },
+      {
+        "changed": 10,
+        "up": 4,
+        "down": 6,
+        "fixed": 38,
+        "lost": 57
+      }
+    ]
+  },
+  "G0": {
+    "fields": 443,
+    "missing_at_first": 359,
+    "rates": {
+      "base": {
+        "early_per_order": 13.0,
+        "late_or_missed_per_order": 30.0,
+        "first_false_positive_rate": 1.6713091922005572
+      },
+      "pairs": {
+        "early_per_order": 12.953125,
+        "late_or_missed_per_order": 28.65625,
+        "first_false_positive_rate": 1.8932799442896935
+      },
+      "step": {
+        "early_per_order": 12.984375,
+        "late_or_missed_per_order": 29.875,
+        "first_false_positive_rate": 1.6756615598885793
+      },
+      "soft": {
+        "early_per_order": 12.984375,
+        "late_or_missed_per_order": 30.390625,
+        "first_false_positive_rate": 1.6669568245125348
+      },
+      "replay": {
+        "early_per_order": 12.96875,
+        "late_or_missed_per_order": 29.328125,
+        "first_false_positive_rate": 1.7104805013927578
+      },
+      "unprojected": {
+        "early_per_order": 37.828125,
+        "late_or_missed_per_order": 39.140625,
+        "first_false_positive_rate": 8.247736768802229
+      }
+    },
+    "pairs": [
+      {
+        "changed": 6,
+        "up": 3,
+        "down": 3,
+        "fixed": 133,
+        "lost": 29
+      },
+      {
+        "changed": 8,
+        "up": 2,
+        "down": 6,
+        "fixed": 37,
+        "lost": 93
+      },
+      {
+        "changed": 0,
+        "up": 0,
+        "down": 0,
+        "fixed": 0,
+        "lost": 0
+      },
+      {
+        "changed": 1,
+        "up": 1,
+        "down": 0,
+        "fixed": 37,
+        "lost": 0
+      },
+      {
+        "changed": 3,
+        "up": 1,
+        "down": 2,
+        "fixed": 18,
+        "lost": 14
+      }
+    ],
+    "step": [
+      {
+        "changed": 5,
+        "up": 2,
+        "down": 3,
+        "fixed": 36,
+        "lost": 40
+      },
+      {
+        "changed": 4,
+        "up": 2,
+        "down": 2,
+        "fixed": 20,
+        "lost": 9
+      },
+      {
+        "changed": 0,
+        "up": 0,
+        "down": 0,
+        "fixed": 0,
+        "lost": 0
+      },
+      {
+        "changed": 1,
+        "up": 1,
+        "down": 0,
+        "fixed": 2,
+        "lost": 0
+      },
+      {
+        "changed": 0,
+        "up": 0,
+        "down": 0,
+        "fixed": 0,
+        "lost": 0
+      }
+    ]
+  },
+  "S1": {
+    "fields": 443,
+    "missing_at_first": 358,
+    "rates": {
+      "base": {
+        "early_per_order": 18.0,
+        "late_or_missed_per_order": 15.0,
+        "first_false_positive_rate": 3.0726256983240225
+      },
+      "pairs": {
+        "early_per_order": 17.4375,
+        "late_or_missed_per_order": 15.0625,
+        "first_false_positive_rate": 2.9329608938547485
+      },
+      "step": {
+        "early_per_order": 18.078125,
+        "late_or_missed_per_order": 15.03125,
+        "first_false_positive_rate": 3.094448324022346
+      },
+      "soft": {
+        "early_per_order": 18.015625,
+        "late_or_missed_per_order": 14.9375,
+        "first_false_positive_rate": 3.076990223463687
+      },
+      "replay": {
+        "early_per_order": 16.9375,
+        "late_or_missed_per_order": 15.0,
+        "first_false_positive_rate": 2.8020251396648046
+      },
+      "unprojected": {
+        "early_per_order": 27.296875,
+        "late_or_missed_per_order": 76.203125,
+        "first_false_positive_rate": 6.782472067039106
+      }
+    },
+    "pairs": [
+      {
+        "changed": 6,
+        "up": 4,
+        "down": 2,
+        "fixed": 77,
+        "lost": 13
+      },
+      {
+        "changed": 7,
+        "up": 2,
+        "down": 5,
+        "fixed": 28,
+        "lost": 94
+      },
+      {
+        "changed": 1,
+        "up": 0,
+        "down": 1,
+        "fixed": 0,
+        "lost": 16
+      },
+      {
+        "changed": 1,
+        "up": 1,
+        "down": 0,
+        "fixed": 23,
+        "lost": 0
+      },
+      {
+        "changed": 4,
+        "up": 2,
+        "down": 2,
+        "fixed": 37,
+        "lost": 17
+      }
+    ],
+    "step": [
+      {
+        "changed": 4,
+        "up": 2,
+        "down": 2,
+        "fixed": 46,
+        "lost": 21
+      },
+      {
+        "changed": 5,
+        "up": 1,
+        "down": 4,
+        "fixed": 25,
+        "lost": 66
+      },
+      {
+        "changed": 0,
+        "up": 0,
+        "down": 0,
+        "fixed": 0,
+        "lost": 0
+      },
+      {
+        "changed": 1,
+        "up": 1,
+        "down": 0,
+        "fixed": 1,
+        "lost": 0
+      },
+      {
+        "changed": 2,
+        "up": 1,
+        "down": 1,
+        "fixed": 14,
+        "lost": 6
+      }
+    ]
+  },
+  "G1": {
+    "fields": 443,
+    "missing_at_first": 358,
+    "rates": {
+      "base": {
+        "early_per_order": 13.0,
+        "late_or_missed_per_order": 22.0,
+        "first_false_positive_rate": 2.2346368715083798
+      },
+      "pairs": {
+        "early_per_order": 13.140625,
+        "late_or_missed_per_order": 19.90625,
+        "first_false_positive_rate": 2.1735335195530725
+      },
+      "step": {
+        "early_per_order": 13.0,
+        "late_or_missed_per_order": 21.5625,
+        "first_false_positive_rate": 2.2259078212290504
+      },
+      "soft": {
+        "early_per_order": 13.0,
+        "late_or_missed_per_order": 22.0625,
+        "first_false_positive_rate": 2.2346368715083798
+      },
+      "replay": {
+        "early_per_order": 13.546875,
+        "late_or_missed_per_order": 19.96875,
+        "first_false_positive_rate": 2.256459497206704
+      },
+      "unprojected": {
+        "early_per_order": 57.4375,
+        "late_or_missed_per_order": 39.5625,
+        "first_false_positive_rate": 14.704085195530727
+      }
+    },
+    "pairs": [
+      {
+        "changed": 5,
+        "up": 5,
+        "down": 0,
+        "fixed": 116,
+        "lost": 0
+      },
+      {
+        "changed": 6,
+        "up": 4,
+        "down": 2,
+        "fixed": 59,
+        "lost": 41
+      },
+      {
+        "changed": 2,
+        "up": 1,
+        "down": 1,
+        "fixed": 5,
+        "lost": 7
+      },
+      {
+        "changed": 0,
+        "up": 0,
+        "down": 0,
+        "fixed": 0,
+        "lost": 0
+      },
+      {
+        "changed": 2,
+        "up": 0,
+        "down": 2,
+        "fixed": 0,
+        "lost": 25
+      }
+    ],
+    "step": [
+      {
+        "changed": 3,
+        "up": 3,
+        "down": 0,
+        "fixed": 30,
+        "lost": 0
+      },
+      {
+        "changed": 3,
+        "up": 1,
+        "down": 2,
+        "fixed": 7,
+        "lost": 20
+      },
+      {
+        "changed": 0,
+        "up": 0,
+        "down": 0,
+        "fixed": 0,
+        "lost": 0
+      },
+      {
+        "changed": 0,
+        "up": 0,
+        "down": 0,
+        "fixed": 0,
+        "lost": 0
+      },
+      {
+        "changed": 2,
+        "up": 0,
+        "down": 2,
+        "fixed": 0,
+        "lost": 8
+      }
+    ]
+  }
+}

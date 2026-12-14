@@ -1,0 +1,55 @@
+{
+  "fresh": {
+    "absent_frames": 0,
+    "dialogues": 370,
+    "terminal_mismatch": 0,
+    "not_monotone": 0,
+    "fields_by_turn": 2184
+  },
+  "matched": {
+    "absent_frames": 0,
+    "dialogues": 448,
+    "terminal_mismatch": 0,
+    "not_monotone": 0,
+    "fields_by_turn": 4078
+  },
+  "validation": {
+    "135": {
+      "clean": {
+        "fresh": 419328,
+        "matched": 782976,
+        "mismatches": 0
+      },
+      "modes": [
+        "N"
+      ],
+      "checks": [
+        1.9631102299300096e-12,
+        2.3214763444912023e-12
+      ]
+    },
+    "136": {
+      "clean": {
+        "fresh": 838656,
+        "matched": 1565952,
+        "mismatches": 0
+      },
+      "modes": [
+        "S",
+        "G"
+      ],
+      "checks": [
+        1.8618995234476188e-12,
+        1.850575248596442e-12,
+        2.060240866796903e-12,
+        1.891486967053879e-12
+      ]
+    }
+  },
+  "training_cases": 384,
+  "evaluation_after_all_sealed": true,
+  "N_sealed_before_supervised_run": true,
+  "train_test_id_overlap": 0,
+  "previous_pool_fresh_text_overlap": 0,
+  "previous_base_and_soft_prediction_mismatches": 0
+}

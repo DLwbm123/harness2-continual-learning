@@ -1,5 +1,7 @@
 # Harness² 持续学习实验
 
+[R/P 选段后，纠错样本和直接更新能否留下收益？](phase134/RESULTS.md) · [分组与对照](phase134/TABLES.md) · [事前方案](phase134/README.md) · [复算](phase134/REPLAY.md)
+
 [R/P 筛选后的经验教学与撤掉经验的最终表现](phase131/RESULTS.md) · [逐项结果与随机对照](phase131/TABLES.md) · [事前方案](phase131/README.md) · [复算](phase131/REPLAY.md)
 
 [旧经验退出答题后，还能提升新任务表现吗？](phase128/RESULTS.md) · [四分支与单次教学](phase128/TABLES.md) · [事前方案](phase128/README.md) · [复算与执行记录](phase128/REPLAY.md)
