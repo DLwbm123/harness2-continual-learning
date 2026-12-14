@@ -1,5 +1,7 @@
 # Harness² 持续学习实验
 
+[训练时提供标准答案，最终性能提高多少？](phase127/RESULTS.md) · [逐组对照](phase127/TABLES.md) · [预设方案](phase127/README.md)
+
 [分别估计保留价值与可塑性价值](phase125/RESULTS.md) · [预设方案](phase125/README.md) · [数值复算](phase125/REPLAY.md)
 
 [多轮更新后的经验筛选与最终表现](phase123/RESULTS.md) · [预设方案](phase123/README.md) · [数值复算](phase123/REPLAY.md)

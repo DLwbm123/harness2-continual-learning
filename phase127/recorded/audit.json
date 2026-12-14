@@ -1,0 +1,132 @@
+{
+  "training": [
+    {
+      "fit": {
+        "dialogues": 256,
+        "observations": 1774,
+        "unobserved_fields": 0,
+        "reversals": 0
+      },
+      "probe": {
+        "dialogues": 128,
+        "observations": 868,
+        "unobserved_fields": 0,
+        "reversals": 0
+      }
+    },
+    {
+      "fit": {
+        "dialogues": 256,
+        "observations": 1708,
+        "unobserved_fields": 0,
+        "reversals": 0
+      },
+      "probe": {
+        "dialogues": 128,
+        "observations": 843,
+        "unobserved_fields": 0,
+        "reversals": 0
+      }
+    },
+    {
+      "fit": {
+        "dialogues": 256,
+        "observations": 1420,
+        "unobserved_fields": 0,
+        "reversals": 0
+      },
+      "probe": {
+        "dialogues": 128,
+        "observations": 703,
+        "unobserved_fields": 0,
+        "reversals": 0
+      }
+    },
+    {
+      "fit": {
+        "dialogues": 256,
+        "observations": 1887,
+        "unobserved_fields": 0,
+        "reversals": 0
+      },
+      "probe": {
+        "dialogues": 128,
+        "observations": 904,
+        "unobserved_fields": 0,
+        "reversals": 0
+      }
+    }
+  ],
+  "signals": [
+    {
+      "fit": {
+        "fields": 640,
+        "agree": 464,
+        "rows": 1774,
+        "active": 1324
+      },
+      "probe": {
+        "observed": 462,
+        "rows": 868,
+        "agree": 452
+      }
+    },
+    {
+      "fit": {
+        "fields": 608,
+        "agree": 433,
+        "rows": 1708,
+        "active": 1281
+      },
+      "probe": {
+        "observed": 458,
+        "rows": 843,
+        "agree": 448
+      }
+    },
+    {
+      "fit": {
+        "fields": 550,
+        "agree": 417,
+        "rows": 1420,
+        "active": 1083
+      },
+      "probe": {
+        "observed": 398,
+        "rows": 703,
+        "agree": 389
+      }
+    },
+    {
+      "fit": {
+        "fields": 632,
+        "agree": 477,
+        "rows": 1887,
+        "active": 1326
+      },
+      "probe": {
+        "observed": 479,
+        "rows": 904,
+        "agree": 461
+      }
+    }
+  ],
+  "controls_match": true,
+  "unlabelled_replays": 4,
+  "supervised_streams": 768,
+  "max_weight_difference": 2.6973978606292803e-12,
+  "evaluation": [
+    {
+      "absent_frames": 0,
+      "dialogues": 512,
+      "terminal_mismatch": 0,
+      "not_monotone": 0
+    },
+    {
+      "absent_frames": 0,
+      "dialogues": 768,
+      "terminal_mismatch": 0,
+      "not_monotone": 0
+    }
+  ]
+}
