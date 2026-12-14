@@ -1,0 +1,299 @@
+{
+  "names": {
+    "second": [
+      "Buses_1.BuyBusTicket",
+      "Buses_2.FindBus",
+      "Buses_2.BuyBusTicket",
+      "Flights_2.SearchOnewayFlight",
+      "Flights_2.SearchRoundtripFlights",
+      "Hotels_3.ReserveHotel",
+      "RentalCars_1.GetCarsAvailable",
+      "RentalCars_1.ReserveCar",
+      "RentalCars_2.GetCarsAvailable",
+      "RentalCars_2.ReserveCar"
+    ],
+    "new": [
+      "Homes_1.FindApartment",
+      "Buses_1.BuyBusTicket",
+      "Buses_2.FindBus",
+      "Calendar_1.GetEvents",
+      "Travel_1.FindAttractions",
+      "RentalCars_2.ReserveCar",
+      "Restaurants_1.ReserveRestaurant",
+      "Movies_1.FindMovies",
+      "RentalCars_1.ReserveCar",
+      "Buses_2.BuyBusTicket",
+      "Calendar_1.GetAvailableTime",
+      "Media_1.PlayMovie"
+    ],
+    "fresh": [
+      "RentalCars_1.GetCarsAvailable",
+      "Services_2.BookAppointment",
+      "Hotels_3.ReserveHotel",
+      "Services_2.FindProvider",
+      "Services_3.BookAppointment",
+      "Flights_1.ReserveRoundtripFlights",
+      "Media_1.FindMovies",
+      "Services_1.BookAppointment"
+    ],
+    "prior": [
+      "Services_1.FindProvider",
+      "Movies_1.GetTimesForMovie",
+      "Weather_1.GetWeather",
+      "Hotels_1.SearchHotel",
+      "Services_3.FindProvider",
+      "RentalCars_2.GetCarsAvailable",
+      "Restaurants_1.FindRestaurants",
+      "Hotels_1.ReserveHotel"
+    ]
+  },
+  "scan": {
+    "new": {
+      "absent_frames": 0,
+      "dialogues": 34,
+      "terminal_mismatch": 0,
+      "not_monotone": 0,
+      "fields_by_turn": 327
+    },
+    "fresh": {
+      "absent_frames": 0,
+      "dialogues": 89,
+      "terminal_mismatch": 12,
+      "not_monotone": 0,
+      "fields_by_turn": 1115
+    },
+    "prior": {
+      "absent_frames": 0,
+      "dialogues": 254,
+      "terminal_mismatch": 6,
+      "not_monotone": 0,
+      "fields_by_turn": 1337
+    },
+    "same": {
+      "absent_frames": 0,
+      "dialogues": 370,
+      "terminal_mismatch": 0,
+      "not_monotone": 0,
+      "fields_by_turn": 2184
+    },
+    "old": {
+      "absent_frames": 0,
+      "dialogues": 448,
+      "terminal_mismatch": 0,
+      "not_monotone": 0,
+      "fields_by_turn": 4078
+    },
+    "second": {
+      "dialogues": 220,
+      "fields_by_turn": 3216,
+      "turns": 732,
+      "terminal_mismatch": 0,
+      "not_monotone": 0,
+      "first_turn_any": 190,
+      "with_one_role": 147
+    }
+  },
+  "trained": 384,
+  "distinct_dialogues": 1799,
+  "training_eval_overlap": 0,
+  "learning_operation_overlap": 0,
+  "blind_sealed_first": true,
+  "role_changes": [
+    [
+      {
+        "task": 1,
+        "arm": "gt_link",
+        "gains": 2,
+        "losses": 0,
+        "changes_on_paired_fields": 2
+      },
+      {
+        "task": 1,
+        "arm": "link",
+        "gains": 4,
+        "losses": 0,
+        "changes_on_paired_fields": 4
+      },
+      {
+        "task": 1,
+        "arm": "gt_link",
+        "gains": 2,
+        "losses": 0,
+        "changes_on_paired_fields": 2
+      },
+      {
+        "task": 6,
+        "arm": "link",
+        "gains": 17,
+        "losses": 0,
+        "changes_on_paired_fields": 17
+      },
+      {
+        "task": 6,
+        "arm": "gt_link",
+        "gains": 13,
+        "losses": 0,
+        "changes_on_paired_fields": 13
+      },
+      {
+        "task": 7,
+        "arm": "link",
+        "gains": 0,
+        "losses": 25,
+        "changes_on_paired_fields": 25
+      },
+      {
+        "task": 7,
+        "arm": "gt_link",
+        "gains": 0,
+        "losses": 23,
+        "changes_on_paired_fields": 23
+      },
+      {
+        "task": 7,
+        "arm": "link",
+        "gains": 1,
+        "losses": 0,
+        "changes_on_paired_fields": 0
+      },
+      {
+        "task": 7,
+        "arm": "link",
+        "gains": 12,
+        "losses": 0,
+        "changes_on_paired_fields": 0
+      },
+      {
+        "task": 7,
+        "arm": "gt_link",
+        "gains": 2,
+        "losses": 0,
+        "changes_on_paired_fields": 0
+      },
+      {
+        "task": 9,
+        "arm": "link",
+        "gains": 0,
+        "losses": 1,
+        "changes_on_paired_fields": 1
+      }
+    ],
+    [
+      {
+        "task": 6,
+        "arm": "link",
+        "gains": 0,
+        "losses": 9,
+        "changes_on_paired_fields": 9
+      },
+      {
+        "task": 7,
+        "arm": "link",
+        "gains": 17,
+        "losses": 0,
+        "changes_on_paired_fields": 0
+      },
+      {
+        "task": 9,
+        "arm": "link",
+        "gains": 0,
+        "losses": 3,
+        "changes_on_paired_fields": 3
+      }
+    ]
+  ],
+  "reference_mismatches": 0,
+  "bank": {
+    "distinct": 288,
+    "pair_count": 248,
+    "sources_and_eligible": [
+      [
+        65,
+        16
+      ],
+      [
+        58,
+        15
+      ]
+    ]
+  },
+  "usage": [
+    {
+      "link": {
+        "unique_sources": 7,
+        "streams": 25
+      },
+      "observed": {
+        "unique_sources": 1,
+        "streams": 1
+      },
+      "gt_link": {
+        "unique_sources": 12,
+        "streams": 25
+      }
+    },
+    {
+      "link": {
+        "unique_sources": 10,
+        "streams": 32
+      },
+      "observed": {
+        "unique_sources": 3,
+        "streams": 12
+      },
+      "gt_link": {
+        "unique_sources": 5,
+        "streams": 11
+      }
+    }
+  ],
+  "verified": [
+    {
+      "checks": [
+        9.678924328682115e-13,
+        5.908606937055083e-13
+      ],
+      "clean": {
+        "second": 3293184,
+        "new": 334848,
+        "fresh": 1141760,
+        "prior": 1369088,
+        "same": 1118208,
+        "final": 2087936,
+        "mismatches": 0
+      },
+      "arms": [
+        "base",
+        "pair",
+        "prior_rule",
+        "matched_pair",
+        "matched_rule",
+        "neutral",
+        "link",
+        "observed"
+      ],
+      "has_probe": false
+    },
+    {
+      "checks": [
+        1.1286804824095498e-12,
+        2.335354132299017e-13
+      ],
+      "clean": {
+        "second": 1234944,
+        "new": 125568,
+        "fresh": 428160,
+        "prior": 513408,
+        "same": 419328,
+        "final": 782976,
+        "mismatches": 0
+      },
+      "arms": [
+        "gt_pair",
+        "gt_neutral",
+        "gt_link"
+      ],
+      "has_probe": true
+    }
+  ]
+}

@@ -1,0 +1,1222 @@
+{
+  "second": [
+    {
+      "base": {
+        "place": {
+          "n": 7104,
+          "early": 256,
+          "miss": 6592,
+          "both_correct": 256,
+          "reversed": 0,
+          "joint_rate": 3.6036036036036037
+        },
+        "date": {
+          "n": 5696,
+          "early": 1664,
+          "miss": 1600,
+          "both_correct": 2688,
+          "reversed": 256,
+          "joint_rate": 47.19101123595506
+        },
+        "all": {
+          "n": 12800,
+          "early": 1920,
+          "miss": 8192,
+          "both_correct": 2944,
+          "reversed": 256,
+          "joint_rate": 23.0
+        }
+      },
+      "pair": {
+        "place": {
+          "n": 7104,
+          "early": 256,
+          "miss": 6618,
+          "both_correct": 230,
+          "reversed": 0,
+          "joint_rate": 3.2376126126126126
+        },
+        "date": {
+          "n": 5696,
+          "early": 1704,
+          "miss": 1613,
+          "both_correct": 2626,
+          "reversed": 247,
+          "joint_rate": 46.10252808988764
+        },
+        "all": {
+          "n": 12800,
+          "early": 1960,
+          "miss": 8231,
+          "both_correct": 2856,
+          "reversed": 247,
+          "joint_rate": 22.3125
+        }
+      },
+      "prior_rule": {
+        "place": {
+          "n": 7104,
+          "early": 256,
+          "miss": 6579,
+          "both_correct": 269,
+          "reversed": 0,
+          "joint_rate": 3.786599099099099
+        },
+        "date": {
+          "n": 5696,
+          "early": 1665,
+          "miss": 1607,
+          "both_correct": 2674,
+          "reversed": 250,
+          "joint_rate": 46.94522471910113
+        },
+        "all": {
+          "n": 12800,
+          "early": 1921,
+          "miss": 8186,
+          "both_correct": 2943,
+          "reversed": 250,
+          "joint_rate": 22.9921875
+        }
+      },
+      "matched_pair": {
+        "place": {
+          "n": 7104,
+          "early": 256,
+          "miss": 6602,
+          "both_correct": 246,
+          "reversed": 0,
+          "joint_rate": 3.4628378378378377
+        },
+        "date": {
+          "n": 5696,
+          "early": 1683,
+          "miss": 1582,
+          "both_correct": 2675,
+          "reversed": 244,
+          "joint_rate": 46.9627808988764
+        },
+        "all": {
+          "n": 12800,
+          "early": 1939,
+          "miss": 8184,
+          "both_correct": 2921,
+          "reversed": 244,
+          "joint_rate": 22.8203125
+        }
+      },
+      "matched_rule": {
+        "place": {
+          "n": 7104,
+          "early": 256,
+          "miss": 6592,
+          "both_correct": 256,
+          "reversed": 0,
+          "joint_rate": 3.6036036036036037
+        },
+        "date": {
+          "n": 5696,
+          "early": 1664,
+          "miss": 1600,
+          "both_correct": 2688,
+          "reversed": 256,
+          "joint_rate": 47.19101123595506
+        },
+        "all": {
+          "n": 12800,
+          "early": 1920,
+          "miss": 8192,
+          "both_correct": 2944,
+          "reversed": 256,
+          "joint_rate": 23.0
+        }
+      },
+      "neutral": {
+        "place": {
+          "n": 7104,
+          "early": 256,
+          "miss": 6592,
+          "both_correct": 256,
+          "reversed": 0,
+          "joint_rate": 3.6036036036036037
+        },
+        "date": {
+          "n": 5696,
+          "early": 1669,
+          "miss": 1607,
+          "both_correct": 2671,
+          "reversed": 251,
+          "joint_rate": 46.89255617977528
+        },
+        "all": {
+          "n": 12800,
+          "early": 1925,
+          "miss": 8199,
+          "both_correct": 2927,
+          "reversed": 251,
+          "joint_rate": 22.8671875
+        }
+      },
+      "link": {
+        "place": {
+          "n": 7104,
+          "early": 256,
+          "miss": 6588,
+          "both_correct": 260,
+          "reversed": 0,
+          "joint_rate": 3.65990990990991
+        },
+        "date": {
+          "n": 5696,
+          "early": 1647,
+          "miss": 1632,
+          "both_correct": 2673,
+          "reversed": 256,
+          "joint_rate": 46.92766853932584
+        },
+        "all": {
+          "n": 12800,
+          "early": 1903,
+          "miss": 8220,
+          "both_correct": 2933,
+          "reversed": 256,
+          "joint_rate": 22.9140625
+        },
+        "changes_without_pair": [
+          0,
+          13
+        ],
+        "changes_with_pair": [
+          26,
+          21
+        ]
+      },
+      "observed": {
+        "place": {
+          "n": 7104,
+          "early": 256,
+          "miss": 6592,
+          "both_correct": 256,
+          "reversed": 0,
+          "joint_rate": 3.6036036036036037
+        },
+        "date": {
+          "n": 5696,
+          "early": 1663,
+          "miss": 1603,
+          "both_correct": 2686,
+          "reversed": 256,
+          "joint_rate": 47.15589887640449
+        },
+        "all": {
+          "n": 12800,
+          "early": 1919,
+          "miss": 8195,
+          "both_correct": 2942,
+          "reversed": 256,
+          "joint_rate": 22.984375
+        }
+      },
+      "gt_pair": {
+        "place": {
+          "n": 7104,
+          "early": 256,
+          "miss": 6591,
+          "both_correct": 257,
+          "reversed": 0,
+          "joint_rate": 3.61768018018018
+        },
+        "date": {
+          "n": 5696,
+          "early": 1668,
+          "miss": 1596,
+          "both_correct": 2684,
+          "reversed": 252,
+          "joint_rate": 47.12078651685393
+        },
+        "all": {
+          "n": 12800,
+          "early": 1924,
+          "miss": 8187,
+          "both_correct": 2941,
+          "reversed": 252,
+          "joint_rate": 22.9765625
+        }
+      },
+      "gt_neutral": {
+        "place": {
+          "n": 7104,
+          "early": 256,
+          "miss": 6590,
+          "both_correct": 258,
+          "reversed": 0,
+          "joint_rate": 3.6317567567567566
+        },
+        "date": {
+          "n": 5696,
+          "early": 1665,
+          "miss": 1598,
+          "both_correct": 2684,
+          "reversed": 251,
+          "joint_rate": 47.12078651685393
+        },
+        "all": {
+          "n": 12800,
+          "early": 1921,
+          "miss": 8188,
+          "both_correct": 2942,
+          "reversed": 251,
+          "joint_rate": 22.984375
+        }
+      },
+      "gt_link": {
+        "place": {
+          "n": 7104,
+          "early": 256,
+          "miss": 6586,
+          "both_correct": 262,
+          "reversed": 0,
+          "joint_rate": 3.688063063063063
+        },
+        "date": {
+          "n": 5696,
+          "early": 1651,
+          "miss": 1632,
+          "both_correct": 2669,
+          "reversed": 256,
+          "joint_rate": 46.85744382022472
+        },
+        "all": {
+          "n": 12800,
+          "early": 1907,
+          "miss": 8218,
+          "both_correct": 2931,
+          "reversed": 256,
+          "joint_rate": 22.8984375
+        },
+        "changes_without_pair": [
+          0,
+          2
+        ],
+        "changes_with_pair": [
+          23,
+          17
+        ]
+      }
+    },
+    {
+      "base": {
+        "place": {
+          "n": 7104,
+          "early": 64,
+          "miss": 6656,
+          "both_correct": 384,
+          "reversed": 0,
+          "joint_rate": 5.405405405405405
+        },
+        "date": {
+          "n": 5696,
+          "early": 1536,
+          "miss": 1216,
+          "both_correct": 3136,
+          "reversed": 192,
+          "joint_rate": 55.056179775280896
+        },
+        "all": {
+          "n": 12800,
+          "early": 1600,
+          "miss": 7872,
+          "both_correct": 3520,
+          "reversed": 192,
+          "joint_rate": 27.5
+        }
+      },
+      "pair": {
+        "place": {
+          "n": 7104,
+          "early": 64,
+          "miss": 6602,
+          "both_correct": 439,
+          "reversed": 1,
+          "joint_rate": 6.179617117117117
+        },
+        "date": {
+          "n": 5696,
+          "early": 1583,
+          "miss": 1220,
+          "both_correct": 3082,
+          "reversed": 189,
+          "joint_rate": 54.10814606741573
+        },
+        "all": {
+          "n": 12800,
+          "early": 1647,
+          "miss": 7822,
+          "both_correct": 3521,
+          "reversed": 190,
+          "joint_rate": 27.5078125
+        }
+      },
+      "prior_rule": {
+        "place": {
+          "n": 7104,
+          "early": 64,
+          "miss": 6628,
+          "both_correct": 412,
+          "reversed": 0,
+          "joint_rate": 5.79954954954955
+        },
+        "date": {
+          "n": 5696,
+          "early": 1565,
+          "miss": 1223,
+          "both_correct": 3100,
+          "reversed": 192,
+          "joint_rate": 54.424157303370784
+        },
+        "all": {
+          "n": 12800,
+          "early": 1629,
+          "miss": 7851,
+          "both_correct": 3512,
+          "reversed": 192,
+          "joint_rate": 27.4375
+        }
+      },
+      "matched_pair": {
+        "place": {
+          "n": 7104,
+          "early": 64,
+          "miss": 6634,
+          "both_correct": 406,
+          "reversed": 0,
+          "joint_rate": 5.71509009009009
+        },
+        "date": {
+          "n": 5696,
+          "early": 1564,
+          "miss": 1222,
+          "both_correct": 3102,
+          "reversed": 192,
+          "joint_rate": 54.45926966292135
+        },
+        "all": {
+          "n": 12800,
+          "early": 1628,
+          "miss": 7856,
+          "both_correct": 3508,
+          "reversed": 192,
+          "joint_rate": 27.40625
+        }
+      },
+      "matched_rule": {
+        "place": {
+          "n": 7104,
+          "early": 64,
+          "miss": 6642,
+          "both_correct": 398,
+          "reversed": 0,
+          "joint_rate": 5.6024774774774775
+        },
+        "date": {
+          "n": 5696,
+          "early": 1557,
+          "miss": 1212,
+          "both_correct": 3119,
+          "reversed": 192,
+          "joint_rate": 54.75772471910113
+        },
+        "all": {
+          "n": 12800,
+          "early": 1621,
+          "miss": 7854,
+          "both_correct": 3517,
+          "reversed": 192,
+          "joint_rate": 27.4765625
+        }
+      },
+      "neutral": {
+        "place": {
+          "n": 7104,
+          "early": 64,
+          "miss": 6656,
+          "both_correct": 384,
+          "reversed": 0,
+          "joint_rate": 5.405405405405405
+        },
+        "date": {
+          "n": 5696,
+          "early": 1555,
+          "miss": 1261,
+          "both_correct": 3072,
+          "reversed": 192,
+          "joint_rate": 53.93258426966292
+        },
+        "all": {
+          "n": 12800,
+          "early": 1619,
+          "miss": 7917,
+          "both_correct": 3456,
+          "reversed": 192,
+          "joint_rate": 27.0
+        }
+      },
+      "link": {
+        "place": {
+          "n": 7104,
+          "early": 64,
+          "miss": 6656,
+          "both_correct": 384,
+          "reversed": 0,
+          "joint_rate": 5.405405405405405
+        },
+        "date": {
+          "n": 5696,
+          "early": 1514,
+          "miss": 1289,
+          "both_correct": 3085,
+          "reversed": 192,
+          "joint_rate": 54.160814606741575
+        },
+        "all": {
+          "n": 12800,
+          "early": 1578,
+          "miss": 7945,
+          "both_correct": 3469,
+          "reversed": 192,
+          "joint_rate": 27.1015625
+        },
+        "changes_without_pair": [
+          0,
+          17
+        ],
+        "changes_with_pair": [
+          12,
+          0
+        ]
+      },
+      "observed": {
+        "place": {
+          "n": 7104,
+          "early": 64,
+          "miss": 6656,
+          "both_correct": 384,
+          "reversed": 0,
+          "joint_rate": 5.405405405405405
+        },
+        "date": {
+          "n": 5696,
+          "early": 1534,
+          "miss": 1241,
+          "both_correct": 3113,
+          "reversed": 192,
+          "joint_rate": 54.65238764044944
+        },
+        "all": {
+          "n": 12800,
+          "early": 1598,
+          "miss": 7897,
+          "both_correct": 3497,
+          "reversed": 192,
+          "joint_rate": 27.3203125
+        }
+      },
+      "gt_pair": {
+        "place": {
+          "n": 7104,
+          "early": 64,
+          "miss": 6642,
+          "both_correct": 398,
+          "reversed": 0,
+          "joint_rate": 5.6024774774774775
+        },
+        "date": {
+          "n": 5696,
+          "early": 1540,
+          "miss": 1216,
+          "both_correct": 3132,
+          "reversed": 192,
+          "joint_rate": 54.985955056179776
+        },
+        "all": {
+          "n": 12800,
+          "early": 1604,
+          "miss": 7858,
+          "both_correct": 3530,
+          "reversed": 192,
+          "joint_rate": 27.578125
+        }
+      },
+      "gt_neutral": {
+        "place": {
+          "n": 7104,
+          "early": 64,
+          "miss": 6656,
+          "both_correct": 384,
+          "reversed": 0,
+          "joint_rate": 5.405405405405405
+        },
+        "date": {
+          "n": 5696,
+          "early": 1541,
+          "miss": 1222,
+          "both_correct": 3125,
+          "reversed": 192,
+          "joint_rate": 54.863061797752806
+        },
+        "all": {
+          "n": 12800,
+          "early": 1605,
+          "miss": 7878,
+          "both_correct": 3509,
+          "reversed": 192,
+          "joint_rate": 27.4140625
+        }
+      },
+      "gt_link": {
+        "place": {
+          "n": 7104,
+          "early": 64,
+          "miss": 6656,
+          "both_correct": 384,
+          "reversed": 0,
+          "joint_rate": 5.405405405405405
+        },
+        "date": {
+          "n": 5696,
+          "early": 1539,
+          "miss": 1232,
+          "both_correct": 3117,
+          "reversed": 192,
+          "joint_rate": 54.72261235955056
+        },
+        "all": {
+          "n": 12800,
+          "early": 1603,
+          "miss": 7888,
+          "both_correct": 3501,
+          "reversed": 192,
+          "joint_rate": 27.3515625
+        },
+        "changes_without_pair": [
+          0,
+          0
+        ],
+        "changes_with_pair": [
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "first": [
+    {
+      "base": {
+        "place": {
+          "n": 3392,
+          "early": 896,
+          "miss": 64,
+          "both_correct": 2432,
+          "reversed": 0,
+          "joint_rate": 71.69811320754717
+        },
+        "date": {
+          "n": 5504,
+          "early": 1536,
+          "miss": 704,
+          "both_correct": 3456,
+          "reversed": 192,
+          "joint_rate": 62.7906976744186
+        },
+        "all": {
+          "n": 8896,
+          "early": 2432,
+          "miss": 768,
+          "both_correct": 5888,
+          "reversed": 192,
+          "joint_rate": 66.18705035971223
+        }
+      },
+      "pair": {
+        "place": {
+          "n": 3392,
+          "early": 956,
+          "miss": 64,
+          "both_correct": 2372,
+          "reversed": 0,
+          "joint_rate": 69.92924528301887
+        },
+        "date": {
+          "n": 5504,
+          "early": 1583,
+          "miss": 672,
+          "both_correct": 3448,
+          "reversed": 199,
+          "joint_rate": 62.645348837209305
+        },
+        "all": {
+          "n": 8896,
+          "early": 2539,
+          "miss": 736,
+          "both_correct": 5820,
+          "reversed": 199,
+          "joint_rate": 65.4226618705036
+        }
+      },
+      "prior_rule": {
+        "place": {
+          "n": 3392,
+          "early": 877,
+          "miss": 64,
+          "both_correct": 2451,
+          "reversed": 0,
+          "joint_rate": 72.25825471698113
+        },
+        "date": {
+          "n": 5504,
+          "early": 1551,
+          "miss": 682,
+          "both_correct": 3470,
+          "reversed": 199,
+          "joint_rate": 63.04505813953488
+        },
+        "all": {
+          "n": 8896,
+          "early": 2428,
+          "miss": 746,
+          "both_correct": 5921,
+          "reversed": 199,
+          "joint_rate": 66.55800359712231
+        }
+      },
+      "matched_pair": {
+        "place": {
+          "n": 3392,
+          "early": 908,
+          "miss": 64,
+          "both_correct": 2420,
+          "reversed": 0,
+          "joint_rate": 71.34433962264151
+        },
+        "date": {
+          "n": 5504,
+          "early": 1554,
+          "miss": 686,
+          "both_correct": 3460,
+          "reversed": 196,
+          "joint_rate": 62.86337209302326
+        },
+        "all": {
+          "n": 8896,
+          "early": 2462,
+          "miss": 750,
+          "both_correct": 5880,
+          "reversed": 196,
+          "joint_rate": 66.09712230215827
+        }
+      },
+      "matched_rule": {
+        "place": {
+          "n": 3392,
+          "early": 896,
+          "miss": 64,
+          "both_correct": 2432,
+          "reversed": 0,
+          "joint_rate": 71.69811320754717
+        },
+        "date": {
+          "n": 5504,
+          "early": 1538,
+          "miss": 699,
+          "both_correct": 3459,
+          "reversed": 192,
+          "joint_rate": 62.84520348837209
+        },
+        "all": {
+          "n": 8896,
+          "early": 2434,
+          "miss": 763,
+          "both_correct": 5891,
+          "reversed": 192,
+          "joint_rate": 66.22077338129496
+        }
+      },
+      "neutral": {
+        "place": {
+          "n": 3392,
+          "early": 904,
+          "miss": 64,
+          "both_correct": 2424,
+          "reversed": 0,
+          "joint_rate": 71.4622641509434
+        },
+        "date": {
+          "n": 5504,
+          "early": 1537,
+          "miss": 691,
+          "both_correct": 3468,
+          "reversed": 192,
+          "joint_rate": 63.008720930232556
+        },
+        "all": {
+          "n": 8896,
+          "early": 2441,
+          "miss": 755,
+          "both_correct": 5892,
+          "reversed": 192,
+          "joint_rate": 66.2320143884892
+        }
+      },
+      "link": {
+        "place": {
+          "n": 3392,
+          "early": 854,
+          "miss": 64,
+          "both_correct": 2474,
+          "reversed": 0,
+          "joint_rate": 72.93632075471699
+        },
+        "date": {
+          "n": 5504,
+          "early": 1534,
+          "miss": 736,
+          "both_correct": 3444,
+          "reversed": 210,
+          "joint_rate": 62.57267441860465
+        },
+        "all": {
+          "n": 8896,
+          "early": 2388,
+          "miss": 800,
+          "both_correct": 5918,
+          "reversed": 210,
+          "joint_rate": 66.52428057553956
+        },
+        "changes_without_pair": [
+          3,
+          44
+        ],
+        "changes_with_pair": [
+          0,
+          64
+        ]
+      },
+      "observed": {
+        "place": {
+          "n": 3392,
+          "early": 896,
+          "miss": 64,
+          "both_correct": 2432,
+          "reversed": 0,
+          "joint_rate": 71.69811320754717
+        },
+        "date": {
+          "n": 5504,
+          "early": 1536,
+          "miss": 705,
+          "both_correct": 3456,
+          "reversed": 193,
+          "joint_rate": 62.7906976744186
+        },
+        "all": {
+          "n": 8896,
+          "early": 2432,
+          "miss": 769,
+          "both_correct": 5888,
+          "reversed": 193,
+          "joint_rate": 66.18705035971223
+        }
+      },
+      "gt_pair": {
+        "place": {
+          "n": 3392,
+          "early": 891,
+          "miss": 64,
+          "both_correct": 2437,
+          "reversed": 0,
+          "joint_rate": 71.84551886792453
+        },
+        "date": {
+          "n": 5504,
+          "early": 1546,
+          "miss": 694,
+          "both_correct": 3459,
+          "reversed": 195,
+          "joint_rate": 62.84520348837209
+        },
+        "all": {
+          "n": 8896,
+          "early": 2437,
+          "miss": 758,
+          "both_correct": 5896,
+          "reversed": 195,
+          "joint_rate": 66.27697841726619
+        }
+      },
+      "gt_neutral": {
+        "place": {
+          "n": 3392,
+          "early": 908,
+          "miss": 64,
+          "both_correct": 2420,
+          "reversed": 0,
+          "joint_rate": 71.34433962264151
+        },
+        "date": {
+          "n": 5504,
+          "early": 1539,
+          "miss": 686,
+          "both_correct": 3471,
+          "reversed": 192,
+          "joint_rate": 63.063226744186046
+        },
+        "all": {
+          "n": 8896,
+          "early": 2447,
+          "miss": 750,
+          "both_correct": 5891,
+          "reversed": 192,
+          "joint_rate": 66.22077338129496
+        }
+      },
+      "gt_link": {
+        "place": {
+          "n": 3392,
+          "early": 887,
+          "miss": 64,
+          "both_correct": 2441,
+          "reversed": 0,
+          "joint_rate": 71.96344339622641
+        },
+        "date": {
+          "n": 5504,
+          "early": 1536,
+          "miss": 731,
+          "both_correct": 3445,
+          "reversed": 208,
+          "joint_rate": 62.590843023255815
+        },
+        "all": {
+          "n": 8896,
+          "early": 2423,
+          "miss": 795,
+          "both_correct": 5886,
+          "reversed": 208,
+          "joint_rate": 66.16456834532374
+        },
+        "changes_without_pair": [
+          1,
+          27
+        ],
+        "changes_with_pair": [
+          7,
+          39
+        ]
+      }
+    },
+    {
+      "base": {
+        "place": {
+          "n": 3392,
+          "early": 128,
+          "miss": 320,
+          "both_correct": 2944,
+          "reversed": 0,
+          "joint_rate": 86.79245283018868
+        },
+        "date": {
+          "n": 5504,
+          "early": 1280,
+          "miss": 960,
+          "both_correct": 3584,
+          "reversed": 320,
+          "joint_rate": 65.11627906976744
+        },
+        "all": {
+          "n": 8896,
+          "early": 1408,
+          "miss": 1280,
+          "both_correct": 6528,
+          "reversed": 320,
+          "joint_rate": 73.38129496402878
+        }
+      },
+      "pair": {
+        "place": {
+          "n": 3392,
+          "early": 151,
+          "miss": 271,
+          "both_correct": 2970,
+          "reversed": 0,
+          "joint_rate": 87.55896226415095
+        },
+        "date": {
+          "n": 5504,
+          "early": 1418,
+          "miss": 886,
+          "both_correct": 3516,
+          "reversed": 316,
+          "joint_rate": 63.88081395348837
+        },
+        "all": {
+          "n": 8896,
+          "early": 1569,
+          "miss": 1157,
+          "both_correct": 6486,
+          "reversed": 316,
+          "joint_rate": 72.9091726618705
+        }
+      },
+      "prior_rule": {
+        "place": {
+          "n": 3392,
+          "early": 132,
+          "miss": 312,
+          "both_correct": 2948,
+          "reversed": 0,
+          "joint_rate": 86.91037735849056
+        },
+        "date": {
+          "n": 5504,
+          "early": 1314,
+          "miss": 930,
+          "both_correct": 3580,
+          "reversed": 320,
+          "joint_rate": 65.0436046511628
+        },
+        "all": {
+          "n": 8896,
+          "early": 1446,
+          "miss": 1242,
+          "both_correct": 6528,
+          "reversed": 320,
+          "joint_rate": 73.38129496402878
+        }
+      },
+      "matched_pair": {
+        "place": {
+          "n": 3392,
+          "early": 125,
+          "miss": 290,
+          "both_correct": 2977,
+          "reversed": 0,
+          "joint_rate": 87.76533018867924
+        },
+        "date": {
+          "n": 5504,
+          "early": 1343,
+          "miss": 903,
+          "both_correct": 3578,
+          "reversed": 320,
+          "joint_rate": 65.00726744186046
+        },
+        "all": {
+          "n": 8896,
+          "early": 1468,
+          "miss": 1193,
+          "both_correct": 6555,
+          "reversed": 320,
+          "joint_rate": 73.68480215827338
+        }
+      },
+      "matched_rule": {
+        "place": {
+          "n": 3392,
+          "early": 128,
+          "miss": 311,
+          "both_correct": 2953,
+          "reversed": 0,
+          "joint_rate": 87.05778301886792
+        },
+        "date": {
+          "n": 5504,
+          "early": 1288,
+          "miss": 946,
+          "both_correct": 3590,
+          "reversed": 320,
+          "joint_rate": 65.22529069767442
+        },
+        "all": {
+          "n": 8896,
+          "early": 1416,
+          "miss": 1257,
+          "both_correct": 6543,
+          "reversed": 320,
+          "joint_rate": 73.54991007194245
+        }
+      },
+      "neutral": {
+        "place": {
+          "n": 3392,
+          "early": 128,
+          "miss": 320,
+          "both_correct": 2944,
+          "reversed": 0,
+          "joint_rate": 86.79245283018868
+        },
+        "date": {
+          "n": 5504,
+          "early": 1288,
+          "miss": 960,
+          "both_correct": 3576,
+          "reversed": 320,
+          "joint_rate": 64.97093023255815
+        },
+        "all": {
+          "n": 8896,
+          "early": 1416,
+          "miss": 1280,
+          "both_correct": 6520,
+          "reversed": 320,
+          "joint_rate": 73.29136690647482
+        }
+      },
+      "link": {
+        "place": {
+          "n": 3392,
+          "early": 127,
+          "miss": 320,
+          "both_correct": 2945,
+          "reversed": 0,
+          "joint_rate": 86.82193396226415
+        },
+        "date": {
+          "n": 5504,
+          "early": 1278,
+          "miss": 960,
+          "both_correct": 3584,
+          "reversed": 318,
+          "joint_rate": 65.11627906976744
+        },
+        "all": {
+          "n": 8896,
+          "early": 1405,
+          "miss": 1280,
+          "both_correct": 6529,
+          "reversed": 318,
+          "joint_rate": 73.39253597122303
+        },
+        "changes_without_pair": [
+          17,
+          5
+        ],
+        "changes_with_pair": [
+          0,
+          0
+        ]
+      },
+      "observed": {
+        "place": {
+          "n": 3392,
+          "early": 128,
+          "miss": 320,
+          "both_correct": 2944,
+          "reversed": 0,
+          "joint_rate": 86.79245283018868
+        },
+        "date": {
+          "n": 5504,
+          "early": 1280,
+          "miss": 960,
+          "both_correct": 3584,
+          "reversed": 320,
+          "joint_rate": 65.11627906976744
+        },
+        "all": {
+          "n": 8896,
+          "early": 1408,
+          "miss": 1280,
+          "both_correct": 6528,
+          "reversed": 320,
+          "joint_rate": 73.38129496402878
+        }
+      },
+      "gt_pair": {
+        "place": {
+          "n": 3392,
+          "early": 126,
+          "miss": 311,
+          "both_correct": 2955,
+          "reversed": 0,
+          "joint_rate": 87.11674528301887
+        },
+        "date": {
+          "n": 5504,
+          "early": 1286,
+          "miss": 954,
+          "both_correct": 3584,
+          "reversed": 320,
+          "joint_rate": 65.11627906976744
+        },
+        "all": {
+          "n": 8896,
+          "early": 1412,
+          "miss": 1265,
+          "both_correct": 6539,
+          "reversed": 320,
+          "joint_rate": 73.50494604316546
+        }
+      },
+      "gt_neutral": {
+        "place": {
+          "n": 3392,
+          "early": 128,
+          "miss": 317,
+          "both_correct": 2947,
+          "reversed": 0,
+          "joint_rate": 86.88089622641509
+        },
+        "date": {
+          "n": 5504,
+          "early": 1290,
+          "miss": 954,
+          "both_correct": 3580,
+          "reversed": 320,
+          "joint_rate": 65.0436046511628
+        },
+        "all": {
+          "n": 8896,
+          "early": 1418,
+          "miss": 1271,
+          "both_correct": 6527,
+          "reversed": 320,
+          "joint_rate": 73.37005395683454
+        }
+      },
+      "gt_link": {
+        "place": {
+          "n": 3392,
+          "early": 128,
+          "miss": 317,
+          "both_correct": 2947,
+          "reversed": 0,
+          "joint_rate": 86.88089622641509
+        },
+        "date": {
+          "n": 5504,
+          "early": 1280,
+          "miss": 960,
+          "both_correct": 3584,
+          "reversed": 320,
+          "joint_rate": 65.11627906976744
+        },
+        "all": {
+          "n": 8896,
+          "early": 1408,
+          "miss": 1277,
+          "both_correct": 6531,
+          "reversed": 320,
+          "joint_rate": 73.41501798561151
+        },
+        "changes_without_pair": [
+          0,
+          0
+        ],
+        "changes_with_pair": [
+          0,
+          0
+        ]
+      }
+    }
+  ]
+}

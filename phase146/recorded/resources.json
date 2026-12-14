@@ -1,0 +1,59 @@
+{
+  "gpu": 2,
+  "device": "NVIDIA RTX PRO 5000 72GB Blackwell",
+  "initial_root_bytes": 47154425856,
+  "final_root_bytes": 47215599616,
+  "root_change_bytes": 61173760,
+  "job_directories_bytes": [
+    29007872,
+    11259904,
+    3264512,
+    17641472
+  ],
+  "primary_predictions_reconstructed": 12849408,
+  "supplement_predictions": 2992000,
+  "observed_root_high_bytes": 47215599616,
+  "observed_min_free_bytes": 11005351944192,
+  "hard_budget_seconds": 5400,
+  "primary_elapsed_seconds": 115.28,
+  "elapsed_seconds": 299.0,
+  "checks": 8,
+  "interval_seconds": 15,
+  "limit_added_bytes": 50000000000,
+  "limit_root_bytes": 48000000000,
+  "free_floor_bytes": 250000000000,
+  "stages": [
+    {
+      "stage": 146,
+      "wall_seconds": 44.585,
+      "exit_code": 0,
+      "peak_pytorch_allocated_bytes": 51278968832,
+      "items": 3504,
+      "input_tokens": 260867,
+      "token_label_agreements": 3499
+    },
+    {
+      "stage": 147,
+      "wall_seconds": 14.86,
+      "exit_code": 0,
+      "peak_pytorch_allocated_bytes": 409410560
+    },
+    {
+      "stage": 148,
+      "wall_seconds": 14.258,
+      "exit_code": 0,
+      "peak_pytorch_allocated_bytes": 407091200
+    },
+    {
+      "stage": 149,
+      "wall_seconds": 40.235,
+      "exit_code": 0,
+      "peak_pytorch_allocated_bytes": 51276797440,
+      "items": 2125,
+      "input_tokens": 143401,
+      "token_label_agreements": 2120
+    }
+  ],
+  "streams_per_setting": 128,
+  "paid_api_calls": 0
+}

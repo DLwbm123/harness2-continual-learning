@@ -1,5 +1,7 @@
 # Harness² 持续学习实验
 
+[保留成对的易混角色，撤掉经验后能否跨任务迁移？](phase146/RESULTS.md) · [十一种策略](phase146/TABLES.md) · [主测方案](phase146/README.md) · [补充复核](phase146/SUPPLEMENT.md) · [复算](phase146/REPLAY.md)
+
 [纠错样本中的角色关系换场景、换措辞后，撤掉经验还能迁移吗？](phase143/RESULTS.md) · [八个分支](phase143/TABLES.md) · [事前方案](phase143/README.md) · [复算](phase143/REPLAY.md)
 
 [用 GT 筛选其他操作上有效的经验，撤掉后能否提升新操作表现？](phase140/RESULTS.md) · [四分支结果](phase140/TABLES.md) · [事前方案](phase140/README.md) · [复算](phase140/REPLAY.md)

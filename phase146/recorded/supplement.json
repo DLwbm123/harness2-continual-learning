@@ -1,0 +1,175 @@
+{
+  "scan": {
+    "absent_frames": 0,
+    "dialogues": 177,
+    "terminal_mismatch": 0,
+    "not_monotone": 0,
+    "fields_by_turn": 2125
+  },
+  "overlap": 0,
+  "predictions": 2992000,
+  "context": {
+    "shared_first": 169,
+    "shared_not_literal": 158
+  },
+  "role_changes": [
+    [
+      {
+        "task": 0,
+        "arm": "link",
+        "gains": 1,
+        "losses": 0,
+        "changes_on_paired_fields": 0
+      },
+      {
+        "task": 0,
+        "arm": "link",
+        "gains": 5,
+        "losses": 0,
+        "changes_on_paired_fields": 0
+      },
+      {
+        "task": 0,
+        "arm": "gt_link",
+        "gains": 1,
+        "losses": 0,
+        "changes_on_paired_fields": 0
+      },
+      {
+        "task": 2,
+        "arm": "link",
+        "gains": 25,
+        "losses": 0,
+        "changes_on_paired_fields": 0
+      },
+      {
+        "task": 2,
+        "arm": "gt_link",
+        "gains": 24,
+        "losses": 0,
+        "changes_on_paired_fields": 0
+      },
+      {
+        "task": 2,
+        "arm": "link",
+        "gains": 0,
+        "losses": 3,
+        "changes_on_paired_fields": 0
+      },
+      {
+        "task": 2,
+        "arm": "gt_link",
+        "gains": 0,
+        "losses": 1,
+        "changes_on_paired_fields": 0
+      },
+      {
+        "task": 3,
+        "arm": "link",
+        "gains": 21,
+        "losses": 0,
+        "changes_on_paired_fields": 21
+      },
+      {
+        "task": 3,
+        "arm": "gt_link",
+        "gains": 9,
+        "losses": 0,
+        "changes_on_paired_fields": 9
+      },
+      {
+        "task": 3,
+        "arm": "gt_link",
+        "gains": 0,
+        "losses": 7,
+        "changes_on_paired_fields": 7
+      },
+      {
+        "task": 3,
+        "arm": "link",
+        "gains": 22,
+        "losses": 0,
+        "changes_on_paired_fields": 22
+      },
+      {
+        "task": 3,
+        "arm": "gt_link",
+        "gains": 15,
+        "losses": 0,
+        "changes_on_paired_fields": 15
+      },
+      {
+        "task": 6,
+        "arm": "gt_link",
+        "gains": 2,
+        "losses": 0,
+        "changes_on_paired_fields": 2
+      },
+      {
+        "task": 6,
+        "arm": "link",
+        "gains": 17,
+        "losses": 0,
+        "changes_on_paired_fields": 17
+      },
+      {
+        "task": 6,
+        "arm": "gt_link",
+        "gains": 13,
+        "losses": 0,
+        "changes_on_paired_fields": 13
+      },
+      {
+        "task": 7,
+        "arm": "link",
+        "gains": 13,
+        "losses": 0,
+        "changes_on_paired_fields": 0
+      },
+      {
+        "task": 7,
+        "arm": "gt_link",
+        "gains": 2,
+        "losses": 0,
+        "changes_on_paired_fields": 0
+      },
+      {
+        "task": 8,
+        "arm": "link",
+        "gains": 2,
+        "losses": 0,
+        "changes_on_paired_fields": 2
+      },
+      {
+        "task": 8,
+        "arm": "link",
+        "gains": 2,
+        "losses": 0,
+        "changes_on_paired_fields": 2
+      }
+    ],
+    [
+      {
+        "task": 2,
+        "arm": "link",
+        "gains": 0,
+        "losses": 16,
+        "changes_on_paired_fields": 0
+      },
+      {
+        "task": 6,
+        "arm": "link",
+        "gains": 0,
+        "losses": 1,
+        "changes_on_paired_fields": 0
+      },
+      {
+        "task": 7,
+        "arm": "link",
+        "gains": 5,
+        "losses": 0,
+        "changes_on_paired_fields": 0
+      }
+    ]
+  ]
+}
