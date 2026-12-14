@@ -1,0 +1,52 @@
+{
+  "gpu": 2,
+  "device": "NVIDIA RTX PRO 5000 72GB Blackwell",
+  "initial_root_bytes": 47122456576,
+  "final_root_bytes": 47154425856,
+  "root_change_bytes": 31969280,
+  "job_directories_bytes": [
+    16248832,
+    9814016,
+    5906432
+  ],
+  "observed_root_high_bytes": 47154425856,
+  "observed_min_free_bytes": 11005482950656,
+  "hard_budget_seconds": 5400,
+  "elapsed_seconds": 197.35,
+  "checks": 9,
+  "interval_seconds": 15,
+  "limit_added_bytes": 50000000000,
+  "limit_root_bytes": 48000000000,
+  "free_floor_bytes": 250000000000,
+  "stages": [
+    {
+      "stage": 143,
+      "application_seconds": 35.509,
+      "wall_seconds": 38.478,
+      "exit_code": 0,
+      "peak_pytorch_allocated_bytes": 51277072896
+    },
+    {
+      "stage": 144,
+      "application_seconds": 13.238,
+      "wall_seconds": 15.276,
+      "exit_code": 0,
+      "peak_pytorch_allocated_bytes": 354054144
+    },
+    {
+      "stage": 145,
+      "application_seconds": 51.507,
+      "wall_seconds": 53.624,
+      "exit_code": 0,
+      "peak_pytorch_allocated_bytes": 355152384
+    }
+  ],
+  "forward_counts": [
+    1962
+  ],
+  "input_tokens": 126268,
+  "max_tokens": 112,
+  "margin_decoder_agreement_count": 1957,
+  "streams_per_setting": 128,
+  "paid_api_calls": 0
+}

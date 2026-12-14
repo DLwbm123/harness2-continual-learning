@@ -1,0 +1,199 @@
+{
+  "names": {
+    "new": [
+      "Homes_1.FindApartment",
+      "Buses_1.BuyBusTicket",
+      "Buses_2.FindBus",
+      "Calendar_1.GetEvents",
+      "Travel_1.FindAttractions",
+      "RentalCars_2.ReserveCar",
+      "Restaurants_1.ReserveRestaurant",
+      "Movies_1.FindMovies",
+      "RentalCars_1.ReserveCar",
+      "Buses_2.BuyBusTicket",
+      "Calendar_1.GetAvailableTime",
+      "Media_1.PlayMovie"
+    ],
+    "fresh": [
+      "RentalCars_1.GetCarsAvailable",
+      "Services_2.BookAppointment",
+      "Hotels_3.ReserveHotel",
+      "Services_2.FindProvider",
+      "Services_3.BookAppointment",
+      "Flights_1.ReserveRoundtripFlights",
+      "Media_1.FindMovies",
+      "Services_1.BookAppointment"
+    ],
+    "prior": [
+      "Services_1.FindProvider",
+      "Movies_1.GetTimesForMovie",
+      "Weather_1.GetWeather",
+      "Hotels_1.SearchHotel",
+      "Services_3.FindProvider",
+      "RentalCars_2.GetCarsAvailable",
+      "Restaurants_1.FindRestaurants",
+      "Hotels_1.ReserveHotel"
+    ]
+  },
+  "scan": {
+    "new": {
+      "absent_frames": 0,
+      "dialogues": 34,
+      "terminal_mismatch": 0,
+      "not_monotone": 0,
+      "fields_by_turn": 327
+    },
+    "fresh": {
+      "absent_frames": 0,
+      "dialogues": 89,
+      "terminal_mismatch": 12,
+      "not_monotone": 0,
+      "fields_by_turn": 1115
+    },
+    "prior": {
+      "absent_frames": 0,
+      "dialogues": 254,
+      "terminal_mismatch": 6,
+      "not_monotone": 0,
+      "fields_by_turn": 1337
+    },
+    "same": {
+      "absent_frames": 0,
+      "dialogues": 370,
+      "terminal_mismatch": 0,
+      "not_monotone": 0,
+      "fields_by_turn": 2184
+    },
+    "old": {
+      "absent_frames": 0,
+      "dialogues": 448,
+      "terminal_mismatch": 0,
+      "not_monotone": 0,
+      "fields_by_turn": 4078
+    }
+  },
+  "trained": 384,
+  "distinct_dialogues": 1579,
+  "training_eval_overlap": 0,
+  "learning_operation_overlap": 0,
+  "blind_sealed_first": true,
+  "reference_mismatches": 0,
+  "bank": {
+    "sources": 123,
+    "positive": 24,
+    "with_other": 57,
+    "reply": 32,
+    "rendered_pairs": 3690,
+    "distinct_prompts": 1635
+  },
+  "usage": [
+    {
+      "rule": {
+        "sources": 29,
+        "writes": 192,
+        "destinations": 384,
+        "other_service": 368,
+        "other_family": 299,
+        "other_intent": 380,
+        "unique_pairs": 146,
+        "unique_prompts": 256
+      },
+      "gt_fixed": {
+        "sources": 48,
+        "writes": 160,
+        "destinations": 320,
+        "other_service": 309,
+        "other_family": 255,
+        "other_intent": 311,
+        "unique_pairs": 248,
+        "unique_prompts": 438
+      },
+      "gt_rule": {
+        "sources": 43,
+        "writes": 134,
+        "destinations": 268,
+        "other_service": 256,
+        "other_family": 203,
+        "other_intent": 261,
+        "unique_pairs": 238,
+        "unique_prompts": 425
+      }
+    },
+    {
+      "rule": {
+        "sources": 39,
+        "writes": 224,
+        "destinations": 448,
+        "other_service": 414,
+        "other_family": 332,
+        "other_intent": 440,
+        "unique_pairs": 200,
+        "unique_prompts": 356
+      },
+      "gt_fixed": {
+        "sources": 33,
+        "writes": 106,
+        "destinations": 212,
+        "other_service": 192,
+        "other_family": 154,
+        "other_intent": 205,
+        "unique_pairs": 190,
+        "unique_prompts": 332
+      },
+      "gt_rule": {
+        "sources": 40,
+        "writes": 105,
+        "destinations": 210,
+        "other_service": 188,
+        "other_family": 149,
+        "other_intent": 205,
+        "unique_pairs": 192,
+        "unique_prompts": 336
+      }
+    }
+  ],
+  "verified": [
+    {
+      "checks": [
+        9.80715508802632e-13,
+        5.908606937055083e-13
+      ],
+      "clean": {
+        "new": 209280,
+        "fresh": 713600,
+        "prior": 855680,
+        "same": 698880,
+        "final": 1304960,
+        "mismatches": 0
+      },
+      "arms": [
+        "base",
+        "pair",
+        "same_rule",
+        "generic",
+        "rule"
+      ],
+      "has_probe": false
+    },
+    {
+      "checks": [
+        1.044442310416116e-12,
+        2.416955524608966e-13
+      ],
+      "clean": {
+        "new": 125568,
+        "fresh": 428160,
+        "prior": 513408,
+        "same": 419328,
+        "final": 782976,
+        "mismatches": 0
+      },
+      "arms": [
+        "gt_pair",
+        "gt_fixed",
+        "gt_rule"
+      ],
+      "has_probe": true
+    }
+  ]
+}
