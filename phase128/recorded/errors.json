@@ -1,0 +1,370 @@
+{
+  "N0": {
+    "J00": {
+      "first_false_positive": 1216,
+      "first_absent": 31552,
+      "first_false_negative": 640,
+      "first_present": 7360,
+      "lost": 0,
+      "lost_early": 0,
+      "lost_first": 0,
+      "lost_late": 0,
+      "lost_early_only": 0
+    },
+    "J01": {
+      "first_false_positive": 21310,
+      "first_absent": 31552,
+      "first_false_negative": 464,
+      "first_present": 7360,
+      "lost": 8946,
+      "lost_early": 8922,
+      "lost_first": 8909,
+      "lost_late": 52,
+      "lost_early_only": 8894
+    },
+    "J10": {
+      "first_false_positive": 9250,
+      "first_absent": 31552,
+      "first_false_negative": 458,
+      "first_present": 7360,
+      "lost": 5202,
+      "lost_early": 5040,
+      "lost_first": 4994,
+      "lost_late": 162,
+      "lost_early_only": 5040
+    },
+    "J11": {
+      "first_false_positive": 26186,
+      "first_absent": 31552,
+      "first_false_negative": 409,
+      "first_present": 7360,
+      "lost": 10396,
+      "lost_early": 10333,
+      "lost_first": 10329,
+      "lost_late": 138,
+      "lost_early_only": 10258
+    }
+  },
+  "N1": {
+    "J00": {
+      "first_false_positive": 1408,
+      "first_absent": 46464,
+      "first_false_negative": 1344,
+      "first_present": 8832,
+      "lost": 0,
+      "lost_early": 0,
+      "lost_first": 0,
+      "lost_late": 0,
+      "lost_early_only": 0
+    },
+    "J01": {
+      "first_false_positive": 35422,
+      "first_absent": 46464,
+      "first_false_negative": 1034,
+      "first_present": 8832,
+      "lost": 9934,
+      "lost_early": 9928,
+      "lost_first": 9921,
+      "lost_late": 100,
+      "lost_early_only": 9834
+    },
+    "J10": {
+      "first_false_positive": 15296,
+      "first_absent": 46464,
+      "first_false_negative": 854,
+      "first_present": 8832,
+      "lost": 7258,
+      "lost_early": 7254,
+      "lost_first": 7235,
+      "lost_late": 5,
+      "lost_early_only": 7253
+    },
+    "J11": {
+      "first_false_positive": 40682,
+      "first_absent": 46464,
+      "first_false_negative": 651,
+      "first_present": 8832,
+      "lost": 10642,
+      "lost_early": 10639,
+      "lost_first": 10637,
+      "lost_late": 64,
+      "lost_early_only": 10578
+    }
+  },
+  "G0": {
+    "J00": {
+      "first_false_positive": 256,
+      "first_absent": 31552,
+      "first_false_negative": 832,
+      "first_present": 7360,
+      "lost": 0,
+      "lost_early": 0,
+      "lost_first": 0,
+      "lost_late": 0,
+      "lost_early_only": 0
+    },
+    "J01": {
+      "first_false_positive": 326,
+      "first_absent": 31552,
+      "first_false_negative": 747,
+      "first_present": 7360,
+      "lost": 491,
+      "lost_early": 245,
+      "lost_first": 73,
+      "lost_late": 246,
+      "lost_early_only": 245
+    },
+    "J10": {
+      "first_false_positive": 274,
+      "first_absent": 31552,
+      "first_false_negative": 868,
+      "first_present": 7360,
+      "lost": 98,
+      "lost_early": 61,
+      "lost_first": 18,
+      "lost_late": 37,
+      "lost_early_only": 61
+    },
+    "J11": {
+      "first_false_positive": 332,
+      "first_absent": 31552,
+      "first_false_negative": 787,
+      "first_present": 7360,
+      "lost": 546,
+      "lost_early": 288,
+      "lost_first": 79,
+      "lost_late": 258,
+      "lost_early_only": 288
+    }
+  },
+  "S0": {
+    "J00": {
+      "first_false_positive": 1216,
+      "first_absent": 31552,
+      "first_false_negative": 640,
+      "first_present": 7360,
+      "lost": 0,
+      "lost_early": 0,
+      "lost_first": 0,
+      "lost_late": 0,
+      "lost_early_only": 0
+    },
+    "J01": {
+      "first_false_positive": 1285,
+      "first_absent": 31552,
+      "first_false_negative": 570,
+      "first_present": 7360,
+      "lost": 426,
+      "lost_early": 220,
+      "lost_first": 69,
+      "lost_late": 206,
+      "lost_early_only": 220
+    },
+    "J10": {
+      "first_false_positive": 1153,
+      "first_absent": 31552,
+      "first_false_negative": 770,
+      "first_present": 7360,
+      "lost": 318,
+      "lost_early": 101,
+      "lost_first": 77,
+      "lost_late": 217,
+      "lost_early_only": 101
+    },
+    "J11": {
+      "first_false_positive": 1217,
+      "first_absent": 31552,
+      "first_false_negative": 740,
+      "first_present": 7360,
+      "lost": 681,
+      "lost_early": 320,
+      "lost_first": 146,
+      "lost_late": 361,
+      "lost_early_only": 320
+    }
+  },
+  "pure0": {
+    "J00": {
+      "first_false_positive": 320,
+      "first_absent": 31552,
+      "first_false_negative": 960,
+      "first_present": 7360,
+      "lost": 0,
+      "lost_early": 0,
+      "lost_first": 0,
+      "lost_late": 0,
+      "lost_early_only": 0
+    },
+    "J01": {
+      "first_false_positive": 345,
+      "first_absent": 31552,
+      "first_false_negative": 926,
+      "first_present": 7360,
+      "lost": 407,
+      "lost_early": 142,
+      "lost_first": 28,
+      "lost_late": 265,
+      "lost_early_only": 142
+    },
+    "J10": {
+      "first_false_positive": 320,
+      "first_absent": 31552,
+      "first_false_negative": 960,
+      "first_present": 7360,
+      "lost": 0,
+      "lost_early": 0,
+      "lost_first": 0,
+      "lost_late": 0,
+      "lost_early_only": 0
+    },
+    "J11": {
+      "first_false_positive": 345,
+      "first_absent": 31552,
+      "first_false_negative": 926,
+      "first_present": 7360,
+      "lost": 407,
+      "lost_early": 142,
+      "lost_first": 28,
+      "lost_late": 265,
+      "lost_early_only": 142
+    }
+  },
+  "G1": {
+    "J00": {
+      "first_false_positive": 832,
+      "first_absent": 46464,
+      "first_false_negative": 1728,
+      "first_present": 8832,
+      "lost": 0,
+      "lost_early": 0,
+      "lost_first": 0,
+      "lost_late": 0,
+      "lost_early_only": 0
+    },
+    "J01": {
+      "first_false_positive": 788,
+      "first_absent": 46464,
+      "first_false_negative": 1505,
+      "first_present": 8832,
+      "lost": 234,
+      "lost_early": 127,
+      "lost_first": 3,
+      "lost_late": 107,
+      "lost_early_only": 127
+    },
+    "J10": {
+      "first_false_positive": 821,
+      "first_absent": 46464,
+      "first_false_negative": 1710,
+      "first_present": 8832,
+      "lost": 34,
+      "lost_early": 34,
+      "lost_first": 0,
+      "lost_late": 0,
+      "lost_early_only": 34
+    },
+    "J11": {
+      "first_false_positive": 810,
+      "first_absent": 46464,
+      "first_false_negative": 1504,
+      "first_present": 8832,
+      "lost": 285,
+      "lost_early": 181,
+      "lost_first": 3,
+      "lost_late": 104,
+      "lost_early_only": 181
+    }
+  },
+  "S1": {
+    "J00": {
+      "first_false_positive": 1408,
+      "first_absent": 46464,
+      "first_false_negative": 1344,
+      "first_present": 8832,
+      "lost": 0,
+      "lost_early": 0,
+      "lost_first": 0,
+      "lost_late": 0,
+      "lost_early_only": 0
+    },
+    "J01": {
+      "first_false_positive": 1427,
+      "first_absent": 46464,
+      "first_false_negative": 1197,
+      "first_present": 8832,
+      "lost": 317,
+      "lost_early": 251,
+      "lost_first": 32,
+      "lost_late": 66,
+      "lost_early_only": 251
+    },
+    "J10": {
+      "first_false_positive": 1320,
+      "first_absent": 46464,
+      "first_false_negative": 1373,
+      "first_present": 8832,
+      "lost": 110,
+      "lost_early": 81,
+      "lost_first": 10,
+      "lost_late": 29,
+      "lost_early_only": 81
+    },
+    "J11": {
+      "first_false_positive": 1344,
+      "first_absent": 46464,
+      "first_false_negative": 1220,
+      "first_present": 8832,
+      "lost": 439,
+      "lost_early": 373,
+      "lost_first": 40,
+      "lost_late": 66,
+      "lost_early_only": 373
+    }
+  },
+  "pure1": {
+    "J00": {
+      "first_false_positive": 448,
+      "first_absent": 46464,
+      "first_false_negative": 2176,
+      "first_present": 8832,
+      "lost": 0,
+      "lost_early": 0,
+      "lost_first": 0,
+      "lost_late": 0,
+      "lost_early_only": 0
+    },
+    "J01": {
+      "first_false_positive": 544,
+      "first_absent": 46464,
+      "first_false_negative": 1892,
+      "first_present": 8832,
+      "lost": 162,
+      "lost_early": 59,
+      "lost_first": 0,
+      "lost_late": 103,
+      "lost_early_only": 59
+    },
+    "J10": {
+      "first_false_positive": 448,
+      "first_absent": 46464,
+      "first_false_negative": 2176,
+      "first_present": 8832,
+      "lost": 0,
+      "lost_early": 0,
+      "lost_first": 0,
+      "lost_late": 0,
+      "lost_early_only": 0
+    },
+    "J11": {
+      "first_false_positive": 544,
+      "first_absent": 46464,
+      "first_false_negative": 1892,
+      "first_present": 8832,
+      "lost": 162,
+      "lost_early": 59,
+      "lost_first": 0,
+      "lost_late": 103,
+      "lost_early_only": 59
+    }
+  }
+}

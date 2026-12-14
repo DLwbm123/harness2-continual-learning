@@ -1,0 +1,31 @@
+{
+  "training": {
+    "absent_frames": 0,
+    "dialogues": 256,
+    "terminal_mismatch": 0,
+    "not_monotone": 0,
+    "rows": 2425,
+    "events": 736
+  },
+  "evaluation": {
+    "absent_frames": 0,
+    "dialogues": 512,
+    "terminal_mismatch": 0,
+    "not_monotone": 0
+  },
+  "independent_replay": {
+    "129": {
+      "files": 2,
+      "decisions": 639616,
+      "mismatches": 0
+    },
+    "130": {
+      "files": 6,
+      "decisions": 1918848,
+      "mismatches": 0
+    }
+  },
+  "training_after_N_seal": true,
+  "evaluation_after_all_sealed": true,
+  "train_test_overlap": 0
+}

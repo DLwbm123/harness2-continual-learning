@@ -1,0 +1,58 @@
+{
+  "example": {
+    "intent": "SearchOnewayFlight",
+    "field": "origin_city",
+    "requested_fields": 3,
+    "request_probability": 0.015311645035945702,
+    "first_text_probability": 0.00031841693322112816,
+    "first_shift": 0.35740210411089623,
+    "before": 0.44752420836875617,
+    "after": 0.8665054938545066
+  },
+  "archive": [
+    {
+      "n": 120,
+      "no_request_before_provision": 5,
+      "no_request": 5,
+      "true_first_turn_sum": 273,
+      "weak_first": 56,
+      "weak_first_no_request": 5,
+      "weak_first_with_request": 51,
+      "weak_first_with_request_before_provision": 51,
+      "weak_first_user_turn_sum": 118
+    },
+    {
+      "n": 176,
+      "no_request_before_provision": 6,
+      "no_request": 6,
+      "true_first_turn_sum": 446,
+      "weak_first": 85,
+      "weak_first_no_request": 6,
+      "weak_first_with_request": 79,
+      "weak_first_with_request_before_provision": 79,
+      "weak_first_user_turn_sum": 207
+    }
+  ],
+  "fit": [
+    {
+      "changed": 866,
+      "correct_to_incorrect": 800,
+      "incorrect_to_correct": 0,
+      "correct_to_premature_first": 797,
+      "correct_to_premature_first_unanimous_no": 797,
+      "earlier": 863,
+      "later": 3,
+      "earlier_to_turn_one": 863
+    },
+    {
+      "changed": 1175,
+      "correct_to_incorrect": 1062,
+      "incorrect_to_correct": 11,
+      "correct_to_premature_first": 896,
+      "correct_to_premature_first_unanimous_no": 896,
+      "earlier": 965,
+      "later": 210,
+      "earlier_to_turn_one": 965
+    }
+  ]
+}
