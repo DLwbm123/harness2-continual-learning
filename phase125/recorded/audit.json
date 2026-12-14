@@ -1,0 +1,14 @@
+[
+  {
+    "absent_frames": 0,
+    "dialogues": 512,
+    "terminal_mismatch": 0,
+    "not_monotone": 0
+  },
+  {
+    "absent_frames": 0,
+    "dialogues": 768,
+    "terminal_mismatch": 0,
+    "not_monotone": 0
+  }
+]

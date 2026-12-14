@@ -1,0 +1,58 @@
+{
+  "before": 46724014080,
+  "after": 46808637440,
+  "allocated_delta": 84623360,
+  "limit_added": 50000000000,
+  "limit_working_tree": 48000000000,
+  "free_floor": 250000000000,
+  "interval_seconds": 15,
+  "shared_deadline_seconds": 5400,
+  "elapsed_seconds": 401.546,
+  "parts": [
+    {
+      "stage": 125,
+      "seconds": 145.946,
+      "device": "NVIDIA RTX PRO 5000 72GB Blackwell",
+      "gpu": 2,
+      "initial": 46724358144,
+      "exit_bytes": 46795796480,
+      "min_observed_free": 11007589974016,
+      "max_observed_usage": 46795796480,
+      "app_seconds": 142.543,
+      "peak_torch_bytes": 51295699456,
+      "exit": 0,
+      "forwards": [
+        8667,
+        8667,
+        3321
+      ],
+      "input_tokens": 2231901
+    },
+    {
+      "stage": 126,
+      "seconds": 229.842,
+      "device": "NVIDIA RTX PRO 5000 72GB Blackwell",
+      "gpu": 2,
+      "initial": 46795833344,
+      "exit_bytes": 46808633344,
+      "min_observed_free": 11007572754432,
+      "max_observed_usage": 46808633344,
+      "app_seconds": 227.567,
+      "peak_torch_bytes": 349411840,
+      "exit": 0,
+      "orders": 256,
+      "max_absolute_weight_error": 2.3236412793892214e-12,
+      "cached_misses": [
+        21687,
+        26647,
+        55182
+      ],
+      "cohort_elapsed": [
+        62.884451081976295,
+        118.83462047111243,
+        165.5448539191857,
+        227.56619028560817
+      ]
+    }
+  ]
+}
