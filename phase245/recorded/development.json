@@ -1,0 +1,360 @@
+{
+  "list": {
+    "gate_disagree_and_total": [
+      0,
+      51
+    ],
+    "usage": {
+      "requested": 408,
+      "generated": 236,
+      "input": 263076,
+      "output": 5535,
+      "cut": 1,
+      "probe_tokens": 30859,
+      "prefills": 51
+    },
+    "basic": {
+      "overall": {
+        "n": 16,
+        "ok": 2,
+        "strict": 1,
+        "extra": 7,
+        "blank": 3,
+        "positives": 52,
+        "turns": 60,
+        "parse": 18,
+        "held": 0,
+        "acts": 268
+      },
+      "missing": {
+        "counts": {
+          "n": 8,
+          "ok": 1,
+          "strict": 0,
+          "extra": 7,
+          "blank": 2,
+          "positives": 26,
+          "turns": 34,
+          "parse": 8,
+          "held": 0,
+          "acts": 150
+        },
+        "success": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "strict_success": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "complete": {
+        "counts": {
+          "n": 8,
+          "ok": 1,
+          "strict": 1,
+          "extra": 0,
+          "blank": 1,
+          "positives": 26,
+          "turns": 26,
+          "parse": 10,
+          "held": 0,
+          "acts": 118
+        },
+        "success": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "strict_success": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "decision": {
+      "overall": {
+        "n": 16,
+        "ok": 1,
+        "strict": 1,
+        "extra": 5,
+        "blank": 10,
+        "positives": 52,
+        "turns": 60,
+        "parse": 11,
+        "held": 13,
+        "acts": 253
+      },
+      "missing": {
+        "counts": {
+          "n": 8,
+          "ok": 0,
+          "strict": 0,
+          "extra": 5,
+          "blank": 7,
+          "positives": 26,
+          "turns": 34,
+          "parse": 4,
+          "held": 10,
+          "acts": 120
+        },
+        "success": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "strict_success": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "complete": {
+        "counts": {
+          "n": 8,
+          "ok": 1,
+          "strict": 1,
+          "extra": 0,
+          "blank": 3,
+          "positives": 26,
+          "turns": 26,
+          "parse": 7,
+          "held": 3,
+          "acts": 133
+        },
+        "success": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "strict_success": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "native": {
+    "gate_disagree_and_total": [
+      0,
+      51
+    ],
+    "usage": {
+      "requested": 343,
+      "generated": 177,
+      "input": 628190,
+      "output": 9381,
+      "cut": 1,
+      "probe_tokens": 25140,
+      "prefills": 51
+    },
+    "basic": {
+      "overall": {
+        "n": 16,
+        "ok": 6,
+        "strict": 6,
+        "extra": 5,
+        "blank": 5,
+        "positives": 52,
+        "turns": 60,
+        "parse": 6,
+        "held": 0,
+        "acts": 122
+      },
+      "missing": {
+        "counts": {
+          "n": 8,
+          "ok": 3,
+          "strict": 3,
+          "extra": 5,
+          "blank": 4,
+          "positives": 26,
+          "turns": 34,
+          "parse": 4,
+          "held": 0,
+          "acts": 65
+        },
+        "success": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "strict_success": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "complete": {
+        "counts": {
+          "n": 8,
+          "ok": 3,
+          "strict": 3,
+          "extra": 0,
+          "blank": 1,
+          "positives": 26,
+          "turns": 26,
+          "parse": 2,
+          "held": 0,
+          "acts": 57
+        },
+        "success": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "strict_success": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      }
+    },
+    "decision": {
+      "overall": {
+        "n": 16,
+        "ok": 6,
+        "strict": 6,
+        "extra": 4,
+        "blank": 6,
+        "positives": 52,
+        "turns": 60,
+        "parse": 1,
+        "held": 8,
+        "acts": 121
+      },
+      "missing": {
+        "counts": {
+          "n": 8,
+          "ok": 3,
+          "strict": 3,
+          "extra": 4,
+          "blank": 5,
+          "positives": 26,
+          "turns": 34,
+          "parse": 0,
+          "held": 7,
+          "acts": 64
+        },
+        "success": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "strict_success": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "complete": {
+        "counts": {
+          "n": 8,
+          "ok": 3,
+          "strict": 3,
+          "extra": 0,
+          "blank": 1,
+          "positives": 26,
+          "turns": 26,
+          "parse": 1,
+          "held": 1,
+          "acts": 57
+        },
+        "success": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "strict_success": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      }
+    }
+  }
+}
