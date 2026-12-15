@@ -1,0 +1,276 @@
+[
+  {
+    "all": {
+      "n": 228,
+      "gate": 179,
+      "weak": 79,
+      "executed": 203,
+      "gate_to_wait": 107,
+      "wait_to_gate": 7,
+      "weak_wait_after_call": 131
+    },
+    "calls": {
+      "n": 203,
+      "gate": 161,
+      "weak": 72,
+      "executed": 203,
+      "gate_to_wait": 95,
+      "wait_to_gate": 6,
+      "weak_wait_after_call": 131
+    },
+    "empty": {
+      "n": 25,
+      "gate": 18,
+      "weak": 7,
+      "executed": 0,
+      "gate_to_wait": 12,
+      "wait_to_gate": 1,
+      "weak_wait_after_call": 0
+    },
+    "last": {
+      "n": 50,
+      "gate": 30,
+      "weak": 14,
+      "executed": 45,
+      "gate_to_wait": 17,
+      "wait_to_gate": 1,
+      "weak_wait_after_call": 32
+    },
+    "prior": {
+      "n": 178,
+      "gate": 149,
+      "weak": 65,
+      "executed": 158,
+      "gate_to_wait": 90,
+      "wait_to_gate": 6,
+      "weak_wait_after_call": 99
+    },
+    "first": {
+      "n": 50,
+      "gate": 44,
+      "weak": 25,
+      "executed": 40,
+      "gate_to_wait": 20,
+      "wait_to_gate": 1,
+      "weak_wait_after_call": 17
+    },
+    "explicit_exception": {
+      "n": 3,
+      "gate": 2,
+      "weak": 0,
+      "executed": 3,
+      "gate_to_wait": 2,
+      "wait_to_gate": 0,
+      "weak_wait_after_call": 3
+    },
+    "other_calls": {
+      "n": 200,
+      "gate": 159,
+      "weak": 72,
+      "executed": 200,
+      "gate_to_wait": 93,
+      "wait_to_gate": 6,
+      "weak_wait_after_call": 128
+    },
+    "called_no_next": {
+      "n": 45,
+      "gate": 28,
+      "weak": 13,
+      "executed": 45,
+      "gate_to_wait": 16,
+      "wait_to_gate": 1,
+      "weak_wait_after_call": 32
+    },
+    "called_next": {
+      "n": 158,
+      "gate": 133,
+      "weak": 59,
+      "executed": 158,
+      "gate_to_wait": 79,
+      "wait_to_gate": 5,
+      "weak_wait_after_call": 99
+    },
+    "matched_prefix": {
+      "n": 115,
+      "gate": 99,
+      "weak": 52,
+      "executed": 101,
+      "gate_to_wait": 50,
+      "wait_to_gate": 3,
+      "weak_wait_after_call": 54
+    },
+    "three_call": {
+      "n": 98,
+      "gate": 84,
+      "weak": 46,
+      "executed": 98,
+      "gate_to_wait": 40,
+      "wait_to_gate": 2,
+      "weak_wait_after_call": 52
+    },
+    "three_same_calls": {
+      "n": 61,
+      "gate": 55,
+      "weak": 37,
+      "executed": 61,
+      "gate_to_wait": 20,
+      "wait_to_gate": 2,
+      "weak_wait_after_call": 24
+    },
+    "three_wait": {
+      "n": 10,
+      "gate": 10,
+      "weak": 4,
+      "executed": 0,
+      "gate_to_wait": 6,
+      "wait_to_gate": 0,
+      "weak_wait_after_call": 0
+    },
+    "differ": {
+      "n": 7,
+      "gate": 5,
+      "weak": 2,
+      "executed": 3,
+      "gate_to_wait": 4,
+      "wait_to_gate": 1,
+      "weak_wait_after_call": 2
+    }
+  },
+  {
+    "all": {
+      "n": 192,
+      "gate": 171,
+      "weak": 70,
+      "executed": 188,
+      "gate_to_wait": 109,
+      "wait_to_gate": 8,
+      "weak_wait_after_call": 118
+    },
+    "calls": {
+      "n": 188,
+      "gate": 170,
+      "weak": 70,
+      "executed": 188,
+      "gate_to_wait": 108,
+      "wait_to_gate": 8,
+      "weak_wait_after_call": 118
+    },
+    "empty": {
+      "n": 4,
+      "gate": 1,
+      "weak": 0,
+      "executed": 0,
+      "gate_to_wait": 1,
+      "wait_to_gate": 0,
+      "weak_wait_after_call": 0
+    },
+    "last": {
+      "n": 50,
+      "gate": 42,
+      "weak": 15,
+      "executed": 50,
+      "gate_to_wait": 28,
+      "wait_to_gate": 1,
+      "weak_wait_after_call": 35
+    },
+    "prior": {
+      "n": 142,
+      "gate": 129,
+      "weak": 55,
+      "executed": 138,
+      "gate_to_wait": 81,
+      "wait_to_gate": 7,
+      "weak_wait_after_call": 83
+    },
+    "first": {
+      "n": 50,
+      "gate": 48,
+      "weak": 26,
+      "executed": 50,
+      "gate_to_wait": 24,
+      "wait_to_gate": 2,
+      "weak_wait_after_call": 24
+    },
+    "explicit_exception": {
+      "n": 4,
+      "gate": 4,
+      "weak": 0,
+      "executed": 4,
+      "gate_to_wait": 4,
+      "wait_to_gate": 0,
+      "weak_wait_after_call": 4
+    },
+    "other_calls": {
+      "n": 184,
+      "gate": 166,
+      "weak": 70,
+      "executed": 184,
+      "gate_to_wait": 104,
+      "wait_to_gate": 8,
+      "weak_wait_after_call": 114
+    },
+    "called_no_next": {
+      "n": 50,
+      "gate": 42,
+      "weak": 15,
+      "executed": 50,
+      "gate_to_wait": 28,
+      "wait_to_gate": 1,
+      "weak_wait_after_call": 35
+    },
+    "called_next": {
+      "n": 138,
+      "gate": 128,
+      "weak": 55,
+      "executed": 138,
+      "gate_to_wait": 80,
+      "wait_to_gate": 7,
+      "weak_wait_after_call": 83
+    },
+    "matched_prefix": {
+      "n": 98,
+      "gate": 88,
+      "weak": 42,
+      "executed": 98,
+      "gate_to_wait": 52,
+      "wait_to_gate": 6,
+      "weak_wait_after_call": 56
+    },
+    "three_call": {
+      "n": 96,
+      "gate": 87,
+      "weak": 42,
+      "executed": 96,
+      "gate_to_wait": 51,
+      "wait_to_gate": 6,
+      "weak_wait_after_call": 54
+    },
+    "three_same_calls": {
+      "n": 55,
+      "gate": 49,
+      "weak": 22,
+      "executed": 55,
+      "gate_to_wait": 30,
+      "wait_to_gate": 3,
+      "weak_wait_after_call": 33
+    },
+    "three_wait": {
+      "n": 0,
+      "gate": 0,
+      "weak": 0,
+      "executed": 0,
+      "gate_to_wait": 0,
+      "wait_to_gate": 0,
+      "weak_wait_after_call": 0
+    },
+    "differ": {
+      "n": 2,
+      "gate": 1,
+      "weak": 0,
+      "executed": 2,
+      "gate_to_wait": 1,
+      "wait_to_gate": 0,
+      "weak_wait_after_call": 2
+    }
+  }
+]

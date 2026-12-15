@@ -1,0 +1,618 @@
+{
+  "direct": [
+    {
+      "required": 23,
+      "wait": 8,
+      "veto": 0,
+      "allowed_empty": 1,
+      "extra": 6,
+      "first_veto_required": 0,
+      "passed_to_failed": 0,
+      "veto_loss": 0,
+      "failed_to_passed": 0,
+      "lost_old": 0,
+      "old_veto_loss": 0
+    },
+    {
+      "required": 23,
+      "wait": 0,
+      "veto": 0,
+      "allowed_empty": 1,
+      "extra": 0,
+      "first_veto_required": 0,
+      "passed_to_failed": 0,
+      "veto_loss": 0,
+      "failed_to_passed": 0,
+      "lost_old": 0,
+      "old_veto_loss": 0
+    }
+  ],
+  "O": [
+    {
+      "required": 23,
+      "wait": 8,
+      "veto": 4,
+      "allowed_empty": 1,
+      "extra": 5,
+      "first_veto_required": 4,
+      "passed_to_failed": 0,
+      "veto_loss": 0,
+      "failed_to_passed": 0,
+      "lost_old": 0,
+      "old_veto_loss": 0
+    },
+    {
+      "required": 23,
+      "wait": 0,
+      "veto": 3,
+      "allowed_empty": 1,
+      "extra": 0,
+      "first_veto_required": 3,
+      "passed_to_failed": 0,
+      "veto_loss": 0,
+      "failed_to_passed": 0,
+      "lost_old": 0,
+      "old_veto_loss": 0
+    }
+  ],
+  "0_first": [
+    {
+      "required": 23,
+      "wait": 8,
+      "veto": 4,
+      "allowed_empty": 1,
+      "extra": 3,
+      "first_veto_required": 3,
+      "passed_to_failed": 0,
+      "veto_loss": 0,
+      "failed_to_passed": 1,
+      "lost_old": 0,
+      "old_veto_loss": 0
+    },
+    {
+      "required": 23,
+      "wait": 0,
+      "veto": 4,
+      "allowed_empty": 0,
+      "extra": 0,
+      "first_veto_required": 3,
+      "passed_to_failed": 0,
+      "veto_loss": 0,
+      "failed_to_passed": 0,
+      "lost_old": 0,
+      "old_veto_loss": 0
+    }
+  ],
+  "0_P": [
+    {
+      "required": 23,
+      "wait": 8,
+      "veto": 10,
+      "allowed_empty": 0,
+      "extra": 1,
+      "first_veto_required": 3,
+      "passed_to_failed": 1,
+      "veto_loss": 1,
+      "failed_to_passed": 1,
+      "lost_old": 1,
+      "old_veto_loss": 1
+    },
+    {
+      "required": 23,
+      "wait": 0,
+      "veto": 9,
+      "allowed_empty": 0,
+      "extra": 0,
+      "first_veto_required": 5,
+      "passed_to_failed": 0,
+      "veto_loss": 0,
+      "failed_to_passed": 0,
+      "lost_old": 0,
+      "old_veto_loss": 0
+    }
+  ],
+  "0_D": [
+    {
+      "required": 23,
+      "wait": 8,
+      "veto": 10,
+      "allowed_empty": 0,
+      "extra": 1,
+      "first_veto_required": 3,
+      "passed_to_failed": 1,
+      "veto_loss": 1,
+      "failed_to_passed": 1,
+      "lost_old": 1,
+      "old_veto_loss": 1
+    },
+    {
+      "required": 23,
+      "wait": 0,
+      "veto": 13,
+      "allowed_empty": 0,
+      "extra": 0,
+      "first_veto_required": 6,
+      "passed_to_failed": 1,
+      "veto_loss": 1,
+      "failed_to_passed": 0,
+      "lost_old": 0,
+      "old_veto_loss": 0
+    }
+  ],
+  "0_Z": [
+    {
+      "required": 23,
+      "wait": 8,
+      "veto": 10,
+      "allowed_empty": 0,
+      "extra": 1,
+      "first_veto_required": 3,
+      "passed_to_failed": 1,
+      "veto_loss": 1,
+      "failed_to_passed": 1,
+      "lost_old": 1,
+      "old_veto_loss": 1
+    },
+    {
+      "required": 23,
+      "wait": 0,
+      "veto": 13,
+      "allowed_empty": 0,
+      "extra": 0,
+      "first_veto_required": 6,
+      "passed_to_failed": 1,
+      "veto_loss": 1,
+      "failed_to_passed": 0,
+      "lost_old": 0,
+      "old_veto_loss": 0
+    }
+  ],
+  "0_SD": [
+    {
+      "required": 23,
+      "wait": 8,
+      "veto": 10,
+      "allowed_empty": 0,
+      "extra": 1,
+      "first_veto_required": 3,
+      "passed_to_failed": 1,
+      "veto_loss": 1,
+      "failed_to_passed": 1,
+      "lost_old": 1,
+      "old_veto_loss": 1
+    },
+    {
+      "required": 23,
+      "wait": 0,
+      "veto": 9,
+      "allowed_empty": 0,
+      "extra": 0,
+      "first_veto_required": 5,
+      "passed_to_failed": 0,
+      "veto_loss": 0,
+      "failed_to_passed": 0,
+      "lost_old": 0,
+      "old_veto_loss": 0
+    }
+  ],
+  "0_R": [
+    {
+      "required": 23,
+      "wait": 8,
+      "veto": 10,
+      "allowed_empty": 0,
+      "extra": 1,
+      "first_veto_required": 3,
+      "passed_to_failed": 1,
+      "veto_loss": 1,
+      "failed_to_passed": 1,
+      "lost_old": 1,
+      "old_veto_loss": 1
+    },
+    {
+      "required": 23,
+      "wait": 0,
+      "veto": 13,
+      "allowed_empty": 0,
+      "extra": 0,
+      "first_veto_required": 6,
+      "passed_to_failed": 1,
+      "veto_loss": 1,
+      "failed_to_passed": 0,
+      "lost_old": 0,
+      "old_veto_loss": 0
+    }
+  ],
+  "0_U": [
+    {
+      "required": 23,
+      "wait": 8,
+      "veto": 10,
+      "allowed_empty": 0,
+      "extra": 1,
+      "first_veto_required": 3,
+      "passed_to_failed": 1,
+      "veto_loss": 1,
+      "failed_to_passed": 1,
+      "lost_old": 1,
+      "old_veto_loss": 1
+    },
+    {
+      "required": 23,
+      "wait": 0,
+      "veto": 9,
+      "allowed_empty": 0,
+      "extra": 0,
+      "first_veto_required": 5,
+      "passed_to_failed": 0,
+      "veto_loss": 0,
+      "failed_to_passed": 0,
+      "lost_old": 0,
+      "old_veto_loss": 0
+    }
+  ],
+  "0_H": [
+    {
+      "required": 23,
+      "wait": 8,
+      "veto": 10,
+      "allowed_empty": 0,
+      "extra": 1,
+      "first_veto_required": 3,
+      "passed_to_failed": 1,
+      "veto_loss": 1,
+      "failed_to_passed": 1,
+      "lost_old": 1,
+      "old_veto_loss": 1
+    },
+    {
+      "required": 23,
+      "wait": 0,
+      "veto": 9,
+      "allowed_empty": 0,
+      "extra": 0,
+      "first_veto_required": 5,
+      "passed_to_failed": 0,
+      "veto_loss": 0,
+      "failed_to_passed": 0,
+      "lost_old": 0,
+      "old_veto_loss": 0
+    }
+  ],
+  "0_T": [
+    {
+      "required": 23,
+      "wait": 8,
+      "veto": 10,
+      "allowed_empty": 0,
+      "extra": 1,
+      "first_veto_required": 3,
+      "passed_to_failed": 1,
+      "veto_loss": 1,
+      "failed_to_passed": 1,
+      "lost_old": 1,
+      "old_veto_loss": 1
+    },
+    {
+      "required": 23,
+      "wait": 0,
+      "veto": 9,
+      "allowed_empty": 0,
+      "extra": 0,
+      "first_veto_required": 5,
+      "passed_to_failed": 0,
+      "veto_loss": 0,
+      "failed_to_passed": 0,
+      "lost_old": 0,
+      "old_veto_loss": 0
+    }
+  ],
+  "0_V": [
+    {
+      "required": 23,
+      "wait": 8,
+      "veto": 10,
+      "allowed_empty": 0,
+      "extra": 1,
+      "first_veto_required": 3,
+      "passed_to_failed": 1,
+      "veto_loss": 1,
+      "failed_to_passed": 1,
+      "lost_old": 1,
+      "old_veto_loss": 1
+    },
+    {
+      "required": 23,
+      "wait": 0,
+      "veto": 9,
+      "allowed_empty": 0,
+      "extra": 0,
+      "first_veto_required": 5,
+      "passed_to_failed": 0,
+      "veto_loss": 0,
+      "failed_to_passed": 0,
+      "lost_old": 0,
+      "old_veto_loss": 0
+    }
+  ],
+  "1_first": [
+    {
+      "required": 23,
+      "wait": 8,
+      "veto": 9,
+      "allowed_empty": 0,
+      "extra": 2,
+      "first_veto_required": 3,
+      "passed_to_failed": 1,
+      "veto_loss": 1,
+      "failed_to_passed": 1,
+      "lost_old": 0,
+      "old_veto_loss": 0
+    },
+    {
+      "required": 23,
+      "wait": 0,
+      "veto": 9,
+      "allowed_empty": 0,
+      "extra": 0,
+      "first_veto_required": 5,
+      "passed_to_failed": 0,
+      "veto_loss": 0,
+      "failed_to_passed": 0,
+      "lost_old": 0,
+      "old_veto_loss": 0
+    }
+  ],
+  "1_P": [
+    {
+      "required": 23,
+      "wait": 8,
+      "veto": 5,
+      "allowed_empty": 1,
+      "extra": 3,
+      "first_veto_required": 3,
+      "passed_to_failed": 1,
+      "veto_loss": 1,
+      "failed_to_passed": 1,
+      "lost_old": 0,
+      "old_veto_loss": 0
+    },
+    {
+      "required": 23,
+      "wait": 0,
+      "veto": 4,
+      "allowed_empty": 0,
+      "extra": 0,
+      "first_veto_required": 3,
+      "passed_to_failed": 0,
+      "veto_loss": 0,
+      "failed_to_passed": 0,
+      "lost_old": 0,
+      "old_veto_loss": 0
+    }
+  ],
+  "1_D": [
+    {
+      "required": 23,
+      "wait": 8,
+      "veto": 6,
+      "allowed_empty": 1,
+      "extra": 3,
+      "first_veto_required": 3,
+      "passed_to_failed": 1,
+      "veto_loss": 1,
+      "failed_to_passed": 1,
+      "lost_old": 0,
+      "old_veto_loss": 0
+    },
+    {
+      "required": 23,
+      "wait": 0,
+      "veto": 4,
+      "allowed_empty": 0,
+      "extra": 0,
+      "first_veto_required": 3,
+      "passed_to_failed": 0,
+      "veto_loss": 0,
+      "failed_to_passed": 0,
+      "lost_old": 0,
+      "old_veto_loss": 0
+    }
+  ],
+  "1_Z": [
+    {
+      "required": 23,
+      "wait": 8,
+      "veto": 6,
+      "allowed_empty": 1,
+      "extra": 3,
+      "first_veto_required": 3,
+      "passed_to_failed": 1,
+      "veto_loss": 1,
+      "failed_to_passed": 1,
+      "lost_old": 0,
+      "old_veto_loss": 0
+    },
+    {
+      "required": 23,
+      "wait": 0,
+      "veto": 4,
+      "allowed_empty": 0,
+      "extra": 0,
+      "first_veto_required": 3,
+      "passed_to_failed": 0,
+      "veto_loss": 0,
+      "failed_to_passed": 0,
+      "lost_old": 0,
+      "old_veto_loss": 0
+    }
+  ],
+  "1_SD": [
+    {
+      "required": 23,
+      "wait": 8,
+      "veto": 5,
+      "allowed_empty": 1,
+      "extra": 3,
+      "first_veto_required": 3,
+      "passed_to_failed": 1,
+      "veto_loss": 1,
+      "failed_to_passed": 1,
+      "lost_old": 0,
+      "old_veto_loss": 0
+    },
+    {
+      "required": 23,
+      "wait": 0,
+      "veto": 4,
+      "allowed_empty": 0,
+      "extra": 0,
+      "first_veto_required": 3,
+      "passed_to_failed": 0,
+      "veto_loss": 0,
+      "failed_to_passed": 0,
+      "lost_old": 0,
+      "old_veto_loss": 0
+    }
+  ],
+  "1_R": [
+    {
+      "required": 23,
+      "wait": 8,
+      "veto": 5,
+      "allowed_empty": 1,
+      "extra": 3,
+      "first_veto_required": 3,
+      "passed_to_failed": 0,
+      "veto_loss": 0,
+      "failed_to_passed": 1,
+      "lost_old": 0,
+      "old_veto_loss": 0
+    },
+    {
+      "required": 23,
+      "wait": 0,
+      "veto": 4,
+      "allowed_empty": 0,
+      "extra": 0,
+      "first_veto_required": 3,
+      "passed_to_failed": 0,
+      "veto_loss": 0,
+      "failed_to_passed": 0,
+      "lost_old": 0,
+      "old_veto_loss": 0
+    }
+  ],
+  "1_U": [
+    {
+      "required": 23,
+      "wait": 8,
+      "veto": 5,
+      "allowed_empty": 1,
+      "extra": 3,
+      "first_veto_required": 3,
+      "passed_to_failed": 1,
+      "veto_loss": 1,
+      "failed_to_passed": 1,
+      "lost_old": 0,
+      "old_veto_loss": 0
+    },
+    {
+      "required": 23,
+      "wait": 0,
+      "veto": 4,
+      "allowed_empty": 0,
+      "extra": 0,
+      "first_veto_required": 3,
+      "passed_to_failed": 0,
+      "veto_loss": 0,
+      "failed_to_passed": 0,
+      "lost_old": 0,
+      "old_veto_loss": 0
+    }
+  ],
+  "1_H": [
+    {
+      "required": 23,
+      "wait": 8,
+      "veto": 5,
+      "allowed_empty": 1,
+      "extra": 3,
+      "first_veto_required": 3,
+      "passed_to_failed": 1,
+      "veto_loss": 1,
+      "failed_to_passed": 1,
+      "lost_old": 0,
+      "old_veto_loss": 0
+    },
+    {
+      "required": 23,
+      "wait": 0,
+      "veto": 4,
+      "allowed_empty": 0,
+      "extra": 0,
+      "first_veto_required": 3,
+      "passed_to_failed": 0,
+      "veto_loss": 0,
+      "failed_to_passed": 0,
+      "lost_old": 0,
+      "old_veto_loss": 0
+    }
+  ],
+  "1_T": [
+    {
+      "required": 23,
+      "wait": 8,
+      "veto": 5,
+      "allowed_empty": 1,
+      "extra": 3,
+      "first_veto_required": 3,
+      "passed_to_failed": 1,
+      "veto_loss": 1,
+      "failed_to_passed": 1,
+      "lost_old": 0,
+      "old_veto_loss": 0
+    },
+    {
+      "required": 23,
+      "wait": 0,
+      "veto": 4,
+      "allowed_empty": 0,
+      "extra": 0,
+      "first_veto_required": 3,
+      "passed_to_failed": 0,
+      "veto_loss": 0,
+      "failed_to_passed": 0,
+      "lost_old": 0,
+      "old_veto_loss": 0
+    }
+  ],
+  "1_V": [
+    {
+      "required": 23,
+      "wait": 8,
+      "veto": 5,
+      "allowed_empty": 1,
+      "extra": 3,
+      "first_veto_required": 3,
+      "passed_to_failed": 1,
+      "veto_loss": 1,
+      "failed_to_passed": 1,
+      "lost_old": 0,
+      "old_veto_loss": 0
+    },
+    {
+      "required": 23,
+      "wait": 0,
+      "veto": 4,
+      "allowed_empty": 0,
+      "extra": 0,
+      "first_veto_required": 3,
+      "passed_to_failed": 0,
+      "veto_loss": 0,
+      "failed_to_passed": 0,
+      "lost_old": 0,
+      "old_veto_loss": 0
+    }
+  ]
+}

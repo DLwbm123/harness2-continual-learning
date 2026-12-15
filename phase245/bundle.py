@@ -38,7 +38,8 @@ def stage():
         dst = target / ("trial" + str(n))
         dst.mkdir(exist_ok=True)
         for path in ("model.py", "rollout.py"):
-            copyfile(src / path, dst / path)
+            source = here / "prototype" / path if n == 246 and path == "model.py" else src / path
+            copyfile(source, dst / path)
         if n == 246:
             copyfile(here / "chat.py", dst / "chat.py")
         copyfile(src / "pilot.py", dst / "experiment.py")

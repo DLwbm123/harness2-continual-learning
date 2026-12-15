@@ -1,0 +1,64 @@
+{
+  "252": {
+    "entry": "stream",
+    "cfg": {
+      "dev": true,
+      "refine": false
+    },
+    "sources": {
+      "model": "prototype/model.py",
+      "stream": "prototype/stream.py",
+      "teach": "prototype/teach.py"
+    }
+  },
+  "254": {
+    "entry": "stream",
+    "cfg": {
+      "dev": true,
+      "refine": false
+    },
+    "sources": {
+      "teach": "prototype/second.py"
+    }
+  },
+  "255": {
+    "entry": "compare",
+    "cfg": {
+      "dev": true,
+      "param": true,
+      "banks": false,
+      "source": 254
+    },
+    "sources": {
+      "teach": "prototype/second.py"
+    }
+  },
+  "256": {
+    "entry": "stream",
+    "cfg": {
+      "dev": false,
+      "refine": true
+    },
+    "repair": true
+  },
+  "257": {
+    "entry": "compare",
+    "cfg": {
+      "dev": false,
+      "param": true,
+      "banks": false,
+      "source": 256
+    },
+    "repair": true
+  },
+  "258": {
+    "entry": "compare",
+    "cfg": {
+      "dev": false,
+      "param": false,
+      "banks": true,
+      "source": 256
+    },
+    "repair": true
+  }
+}

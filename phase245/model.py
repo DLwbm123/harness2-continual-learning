@@ -8,6 +8,8 @@ import torch.nn.functional as F
 sys.path.insert(0,str(Path.cwd()/"trial35"))
 from engine import Native,gate_up
 from collections import Counter
+# Spawn registry helpers by PATH in the active environment.
+sys.executable="python"
 from vllm import LLM, SamplingParams
 
 class Device(Native):
@@ -16,7 +18,7 @@ class Device(Native):
         self.topk=fused_topk
         self.llm=LLM(model=str(Path("weights").resolve()),dtype="bfloat16",max_model_len=14336,
                      max_num_seqs=16,max_num_batched_tokens=24576,gpu_memory_utilization=.72,
-                     enforce_eager=True,enable_prefix_caching=True,enable_chunked_prefill=False,
+                     enforce_eager=True,enable_prefix_caching=False,enable_chunked_prefill=False,
                      seed=350,disable_log_stats=True)
         self.tok=self.llm.get_tokenizer()
         ids=[self.tok.encode(c,add_special_tokens=False)for c in ("Y","N")]
@@ -74,7 +76,9 @@ class Device(Native):
                self.norm.register_forward_pre_hook(self.on_norm),
                self.norm.register_forward_hook(self.on_output)]
         try:
-            for rows in self.chunks(prompts):
+            # Numerical guard: fixed one-request FP8 prefill, no variable cached suffix.
+            for prompt in prompts:
+                rows=[(prompt,self.encode(prompt))]
                 self.returned.clear()
                 outputs=self.llm.generate([{"prompt_token_ids":row} for _,row in rows],self.params,use_tqdm=False)
                 got=torch.cat([r[2]for r in self.returned]).tolist()
