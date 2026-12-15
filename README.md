@@ -1,5 +1,7 @@
 # Harness² 持续学习实验
 
+[新任务的弱反馈能否保护已学经验？624 段首项服务对话](phase236/RESULTS.md) · [等预算时机诊断](phase236/ALLOCATION.md) · [分组与对照](phase236/TABLES.md) · [复算](phase236/REPLAY.md)
+
 [选中的历史比通用合成更有用吗？三种初始化、960 段跨操作对话](phase210/RESULTS.md) · [训练顺序示例](phase210/TRACE.md) · [逐项对照](phase210/TABLES.md) · [复算](phase210/REPLAY.md)
 
 [无真实标注时，能否预测撤掉经验、再学两项后的收益？](phase169/RESULTS.md) · [600 段独立复核](phase169/CONFIRM.md) · [经验内容与重演预测](phase169/PROSPECT.md) · [复算](phase169/REPLAY.md)
