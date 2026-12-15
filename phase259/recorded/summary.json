@@ -1,0 +1,1842 @@
+{
+  "development": true,
+  "scenarios": 16,
+  "replayed": 32,
+  "by_group": {
+    "direct": [
+      {
+        "n": 16,
+        "ok": 5,
+        "strict": 4,
+        "extra": 11,
+        "blank": 6,
+        "positives": 49,
+        "turns": 65,
+        "parse": 9,
+        "held": 0,
+        "acts": 143,
+        "success": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "strict_success": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "failures": {
+          "multi_turn:instance_state_mismatch": 6,
+          "multi_turn:execution_response_mismatch": 2,
+          "multi_turn:empty_turn_model_response": 3
+        }
+      },
+      {
+        "n": 16,
+        "ok": 6,
+        "strict": 6,
+        "extra": 0,
+        "blank": 2,
+        "positives": 49,
+        "turns": 49,
+        "parse": 8,
+        "held": 0,
+        "acts": 117,
+        "success": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "strict_success": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "failures": {
+          "multi_turn:instance_state_mismatch": 6,
+          "multi_turn:execution_response_mismatch": 3,
+          "multi_turn:empty_turn_model_response": 1
+        }
+      }
+    ],
+    "0_first": [
+      {
+        "n": 16,
+        "ok": 6,
+        "strict": 4,
+        "extra": 11,
+        "blank": 7,
+        "positives": 49,
+        "turns": 65,
+        "parse": 9,
+        "held": 0,
+        "acts": 140,
+        "success": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "strict_success": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "failures": {
+          "multi_turn:empty_turn_model_response": 4,
+          "multi_turn:instance_state_mismatch": 4,
+          "multi_turn:execution_response_mismatch": 2
+        }
+      },
+      {
+        "n": 16,
+        "ok": 7,
+        "strict": 7,
+        "extra": 0,
+        "blank": 2,
+        "positives": 49,
+        "turns": 49,
+        "parse": 9,
+        "held": 0,
+        "acts": 122,
+        "success": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "strict_success": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "failures": {
+          "multi_turn:instance_state_mismatch": 5,
+          "multi_turn:execution_response_mismatch": 3,
+          "multi_turn:empty_turn_model_response": 1
+        }
+      }
+    ],
+    "1_first": [
+      {
+        "n": 16,
+        "ok": 6,
+        "strict": 4,
+        "extra": 12,
+        "blank": 6,
+        "positives": 49,
+        "turns": 65,
+        "parse": 8,
+        "held": 0,
+        "acts": 136,
+        "success": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "strict_success": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "failures": {
+          "multi_turn:instance_state_mismatch": 6,
+          "multi_turn:empty_turn_model_response": 3,
+          "multi_turn:execution_response_mismatch": 1
+        }
+      },
+      {
+        "n": 16,
+        "ok": 6,
+        "strict": 6,
+        "extra": 0,
+        "blank": 2,
+        "positives": 49,
+        "turns": 49,
+        "parse": 4,
+        "held": 0,
+        "acts": 106,
+        "success": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "strict_success": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "failures": {
+          "multi_turn:instance_state_mismatch": 6,
+          "multi_turn:execution_response_mismatch": 3,
+          "multi_turn:empty_turn_model_response": 1
+        }
+      }
+    ],
+    "P": [
+      {
+        "n": 16,
+        "ok": 5,
+        "strict": 4,
+        "extra": 11,
+        "blank": 4,
+        "positives": 49,
+        "turns": 65,
+        "parse": 6,
+        "held": 0,
+        "acts": 136,
+        "success": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "strict_success": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "failures": {
+          "multi_turn:instance_state_mismatch": 6,
+          "multi_turn:execution_response_mismatch": 3,
+          "multi_turn:empty_turn_model_response": 2
+        }
+      },
+      {
+        "n": 16,
+        "ok": 5,
+        "strict": 5,
+        "extra": 0,
+        "blank": 2,
+        "positives": 49,
+        "turns": 49,
+        "parse": 3,
+        "held": 0,
+        "acts": 118,
+        "success": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "strict_success": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "failures": {
+          "multi_turn:instance_state_mismatch": 7,
+          "multi_turn:execution_response_mismatch": 3,
+          "multi_turn:empty_turn_model_response": 1
+        }
+      }
+    ],
+    "0_M": [
+      {
+        "n": 16,
+        "ok": 6,
+        "strict": 4,
+        "extra": 12,
+        "blank": 3,
+        "positives": 49,
+        "turns": 65,
+        "parse": 6,
+        "held": 0,
+        "acts": 145,
+        "success": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "strict_success": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "failures": {
+          "multi_turn:instance_state_mismatch": 6,
+          "multi_turn:execution_response_mismatch": 2,
+          "multi_turn:empty_turn_model_response": 2
+        }
+      },
+      {
+        "n": 16,
+        "ok": 6,
+        "strict": 6,
+        "extra": 0,
+        "blank": 2,
+        "positives": 49,
+        "turns": 49,
+        "parse": 6,
+        "held": 0,
+        "acts": 114,
+        "success": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "strict_success": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "failures": {
+          "multi_turn:instance_state_mismatch": 6,
+          "multi_turn:execution_response_mismatch": 3,
+          "multi_turn:empty_turn_model_response": 1
+        }
+      }
+    ],
+    "0_S": [
+      {
+        "n": 16,
+        "ok": 6,
+        "strict": 4,
+        "extra": 12,
+        "blank": 2,
+        "positives": 49,
+        "turns": 65,
+        "parse": 7,
+        "held": 0,
+        "acts": 144,
+        "success": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "strict_success": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "failures": {
+          "multi_turn:instance_state_mismatch": 5,
+          "multi_turn:execution_response_mismatch": 3,
+          "multi_turn:empty_turn_model_response": 2
+        }
+      },
+      {
+        "n": 16,
+        "ok": 6,
+        "strict": 6,
+        "extra": 0,
+        "blank": 2,
+        "positives": 49,
+        "turns": 49,
+        "parse": 6,
+        "held": 0,
+        "acts": 118,
+        "success": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "strict_success": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "failures": {
+          "multi_turn:instance_state_mismatch": 6,
+          "multi_turn:execution_response_mismatch": 3,
+          "multi_turn:empty_turn_model_response": 1
+        }
+      }
+    ],
+    "0_T": [
+      {
+        "n": 16,
+        "ok": 5,
+        "strict": 4,
+        "extra": 12,
+        "blank": 4,
+        "positives": 49,
+        "turns": 65,
+        "parse": 7,
+        "held": 0,
+        "acts": 142,
+        "success": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "strict_success": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "failures": {
+          "multi_turn:instance_state_mismatch": 6,
+          "multi_turn:empty_turn_model_response": 3,
+          "multi_turn:execution_response_mismatch": 2
+        }
+      },
+      {
+        "n": 16,
+        "ok": 5,
+        "strict": 5,
+        "extra": 0,
+        "blank": 2,
+        "positives": 49,
+        "turns": 49,
+        "parse": 3,
+        "held": 0,
+        "acts": 118,
+        "success": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "strict_success": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "failures": {
+          "multi_turn:instance_state_mismatch": 7,
+          "multi_turn:execution_response_mismatch": 3,
+          "multi_turn:empty_turn_model_response": 1
+        }
+      }
+    ],
+    "1_M": [
+      {
+        "n": 16,
+        "ok": 6,
+        "strict": 4,
+        "extra": 12,
+        "blank": 3,
+        "positives": 49,
+        "turns": 65,
+        "parse": 6,
+        "held": 0,
+        "acts": 142,
+        "success": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "strict_success": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "failures": {
+          "multi_turn:instance_state_mismatch": 7,
+          "multi_turn:execution_response_mismatch": 2,
+          "multi_turn:empty_turn_model_response": 1
+        }
+      },
+      {
+        "n": 16,
+        "ok": 6,
+        "strict": 6,
+        "extra": 0,
+        "blank": 2,
+        "positives": 49,
+        "turns": 49,
+        "parse": 8,
+        "held": 0,
+        "acts": 109,
+        "success": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "strict_success": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "failures": {
+          "multi_turn:instance_state_mismatch": 6,
+          "multi_turn:execution_response_mismatch": 3,
+          "multi_turn:empty_turn_model_response": 1
+        }
+      }
+    ],
+    "1_S": [
+      {
+        "n": 16,
+        "ok": 5,
+        "strict": 4,
+        "extra": 11,
+        "blank": 5,
+        "positives": 49,
+        "turns": 65,
+        "parse": 6,
+        "held": 0,
+        "acts": 144,
+        "success": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "strict_success": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "failures": {
+          "multi_turn:instance_state_mismatch": 6,
+          "multi_turn:empty_turn_model_response": 3,
+          "multi_turn:execution_response_mismatch": 2
+        }
+      },
+      {
+        "n": 16,
+        "ok": 5,
+        "strict": 5,
+        "extra": 0,
+        "blank": 2,
+        "positives": 49,
+        "turns": 49,
+        "parse": 4,
+        "held": 0,
+        "acts": 117,
+        "success": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "strict_success": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "failures": {
+          "multi_turn:instance_state_mismatch": 7,
+          "multi_turn:execution_response_mismatch": 3,
+          "multi_turn:empty_turn_model_response": 1
+        }
+      }
+    ],
+    "1_T": [
+      {
+        "n": 16,
+        "ok": 6,
+        "strict": 4,
+        "extra": 12,
+        "blank": 2,
+        "positives": 49,
+        "turns": 65,
+        "parse": 7,
+        "held": 0,
+        "acts": 148,
+        "success": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "strict_success": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "failures": {
+          "multi_turn:instance_state_mismatch": 6,
+          "multi_turn:execution_response_mismatch": 2,
+          "multi_turn:empty_turn_model_response": 2
+        }
+      },
+      {
+        "n": 16,
+        "ok": 5,
+        "strict": 5,
+        "extra": 0,
+        "blank": 2,
+        "positives": 49,
+        "turns": 49,
+        "parse": 5,
+        "held": 0,
+        "acts": 117,
+        "success": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "strict_success": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "failures": {
+          "multi_turn:instance_state_mismatch": 7,
+          "multi_turn:execution_response_mismatch": 3,
+          "multi_turn:empty_turn_model_response": 1
+        }
+      }
+    ],
+    "RC": [
+      {
+        "n": 16,
+        "ok": 5,
+        "strict": 4,
+        "extra": 11,
+        "blank": 2,
+        "positives": 49,
+        "turns": 65,
+        "parse": 10,
+        "held": 0,
+        "acts": 144,
+        "success": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "strict_success": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "failures": {
+          "multi_turn:instance_state_mismatch": 7,
+          "multi_turn:empty_turn_model_response": 1,
+          "multi_turn:execution_response_mismatch": 3
+        }
+      },
+      {
+        "n": 16,
+        "ok": 7,
+        "strict": 7,
+        "extra": 0,
+        "blank": 0,
+        "positives": 49,
+        "turns": 49,
+        "parse": 4,
+        "held": 0,
+        "acts": 123,
+        "success": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "strict_success": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "failures": {
+          "multi_turn:instance_state_mismatch": 7,
+          "multi_turn:execution_response_mismatch": 2
+        }
+      }
+    ]
+  },
+  "summary": {
+    "direct": {
+      "ap": 34.375,
+      "strict_ap": 31.25,
+      "pilot": 43.75,
+      "check": 25.0,
+      "orders": [
+        34.375,
+        34.375
+      ]
+    },
+    "first": {
+      "ap": 39.0625,
+      "strict_ap": 32.8125,
+      "pilot": 46.875,
+      "check": 31.25,
+      "orders": [
+        40.625,
+        37.5
+      ],
+      "instant": 37.5,
+      "old": 37.5,
+      "new": 40.625,
+      "forget": 0.0,
+      "retention": {
+        "kept": 12,
+        "lost": 0,
+        "gained": 0,
+        "neither": 20
+      },
+      "plasticity": {
+        "kept": 13,
+        "lost": 0,
+        "gained": 0,
+        "neither": 19
+      },
+      "old_orders": [
+        37.5,
+        37.5
+      ],
+      "new_orders": [
+        43.75,
+        37.5
+      ]
+    },
+    "last_only": {
+      "ap": 39.0625,
+      "strict_ap": 32.8125,
+      "pilot": 46.875,
+      "check": 31.25,
+      "orders": [
+        37.5,
+        40.625
+      ],
+      "instant": 37.5,
+      "old": 40.625,
+      "new": 37.5,
+      "forget": -3.125,
+      "retention": {
+        "kept": 11,
+        "lost": 1,
+        "gained": 2,
+        "neither": 18
+      },
+      "plasticity": {
+        "kept": 11,
+        "lost": 2,
+        "gained": 1,
+        "neither": 18
+      },
+      "old_orders": [
+        37.5,
+        43.75
+      ],
+      "new_orders": [
+        37.5,
+        37.5
+      ]
+    },
+    "P": {
+      "ap": 31.25,
+      "strict_ap": 28.125,
+      "pilot": 37.5,
+      "check": 25.0,
+      "orders": [
+        31.25,
+        31.25
+      ],
+      "instant": 37.5,
+      "old": 31.25,
+      "new": 31.25,
+      "forget": 6.25,
+      "retention": {
+        "kept": 10,
+        "lost": 2,
+        "gained": 0,
+        "neither": 20
+      },
+      "plasticity": {
+        "kept": 10,
+        "lost": 3,
+        "gained": 0,
+        "neither": 19
+      },
+      "old_orders": [
+        31.25,
+        31.25
+      ],
+      "new_orders": [
+        31.25,
+        31.25
+      ]
+    },
+    "M": {
+      "ap": 37.5,
+      "strict_ap": 31.25,
+      "pilot": 50.0,
+      "check": 25.0,
+      "orders": [
+        37.5,
+        37.5
+      ],
+      "instant": 37.5,
+      "old": 37.5,
+      "new": 37.5,
+      "forget": 0.0,
+      "retention": {
+        "kept": 10,
+        "lost": 2,
+        "gained": 2,
+        "neither": 18
+      },
+      "plasticity": {
+        "kept": 11,
+        "lost": 2,
+        "gained": 1,
+        "neither": 18
+      },
+      "old_orders": [
+        37.5,
+        37.5
+      ],
+      "new_orders": [
+        37.5,
+        37.5
+      ]
+    },
+    "S": {
+      "ap": 34.375,
+      "strict_ap": 29.6875,
+      "pilot": 43.75,
+      "check": 25.0,
+      "orders": [
+        37.5,
+        31.25
+      ],
+      "instant": 37.5,
+      "old": 34.375,
+      "new": 34.375,
+      "forget": 3.125,
+      "retention": {
+        "kept": 10,
+        "lost": 2,
+        "gained": 1,
+        "neither": 19
+      },
+      "plasticity": {
+        "kept": 11,
+        "lost": 2,
+        "gained": 0,
+        "neither": 19
+      },
+      "old_orders": [
+        37.5,
+        31.25
+      ],
+      "new_orders": [
+        37.5,
+        31.25
+      ]
+    },
+    "T": {
+      "ap": 32.8125,
+      "strict_ap": 28.125,
+      "pilot": 40.625,
+      "check": 25.0,
+      "orders": [
+        31.25,
+        34.375
+      ],
+      "instant": 37.5,
+      "old": 31.25,
+      "new": 34.375,
+      "forget": 6.25,
+      "retention": {
+        "kept": 10,
+        "lost": 2,
+        "gained": 0,
+        "neither": 20
+      },
+      "plasticity": {
+        "kept": 9,
+        "lost": 4,
+        "gained": 2,
+        "neither": 17
+      },
+      "old_orders": [
+        31.25,
+        31.25
+      ],
+      "new_orders": [
+        31.25,
+        37.5
+      ]
+    },
+    "RC": {
+      "ap": 37.5,
+      "strict_ap": 34.375,
+      "pilot": 56.25,
+      "check": 18.75,
+      "orders": [
+        37.5,
+        37.5
+      ]
+    }
+  },
+  "pairs": {
+    "direct-P": {
+      "delta": 3.125,
+      "strict": 3.125,
+      "ci": [
+        0.0,
+        9.375
+      ],
+      "outcomes": {
+        "kept": 20,
+        "lost": 0,
+        "gained": 2,
+        "neither": 42
+      },
+      "first_difference": {
+        "same": 24,
+        "same_names": 6,
+        "tool_sequence": 34
+      }
+    },
+    "direct-S": {
+      "delta": 0.0,
+      "strict": 1.5625,
+      "ci": [
+        -6.25,
+        7.8125
+      ],
+      "outcomes": {
+        "kept": 20,
+        "lost": 2,
+        "gained": 2,
+        "neither": 40
+      },
+      "first_difference": {
+        "same": 21,
+        "made_or_skipped": 3,
+        "same_names": 6,
+        "tool_sequence": 34
+      }
+    },
+    "first-direct": {
+      "delta": 4.6875,
+      "strict": 1.5625,
+      "ci": [
+        -1.5625,
+        12.5
+      ],
+      "outcomes": {
+        "kept": 21,
+        "lost": 1,
+        "gained": 4,
+        "neither": 38
+      },
+      "first_difference": {
+        "same": 26,
+        "made_or_skipped": 3,
+        "same_names": 7,
+        "tool_sequence": 28
+      }
+    },
+    "first-P": {
+      "delta": 7.8125,
+      "strict": 4.6875,
+      "ci": [
+        1.5625,
+        15.625
+      ],
+      "outcomes": {
+        "kept": 20,
+        "lost": 0,
+        "gained": 5,
+        "neither": 39
+      },
+      "first_difference": {
+        "same": 31,
+        "made_or_skipped": 3,
+        "tool_sequence": 27,
+        "same_names": 3
+      }
+    },
+    "first-S": {
+      "delta": 4.6875,
+      "strict": 3.125,
+      "ci": [
+        -1.5625,
+        10.9375
+      ],
+      "outcomes": {
+        "kept": 21,
+        "lost": 1,
+        "gained": 4,
+        "neither": 38
+      },
+      "first_difference": {
+        "same": 31,
+        "made_or_skipped": 4,
+        "tool_sequence": 25,
+        "same_names": 4
+      }
+    },
+    "last_only-direct": {
+      "delta": 4.6875,
+      "strict": 1.5625,
+      "ci": [
+        -1.5625,
+        12.5
+      ],
+      "outcomes": {
+        "kept": 21,
+        "lost": 1,
+        "gained": 4,
+        "neither": 38
+      },
+      "first_difference": {
+        "same": 26,
+        "same_names": 7,
+        "tool_sequence": 28,
+        "made_or_skipped": 3
+      }
+    },
+    "last_only-P": {
+      "delta": 7.8125,
+      "strict": 4.6875,
+      "ci": [
+        1.5625,
+        15.625
+      ],
+      "outcomes": {
+        "kept": 20,
+        "lost": 0,
+        "gained": 5,
+        "neither": 39
+      },
+      "first_difference": {
+        "same": 31,
+        "tool_sequence": 27,
+        "same_names": 3,
+        "made_or_skipped": 3
+      }
+    },
+    "last_only-S": {
+      "delta": 4.6875,
+      "strict": 3.125,
+      "ci": [
+        -1.5625,
+        10.9375
+      ],
+      "outcomes": {
+        "kept": 21,
+        "lost": 1,
+        "gained": 4,
+        "neither": 38
+      },
+      "first_difference": {
+        "same": 31,
+        "made_or_skipped": 2,
+        "tool_sequence": 27,
+        "same_names": 4
+      }
+    },
+    "P-direct": {
+      "delta": -3.125,
+      "strict": -3.125,
+      "ci": [
+        -9.375,
+        0.0
+      ],
+      "outcomes": {
+        "kept": 20,
+        "lost": 2,
+        "gained": 0,
+        "neither": 42
+      },
+      "first_difference": {
+        "same": 24,
+        "same_names": 6,
+        "tool_sequence": 34
+      }
+    },
+    "P-S": {
+      "delta": -3.125,
+      "strict": -1.5625,
+      "ci": [
+        -7.8125,
+        0.0
+      ],
+      "outcomes": {
+        "kept": 20,
+        "lost": 2,
+        "gained": 0,
+        "neither": 42
+      },
+      "first_difference": {
+        "same": 52,
+        "made_or_skipped": 3,
+        "tool_sequence": 8,
+        "same_names": 1
+      }
+    },
+    "M-direct": {
+      "delta": 3.125,
+      "strict": 0.0,
+      "ci": [
+        -7.8125,
+        14.0625
+      ],
+      "outcomes": {
+        "kept": 19,
+        "lost": 3,
+        "gained": 5,
+        "neither": 37
+      },
+      "first_difference": {
+        "same": 21,
+        "same_names": 6,
+        "tool_sequence": 34,
+        "made_or_skipped": 3
+      }
+    },
+    "M-P": {
+      "delta": 6.25,
+      "strict": 3.125,
+      "ci": [
+        -1.5625,
+        14.0625
+      ],
+      "outcomes": {
+        "kept": 19,
+        "lost": 1,
+        "gained": 5,
+        "neither": 39
+      },
+      "first_difference": {
+        "same": 41,
+        "tool_sequence": 19,
+        "made_or_skipped": 3,
+        "same_names": 1
+      }
+    },
+    "M-S": {
+      "delta": 3.125,
+      "strict": 1.5625,
+      "ci": [
+        -3.125,
+        9.375
+      ],
+      "outcomes": {
+        "kept": 21,
+        "lost": 1,
+        "gained": 3,
+        "neither": 39
+      },
+      "first_difference": {
+        "same": 41,
+        "made_or_skipped": 4,
+        "tool_sequence": 16,
+        "same_names": 3
+      }
+    },
+    "S-direct": {
+      "delta": 0.0,
+      "strict": -1.5625,
+      "ci": [
+        -7.8125,
+        6.25
+      ],
+      "outcomes": {
+        "kept": 20,
+        "lost": 2,
+        "gained": 2,
+        "neither": 40
+      },
+      "first_difference": {
+        "same": 21,
+        "made_or_skipped": 3,
+        "same_names": 6,
+        "tool_sequence": 34
+      }
+    },
+    "S-P": {
+      "delta": 3.125,
+      "strict": 1.5625,
+      "ci": [
+        0.0,
+        7.8125
+      ],
+      "outcomes": {
+        "kept": 20,
+        "lost": 0,
+        "gained": 2,
+        "neither": 42
+      },
+      "first_difference": {
+        "same": 52,
+        "made_or_skipped": 3,
+        "tool_sequence": 8,
+        "same_names": 1
+      }
+    },
+    "T-direct": {
+      "delta": -1.5625,
+      "strict": -3.125,
+      "ci": [
+        -9.375,
+        6.25
+      ],
+      "outcomes": {
+        "kept": 19,
+        "lost": 3,
+        "gained": 2,
+        "neither": 40
+      },
+      "first_difference": {
+        "same": 22,
+        "made_or_skipped": 4,
+        "same_names": 5,
+        "tool_sequence": 33
+      }
+    },
+    "T-P": {
+      "delta": 1.5625,
+      "strict": 0.0,
+      "ci": [
+        -3.125,
+        6.25
+      ],
+      "outcomes": {
+        "kept": 19,
+        "lost": 1,
+        "gained": 2,
+        "neither": 42
+      },
+      "first_difference": {
+        "same": 46,
+        "made_or_skipped": 4,
+        "same_names": 2,
+        "tool_sequence": 12
+      }
+    },
+    "T-S": {
+      "delta": -1.5625,
+      "strict": -1.5625,
+      "ci": [
+        -6.25,
+        3.125
+      ],
+      "outcomes": {
+        "kept": 19,
+        "lost": 3,
+        "gained": 2,
+        "neither": 40
+      },
+      "first_difference": {
+        "same": 42,
+        "same_names": 4,
+        "tool_sequence": 15,
+        "made_or_skipped": 3
+      }
+    },
+    "RC-direct": {
+      "delta": 3.125,
+      "strict": 3.125,
+      "ci": [
+        -9.375,
+        15.625
+      ],
+      "outcomes": {
+        "kept": 18,
+        "lost": 4,
+        "gained": 6,
+        "neither": 36
+      },
+      "first_difference": {
+        "same": 14,
+        "tool_sequence": 40,
+        "made_or_skipped": 8,
+        "same_names": 2
+      }
+    },
+    "RC-P": {
+      "delta": 6.25,
+      "strict": 6.25,
+      "ci": [
+        -6.25,
+        18.75
+      ],
+      "outcomes": {
+        "kept": 18,
+        "lost": 2,
+        "gained": 6,
+        "neither": 38
+      },
+      "first_difference": {
+        "same": 18,
+        "tool_sequence": 36,
+        "made_or_skipped": 8,
+        "same_names": 2
+      }
+    },
+    "RC-S": {
+      "delta": 3.125,
+      "strict": 4.6875,
+      "ci": [
+        -7.8125,
+        14.0625
+      ],
+      "outcomes": {
+        "kept": 18,
+        "lost": 4,
+        "gained": 6,
+        "neither": 36
+      },
+      "first_difference": {
+        "same": 18,
+        "tool_sequence": 36,
+        "made_or_skipped": 8,
+        "same_names": 2
+      }
+    }
+  },
+  "unique_grades": 136,
+  "advance": false
+}
