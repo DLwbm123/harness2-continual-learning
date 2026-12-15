@@ -1,0 +1,565 @@
+{
+  "baseline": 48764850176,
+  "cap": 12000000000,
+  "seconds": 3176.25,
+  "jobs": [
+    {
+      "job": 169,
+      "code": 0,
+      "start_s": 85.34,
+      "end_s": 260.84,
+      "bytes_after": 101261312,
+      "device_peak": 51374248960,
+      "checks": 12,
+      "available": 11000918220800,
+      "max_observed": 101261312,
+      "activation": {
+        "contrast": [
+          672,
+          0
+        ],
+        "primary": [
+          2400,
+          1
+        ]
+      }
+    },
+    {
+      "job": 170,
+      "code": 0,
+      "start_s": 268.08,
+      "end_s": 322.33,
+      "bytes_after": 108343296,
+      "device_peak": 2237770240,
+      "checks": 4,
+      "available": 11000833724416,
+      "max_observed": 108343296
+    },
+    {
+      "job": 171,
+      "code": 0,
+      "start_s": 336.57,
+      "end_s": 413.12,
+      "bytes_after": 108408832,
+      "device_peak": 51362812928,
+      "checks": 6,
+      "available": 11000832172032,
+      "max_observed": 108408832,
+      "reload": {
+        "online": 6144,
+        "error": 4,
+        "full": 115200,
+        "different": 0
+      }
+    },
+    {
+      "job": 172,
+      "code": 0,
+      "start_s": 418.62,
+      "end_s": 424.17,
+      "bytes_after": 108474368,
+      "device_peak": 2229243392,
+      "checks": 1,
+      "available": 11000832118784,
+      "max_observed": 108474368
+    },
+    {
+      "job": 173,
+      "code": 0,
+      "start_s": 509.88,
+      "end_s": 578.35,
+      "bytes_after": 283066368,
+      "device_peak": 51383675392,
+      "checks": 5,
+      "available": 11000744513536,
+      "max_observed": 283066368,
+      "activation": {
+        "primary": [
+          2651,
+          0
+        ],
+        "secondary": [
+          2651,
+          0
+        ]
+      }
+    },
+    {
+      "job": 174,
+      "code": 0,
+      "start_s": 584.77,
+      "end_s": 652.58,
+      "bytes_after": 293830656,
+      "device_peak": 2564575744,
+      "checks": 5,
+      "available": 11000649666560,
+      "max_observed": 293830656
+    },
+    {
+      "job": 175,
+      "code": 0,
+      "start_s": 655.84,
+      "end_s": 738.64,
+      "bytes_after": 293900288,
+      "device_peak": 51374881280,
+      "checks": 6,
+      "available": 11000646545408,
+      "max_observed": 293900288,
+      "reload": {
+        "online": 7040,
+        "error": 0,
+        "full": 145805,
+        "different": 0
+      }
+    },
+    {
+      "job": 176,
+      "code": 1,
+      "start_s": 869.96,
+      "end_s": 920.09,
+      "bytes_after": 316403712,
+      "device_peak": null,
+      "checks": 4,
+      "available": 11000623935488,
+      "max_observed": 316411904
+    },
+    {
+      "job": 177,
+      "code": 0,
+      "start_s": 1138.33,
+      "end_s": 1201.08,
+      "bytes_after": 466206720,
+      "device_peak": 51363913216,
+      "checks": 5,
+      "available": 11000537526272,
+      "max_observed": 466206720,
+      "activation": {
+        "context": [
+          672,
+          0,
+          0
+        ],
+        "primary": [
+          1938,
+          0,
+          2
+        ],
+        "secondary": [
+          1938,
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "job": 178,
+      "code": 0,
+      "start_s": 1208.57,
+      "end_s": 1272.53,
+      "bytes_after": 473554944,
+      "device_peak": 2479358464,
+      "checks": 5,
+      "available": 11000468504576,
+      "max_observed": 473554944
+    },
+    {
+      "job": 179,
+      "code": 0,
+      "start_s": 1276.72,
+      "end_s": 1346.38,
+      "bytes_after": 473624576,
+      "device_peak": 51349575680,
+      "checks": 5,
+      "available": 11000466452480,
+      "max_observed": 473628672,
+      "reload": {
+        "online": 5120,
+        "error": 0,
+        "full": 77520,
+        "different": 0
+      }
+    },
+    {
+      "job": 180,
+      "code": 0,
+      "start_s": 1369.84,
+      "end_s": 1426.1,
+      "bytes_after": 593137664,
+      "device_peak": 51346805248,
+      "checks": 4,
+      "available": 11000406425600,
+      "max_observed": 593137664,
+      "activation": {
+        "primary": [
+          1814,
+          0,
+          0
+        ],
+        "secondary": [
+          1814,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "job": 181,
+      "code": 0,
+      "start_s": 1432.66,
+      "end_s": 1497.05,
+      "bytes_after": 606416896,
+      "device_peak": 2451470848,
+      "checks": 5,
+      "available": 11000336936960,
+      "max_observed": 606416896
+    },
+    {
+      "job": 182,
+      "code": 0,
+      "start_s": 1502.7,
+      "end_s": 1595.55,
+      "bytes_after": 606494720,
+      "device_peak": 51343626240,
+      "checks": 7,
+      "available": 11000333316096,
+      "max_observed": 606494720,
+      "reload": {
+        "online": 8192,
+        "error": 0,
+        "full": 116096,
+        "different": 0
+      }
+    },
+    {
+      "job": 183,
+      "code": 0,
+      "start_s": 1637.36,
+      "end_s": 1690.45,
+      "bytes_after": 700026880,
+      "device_peak": 51341164544,
+      "checks": 4,
+      "available": 11000286273536,
+      "max_observed": 700026880,
+      "activation": {
+        "primary": [
+          1419,
+          0,
+          0
+        ],
+        "secondary": [
+          1419,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "job": 184,
+      "code": 0,
+      "start_s": 1698.79,
+      "end_s": 1761.41,
+      "bytes_after": 711745536,
+      "device_peak": 2361370624,
+      "checks": 5,
+      "available": 11000229609472,
+      "max_observed": 711745536
+    },
+    {
+      "job": 185,
+      "code": 0,
+      "start_s": 1768.17,
+      "end_s": 1861.44,
+      "bytes_after": 711823360,
+      "device_peak": 51331520512,
+      "checks": 7,
+      "available": 11000227155968,
+      "max_observed": 711823360,
+      "reload": {
+        "online": 8192,
+        "error": 0,
+        "full": 90816,
+        "different": 0
+      }
+    },
+    {
+      "job": 186,
+      "code": 0,
+      "start_s": 1955.75,
+      "end_s": 2010.56,
+      "bytes_after": 819716096,
+      "device_peak": 51335837696,
+      "checks": 4,
+      "available": 11000165502976,
+      "max_observed": 819716096,
+      "activation": {
+        "reference": [
+          448,
+          0,
+          0
+        ],
+        "primary": [
+          1414,
+          0,
+          1
+        ],
+        "secondary": [
+          1414,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "job": 187,
+      "code": 0,
+      "start_s": 2025.04,
+      "end_s": 2089.65,
+      "bytes_after": 831459328,
+      "device_peak": 2337075712,
+      "checks": 5,
+      "available": 11000110387200,
+      "max_observed": 831459328
+    },
+    {
+      "job": 188,
+      "code": 0,
+      "start_s": 2092.24,
+      "end_s": 2180.77,
+      "bytes_after": 831537152,
+      "device_peak": 51333842432,
+      "checks": 6,
+      "available": 11000107188224,
+      "max_observed": 831537152,
+      "reload": {
+        "online": 8192,
+        "error": 0,
+        "full": 90496,
+        "different": 0
+      }
+    },
+    {
+      "job": 189,
+      "code": 0,
+      "start_s": 2192.22,
+      "end_s": 2239.05,
+      "bytes_after": 898117632,
+      "device_peak": 51322142208,
+      "checks": 4,
+      "available": 11000065376256,
+      "max_observed": 898117632,
+      "activation": {
+        "primary": [
+          1010,
+          0,
+          1
+        ],
+        "secondary": [
+          1010,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "job": 190,
+      "code": 0,
+      "start_s": 2243.33,
+      "end_s": 2304.21,
+      "bytes_after": 908402688,
+      "device_peak": 2270164992,
+      "checks": 5,
+      "available": 11000030191616,
+      "max_observed": 908402688
+    },
+    {
+      "job": 191,
+      "code": 0,
+      "start_s": 2309.53,
+      "end_s": 2397.29,
+      "bytes_after": 908480512,
+      "device_peak": 51320983552,
+      "checks": 6,
+      "available": 11000030081024,
+      "max_observed": 908480512,
+      "reload": {
+        "online": 8192,
+        "error": 0,
+        "full": 64640,
+        "different": 0
+      }
+    },
+    {
+      "job": 192,
+      "code": 0,
+      "start_s": 2405.92,
+      "end_s": 2453.01,
+      "bytes_after": 985088000,
+      "device_peak": 51332057088,
+      "checks": 4,
+      "available": 10999991582720,
+      "max_observed": 985088000,
+      "activation": {
+        "primary": [
+          1162,
+          0,
+          2
+        ],
+        "secondary": [
+          1162,
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "job": 193,
+      "code": 0,
+      "start_s": 2459.84,
+      "end_s": 2552.63,
+      "bytes_after": 995647488,
+      "device_peak": 2279219712,
+      "checks": 7,
+      "available": 10999944364032,
+      "max_observed": 995647488,
+      "replay_seconds": 26.993,
+      "replay_steps": 8352
+    },
+    {
+      "job": 194,
+      "code": 0,
+      "start_s": 2563.89,
+      "end_s": 2654.92,
+      "bytes_after": 995725312,
+      "device_peak": 51325530112,
+      "checks": 7,
+      "available": 10999942574080,
+      "max_observed": 995725312,
+      "reload": {
+        "online": 8192,
+        "error": 0,
+        "full": 74368,
+        "different": 0
+      }
+    },
+    {
+      "job": 195,
+      "code": 0,
+      "start_s": 2659.19,
+      "end_s": 2712.36,
+      "bytes_after": 1094344704,
+      "device_peak": 51346528768,
+      "checks": 4,
+      "available": 10999893073920,
+      "max_observed": 1094344704,
+      "activation": {
+        "primary": [
+          1496,
+          0,
+          0
+        ],
+        "secondary": [
+          1496,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "job": 196,
+      "code": 0,
+      "start_s": 2718.6,
+      "end_s": 2818.72,
+      "bytes_after": 1112756224,
+      "device_peak": 2353175552,
+      "checks": 7,
+      "available": 10999832035328,
+      "max_observed": 1112756224,
+      "replay_seconds": 26.88,
+      "replay_steps": 8352
+    },
+    {
+      "job": 197,
+      "code": 0,
+      "start_s": 2823.43,
+      "end_s": 2910.47,
+      "bytes_after": 1112854528,
+      "device_peak": 51334544896,
+      "checks": 6,
+      "available": 10999825195008,
+      "max_observed": 1112854528,
+      "reload": {
+        "online": 8192,
+        "error": 0,
+        "full": 95744,
+        "different": 0
+      },
+      "thresholds": {
+        "online": 12288,
+        "error": 0,
+        "full": 143616,
+        "different": 0
+      }
+    },
+    {
+      "job": 198,
+      "code": 0,
+      "start_s": 2916.98,
+      "end_s": 2966.27,
+      "bytes_after": 1185443840,
+      "device_peak": 51322661376,
+      "checks": 4,
+      "available": 10999788720128,
+      "max_observed": 1185443840,
+      "activation": {
+        "primary": [
+          1101,
+          0,
+          0
+        ],
+        "secondary": [
+          1101,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "job": 199,
+      "code": 0,
+      "start_s": 2976.97,
+      "end_s": 3078.11,
+      "bytes_after": 1199828992,
+      "device_peak": 2265619456,
+      "checks": 7,
+      "available": 10999742709760,
+      "max_observed": 1199828992,
+      "replay_seconds": 27.98,
+      "replay_steps": 8352
+    },
+    {
+      "job": 200,
+      "code": 0,
+      "start_s": 3085.21,
+      "end_s": 3176.25,
+      "bytes_after": 1199927296,
+      "device_peak": 51329448448,
+      "checks": 7,
+      "available": 10999737921536,
+      "max_observed": 1199927296,
+      "reload": {
+        "online": 8192,
+        "error": 0,
+        "full": 70464,
+        "different": 0
+      },
+      "thresholds": {
+        "online": 12288,
+        "error": 0,
+        "full": 105696,
+        "different": 0
+      }
+    }
+  ],
+  "peak": 1199927296,
+  "gpu_peak": 51383675392
+}

@@ -1,5 +1,7 @@
 # Harness² 持续学习实验
 
+[无真实标注时，能否预测撤掉经验、再学两项后的收益？](phase169/RESULTS.md) · [600 段独立复核](phase169/CONFIRM.md) · [经验内容与重演预测](phase169/PROSPECT.md) · [复算](phase169/REPLAY.md)
+
 [撤掉旧经验后，为什么同一更新在两种训练目标下对迁移的影响相反？](phase153/RESULTS.md) · [首任务失稳与写入时点](phase153/DIAGNOSIS.md) · [等量对照与中间层实测](phase153/CONFIRMATION.md) · [复算](phase153/REPLAY.md)
 
 [撤掉经验后的 MoE 专家谱方向巩固与旧任务遗忘](phase150/RESULTS.md) · [四分支方案](phase150/README.md) · [匿名复算](phase150/REPLAY.md)
