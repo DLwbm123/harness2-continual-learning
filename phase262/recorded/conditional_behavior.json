@@ -1,0 +1,67 @@
+{
+  "Ce": {
+    "n": 138,
+    "first_changed": 48,
+    "any_changed": 69,
+    "first_committed": 60,
+    "first_moved": 75,
+    "commit_to_move": 37,
+    "negative": 97,
+    "immediate_negative": 43,
+    "completed": 21,
+    "repeats": 352,
+    "moves": 773
+  },
+  "Ve": {
+    "n": 138,
+    "first_changed": 52,
+    "any_changed": 72,
+    "first_committed": 67,
+    "first_moved": 69,
+    "commit_to_move": 31,
+    "negative": 100,
+    "immediate_negative": 45,
+    "completed": 21,
+    "repeats": 309,
+    "moves": 709
+  },
+  "A": {
+    "n": 69,
+    "first_changed": 2,
+    "any_changed": 7,
+    "first_committed": 49,
+    "first_moved": 19,
+    "commit_to_move": 1,
+    "negative": 57,
+    "immediate_negative": 36,
+    "completed": 6,
+    "repeats": 90,
+    "moves": 236
+  },
+  "B": {
+    "n": 69,
+    "first_changed": 8,
+    "any_changed": 19,
+    "first_committed": 43,
+    "first_moved": 24,
+    "commit_to_move": 5,
+    "negative": 55,
+    "immediate_negative": 30,
+    "completed": 6,
+    "repeats": 109,
+    "moves": 286
+  },
+  "F": {
+    "n": 69,
+    "first_changed": 0,
+    "any_changed": 0,
+    "first_committed": 49,
+    "first_moved": 19,
+    "commit_to_move": 0,
+    "negative": 58,
+    "immediate_negative": 35,
+    "completed": 5,
+    "repeats": 91,
+    "moves": 238
+  }
+}

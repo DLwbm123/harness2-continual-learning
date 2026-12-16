@@ -1,0 +1,98 @@
+{
+  "Se": [
+    {
+      "n": 220,
+      "base_unstable": 4,
+      "flips_vs_F": 4,
+      "flips_vs_A": 2,
+      "unstable_gain": 1,
+      "unstable_loss": 2,
+      "stable_gain": 0,
+      "stable_loss": 1,
+      "stable_outcome": 215,
+      "changed_output": 59,
+      "plan_gain": 4,
+      "captured_plan_gain": 1,
+      "captured_plan_stable": 0
+    },
+    {
+      "n": 220,
+      "base_unstable": 4,
+      "flips_vs_F": 5,
+      "flips_vs_A": 1,
+      "unstable_gain": 1,
+      "unstable_loss": 3,
+      "stable_gain": 0,
+      "stable_loss": 1,
+      "stable_outcome": 215,
+      "changed_output": 62,
+      "plan_gain": 4,
+      "captured_plan_gain": 1,
+      "captured_plan_stable": 0
+    }
+  ],
+  "Re": [
+    {
+      "n": 220,
+      "base_unstable": 4,
+      "flips_vs_F": 4,
+      "flips_vs_A": 2,
+      "unstable_gain": 1,
+      "unstable_loss": 2,
+      "stable_gain": 0,
+      "stable_loss": 1,
+      "stable_outcome": 215,
+      "changed_output": 59,
+      "plan_gain": 4,
+      "captured_plan_gain": 1,
+      "captured_plan_stable": 0
+    },
+    {
+      "n": 220,
+      "base_unstable": 4,
+      "flips_vs_F": 4,
+      "flips_vs_A": 2,
+      "unstable_gain": 1,
+      "unstable_loss": 2,
+      "stable_gain": 0,
+      "stable_loss": 1,
+      "stable_outcome": 215,
+      "changed_output": 59,
+      "plan_gain": 4,
+      "captured_plan_gain": 1,
+      "captured_plan_stable": 0
+    }
+  ],
+  "De": [
+    {
+      "n": 220,
+      "base_unstable": 4,
+      "flips_vs_F": 4,
+      "flips_vs_A": 2,
+      "unstable_gain": 1,
+      "unstable_loss": 2,
+      "stable_gain": 0,
+      "stable_loss": 1,
+      "stable_outcome": 215,
+      "changed_output": 59,
+      "plan_gain": 4,
+      "captured_plan_gain": 1,
+      "captured_plan_stable": 0
+    },
+    {
+      "n": 220,
+      "base_unstable": 4,
+      "flips_vs_F": 5,
+      "flips_vs_A": 1,
+      "unstable_gain": 1,
+      "unstable_loss": 3,
+      "stable_gain": 0,
+      "stable_loss": 1,
+      "stable_outcome": 215,
+      "changed_output": 62,
+      "plan_gain": 4,
+      "captured_plan_gain": 1,
+      "captured_plan_stable": 0
+    }
+  ]
+}

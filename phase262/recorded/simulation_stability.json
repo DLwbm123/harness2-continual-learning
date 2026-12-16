@@ -1,0 +1,104 @@
+{
+  "Se": [
+    {
+      "n": 69,
+      "base_unstable": 1,
+      "flips_vs_F": 1,
+      "flips_vs_A": 0,
+      "unstable_gain": 1,
+      "unstable_loss": 0,
+      "stable_gain": 0,
+      "stable_loss": 0,
+      "stable_outcome": 68,
+      "changed_output": 16,
+      "base_score_unstable": 1,
+      "plan_gain": 7,
+      "captured_plan_gain": 1,
+      "captured_plan_stable": 0
+    },
+    {
+      "n": 69,
+      "base_unstable": 1,
+      "flips_vs_F": 1,
+      "flips_vs_A": 0,
+      "unstable_gain": 1,
+      "unstable_loss": 0,
+      "stable_gain": 0,
+      "stable_loss": 0,
+      "stable_outcome": 68,
+      "changed_output": 16,
+      "base_score_unstable": 1,
+      "plan_gain": 7,
+      "captured_plan_gain": 1,
+      "captured_plan_stable": 0
+    }
+  ],
+  "Re": [
+    {
+      "n": 69,
+      "base_unstable": 1,
+      "flips_vs_F": 1,
+      "flips_vs_A": 0,
+      "unstable_gain": 1,
+      "unstable_loss": 0,
+      "stable_gain": 0,
+      "stable_loss": 0,
+      "stable_outcome": 68,
+      "changed_output": 16,
+      "base_score_unstable": 1,
+      "plan_gain": 7,
+      "captured_plan_gain": 1,
+      "captured_plan_stable": 0
+    },
+    {
+      "n": 69,
+      "base_unstable": 1,
+      "flips_vs_F": 1,
+      "flips_vs_A": 0,
+      "unstable_gain": 1,
+      "unstable_loss": 0,
+      "stable_gain": 0,
+      "stable_loss": 0,
+      "stable_outcome": 68,
+      "changed_output": 16,
+      "base_score_unstable": 1,
+      "plan_gain": 7,
+      "captured_plan_gain": 1,
+      "captured_plan_stable": 0
+    }
+  ],
+  "De": [
+    {
+      "n": 69,
+      "base_unstable": 1,
+      "flips_vs_F": 1,
+      "flips_vs_A": 0,
+      "unstable_gain": 1,
+      "unstable_loss": 0,
+      "stable_gain": 0,
+      "stable_loss": 0,
+      "stable_outcome": 68,
+      "changed_output": 17,
+      "base_score_unstable": 1,
+      "plan_gain": 7,
+      "captured_plan_gain": 1,
+      "captured_plan_stable": 0
+    },
+    {
+      "n": 69,
+      "base_unstable": 1,
+      "flips_vs_F": 1,
+      "flips_vs_A": 0,
+      "unstable_gain": 1,
+      "unstable_loss": 0,
+      "stable_gain": 0,
+      "stable_loss": 0,
+      "stable_outcome": 68,
+      "changed_output": 14,
+      "base_score_unstable": 1,
+      "plan_gain": 7,
+      "captured_plan_gain": 1,
+      "captured_plan_stable": 0
+    }
+  ]
+}

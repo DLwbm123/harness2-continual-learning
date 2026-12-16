@@ -1,0 +1,58 @@
+{
+  "Ce": [
+    {
+      "n": 69,
+      "base_unstable": 1,
+      "flips_vs_F": 8,
+      "flips_vs_A": 7,
+      "unstable_gain": 1,
+      "unstable_loss": 0,
+      "stable_gain": 6,
+      "stable_loss": 1,
+      "stable_outcome": 61,
+      "changed_output": 35,
+      "base_score_unstable": 1
+    },
+    {
+      "n": 69,
+      "base_unstable": 1,
+      "flips_vs_F": 7,
+      "flips_vs_A": 6,
+      "unstable_gain": 1,
+      "unstable_loss": 0,
+      "stable_gain": 5,
+      "stable_loss": 1,
+      "stable_outcome": 62,
+      "changed_output": 34,
+      "base_score_unstable": 1
+    }
+  ],
+  "Ve": [
+    {
+      "n": 69,
+      "base_unstable": 1,
+      "flips_vs_F": 7,
+      "flips_vs_A": 6,
+      "unstable_gain": 1,
+      "unstable_loss": 0,
+      "stable_gain": 5,
+      "stable_loss": 1,
+      "stable_outcome": 62,
+      "changed_output": 37,
+      "base_score_unstable": 1
+    },
+    {
+      "n": 69,
+      "base_unstable": 1,
+      "flips_vs_F": 6,
+      "flips_vs_A": 5,
+      "unstable_gain": 1,
+      "unstable_loss": 0,
+      "stable_gain": 5,
+      "stable_loss": 0,
+      "stable_outcome": 63,
+      "changed_output": 35,
+      "base_score_unstable": 1
+    }
+  ]
+}

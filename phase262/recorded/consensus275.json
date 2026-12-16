@@ -1,0 +1,103 @@
+{
+  "checks": {
+    "leave_out": {
+      "B": 0,
+      "C": 0,
+      "R": 0,
+      "pairs": 8
+    },
+    "pooled": {
+      "B": 1,
+      "C": 8,
+      "R": 1,
+      "pairs": 8
+    }
+  },
+  "coverage": 6,
+  "diagnostics": {
+    "california_schools": {
+      "abstain": 5,
+      "accepted_anchor": 5,
+      "accepted_edit": 2,
+      "anchor": 5,
+      "repaired": 2
+    },
+    "card_games": {
+      "abstain": 2,
+      "accepted_anchor": 10,
+      "anchor": 10
+    },
+    "codebase_community": {
+      "abstain": 2,
+      "accepted_anchor": 7,
+      "accepted_edit": 2,
+      "anchor": 8,
+      "repaired": 2,
+      "unstable": 1
+    },
+    "debit_card_specializing": {
+      "abstain": 6,
+      "accepted_anchor": 5,
+      "accepted_edit": 1,
+      "anchor": 5,
+      "repaired": 1
+    },
+    "european_football_2": {
+      "abstain": 1,
+      "accepted_anchor": 11,
+      "anchor": 11
+    },
+    "financial": {
+      "abstain": 5,
+      "accepted_anchor": 6,
+      "anchor": 6,
+      "format": 1,
+      "repaired": 1
+    },
+    "formula_1": {
+      "abstain": 6,
+      "accepted_anchor": 5,
+      "accepted_edit": 1,
+      "anchor": 5,
+      "repaired": 1
+    },
+    "student_club": {
+      "abstain": 5,
+      "accepted_anchor": 6,
+      "anchor": 6,
+      "format": 1,
+      "repaired": 1
+    },
+    "superhero": {
+      "abstain": 1,
+      "accepted_anchor": 11,
+      "anchor": 11
+    },
+    "thrombosis_prediction": {
+      "abstain": 8,
+      "accepted_anchor": 3,
+      "accepted_edit": 1,
+      "anchor": 3,
+      "repaired": 1
+    },
+    "toxicology": {
+      "abstain": 4,
+      "accepted_anchor": 7,
+      "accepted_edit": 1,
+      "anchor": 7,
+      "repaired": 1
+    }
+  },
+  "duplicates": {},
+  "edits": 8,
+  "elapsed": 102.38238573074341,
+  "eligible": false,
+  "stats": {
+    "calls": 528,
+    "cuts": 0,
+    "decoded": 25144,
+    "prefill": 281976,
+    "probed_tokens": 47867,
+    "probes": 85
+  }
+}

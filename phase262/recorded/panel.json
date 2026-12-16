@@ -1,0 +1,1856 @@
+{
+  "n": 23,
+  "items": 182,
+  "orders": [
+    [
+      "power-component-renewable-vs-nonrenewable-energy",
+      "inclined-plane-determine-angle",
+      "melt",
+      "change-the-state-of-matter-of",
+      "find-living-thing",
+      "lifespan-longest-lived-then-shortest-lived",
+      "lifespan-shortest-lived",
+      "lifespan-longest-lived",
+      "measure-melting-point-unknown-substance",
+      "inclined-plane-friction-unnamed-surfaces",
+      "use-thermometer",
+      "inclined-plane-friction-named-surfaces",
+      "measure-melting-point-known-substance",
+      "chemistry-mix-paint-secondary-color",
+      "find-non-living-thing",
+      "test-conductivity",
+      "test-conductivity-of-unknown-substances",
+      "boil",
+      "find-plant",
+      "find-animal",
+      "chemistry-mix-paint-tertiary-color",
+      "power-component",
+      "freeze"
+    ],
+    [
+      "freeze",
+      "power-component",
+      "chemistry-mix-paint-tertiary-color",
+      "find-animal",
+      "find-plant",
+      "boil",
+      "test-conductivity-of-unknown-substances",
+      "test-conductivity",
+      "find-non-living-thing",
+      "chemistry-mix-paint-secondary-color",
+      "measure-melting-point-known-substance",
+      "inclined-plane-friction-named-surfaces",
+      "use-thermometer",
+      "inclined-plane-friction-unnamed-surfaces",
+      "measure-melting-point-unknown-substance",
+      "lifespan-longest-lived",
+      "lifespan-shortest-lived",
+      "lifespan-longest-lived-then-shortest-lived",
+      "find-living-thing",
+      "change-the-state-of-matter-of",
+      "melt",
+      "inclined-plane-determine-angle",
+      "power-component-renewable-vs-nonrenewable-energy"
+    ],
+    [
+      "power-component-renewable-vs-nonrenewable-energy",
+      "find-plant",
+      "lifespan-longest-lived",
+      "lifespan-longest-lived-then-shortest-lived",
+      "test-conductivity-of-unknown-substances",
+      "change-the-state-of-matter-of",
+      "measure-melting-point-unknown-substance",
+      "inclined-plane-friction-named-surfaces",
+      "find-living-thing",
+      "use-thermometer",
+      "chemistry-mix-paint-tertiary-color",
+      "chemistry-mix-paint-secondary-color",
+      "inclined-plane-determine-angle",
+      "power-component",
+      "lifespan-shortest-lived",
+      "boil",
+      "find-non-living-thing",
+      "find-animal",
+      "inclined-plane-friction-unnamed-surfaces",
+      "measure-melting-point-known-substance",
+      "freeze",
+      "test-conductivity",
+      "melt"
+    ],
+    [
+      "melt",
+      "test-conductivity",
+      "freeze",
+      "measure-melting-point-known-substance",
+      "inclined-plane-friction-unnamed-surfaces",
+      "find-animal",
+      "find-non-living-thing",
+      "boil",
+      "lifespan-shortest-lived",
+      "power-component",
+      "inclined-plane-determine-angle",
+      "chemistry-mix-paint-secondary-color",
+      "chemistry-mix-paint-tertiary-color",
+      "use-thermometer",
+      "find-living-thing",
+      "inclined-plane-friction-named-surfaces",
+      "measure-melting-point-unknown-substance",
+      "change-the-state-of-matter-of",
+      "test-conductivity-of-unknown-substances",
+      "lifespan-longest-lived-then-shortest-lived",
+      "lifespan-longest-lived",
+      "find-plant",
+      "power-component-renewable-vs-nonrenewable-energy"
+    ]
+  ],
+  "metrics": {
+    "F": {
+      "macro": 6.52174,
+      "micro": 8.24176,
+      "correct": 15,
+      "cases": 182,
+      "per_order": [
+        6.52174,
+        6.52174,
+        6.52174,
+        6.52174
+      ],
+      "raw": -74.26957,
+      "steps": 3.3261,
+      "early": 49.058,
+      "moved": 23.7681,
+      "focus": 75.7971
+    },
+    "A": {
+      "macro": 6.52174,
+      "micro": 8.24176,
+      "correct": 15,
+      "cases": 182,
+      "per_order": [
+        6.52174,
+        6.52174,
+        6.52174,
+        6.52174
+      ],
+      "raw": -74.28696,
+      "steps": 3.2775,
+      "early": 52.3188,
+      "moved": 23.7681,
+      "focus": 75.7971
+    },
+    "B": {
+      "macro": 9.56522,
+      "micro": 12.08791,
+      "correct": 22,
+      "cases": 182,
+      "per_order": [
+        9.56522,
+        9.56522,
+        9.56522,
+        9.56522
+      ],
+      "raw": -67.54783,
+      "steps": 3.7833,
+      "early": 41.087,
+      "moved": 36.087,
+      "focus": 63.4783
+    },
+    "N": {
+      "macro": 9.13043,
+      "micro": 11.53846,
+      "correct": 21,
+      "cases": 182,
+      "per_order": [
+        9.13043,
+        9.13043,
+        9.13043,
+        9.13043
+      ],
+      "raw": -66.53478,
+      "steps": 4.1609,
+      "early": 34.8551,
+      "moved": 43.1884,
+      "focus": 56.3768
+    },
+    "C": {
+      "macro": 11.73913,
+      "micro": 14.83516,
+      "correct": 27,
+      "cases": 182,
+      "per_order": [
+        11.73913,
+        11.73913,
+        11.73913,
+        11.73913
+      ],
+      "raw": -49.1087,
+      "steps": 5.9123,
+      "early": 26.087,
+      "moved": 54.7826,
+      "focus": 44.7826
+    },
+    "V": {
+      "macro": 12.17391,
+      "micro": 15.38462,
+      "correct": 112,
+      "cases": 728,
+      "per_order": [
+        12.17391,
+        11.73913,
+        12.17391,
+        12.6087
+      ],
+      "raw": -50.71304,
+      "steps": 5.6004,
+      "early": 27.2645,
+      "moved": 52.8986,
+      "focus": 46.6667
+    },
+    "L": {
+      "macro": 6.52174,
+      "micro": 8.24176,
+      "correct": 60,
+      "cases": 728,
+      "per_order": [
+        6.52174,
+        6.52174,
+        6.52174,
+        6.52174
+      ],
+      "raw": -74.49674,
+      "steps": 3.3101,
+      "early": 50.4167,
+      "moved": 24.0942,
+      "focus": 75.471
+    },
+    "J": {
+      "macro": 7.82609,
+      "micro": 9.89011,
+      "correct": 18,
+      "cases": 182,
+      "per_order": [
+        7.82609,
+        7.82609,
+        7.82609,
+        7.82609
+      ],
+      "raw": -55.66087,
+      "steps": 5.6978,
+      "early": 36.0145,
+      "moved": 40.2899,
+      "focus": 59.2754
+    },
+    "X": {
+      "macro": 12.6087,
+      "micro": 15.93407,
+      "correct": 29,
+      "cases": 182,
+      "per_order": [
+        12.6087,
+        12.6087,
+        12.6087,
+        12.6087
+      ],
+      "raw": -49.13478,
+      "steps": 5.7659,
+      "early": 25.1449,
+      "moved": 55.5072,
+      "focus": 44.058
+    },
+    "Z": {
+      "macro": 9.13043,
+      "micro": 11.53846,
+      "correct": 21,
+      "cases": 182,
+      "per_order": [
+        9.13043,
+        9.13043,
+        9.13043,
+        9.13043
+      ],
+      "raw": -64.30435,
+      "steps": 4.1159,
+      "early": 41.3768,
+      "moved": 39.2754,
+      "focus": 60.2899
+    },
+    "H": {
+      "macro": 13.04348,
+      "micro": 16.48352,
+      "correct": 30,
+      "cases": 182,
+      "per_order": [
+        13.04348,
+        13.04348,
+        13.04348,
+        13.04348
+      ],
+      "raw": -43.32174,
+      "steps": 6.4797,
+      "early": 27.7536,
+      "moved": 48.5507,
+      "focus": 51.0145
+    },
+    "P": {
+      "macro": 13.47826,
+      "micro": 17.03297,
+      "correct": 31,
+      "cases": 182,
+      "per_order": [
+        13.47826,
+        13.47826,
+        13.47826,
+        13.47826
+      ],
+      "raw": -39.56812,
+      "steps": 6.1428,
+      "early": 28.8406,
+      "moved": 51.3043,
+      "focus": 43.1884
+    }
+  },
+  "by_task": {
+    "boil": {
+      "n": 4,
+      "correct": {
+        "F": [
+          0
+        ],
+        "A": [
+          0
+        ],
+        "B": [
+          0
+        ],
+        "N": [
+          0
+        ],
+        "C": [
+          0
+        ],
+        "V": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "L": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "J": [
+          0
+        ],
+        "X": [
+          0
+        ],
+        "Z": [
+          0
+        ],
+        "H": [
+          0
+        ],
+        "P": [
+          0
+        ]
+      }
+    },
+    "change-the-state-of-matter-of": {
+      "n": 4,
+      "correct": {
+        "F": [
+          0
+        ],
+        "A": [
+          0
+        ],
+        "B": [
+          0
+        ],
+        "N": [
+          0
+        ],
+        "C": [
+          0
+        ],
+        "V": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "L": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "J": [
+          0
+        ],
+        "X": [
+          0
+        ],
+        "Z": [
+          0
+        ],
+        "H": [
+          0
+        ],
+        "P": [
+          0
+        ]
+      }
+    },
+    "chemistry-mix-paint-secondary-color": {
+      "n": 6,
+      "correct": {
+        "F": [
+          0
+        ],
+        "A": [
+          0
+        ],
+        "B": [
+          0
+        ],
+        "N": [
+          0
+        ],
+        "C": [
+          0
+        ],
+        "V": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "L": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "J": [
+          0
+        ],
+        "X": [
+          0
+        ],
+        "Z": [
+          0
+        ],
+        "H": [
+          0
+        ],
+        "P": [
+          0
+        ]
+      }
+    },
+    "chemistry-mix-paint-tertiary-color": {
+      "n": 6,
+      "correct": {
+        "F": [
+          0
+        ],
+        "A": [
+          0
+        ],
+        "B": [
+          0
+        ],
+        "N": [
+          0
+        ],
+        "C": [
+          0
+        ],
+        "V": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "L": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "J": [
+          0
+        ],
+        "X": [
+          0
+        ],
+        "Z": [
+          0
+        ],
+        "H": [
+          0
+        ],
+        "P": [
+          0
+        ]
+      }
+    },
+    "find-animal": {
+      "n": 10,
+      "correct": {
+        "F": [
+          0
+        ],
+        "A": [
+          0
+        ],
+        "B": [
+          0
+        ],
+        "N": [
+          0
+        ],
+        "C": [
+          0
+        ],
+        "V": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "L": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "J": [
+          0
+        ],
+        "X": [
+          0
+        ],
+        "Z": [
+          0
+        ],
+        "H": [
+          0
+        ],
+        "P": [
+          0
+        ]
+      }
+    },
+    "find-living-thing": {
+      "n": 10,
+      "correct": {
+        "F": [
+          0
+        ],
+        "A": [
+          0
+        ],
+        "B": [
+          0
+        ],
+        "N": [
+          0
+        ],
+        "C": [
+          0
+        ],
+        "V": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "L": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "J": [
+          0
+        ],
+        "X": [
+          0
+        ],
+        "Z": [
+          0
+        ],
+        "H": [
+          0
+        ],
+        "P": [
+          0
+        ]
+      }
+    },
+    "find-non-living-thing": {
+      "n": 10,
+      "correct": {
+        "F": [
+          0
+        ],
+        "A": [
+          0
+        ],
+        "B": [
+          0
+        ],
+        "N": [
+          0
+        ],
+        "C": [
+          2
+        ],
+        "V": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "L": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "J": [
+          0
+        ],
+        "X": [
+          1
+        ],
+        "Z": [
+          0
+        ],
+        "H": [
+          0
+        ],
+        "P": [
+          0
+        ]
+      }
+    },
+    "find-plant": {
+      "n": 10,
+      "correct": {
+        "F": [
+          0
+        ],
+        "A": [
+          0
+        ],
+        "B": [
+          0
+        ],
+        "N": [
+          0
+        ],
+        "C": [
+          1
+        ],
+        "V": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "L": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "J": [
+          0
+        ],
+        "X": [
+          0
+        ],
+        "Z": [
+          0
+        ],
+        "H": [
+          0
+        ],
+        "P": [
+          0
+        ]
+      }
+    },
+    "freeze": {
+      "n": 4,
+      "correct": {
+        "F": [
+          0
+        ],
+        "A": [
+          0
+        ],
+        "B": [
+          0
+        ],
+        "N": [
+          0
+        ],
+        "C": [
+          0
+        ],
+        "V": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "L": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "J": [
+          0
+        ],
+        "X": [
+          0
+        ],
+        "Z": [
+          0
+        ],
+        "H": [
+          0
+        ],
+        "P": [
+          0
+        ]
+      }
+    },
+    "inclined-plane-determine-angle": {
+      "n": 10,
+      "correct": {
+        "F": [
+          0
+        ],
+        "A": [
+          0
+        ],
+        "B": [
+          0
+        ],
+        "N": [
+          0
+        ],
+        "C": [
+          0
+        ],
+        "V": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "L": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "J": [
+          0
+        ],
+        "X": [
+          1
+        ],
+        "Z": [
+          0
+        ],
+        "H": [
+          2
+        ],
+        "P": [
+          1
+        ]
+      }
+    },
+    "inclined-plane-friction-named-surfaces": {
+      "n": 10,
+      "correct": {
+        "F": [
+          1
+        ],
+        "A": [
+          1
+        ],
+        "B": [
+          2
+        ],
+        "N": [
+          2
+        ],
+        "C": [
+          1
+        ],
+        "V": [
+          5,
+          2,
+          3,
+          5
+        ],
+        "L": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "J": [
+          1
+        ],
+        "X": [
+          2
+        ],
+        "Z": [
+          2
+        ],
+        "H": [
+          6
+        ],
+        "P": [
+          4
+        ]
+      }
+    },
+    "inclined-plane-friction-unnamed-surfaces": {
+      "n": 10,
+      "correct": {
+        "F": [
+          0
+        ],
+        "A": [
+          0
+        ],
+        "B": [
+          1
+        ],
+        "N": [
+          1
+        ],
+        "C": [
+          1
+        ],
+        "V": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "L": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "J": [
+          1
+        ],
+        "X": [
+          3
+        ],
+        "Z": [
+          1
+        ],
+        "H": [
+          3
+        ],
+        "P": [
+          6
+        ]
+      }
+    },
+    "lifespan-longest-lived": {
+      "n": 10,
+      "correct": {
+        "F": [
+          5
+        ],
+        "A": [
+          5
+        ],
+        "B": [
+          6
+        ],
+        "N": [
+          6
+        ],
+        "C": [
+          6
+        ],
+        "V": [
+          6,
+          6,
+          6,
+          6
+        ],
+        "L": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "J": [
+          5
+        ],
+        "X": [
+          6
+        ],
+        "Z": [
+          6
+        ],
+        "H": [
+          7
+        ],
+        "P": [
+          9
+        ]
+      }
+    },
+    "lifespan-longest-lived-then-shortest-lived": {
+      "n": 10,
+      "correct": {
+        "F": [
+          0
+        ],
+        "A": [
+          0
+        ],
+        "B": [
+          1
+        ],
+        "N": [
+          0
+        ],
+        "C": [
+          1
+        ],
+        "V": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "L": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "J": [
+          0
+        ],
+        "X": [
+          1
+        ],
+        "Z": [
+          0
+        ],
+        "H": [
+          3
+        ],
+        "P": [
+          0
+        ]
+      }
+    },
+    "lifespan-shortest-lived": {
+      "n": 10,
+      "correct": {
+        "F": [
+          6
+        ],
+        "A": [
+          6
+        ],
+        "B": [
+          6
+        ],
+        "N": [
+          7
+        ],
+        "C": [
+          8
+        ],
+        "V": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "L": [
+          6,
+          6,
+          6,
+          6
+        ],
+        "J": [
+          6
+        ],
+        "X": [
+          8
+        ],
+        "Z": [
+          7
+        ],
+        "H": [
+          8
+        ],
+        "P": [
+          8
+        ]
+      }
+    },
+    "measure-melting-point-known-substance": {
+      "n": 10,
+      "correct": {
+        "F": [
+          3
+        ],
+        "A": [
+          3
+        ],
+        "B": [
+          4
+        ],
+        "N": [
+          3
+        ],
+        "C": [
+          3
+        ],
+        "V": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "L": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "J": [
+          4
+        ],
+        "X": [
+          3
+        ],
+        "Z": [
+          3
+        ],
+        "H": [
+          0
+        ],
+        "P": [
+          1
+        ]
+      }
+    },
+    "measure-melting-point-unknown-substance": {
+      "n": 10,
+      "correct": {
+        "F": [
+          0
+        ],
+        "A": [
+          0
+        ],
+        "B": [
+          0
+        ],
+        "N": [
+          0
+        ],
+        "C": [
+          0
+        ],
+        "V": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "L": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "J": [
+          0
+        ],
+        "X": [
+          0
+        ],
+        "Z": [
+          0
+        ],
+        "H": [
+          1
+        ],
+        "P": [
+          0
+        ]
+      }
+    },
+    "melt": {
+      "n": 4,
+      "correct": {
+        "F": [
+          0
+        ],
+        "A": [
+          0
+        ],
+        "B": [
+          0
+        ],
+        "N": [
+          0
+        ],
+        "C": [
+          0
+        ],
+        "V": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "L": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "J": [
+          0
+        ],
+        "X": [
+          0
+        ],
+        "Z": [
+          0
+        ],
+        "H": [
+          0
+        ],
+        "P": [
+          0
+        ]
+      }
+    },
+    "power-component": {
+      "n": 2,
+      "correct": {
+        "F": [
+          0
+        ],
+        "A": [
+          0
+        ],
+        "B": [
+          0
+        ],
+        "N": [
+          0
+        ],
+        "C": [
+          0
+        ],
+        "V": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "L": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "J": [
+          0
+        ],
+        "X": [
+          0
+        ],
+        "Z": [
+          0
+        ],
+        "H": [
+          0
+        ],
+        "P": [
+          0
+        ]
+      }
+    },
+    "power-component-renewable-vs-nonrenewable-energy": {
+      "n": 2,
+      "correct": {
+        "F": [
+          0
+        ],
+        "A": [
+          0
+        ],
+        "B": [
+          0
+        ],
+        "N": [
+          0
+        ],
+        "C": [
+          0
+        ],
+        "V": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "L": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "J": [
+          0
+        ],
+        "X": [
+          0
+        ],
+        "Z": [
+          0
+        ],
+        "H": [
+          0
+        ],
+        "P": [
+          0
+        ]
+      }
+    },
+    "test-conductivity": {
+      "n": 10,
+      "correct": {
+        "F": [
+          0
+        ],
+        "A": [
+          0
+        ],
+        "B": [
+          1
+        ],
+        "N": [
+          1
+        ],
+        "C": [
+          1
+        ],
+        "V": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "L": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "J": [
+          0
+        ],
+        "X": [
+          1
+        ],
+        "Z": [
+          1
+        ],
+        "H": [
+          0
+        ],
+        "P": [
+          1
+        ]
+      }
+    },
+    "test-conductivity-of-unknown-substances": {
+      "n": 10,
+      "correct": {
+        "F": [
+          0
+        ],
+        "A": [
+          0
+        ],
+        "B": [
+          1
+        ],
+        "N": [
+          1
+        ],
+        "C": [
+          3
+        ],
+        "V": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "L": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "J": [
+          1
+        ],
+        "X": [
+          3
+        ],
+        "Z": [
+          1
+        ],
+        "H": [
+          0
+        ],
+        "P": [
+          1
+        ]
+      }
+    },
+    "use-thermometer": {
+      "n": 10,
+      "correct": {
+        "F": [
+          0
+        ],
+        "A": [
+          0
+        ],
+        "B": [
+          0
+        ],
+        "N": [
+          0
+        ],
+        "C": [
+          0
+        ],
+        "V": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "L": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "J": [
+          0
+        ],
+        "X": [
+          0
+        ],
+        "Z": [
+          0
+        ],
+        "H": [
+          0
+        ],
+        "P": [
+          0
+        ]
+      }
+    }
+  },
+  "pairs": {
+    "C-F": {
+      "macro_ci": [
+        5.2174,
+        2.1739,
+        8.6957
+      ],
+      "by_order": [
+        5.21739,
+        5.21739,
+        5.21739,
+        5.21739
+      ],
+      "micro": 6.59341,
+      "gains": 13,
+      "losses": 1,
+      "more_tasks": 8,
+      "fewer_tasks": 0
+    },
+    "C-A": {
+      "macro_ci": [
+        5.2174,
+        2.1739,
+        8.6957
+      ],
+      "by_order": [
+        5.21739,
+        5.21739,
+        5.21739,
+        5.21739
+      ],
+      "micro": 6.59341,
+      "gains": 13,
+      "losses": 1,
+      "more_tasks": 8,
+      "fewer_tasks": 0
+    },
+    "C-J": {
+      "macro_ci": [
+        3.913,
+        0.8696,
+        6.9565
+      ],
+      "by_order": [
+        3.91304,
+        3.91304,
+        3.91304,
+        3.91304
+      ],
+      "micro": 4.94505,
+      "gains": 10,
+      "losses": 1,
+      "more_tasks": 7,
+      "fewer_tasks": 1
+    },
+    "C-N": {
+      "macro_ci": [
+        2.6087,
+        0.0,
+        5.2174
+      ],
+      "by_order": [
+        2.6087,
+        2.6087,
+        2.6087,
+        2.6087
+      ],
+      "micro": 3.2967,
+      "gains": 7,
+      "losses": 1,
+      "more_tasks": 5,
+      "fewer_tasks": 1
+    },
+    "C-B": {
+      "macro_ci": [
+        2.1739,
+        -0.8696,
+        5.2174
+      ],
+      "by_order": [
+        2.17391,
+        2.17391,
+        2.17391,
+        2.17391
+      ],
+      "micro": 2.74725,
+      "gains": 7,
+      "losses": 2,
+      "more_tasks": 4,
+      "fewer_tasks": 2
+    },
+    "N-F": {
+      "macro_ci": [
+        2.6087,
+        0.8696,
+        4.3478
+      ],
+      "by_order": [
+        2.6087,
+        2.6087,
+        2.6087,
+        2.6087
+      ],
+      "micro": 3.2967,
+      "gains": 6,
+      "losses": 0,
+      "more_tasks": 6,
+      "fewer_tasks": 0
+    },
+    "X-F": {
+      "macro_ci": [
+        6.087,
+        2.6087,
+        10.0
+      ],
+      "by_order": [
+        6.08696,
+        6.08696,
+        6.08696,
+        6.08696
+      ],
+      "micro": 7.69231,
+      "gains": 14,
+      "losses": 0,
+      "more_tasks": 9,
+      "fewer_tasks": 0
+    },
+    "X-Z": {
+      "macro_ci": [
+        3.4783,
+        1.3043,
+        6.087
+      ],
+      "by_order": [
+        3.47826,
+        3.47826,
+        3.47826,
+        3.47826
+      ],
+      "micro": 4.3956,
+      "gains": 8,
+      "losses": 0,
+      "more_tasks": 6,
+      "fewer_tasks": 0
+    },
+    "X-A": {
+      "macro_ci": [
+        6.087,
+        2.6087,
+        10.0
+      ],
+      "by_order": [
+        6.08696,
+        6.08696,
+        6.08696,
+        6.08696
+      ],
+      "micro": 7.69231,
+      "gains": 14,
+      "losses": 0,
+      "more_tasks": 9,
+      "fewer_tasks": 0
+    },
+    "C-X": {
+      "macro_ci": [
+        -0.8696,
+        -3.4783,
+        1.3043
+      ],
+      "by_order": [
+        -0.86957,
+        -0.86957,
+        -0.86957,
+        -0.86957
+      ],
+      "micro": -1.0989,
+      "gains": 2,
+      "losses": 4,
+      "more_tasks": 2,
+      "fewer_tasks": 3
+    },
+    "V-C": {
+      "macro_ci": [
+        0.4348,
+        -2.2826,
+        3.8043
+      ],
+      "by_order": [
+        0.43478,
+        0.0,
+        0.43478,
+        0.86957
+      ],
+      "micro": 0.54945,
+      "gains": 17,
+      "losses": 13,
+      "more_tasks": 3,
+      "fewer_tasks": 3
+    },
+    "V-J": {
+      "macro_ci": [
+        4.3478,
+        1.413,
+        7.7174
+      ],
+      "by_order": [
+        4.34783,
+        3.91304,
+        4.34783,
+        4.78261
+      ],
+      "micro": 5.49451,
+      "gains": 44,
+      "losses": 4,
+      "more_tasks": 10,
+      "fewer_tasks": 1
+    },
+    "V-F": {
+      "macro_ci": [
+        5.6522,
+        2.5,
+        9.2391
+      ],
+      "by_order": [
+        5.65217,
+        5.21739,
+        5.65217,
+        6.08696
+      ],
+      "micro": 7.14286,
+      "gains": 53,
+      "losses": 1,
+      "more_tasks": 10,
+      "fewer_tasks": 0
+    },
+    "V-A": {
+      "macro_ci": [
+        5.6522,
+        2.5,
+        9.2391
+      ],
+      "by_order": [
+        5.65217,
+        5.21739,
+        5.65217,
+        6.08696
+      ],
+      "micro": 7.14286,
+      "gains": 53,
+      "losses": 1,
+      "more_tasks": 10,
+      "fewer_tasks": 0
+    },
+    "V-L": {
+      "macro_ci": [
+        5.6522,
+        2.5,
+        9.2391
+      ],
+      "by_order": [
+        5.65217,
+        5.21739,
+        5.65217,
+        6.08696
+      ],
+      "micro": 7.14286,
+      "gains": 53,
+      "losses": 1,
+      "more_tasks": 10,
+      "fewer_tasks": 0
+    },
+    "V-P": {
+      "macro_ci": [
+        -1.3043,
+        -6.413,
+        2.9375
+      ],
+      "by_order": [
+        -1.30435,
+        -1.73913,
+        -1.30435,
+        -0.86957
+      ],
+      "micro": -1.64835,
+      "gains": 30,
+      "losses": 42,
+      "more_tasks": 5,
+      "fewer_tasks": 4
+    },
+    "C-P": {
+      "macro_ci": [
+        -1.7391,
+        -8.6957,
+        4.3478
+      ],
+      "by_order": [
+        -1.73913,
+        -1.73913,
+        -1.73913,
+        -1.73913
+      ],
+      "micro": -2.1978,
+      "gains": 9,
+      "losses": 13,
+      "more_tasks": 5,
+      "fewer_tasks": 4
+    },
+    "P-F": {
+      "macro_ci": [
+        6.9565,
+        0.8696,
+        13.913
+      ],
+      "by_order": [
+        6.95652,
+        6.95652,
+        6.95652,
+        6.95652
+      ],
+      "micro": 8.79121,
+      "gains": 19,
+      "losses": 3,
+      "more_tasks": 7,
+      "fewer_tasks": 1
+    },
+    "H-F": {
+      "macro_ci": [
+        6.5217,
+        0.4348,
+        13.0435
+      ],
+      "by_order": [
+        6.52174,
+        6.52174,
+        6.52174,
+        6.52174
+      ],
+      "micro": 8.24176,
+      "gains": 19,
+      "losses": 4,
+      "more_tasks": 7,
+      "fewer_tasks": 1
+    },
+    "A-F": {
+      "macro_ci": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "by_order": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "micro": 0.0,
+      "gains": 0,
+      "losses": 0,
+      "more_tasks": 0,
+      "fewer_tasks": 0
+    },
+    "V-H": {
+      "macro_ci": [
+        -0.8696,
+        -5.3261,
+        3.8043
+      ],
+      "by_order": [
+        -0.86957,
+        -1.30435,
+        -0.86957,
+        -0.43478
+      ],
+      "micro": -1.0989,
+      "gains": 39,
+      "losses": 47,
+      "more_tasks": 5,
+      "fewer_tasks": 6
+    },
+    "C-H": {
+      "macro_ci": [
+        -1.3043,
+        -8.2609,
+        5.2174
+      ],
+      "by_order": [
+        -1.30435,
+        -1.30435,
+        -1.30435,
+        -1.30435
+      ],
+      "micro": -1.64835,
+      "gains": 12,
+      "losses": 15,
+      "more_tasks": 5,
+      "fewer_tasks": 6
+    }
+  },
+  "costs": {
+    "F": {
+      "calls": 670,
+      "prefill": 537218,
+      "decoded": 3414
+    },
+    "A": {
+      "calls": 669,
+      "prefill": 535677,
+      "decoded": 3423
+    },
+    "H": {
+      "calls": 1304,
+      "prefill": 1295134,
+      "decoded": 7592
+    },
+    "P": {
+      "calls": 1271,
+      "prefill": 1158429,
+      "decoded": 36690
+    },
+    "J": {
+      "calls": 1220,
+      "prefill": 962120,
+      "decoded": 6339
+    },
+    "N": {
+      "calls": 872,
+      "prefill": 698770,
+      "decoded": 4603
+    },
+    "B": {
+      "calls": 771,
+      "prefill": 620855,
+      "decoded": 4079
+    },
+    "C": {
+      "calls": 1265,
+      "prefill": 1002401,
+      "decoded": 6642
+    },
+    "X": {
+      "calls": 1228,
+      "prefill": 967349,
+      "decoded": 6409
+    },
+    "Z": {
+      "calls": 861,
+      "prefill": 689626,
+      "decoded": 4301
+    },
+    "V": {
+      "calls": 4758,
+      "prefill": 3812881,
+      "decoded": 25389
+    },
+    "L": {
+      "calls": 2672,
+      "prefill": 2141345,
+      "decoded": 13730
+    }
+  },
+  "follow": true
+}

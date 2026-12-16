@@ -1,0 +1,151 @@
+{
+  "elapsed": 528.495735168457,
+  "first_max": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "fits": {
+    "0_D": {
+      "exact": 80,
+      "first": 91,
+      "loss": 0.19908709824085236,
+      "n": 109
+    },
+    "0_R": {
+      "exact": 81,
+      "first": 92,
+      "loss": 0.19755136966705322,
+      "n": 109
+    },
+    "0_S": {
+      "exact": 74,
+      "first": 85,
+      "loss": 0.2532995939254761,
+      "n": 109
+    },
+    "1_D": {
+      "exact": 77,
+      "first": 95,
+      "loss": 0.2151888608932495,
+      "n": 109
+    },
+    "1_R": {
+      "exact": 77,
+      "first": 94,
+      "loss": 0.2185695767402649,
+      "n": 109
+    },
+    "1_S": {
+      "exact": 63,
+      "first": 79,
+      "loss": 0.2565978169441223,
+      "n": 109
+    },
+    "base": {
+      "exact": 43,
+      "first": 70,
+      "loss": 1.6122386455535889,
+      "n": 109
+    }
+  },
+  "parameters": 655360,
+  "peak": 12363680768,
+  "sequences": [
+    [
+      "test-conductivity",
+      "measure-melting-point-unknown-substance",
+      "find-living-thing",
+      "freeze",
+      "find-animal",
+      "measure-melting-point-known-substance",
+      "change-the-state-of-matter-of",
+      "chemistry-mix-paint-secondary-color",
+      "find-non-living-thing",
+      "chemistry-mix-paint-tertiary-color",
+      "power-component-renewable-vs-nonrenewable-energy",
+      "inclined-plane-determine-angle",
+      "test-conductivity-of-unknown-substances",
+      "boil",
+      "lifespan-longest-lived",
+      "find-plant",
+      "power-component",
+      "inclined-plane-friction-unnamed-surfaces",
+      "use-thermometer",
+      "lifespan-shortest-lived",
+      "lifespan-longest-lived-then-shortest-lived",
+      "melt",
+      "inclined-plane-friction-named-surfaces"
+    ],
+    [
+      "inclined-plane-friction-named-surfaces",
+      "melt",
+      "lifespan-longest-lived-then-shortest-lived",
+      "lifespan-shortest-lived",
+      "use-thermometer",
+      "inclined-plane-friction-unnamed-surfaces",
+      "power-component",
+      "find-plant",
+      "lifespan-longest-lived",
+      "boil",
+      "test-conductivity-of-unknown-substances",
+      "inclined-plane-determine-angle",
+      "power-component-renewable-vs-nonrenewable-energy",
+      "chemistry-mix-paint-tertiary-color",
+      "find-non-living-thing",
+      "chemistry-mix-paint-secondary-color",
+      "change-the-state-of-matter-of",
+      "measure-melting-point-known-substance",
+      "find-animal",
+      "freeze",
+      "find-living-thing",
+      "measure-melting-point-unknown-substance",
+      "test-conductivity"
+    ]
+  ],
+  "summary": {
+    "0_D": {
+      "max_norm": 13.774531364440918,
+      "mean_loss": 0.5681025388276586,
+      "steps": 109,
+      "weighted": 28
+    },
+    "0_R": {
+      "max_norm": 13.762003898620605,
+      "mean_loss": 0.5614278130486497,
+      "steps": 109,
+      "weighted": 0
+    },
+    "0_S": {
+      "max_norm": 28.277263641357422,
+      "mean_loss": 0.6559509239165282,
+      "steps": 109,
+      "weighted": 0
+    },
+    "1_D": {
+      "max_norm": 15.068099975585938,
+      "mean_loss": 0.446084628547149,
+      "steps": 109,
+      "weighted": 42
+    },
+    "1_R": {
+      "max_norm": 14.240761756896973,
+      "mean_loss": 0.43138163267863633,
+      "steps": 109,
+      "weighted": 0
+    },
+    "1_S": {
+      "max_norm": 19.092687606811523,
+      "mean_loss": 0.5536530496170732,
+      "steps": 109,
+      "weighted": 0
+    },
+    "2_I": {
+      "max_norm": 9.730201721191406,
+      "mean_loss": 1.4282929173798677,
+      "steps": 109,
+      "weighted": 0
+    }
+  }
+}

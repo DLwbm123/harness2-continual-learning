@@ -1,0 +1,41 @@
+{
+  "counts": {
+    "first_token_conflicts": 38,
+    "choose_to_move": 25,
+    "reversed_pair": 16
+  },
+  "task": "inclined-plane-friction-named-surfaces",
+  "gap": 7.5,
+  "context": {
+    "support": 1.51461,
+    "bonus": 12.225,
+    "margin": 4.725,
+    "alternatives": 6
+  },
+  "weighted": [
+    {
+      "support": 1.2991,
+      "bonus": 10.58768,
+      "margin": 3.08768,
+      "alternatives": 6
+    },
+    {
+      "support": 1.5227,
+      "bonus": 12.225,
+      "margin": 4.725,
+      "alternatives": 6
+    },
+    {
+      "support": 1.58003,
+      "bonus": 12.225,
+      "margin": 4.725,
+      "alternatives": 6
+    },
+    {
+      "support": 1.35939,
+      "bonus": 11.07906,
+      "margin": 3.57906,
+      "alternatives": 6
+    }
+  ]
+}

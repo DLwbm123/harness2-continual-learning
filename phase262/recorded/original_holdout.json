@@ -1,0 +1,828 @@
+{
+  "metrics": {
+    "P": {
+      "macro": 20.2381,
+      "by_order": [
+        20.2381
+      ],
+      "n": 72,
+      "correct": 14,
+      "pct": 19.4444,
+      "coverage": [
+        8
+      ],
+      "mean_tokens": 220.389,
+      "cost": {
+        "calls": 556,
+        "prefill": 514421,
+        "decoded": 15868
+      },
+      "patch": {
+        "formatted": 556
+      }
+    },
+    "A": {
+      "macro": 22.619,
+      "by_order": [
+        22.619
+      ],
+      "n": 72,
+      "correct": 16,
+      "pct": 22.2222,
+      "coverage": [
+        9
+      ],
+      "mean_tokens": 215.167,
+      "cost": {
+        "calls": 545,
+        "prefill": 500052,
+        "decoded": 15492
+      },
+      "patch": {
+        "formatted": 545
+      }
+    },
+    "MA": {
+      "macro": 27.381,
+      "by_order": [
+        27.381
+      ],
+      "n": 72,
+      "correct": 20,
+      "pct": 27.7778,
+      "coverage": [
+        10
+      ],
+      "mean_tokens": 231.847,
+      "cost": {
+        "calls": 577,
+        "prefill": 540480,
+        "decoded": 16693
+      },
+      "patch": {
+        "formatted": 577,
+        "untouched_positions": 13357,
+        "command_starts": 577,
+        "command_positions": 3913,
+        "eligible": 1236,
+        "changed": 212,
+        "first_word_changed": 146
+      }
+    },
+    "MR": {
+      "macro": 22.619,
+      "by_order": [
+        22.619
+      ],
+      "n": 72,
+      "correct": 16,
+      "pct": 22.2222,
+      "coverage": [
+        9
+      ],
+      "mean_tokens": 229.667,
+      "cost": {
+        "calls": 575,
+        "prefill": 537288,
+        "decoded": 16536
+      },
+      "patch": {
+        "formatted": 575,
+        "untouched_positions": 13256,
+        "command_starts": 575,
+        "command_positions": 3855,
+        "eligible": 897,
+        "changed": 48,
+        "first_word_changed": 44
+      }
+    },
+    "ME": {
+      "macro": 23.8095,
+      "by_order": [
+        23.8095
+      ],
+      "n": 72,
+      "correct": 17,
+      "pct": 23.6111,
+      "coverage": [
+        9
+      ],
+      "mean_tokens": 230.806,
+      "cost": {
+        "calls": 577,
+        "prefill": 534579,
+        "decoded": 16618
+      },
+      "patch": {
+        "formatted": 577,
+        "untouched_positions": 13354,
+        "command_starts": 577,
+        "command_positions": 3841,
+        "eligible": 726,
+        "changed": 31,
+        "first_word_changed": 29
+      }
+    },
+    "MX": {
+      "macro": 22.619,
+      "by_order": [
+        22.619
+      ],
+      "n": 72,
+      "correct": 16,
+      "pct": 22.2222,
+      "coverage": [
+        9
+      ],
+      "mean_tokens": 249.569,
+      "cost": {
+        "calls": 617,
+        "prefill": 586797,
+        "decoded": 17969
+      },
+      "patch": {
+        "formatted": 617,
+        "untouched_positions": 14261,
+        "command_starts": 617,
+        "command_positions": 4325,
+        "eligible": 693,
+        "changed": 68,
+        "first_word_changed": 65
+      }
+    }
+  },
+  "pairs": {
+    "ME-P": {
+      "macro_ci": [
+        3.5714,
+        0.0,
+        9.5238
+      ],
+      "by_order": [
+        3.5714
+      ],
+      "wins": 3,
+      "losses": 0,
+      "better": 2,
+      "worse": 0
+    },
+    "ME-A": {
+      "macro_ci": [
+        1.1905,
+        -3.5714,
+        7.1429
+      ],
+      "by_order": [
+        1.1905
+      ],
+      "wins": 3,
+      "losses": 2,
+      "better": 1,
+      "worse": 1
+    },
+    "ME-MA": {
+      "macro_ci": [
+        -3.5714,
+        -14.2857,
+        4.7619
+      ],
+      "by_order": [
+        -3.5714
+      ],
+      "wins": 4,
+      "losses": 7,
+      "better": 3,
+      "worse": 3
+    },
+    "ME-MR": {
+      "macro_ci": [
+        1.1905,
+        -3.5714,
+        7.1429
+      ],
+      "by_order": [
+        1.1905
+      ],
+      "wins": 2,
+      "losses": 1,
+      "better": 1,
+      "worse": 1
+    },
+    "MX-P": {
+      "macro_ci": [
+        2.381,
+        -2.381,
+        7.1429
+      ],
+      "by_order": [
+        2.381
+      ],
+      "wins": 3,
+      "losses": 1,
+      "better": 3,
+      "worse": 1
+    },
+    "MX-ME": {
+      "macro_ci": [
+        -1.1905,
+        -7.1429,
+        4.7619
+      ],
+      "by_order": [
+        -1.1905
+      ],
+      "wins": 2,
+      "losses": 3,
+      "better": 2,
+      "worse": 2
+    },
+    "MR-P": {
+      "macro_ci": [
+        2.381,
+        0.0,
+        5.9524
+      ],
+      "by_order": [
+        2.381
+      ],
+      "wins": 2,
+      "losses": 0,
+      "better": 2,
+      "worse": 0
+    },
+    "MA-P": {
+      "macro_ci": [
+        7.1429,
+        0.0,
+        16.6667
+      ],
+      "by_order": [
+        7.1429
+      ],
+      "wins": 7,
+      "losses": 1,
+      "better": 4,
+      "worse": 1
+    },
+    "A-P": {
+      "macro_ci": [
+        2.381,
+        -2.381,
+        8.3333
+      ],
+      "by_order": [
+        2.381
+      ],
+      "wins": 3,
+      "losses": 1,
+      "better": 2,
+      "worse": 1
+    },
+    "MR-A": {
+      "macro_ci": [
+        0.0,
+        -7.1429,
+        7.1429
+      ],
+      "by_order": [
+        0.0
+      ],
+      "wins": 3,
+      "losses": 3,
+      "better": 2,
+      "worse": 2
+    },
+    "MA-A": {
+      "macro_ci": [
+        4.7619,
+        -3.5714,
+        15.4762
+      ],
+      "by_order": [
+        4.7619
+      ],
+      "wins": 7,
+      "losses": 3,
+      "better": 4,
+      "worse": 3
+    },
+    "MX-A": {
+      "macro_ci": [
+        0.0,
+        -8.3333,
+        8.3333
+      ],
+      "by_order": [
+        0.0
+      ],
+      "wins": 4,
+      "losses": 4,
+      "better": 3,
+      "worse": 3
+    },
+    "MA-MX": {
+      "macro_ci": [
+        4.7619,
+        -2.381,
+        13.0952
+      ],
+      "by_order": [
+        4.7619
+      ],
+      "wins": 7,
+      "losses": 3,
+      "better": 4,
+      "worse": 2
+    }
+  },
+  "by_task": {
+    "boil": {
+      "n": 1,
+      "correct": {
+        "P": [
+          0
+        ],
+        "A": [
+          0
+        ],
+        "MA": [
+          0
+        ],
+        "MR": [
+          0
+        ],
+        "ME": [
+          0
+        ],
+        "MX": [
+          0
+        ]
+      }
+    },
+    "change-the-state-of-matter-of": {
+      "n": 1,
+      "correct": {
+        "P": [
+          1
+        ],
+        "A": [
+          1
+        ],
+        "MA": [
+          1
+        ],
+        "MR": [
+          1
+        ],
+        "ME": [
+          1
+        ],
+        "MX": [
+          1
+        ]
+      }
+    },
+    "chemistry-mix-paint-secondary-color": {
+      "n": 4,
+      "correct": {
+        "P": [
+          0
+        ],
+        "A": [
+          0
+        ],
+        "MA": [
+          0
+        ],
+        "MR": [
+          0
+        ],
+        "ME": [
+          0
+        ],
+        "MX": [
+          0
+        ]
+      }
+    },
+    "chemistry-mix-paint-tertiary-color": {
+      "n": 4,
+      "correct": {
+        "P": [
+          0
+        ],
+        "A": [
+          0
+        ],
+        "MA": [
+          0
+        ],
+        "MR": [
+          0
+        ],
+        "ME": [
+          0
+        ],
+        "MX": [
+          0
+        ]
+      }
+    },
+    "find-animal": {
+      "n": 4,
+      "correct": {
+        "P": [
+          0
+        ],
+        "A": [
+          0
+        ],
+        "MA": [
+          0
+        ],
+        "MR": [
+          0
+        ],
+        "ME": [
+          0
+        ],
+        "MX": [
+          0
+        ]
+      }
+    },
+    "find-living-thing": {
+      "n": 4,
+      "correct": {
+        "P": [
+          0
+        ],
+        "A": [
+          0
+        ],
+        "MA": [
+          0
+        ],
+        "MR": [
+          0
+        ],
+        "ME": [
+          0
+        ],
+        "MX": [
+          0
+        ]
+      }
+    },
+    "find-non-living-thing": {
+      "n": 4,
+      "correct": {
+        "P": [
+          0
+        ],
+        "A": [
+          1
+        ],
+        "MA": [
+          0
+        ],
+        "MR": [
+          0
+        ],
+        "ME": [
+          0
+        ],
+        "MX": [
+          0
+        ]
+      }
+    },
+    "find-plant": {
+      "n": 4,
+      "correct": {
+        "P": [
+          0
+        ],
+        "A": [
+          0
+        ],
+        "MA": [
+          1
+        ],
+        "MR": [
+          1
+        ],
+        "ME": [
+          0
+        ],
+        "MX": [
+          1
+        ]
+      }
+    },
+    "freeze": {
+      "n": 1,
+      "correct": {
+        "P": [
+          0
+        ],
+        "A": [
+          0
+        ],
+        "MA": [
+          0
+        ],
+        "MR": [
+          0
+        ],
+        "ME": [
+          0
+        ],
+        "MX": [
+          0
+        ]
+      }
+    },
+    "inclined-plane-determine-angle": {
+      "n": 4,
+      "correct": {
+        "P": [
+          1
+        ],
+        "A": [
+          1
+        ],
+        "MA": [
+          0
+        ],
+        "MR": [
+          1
+        ],
+        "ME": [
+          1
+        ],
+        "MX": [
+          1
+        ]
+      }
+    },
+    "inclined-plane-friction-named-surfaces": {
+      "n": 4,
+      "correct": {
+        "P": [
+          0
+        ],
+        "A": [
+          2
+        ],
+        "MA": [
+          1
+        ],
+        "MR": [
+          0
+        ],
+        "ME": [
+          2
+        ],
+        "MX": [
+          0
+        ]
+      }
+    },
+    "inclined-plane-friction-unnamed-surfaces": {
+      "n": 4,
+      "correct": {
+        "P": [
+          1
+        ],
+        "A": [
+          0
+        ],
+        "MA": [
+          1
+        ],
+        "MR": [
+          2
+        ],
+        "ME": [
+          2
+        ],
+        "MX": [
+          2
+        ]
+      }
+    },
+    "lifespan-longest-lived": {
+      "n": 4,
+      "correct": {
+        "P": [
+          4
+        ],
+        "A": [
+          4
+        ],
+        "MA": [
+          4
+        ],
+        "MR": [
+          4
+        ],
+        "ME": [
+          4
+        ],
+        "MX": [
+          4
+        ]
+      }
+    },
+    "lifespan-longest-lived-then-shortest-lived": {
+      "n": 4,
+      "correct": {
+        "P": [
+          1
+        ],
+        "A": [
+          1
+        ],
+        "MA": [
+          1
+        ],
+        "MR": [
+          1
+        ],
+        "ME": [
+          1
+        ],
+        "MX": [
+          1
+        ]
+      }
+    },
+    "lifespan-shortest-lived": {
+      "n": 4,
+      "correct": {
+        "P": [
+          4
+        ],
+        "A": [
+          4
+        ],
+        "MA": [
+          4
+        ],
+        "MR": [
+          4
+        ],
+        "ME": [
+          4
+        ],
+        "MX": [
+          4
+        ]
+      }
+    },
+    "measure-melting-point-known-substance": {
+      "n": 4,
+      "correct": {
+        "P": [
+          1
+        ],
+        "A": [
+          1
+        ],
+        "MA": [
+          1
+        ],
+        "MR": [
+          1
+        ],
+        "ME": [
+          1
+        ],
+        "MX": [
+          0
+        ]
+      }
+    },
+    "measure-melting-point-unknown-substance": {
+      "n": 4,
+      "correct": {
+        "P": [
+          0
+        ],
+        "A": [
+          0
+        ],
+        "MA": [
+          0
+        ],
+        "MR": [
+          0
+        ],
+        "ME": [
+          0
+        ],
+        "MX": [
+          0
+        ]
+      }
+    },
+    "melt": {
+      "n": 1,
+      "correct": {
+        "P": [
+          0
+        ],
+        "A": [
+          0
+        ],
+        "MA": [
+          0
+        ],
+        "MR": [
+          0
+        ],
+        "ME": [
+          0
+        ],
+        "MX": [
+          0
+        ]
+      }
+    },
+    "test-conductivity": {
+      "n": 4,
+      "correct": {
+        "P": [
+          1
+        ],
+        "A": [
+          1
+        ],
+        "MA": [
+          3
+        ],
+        "MR": [
+          1
+        ],
+        "ME": [
+          1
+        ],
+        "MX": [
+          1
+        ]
+      }
+    },
+    "test-conductivity-of-unknown-substances": {
+      "n": 4,
+      "correct": {
+        "P": [
+          0
+        ],
+        "A": [
+          0
+        ],
+        "MA": [
+          3
+        ],
+        "MR": [
+          0
+        ],
+        "ME": [
+          0
+        ],
+        "MX": [
+          1
+        ]
+      }
+    },
+    "use-thermometer": {
+      "n": 4,
+      "correct": {
+        "P": [
+          0
+        ],
+        "A": [
+          0
+        ],
+        "MA": [
+          0
+        ],
+        "MR": [
+          0
+        ],
+        "ME": [
+          0
+        ],
+        "MX": [
+          0
+        ]
+      }
+    }
+  },
+  "stable": {
+    "n": 68,
+    "wins": 2,
+    "losses": 0
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "by_task": {
+    "boil": {
+      "steps": 4,
+      "prefix": 4,
+      "requests": 4,
+      "executed": 1,
+      "visible": 0,
+      "anchors": 3,
+      "edits": 1,
+      "effective": 0
+    },
+    "change-the-state-of-matter-of": {
+      "steps": 2,
+      "prefix": 2,
+      "requests": 2,
+      "executed": 0,
+      "visible": 0,
+      "anchors": 2
+    },
+    "chemistry-mix-paint-secondary-color": {
+      "steps": 34,
+      "prefix": 34,
+      "requests": 34,
+      "executed": 28,
+      "visible": 7,
+      "anchors": 17,
+      "edits": 26,
+      "effective": 7
+    },
+    "chemistry-mix-paint-tertiary-color": {
+      "steps": 19,
+      "prefix": 19,
+      "requests": 19,
+      "executed": 17,
+      "visible": 1,
+      "anchors": 9,
+      "edits": 15,
+      "effective": 1
+    },
+    "find-animal": {
+      "steps": 4,
+      "prefix": 4,
+      "requests": 4,
+      "executed": 1,
+      "visible": 0,
+      "anchors": 3,
+      "edits": 1,
+      "effective": 0
+    },
+    "find-living-thing": {
+      "steps": 8,
+      "prefix": 8,
+      "requests": 8,
+      "executed": 3,
+      "visible": 2,
+      "anchors": 5,
+      "edits": 3,
+      "effective": 2
+    },
+    "find-non-living-thing": {
+      "steps": 36,
+      "prefix": 36,
+      "requests": 36,
+      "executed": 34,
+      "visible": 14,
+      "anchors": 3,
+      "edits": 34,
+      "effective": 14
+    },
+    "find-plant": {
+      "steps": 18,
+      "prefix": 18,
+      "requests": 18,
+      "executed": 9,
+      "visible": 5,
+      "anchors": 11,
+      "edits": 9,
+      "effective": 5
+    },
+    "freeze": {
+      "steps": 2,
+      "prefix": 2,
+      "requests": 2,
+      "executed": 0,
+      "visible": 0,
+      "anchors": 2
+    },
+    "inclined-plane-determine-angle": {
+      "steps": 36,
+      "prefix": 36,
+      "requests": 36,
+      "executed": 27,
+      "visible": 13,
+      "anchors": 10,
+      "edits": 27,
+      "effective": 13
+    },
+    "inclined-plane-friction-named-surfaces": {
+      "steps": 28,
+      "prefix": 28,
+      "requests": 28,
+      "executed": 10,
+      "visible": 5,
+      "anchors": 18,
+      "edits": 10,
+      "effective": 5
+    },
+    "inclined-plane-friction-unnamed-surfaces": {
+      "steps": 21,
+      "prefix": 21,
+      "requests": 21,
+      "executed": 15,
+      "visible": 7,
+      "anchors": 7,
+      "edits": 15,
+      "effective": 7
+    },
+    "lifespan-longest-lived": {
+      "steps": 18,
+      "prefix": 18,
+      "requests": 18,
+      "executed": 14,
+      "visible": 1,
+      "anchors": 4,
+      "edits": 14,
+      "effective": 1
+    },
+    "lifespan-longest-lived-then-shortest-lived": {
+      "steps": 25,
+      "prefix": 25,
+      "requests": 25,
+      "executed": 20,
+      "visible": 3,
+      "anchors": 5,
+      "edits": 20,
+      "effective": 3
+    },
+    "lifespan-shortest-lived": {
+      "steps": 28,
+      "prefix": 28,
+      "requests": 28,
+      "executed": 25,
+      "visible": 8,
+      "anchors": 3,
+      "edits": 25,
+      "effective": 8
+    },
+    "measure-melting-point-known-substance": {
+      "steps": 23,
+      "prefix": 23,
+      "requests": 23,
+      "executed": 14,
+      "visible": 5,
+      "anchors": 9,
+      "edits": 14,
+      "effective": 5
+    },
+    "measure-melting-point-unknown-substance": {
+      "steps": 23,
+      "prefix": 23,
+      "requests": 23,
+      "executed": 20,
+      "visible": 7,
+      "anchors": 4,
+      "edits": 20,
+      "effective": 7
+    },
+    "melt": {
+      "steps": 2,
+      "prefix": 2,
+      "requests": 2,
+      "executed": 0,
+      "visible": 0,
+      "anchors": 2
+    },
+    "power-component": {
+      "steps": 20,
+      "prefix": 20,
+      "requests": 20,
+      "executed": 15,
+      "visible": 3,
+      "anchors": 6,
+      "edits": 15,
+      "effective": 3
+    },
+    "power-component-renewable-vs-nonrenewable-energy": {
+      "steps": 19,
+      "prefix": 19,
+      "requests": 19,
+      "executed": 9,
+      "visible": 1,
+      "anchors": 14,
+      "edits": 9,
+      "effective": 1
+    },
+    "test-conductivity": {
+      "steps": 36,
+      "prefix": 36,
+      "requests": 36,
+      "executed": 17,
+      "visible": 0,
+      "anchors": 27,
+      "edits": 17,
+      "effective": 0
+    },
+    "test-conductivity-of-unknown-substances": {
+      "steps": 36,
+      "prefix": 36,
+      "requests": 36,
+      "executed": 14,
+      "visible": 1,
+      "anchors": 23,
+      "edits": 14,
+      "effective": 1
+    },
+    "use-thermometer": {
+      "steps": 11,
+      "prefix": 11,
+      "requests": 11,
+      "executed": 5,
+      "visible": 2,
+      "anchors": 6,
+      "edits": 5,
+      "effective": 2
+    }
+  },
+  "gate": {
+    "count": 85,
+    "tasks": 17,
+    "different": 49,
+    "rejected": 209,
+    "continue_run": true
+  },
+  "total": {
+    "steps": 453,
+    "prefix": 453,
+    "requests": 453,
+    "executed": 298,
+    "visible": 85,
+    "anchors": 193,
+    "edits": 294,
+    "effective": 85
+  },
+  "stats": {
+    "calls": 906,
+    "prefill": 704922,
+    "decoded": 13607,
+    "cuts": 18
+  }
+}

@@ -1,0 +1,694 @@
+{
+  "264": {
+    "entry": "pilot",
+    "config": {},
+    "files": [
+      "world.py",
+      "engine.py",
+      "options.py",
+      "pilot.py"
+    ]
+  },
+  "265": {
+    "entry": "collect",
+    "config": {
+      "size": 4,
+      "indices": [
+        1,
+        2
+      ]
+    },
+    "files": [
+      "world.py",
+      "engine.py",
+      "options.py",
+      "collect.py",
+      "SOURCE.md"
+    ]
+  },
+  "266": {
+    "entry": "collect",
+    "config": {
+      "size": 30,
+      "indices": [
+        1,
+        2
+      ]
+    },
+    "files": [
+      "world.py",
+      "engine.py",
+      "options.py",
+      "collect.py",
+      "SOURCE.md",
+      "TEACHER.md"
+    ]
+  },
+  "267": {
+    "entry": "think",
+    "config": {
+      "size": 4,
+      "indices": [
+        1,
+        2
+      ]
+    },
+    "files": [
+      "world.py",
+      "engine.py",
+      "options.py",
+      "collect.py",
+      "THINK.md",
+      "think.py"
+    ]
+  },
+  "268": {
+    "entry": "sql_source",
+    "config": {
+      "size": 30
+    },
+    "files": [
+      "engine.py",
+      "database.py",
+      "sql_source.py",
+      "SQL_SOURCE.md"
+    ]
+  },
+  "269": {
+    "entry": "records",
+    "config": {
+      "kind": 1,
+      "source": 267,
+      "size": 4
+    },
+    "files": [
+      "engine.py",
+      "records.py",
+      "readout.py",
+      "fit.py",
+      "LOCK.md",
+      "options.py",
+      "collect.py",
+      "world.py"
+    ]
+  },
+  "270": {
+    "entry": "records",
+    "config": {
+      "kind": 2,
+      "source": 268,
+      "size": 30
+    },
+    "files": [
+      "engine.py",
+      "records.py",
+      "readout.py",
+      "fit.py",
+      "LOCK.md",
+      "database.py"
+    ]
+  },
+  "271": {
+    "entry": "evaluate",
+    "config": {
+      "kind": 1,
+      "source": 267,
+      "size": 4,
+      "events": 269
+    },
+    "files": [
+      "engine.py",
+      "records.py",
+      "readout.py",
+      "fit.py",
+      "LOCK.md",
+      "options.py",
+      "collect.py",
+      "world.py",
+      "policy.py",
+      "think.py",
+      "sequence.py",
+      "evaluate.py"
+    ]
+  },
+  "272": {
+    "entry": "evaluate",
+    "config": {
+      "kind": 2,
+      "source": 268,
+      "size": 30,
+      "events": 270
+    },
+    "files": [
+      "engine.py",
+      "records.py",
+      "readout.py",
+      "fit.py",
+      "LOCK.md",
+      "database.py",
+      "policy.py",
+      "options.py",
+      "sequence.py",
+      "evaluate.py"
+    ]
+  },
+  "273": {
+    "entry": "second",
+    "config": {
+      "kind": 1,
+      "source": 267,
+      "size": 4,
+      "events": 269
+    },
+    "files": [
+      "engine.py",
+      "records.py",
+      "readout.py",
+      "fit.py",
+      "LOCK.md",
+      "options.py",
+      "collect.py",
+      "world.py",
+      "policy.py",
+      "think.py",
+      "sequence.py",
+      "boost.py",
+      "second.py",
+      "MARGIN.md",
+      "SECOND.md"
+    ]
+  },
+  "274": {
+    "entry": "agreement",
+    "config": {
+      "size": 30,
+      "source": 268,
+      "kind": 2
+    },
+    "files": [
+      "engine.py",
+      "records.py",
+      "readout.py",
+      "fit.py",
+      "LOCK.md",
+      "database.py",
+      "boost.py",
+      "agreement.py",
+      "AGREEMENT.md"
+    ]
+  },
+  "275": {
+    "entry": "agreement",
+    "config": {
+      "size": 4,
+      "kind": 2
+    },
+    "files": [
+      "engine.py",
+      "records.py",
+      "readout.py",
+      "fit.py",
+      "LOCK.md",
+      "database.py",
+      "boost.py",
+      "agreement.py",
+      "AGREEMENT.md"
+    ]
+  },
+  "276": {
+    "entry": "train",
+    "config": {
+      "kind": 1,
+      "source": 267,
+      "size": 4,
+      "events": 269
+    },
+    "files": [
+      "engine.py",
+      "records.py",
+      "readout.py",
+      "fit.py",
+      "LOCK.md",
+      "options.py",
+      "collect.py",
+      "world.py",
+      "attention.py",
+      "train.py",
+      "LAYER.md",
+      "sequence.py"
+    ]
+  },
+  "277": {
+    "entry": "internal",
+    "config": {
+      "kind": 1,
+      "source": 267,
+      "size": 4,
+      "events": 269,
+      "training": 280,
+      "pack_size": 2
+    },
+    "files": [
+      "engine.py",
+      "records.py",
+      "readout.py",
+      "fit.py",
+      "LOCK.md",
+      "options.py",
+      "collect.py",
+      "world.py",
+      "policy.py",
+      "think.py",
+      "sequence.py",
+      "evaluate.py",
+      "attention.py",
+      "internal.py",
+      "LAYER.md",
+      "REPAIR.md"
+    ]
+  },
+  "278": {
+    "entry": "confirm",
+    "config": {
+      "kind": 1,
+      "source": 267,
+      "size": 4,
+      "events": 269,
+      "curve": false
+    },
+    "files": [
+      "engine.py",
+      "records.py",
+      "readout.py",
+      "fit.py",
+      "LOCK.md",
+      "options.py",
+      "collect.py",
+      "world.py",
+      "policy.py",
+      "think.py",
+      "sequence.py",
+      "evaluate.py",
+      "confirm.py",
+      "boost.py",
+      "CONFIRM.md"
+    ]
+  },
+  "279": {
+    "entry": "confirm",
+    "config": {
+      "kind": 1,
+      "source": 267,
+      "size": 4,
+      "events": 269,
+      "curve": true
+    },
+    "files": [
+      "engine.py",
+      "records.py",
+      "readout.py",
+      "fit.py",
+      "LOCK.md",
+      "options.py",
+      "collect.py",
+      "world.py",
+      "policy.py",
+      "think.py",
+      "sequence.py",
+      "evaluate.py",
+      "confirm.py",
+      "boost.py",
+      "CONFIRM.md"
+    ]
+  },
+  "280": {
+    "entry": "train",
+    "config": {
+      "kind": 1,
+      "source": 267,
+      "size": 4,
+      "events": 269,
+      "stable": true
+    },
+    "files": [
+      "engine.py",
+      "records.py",
+      "readout.py",
+      "fit.py",
+      "LOCK.md",
+      "options.py",
+      "collect.py",
+      "world.py",
+      "attention.py",
+      "train.py",
+      "LAYER.md",
+      "sequence.py",
+      "REPAIR.md"
+    ]
+  },
+  "281": {
+    "entry": "topics",
+    "config": {
+      "kind": 1,
+      "source": 267,
+      "size": 4,
+      "events": 269
+    },
+    "files": [
+      "engine.py",
+      "records.py",
+      "readout.py",
+      "fit.py",
+      "LOCK.md",
+      "options.py",
+      "collect.py",
+      "world.py",
+      "policy.py",
+      "think.py",
+      "sequence.py",
+      "evaluate.py",
+      "confirm.py",
+      "boost.py",
+      "CONFIRM.md",
+      "topics.py",
+      "TOPIC.md"
+    ]
+  },
+  "282": {
+    "entry": "combine",
+    "config": {
+      "size": 4,
+      "source": 267,
+      "training": 280,
+      "moment": "final"
+    },
+    "files": [
+      "engine.py",
+      "records.py",
+      "readout.py",
+      "fit.py",
+      "LOCK.md",
+      "options.py",
+      "collect.py",
+      "world.py",
+      "policy.py",
+      "think.py",
+      "sequence.py",
+      "evaluate.py",
+      "confirm.py",
+      "boost.py",
+      "CONFIRM.md",
+      "topics.py",
+      "TOPIC.md",
+      "attention.py",
+      "combine.py",
+      "COMPOSE.md",
+      "LAYER.md"
+    ]
+  },
+  "283": {
+    "entry": "combine",
+    "config": {
+      "size": 4,
+      "source": 267,
+      "training": 280,
+      "moment": "immediate"
+    },
+    "files": [
+      "engine.py",
+      "records.py",
+      "readout.py",
+      "fit.py",
+      "LOCK.md",
+      "options.py",
+      "collect.py",
+      "world.py",
+      "policy.py",
+      "think.py",
+      "sequence.py",
+      "evaluate.py",
+      "confirm.py",
+      "boost.py",
+      "CONFIRM.md",
+      "topics.py",
+      "TOPIC.md",
+      "attention.py",
+      "combine.py",
+      "COMPOSE.md",
+      "LAYER.md"
+    ]
+  },
+  "284": {
+    "entry": "planning",
+    "config": {
+      "training": 280,
+      "source": 267,
+      "size": 4,
+      "adapted": false
+    },
+    "files": [
+      "engine.py",
+      "records.py",
+      "readout.py",
+      "fit.py",
+      "LOCK.md",
+      "options.py",
+      "collect.py",
+      "world.py",
+      "policy.py",
+      "think.py",
+      "sequence.py",
+      "evaluate.py",
+      "confirm.py",
+      "boost.py",
+      "CONFIRM.md",
+      "topics.py",
+      "TOPIC.md",
+      "attention.py",
+      "combine.py",
+      "COMPOSE.md",
+      "LAYER.md",
+      "planning.py",
+      "STRONG.md"
+    ]
+  },
+  "285": {
+    "entry": "planning",
+    "config": {
+      "training": 280,
+      "source": 267,
+      "size": 4,
+      "adapted": true
+    },
+    "files": [
+      "engine.py",
+      "records.py",
+      "readout.py",
+      "fit.py",
+      "LOCK.md",
+      "options.py",
+      "collect.py",
+      "world.py",
+      "policy.py",
+      "think.py",
+      "sequence.py",
+      "evaluate.py",
+      "confirm.py",
+      "boost.py",
+      "CONFIRM.md",
+      "topics.py",
+      "TOPIC.md",
+      "attention.py",
+      "combine.py",
+      "COMPOSE.md",
+      "LAYER.md",
+      "planning.py",
+      "STRONG.md"
+    ]
+  },
+  "286": {
+    "entry": "preserve",
+    "config": {
+      "training": 280,
+      "source": 267,
+      "size": 4
+    },
+    "files": [
+      "engine.py",
+      "records.py",
+      "readout.py",
+      "fit.py",
+      "LOCK.md",
+      "options.py",
+      "collect.py",
+      "world.py",
+      "policy.py",
+      "think.py",
+      "sequence.py",
+      "evaluate.py",
+      "confirm.py",
+      "boost.py",
+      "CONFIRM.md",
+      "topics.py",
+      "TOPIC.md",
+      "attention.py",
+      "combine.py",
+      "COMPOSE.md",
+      "LAYER.md",
+      "preserve.py",
+      "PRESERVE.md"
+    ]
+  },
+  "288": {
+    "entry": "interactions",
+    "config": {
+      "size": 4,
+      "indices": [
+        1,
+        2
+      ]
+    },
+    "files": [
+      "engine.py",
+      "records.py",
+      "readout.py",
+      "fit.py",
+      "LOCK.md",
+      "options.py",
+      "collect.py",
+      "world.py",
+      "policy.py",
+      "think.py",
+      "sequence.py",
+      "evaluate.py",
+      "confirm.py",
+      "boost.py",
+      "CONFIRM.md",
+      "topics.py",
+      "TOPIC.md",
+      "attention.py",
+      "combine.py",
+      "COMPOSE.md",
+      "LAYER.md",
+      "planning.py",
+      "STRONG.md",
+      "interactions.py",
+      "INTERACT.md"
+    ]
+  },
+  "289": {
+    "entry": "heldout",
+    "config": {
+      "size": 4,
+      "planner": true
+    },
+    "files": [
+      "engine.py",
+      "records.py",
+      "readout.py",
+      "fit.py",
+      "LOCK.md",
+      "options.py",
+      "collect.py",
+      "world.py",
+      "policy.py",
+      "think.py",
+      "sequence.py",
+      "evaluate.py",
+      "confirm.py",
+      "boost.py",
+      "CONFIRM.md",
+      "topics.py",
+      "TOPIC.md",
+      "attention.py",
+      "combine.py",
+      "COMPOSE.md",
+      "LAYER.md",
+      "planning.py",
+      "STRONG.md",
+      "interactions.py",
+      "INTERACT.md",
+      "preserve.py",
+      "PRESERVE.md",
+      "heldout.py"
+    ]
+  },
+  "290": {
+    "entry": "interactions",
+    "config": {
+      "size": 4,
+      "indices": [
+        1,
+        2
+      ],
+      "strict": true
+    },
+    "files": [
+      "engine.py",
+      "records.py",
+      "readout.py",
+      "fit.py",
+      "LOCK.md",
+      "options.py",
+      "collect.py",
+      "world.py",
+      "policy.py",
+      "think.py",
+      "sequence.py",
+      "evaluate.py",
+      "confirm.py",
+      "boost.py",
+      "CONFIRM.md",
+      "topics.py",
+      "TOPIC.md",
+      "attention.py",
+      "combine.py",
+      "COMPOSE.md",
+      "LAYER.md",
+      "planning.py",
+      "STRONG.md",
+      "interactions.py",
+      "INTERACT.md",
+      "CORRECTION.md"
+    ]
+  },
+  "291": {
+    "entry": "heldout",
+    "config": {
+      "size": 4,
+      "planner": true,
+      "source": 290
+    },
+    "files": [
+      "engine.py",
+      "records.py",
+      "readout.py",
+      "fit.py",
+      "LOCK.md",
+      "options.py",
+      "collect.py",
+      "world.py",
+      "policy.py",
+      "think.py",
+      "sequence.py",
+      "evaluate.py",
+      "confirm.py",
+      "boost.py",
+      "CONFIRM.md",
+      "topics.py",
+      "TOPIC.md",
+      "attention.py",
+      "combine.py",
+      "COMPOSE.md",
+      "LAYER.md",
+      "planning.py",
+      "STRONG.md",
+      "interactions.py",
+      "INTERACT.md",
+      "preserve.py",
+      "PRESERVE.md",
+      "heldout.py",
+      "CORRECTION.md"
+    ]
+  }
+}

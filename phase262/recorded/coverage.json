@@ -1,0 +1,402 @@
+{
+  "increased": 1,
+  "types": 1,
+  "passed": false,
+  "total": {
+    "candidate": 169,
+    "anchor": 64,
+    "possible": 27,
+    "proposed": 1,
+    "recovered": 1
+  },
+  "results": [
+    {
+      "overall": {
+        "candidate": 45,
+        "anchor": 17,
+        "possible": 6,
+        "proposed": 1,
+        "recovered": 1
+      },
+      "tasks": {
+        "power-component-renewable-vs-nonrenewable-energy": {
+          "candidate": 3,
+          "anchor": 2,
+          "possible": 0
+        },
+        "inclined-plane-determine-angle": {
+          "candidate": 12,
+          "anchor": 4,
+          "possible": 0
+        },
+        "melt": {
+          "candidate": 2,
+          "anchor": 0,
+          "possible": 1
+        },
+        "change-the-state-of-matter-of": {
+          "candidate": 1,
+          "anchor": 0,
+          "possible": 1,
+          "proposed": 1,
+          "recovered": 1
+        },
+        "find-living-thing": {},
+        "lifespan-longest-lived-then-shortest-lived": {
+          "candidate": 4,
+          "anchor": 2,
+          "possible": 0
+        },
+        "lifespan-shortest-lived": {
+          "candidate": 3,
+          "anchor": 3,
+          "possible": 0
+        },
+        "lifespan-longest-lived": {
+          "candidate": 3,
+          "anchor": 2,
+          "possible": 1
+        },
+        "measure-melting-point-unknown-substance": {
+          "candidate": 5,
+          "anchor": 1,
+          "possible": 1
+        },
+        "inclined-plane-friction-unnamed-surfaces": {},
+        "use-thermometer": {},
+        "inclined-plane-friction-named-surfaces": {},
+        "measure-melting-point-known-substance": {
+          "candidate": 2,
+          "anchor": 0,
+          "possible": 0
+        },
+        "chemistry-mix-paint-secondary-color": {
+          "candidate": 1,
+          "anchor": 0,
+          "possible": 0
+        },
+        "find-non-living-thing": {
+          "candidate": 2,
+          "anchor": 0,
+          "possible": 1
+        },
+        "test-conductivity": {
+          "candidate": 4,
+          "anchor": 2,
+          "possible": 0
+        },
+        "test-conductivity-of-unknown-substances": {
+          "candidate": 1,
+          "anchor": 1,
+          "possible": 0
+        },
+        "boil": {},
+        "find-plant": {},
+        "find-animal": {},
+        "chemistry-mix-paint-tertiary-color": {},
+        "power-component": {
+          "candidate": 1,
+          "anchor": 0,
+          "possible": 1
+        },
+        "freeze": {
+          "candidate": 1,
+          "anchor": 0,
+          "possible": 0
+        }
+      }
+    },
+    {
+      "overall": {
+        "candidate": 40,
+        "anchor": 15,
+        "possible": 7
+      },
+      "tasks": {
+        "freeze": {
+          "candidate": 5,
+          "anchor": 3,
+          "possible": 0
+        },
+        "power-component": {
+          "candidate": 5,
+          "anchor": 2,
+          "possible": 0
+        },
+        "chemistry-mix-paint-tertiary-color": {
+          "candidate": 1,
+          "anchor": 0,
+          "possible": 1
+        },
+        "find-animal": {
+          "candidate": 1,
+          "anchor": 0,
+          "possible": 0
+        },
+        "find-plant": {},
+        "boil": {},
+        "test-conductivity-of-unknown-substances": {
+          "candidate": 1,
+          "anchor": 1,
+          "possible": 0
+        },
+        "test-conductivity": {
+          "candidate": 4,
+          "anchor": 2,
+          "possible": 1
+        },
+        "find-non-living-thing": {
+          "candidate": 2,
+          "anchor": 0,
+          "possible": 0
+        },
+        "chemistry-mix-paint-secondary-color": {
+          "candidate": 1,
+          "anchor": 0,
+          "possible": 1
+        },
+        "measure-melting-point-known-substance": {
+          "candidate": 3,
+          "anchor": 0,
+          "possible": 2
+        },
+        "inclined-plane-friction-named-surfaces": {
+          "candidate": 4,
+          "anchor": 2,
+          "possible": 0
+        },
+        "use-thermometer": {},
+        "inclined-plane-friction-unnamed-surfaces": {},
+        "measure-melting-point-unknown-substance": {
+          "candidate": 4,
+          "anchor": 1,
+          "possible": 0
+        },
+        "lifespan-longest-lived": {
+          "candidate": 3,
+          "anchor": 1,
+          "possible": 0
+        },
+        "lifespan-shortest-lived": {
+          "candidate": 2,
+          "anchor": 2,
+          "possible": 0
+        },
+        "lifespan-longest-lived-then-shortest-lived": {
+          "candidate": 2,
+          "anchor": 1,
+          "possible": 1
+        },
+        "find-living-thing": {},
+        "change-the-state-of-matter-of": {
+          "candidate": 1,
+          "anchor": 0,
+          "possible": 0
+        },
+        "melt": {},
+        "inclined-plane-determine-angle": {
+          "candidate": 1,
+          "anchor": 0,
+          "possible": 1
+        },
+        "power-component-renewable-vs-nonrenewable-energy": {}
+      }
+    },
+    {
+      "overall": {
+        "candidate": 46,
+        "anchor": 18,
+        "possible": 8
+      },
+      "tasks": {
+        "power-component-renewable-vs-nonrenewable-energy": {
+          "candidate": 3,
+          "anchor": 2,
+          "possible": 0
+        },
+        "find-plant": {
+          "candidate": 9,
+          "anchor": 4,
+          "possible": 0
+        },
+        "lifespan-longest-lived": {
+          "candidate": 4,
+          "anchor": 2,
+          "possible": 0
+        },
+        "lifespan-longest-lived-then-shortest-lived": {
+          "candidate": 3,
+          "anchor": 2,
+          "possible": 1
+        },
+        "test-conductivity-of-unknown-substances": {
+          "candidate": 1,
+          "anchor": 1,
+          "possible": 0
+        },
+        "change-the-state-of-matter-of": {
+          "candidate": 2,
+          "anchor": 0,
+          "possible": 1
+        },
+        "measure-melting-point-unknown-substance": {
+          "candidate": 5,
+          "anchor": 1,
+          "possible": 1
+        },
+        "inclined-plane-friction-named-surfaces": {
+          "candidate": 4,
+          "anchor": 2,
+          "possible": 0
+        },
+        "find-living-thing": {},
+        "use-thermometer": {},
+        "chemistry-mix-paint-tertiary-color": {
+          "candidate": 1,
+          "anchor": 0,
+          "possible": 0
+        },
+        "chemistry-mix-paint-secondary-color": {
+          "candidate": 1,
+          "anchor": 0,
+          "possible": 1
+        },
+        "inclined-plane-determine-angle": {
+          "candidate": 1,
+          "anchor": 0,
+          "possible": 1
+        },
+        "power-component": {
+          "candidate": 1,
+          "anchor": 0,
+          "possible": 1
+        },
+        "lifespan-shortest-lived": {
+          "candidate": 2,
+          "anchor": 2,
+          "possible": 0
+        },
+        "boil": {},
+        "find-non-living-thing": {
+          "candidate": 2,
+          "anchor": 0,
+          "possible": 0
+        },
+        "find-animal": {},
+        "inclined-plane-friction-unnamed-surfaces": {},
+        "measure-melting-point-known-substance": {
+          "candidate": 2,
+          "anchor": 0,
+          "possible": 1
+        },
+        "freeze": {
+          "candidate": 1,
+          "anchor": 0,
+          "possible": 0
+        },
+        "test-conductivity": {
+          "candidate": 4,
+          "anchor": 2,
+          "possible": 1
+        },
+        "melt": {}
+      }
+    },
+    {
+      "overall": {
+        "candidate": 38,
+        "anchor": 14,
+        "possible": 6
+      },
+      "tasks": {
+        "melt": {
+          "candidate": 4,
+          "anchor": 2,
+          "possible": 0
+        },
+        "test-conductivity": {
+          "candidate": 8,
+          "anchor": 4,
+          "possible": 0
+        },
+        "freeze": {
+          "candidate": 1,
+          "anchor": 0,
+          "possible": 0
+        },
+        "measure-melting-point-known-substance": {
+          "candidate": 3,
+          "anchor": 0,
+          "possible": 1
+        },
+        "inclined-plane-friction-unnamed-surfaces": {
+          "candidate": 3,
+          "anchor": 2,
+          "possible": 0
+        },
+        "find-animal": {
+          "candidate": 1,
+          "anchor": 0,
+          "possible": 0
+        },
+        "find-non-living-thing": {
+          "candidate": 2,
+          "anchor": 0,
+          "possible": 1
+        },
+        "boil": {},
+        "lifespan-shortest-lived": {
+          "candidate": 2,
+          "anchor": 2,
+          "possible": 0
+        },
+        "power-component": {
+          "candidate": 1,
+          "anchor": 0,
+          "possible": 0
+        },
+        "inclined-plane-determine-angle": {
+          "candidate": 1,
+          "anchor": 0,
+          "possible": 1
+        },
+        "chemistry-mix-paint-secondary-color": {
+          "candidate": 1,
+          "anchor": 0,
+          "possible": 1
+        },
+        "chemistry-mix-paint-tertiary-color": {},
+        "use-thermometer": {},
+        "find-living-thing": {},
+        "inclined-plane-friction-named-surfaces": {},
+        "measure-melting-point-unknown-substance": {
+          "candidate": 4,
+          "anchor": 1,
+          "possible": 0
+        },
+        "change-the-state-of-matter-of": {
+          "candidate": 1,
+          "anchor": 0,
+          "possible": 1
+        },
+        "test-conductivity-of-unknown-substances": {
+          "candidate": 1,
+          "anchor": 1,
+          "possible": 0
+        },
+        "lifespan-longest-lived-then-shortest-lived": {
+          "candidate": 3,
+          "anchor": 1,
+          "possible": 0
+        },
+        "lifespan-longest-lived": {
+          "candidate": 2,
+          "anchor": 1,
+          "possible": 1
+        },
+        "find-plant": {},
+        "power-component-renewable-vs-nonrenewable-energy": {}
+      }
+    }
+  ]
+}

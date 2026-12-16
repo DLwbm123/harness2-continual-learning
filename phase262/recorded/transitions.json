@@ -1,0 +1,506 @@
+{
+  "arms": {
+    "C": {
+      "total": {
+        "n": 448,
+        "initial": 87,
+        "last": 95,
+        "lost": 9,
+        "gained": 17
+      },
+      "per_native_pair": {
+        "00": {
+          "n": 324,
+          "initial": 15,
+          "last": 21,
+          "lost": 3,
+          "gained": 9
+        },
+        "01": {
+          "n": 26,
+          "initial": 6,
+          "last": 7,
+          "lost": 1,
+          "gained": 2
+        },
+        "10": {
+          "n": 23,
+          "initial": 6,
+          "last": 8,
+          "lost": 1,
+          "gained": 3
+        },
+        "11": {
+          "n": 75,
+          "initial": 60,
+          "last": 59,
+          "lost": 4,
+          "gained": 3
+        }
+      },
+      "retest": {
+        "inclined-plane-friction-named-surfaces": 3,
+        "test-conductivity": 0
+      },
+      "excluding_both_last": [
+        0.7212,
+        -2.4038,
+        4.0865
+      ],
+      "excluding_one_topic": {
+        "Biology": [
+          3.6458,
+          -1.3021,
+          9.8958
+        ],
+        "Classification": [
+          3.9773,
+          -1.7045,
+          11.0795
+        ],
+        "Electricity": [
+          2.4038,
+          -2.1635,
+          8.4135
+        ],
+        "Forces": [
+          0.2604,
+          -1.5625,
+          2.3438
+        ],
+        "Measurement": [
+          3.3854,
+          -1.8229,
+          9.8958
+        ]
+      },
+      "growth": [
+        2.7083,
+        -1.4583,
+        7.9167
+      ]
+    },
+    "S": {
+      "total": {
+        "n": 448,
+        "initial": 98,
+        "last": 101,
+        "lost": 23,
+        "gained": 26
+      },
+      "per_native_pair": {
+        "00": {
+          "n": 324,
+          "initial": 0,
+          "last": 0,
+          "lost": 0,
+          "gained": 0
+        },
+        "01": {
+          "n": 26,
+          "initial": 0,
+          "last": 26,
+          "lost": 0,
+          "gained": 26
+        },
+        "10": {
+          "n": 23,
+          "initial": 23,
+          "last": 0,
+          "lost": 23,
+          "gained": 0
+        },
+        "11": {
+          "n": 75,
+          "initial": 75,
+          "last": 75,
+          "lost": 0,
+          "gained": 0
+        }
+      },
+      "retest": {
+        "inclined-plane-friction-named-surfaces": 1,
+        "test-conductivity": 0
+      },
+      "excluding_both_last": [
+        0.0,
+        -3.6058,
+        4.0865
+      ],
+      "excluding_one_topic": {
+        "Biology": [
+          1.5625,
+          -3.6458,
+          7.8125
+        ],
+        "Classification": [
+          1.4205,
+          -4.5455,
+          8.2386
+        ],
+        "Electricity": [
+          0.2404,
+          -3.3654,
+          4.3269
+        ],
+        "Forces": [
+          2.3438,
+          -2.6042,
+          8.3333
+        ],
+        "Measurement": [
+          0.7812,
+          -3.9062,
+          6.5104
+        ]
+      },
+      "growth": [
+        1.25,
+        -3.125,
+        6.25
+      ]
+    },
+    "Sg": {
+      "total": {
+        "n": 448,
+        "initial": 76,
+        "last": 127,
+        "lost": 20,
+        "gained": 71
+      },
+      "per_native_pair": {
+        "00": {
+          "n": 324,
+          "initial": 21,
+          "last": 27,
+          "lost": 13,
+          "gained": 19
+        },
+        "01": {
+          "n": 26,
+          "initial": 8,
+          "last": 21,
+          "lost": 1,
+          "gained": 14
+        },
+        "10": {
+          "n": 23,
+          "initial": 10,
+          "last": 12,
+          "lost": 4,
+          "gained": 6
+        },
+        "11": {
+          "n": 75,
+          "initial": 37,
+          "last": 67,
+          "lost": 2,
+          "gained": 32
+        }
+      },
+      "retest": {
+        "inclined-plane-friction-named-surfaces": 5,
+        "test-conductivity": 0
+      },
+      "excluding_both_last": [
+        10.0962,
+        1.9231,
+        19.9519
+      ],
+      "excluding_one_topic": {
+        "Biology": [
+          7.2917,
+          1.0417,
+          15.625
+        ],
+        "Classification": [
+          16.7614,
+          6.5341,
+          28.125
+        ],
+        "Electricity": [
+          13.9423,
+          4.8077,
+          24.5192
+        ],
+        "Forces": [
+          9.8958,
+          1.3021,
+          20.5729
+        ],
+        "Measurement": [
+          14.8438,
+          4.9479,
+          26.0417
+        ]
+      },
+      "growth": [
+        12.5,
+        4.375,
+        22.2917
+      ]
+    },
+    "Su": {
+      "total": {
+        "n": 448,
+        "initial": 76,
+        "last": 75,
+        "lost": 31,
+        "gained": 30
+      },
+      "per_native_pair": {
+        "00": {
+          "n": 324,
+          "initial": 12,
+          "last": 16,
+          "lost": 7,
+          "gained": 11
+        },
+        "01": {
+          "n": 26,
+          "initial": 5,
+          "last": 10,
+          "lost": 1,
+          "gained": 6
+        },
+        "10": {
+          "n": 23,
+          "initial": 7,
+          "last": 6,
+          "lost": 6,
+          "gained": 5
+        },
+        "11": {
+          "n": 75,
+          "initial": 52,
+          "last": 43,
+          "lost": 17,
+          "gained": 8
+        }
+      },
+      "retest": {
+        "inclined-plane-friction-named-surfaces": 0,
+        "test-conductivity": 0
+      },
+      "excluding_both_last": [
+        -2.1635,
+        -9.6214,
+        3.6058
+      ],
+      "excluding_one_topic": {
+        "Biology": [
+          4.4271,
+          -0.7812,
+          11.7188
+        ],
+        "Classification": [
+          1.7045,
+          -9.375,
+          12.2159
+        ],
+        "Electricity": [
+          0.9615,
+          -8.1731,
+          9.6154
+        ],
+        "Forces": [
+          -1.5625,
+          -10.1562,
+          5.2083
+        ],
+        "Measurement": [
+          1.8229,
+          -8.3333,
+          11.1979
+        ]
+      },
+      "growth": [
+        1.4583,
+        -6.6667,
+        9.375
+      ]
+    },
+    "R": {
+      "total": {
+        "n": 448,
+        "initial": 93,
+        "last": 111,
+        "lost": 16,
+        "gained": 34
+      },
+      "per_native_pair": {
+        "00": {
+          "n": 324,
+          "initial": 11,
+          "last": 13,
+          "lost": 8,
+          "gained": 10
+        },
+        "01": {
+          "n": 26,
+          "initial": 6,
+          "last": 20,
+          "lost": 1,
+          "gained": 15
+        },
+        "10": {
+          "n": 23,
+          "initial": 12,
+          "last": 9,
+          "lost": 6,
+          "gained": 3
+        },
+        "11": {
+          "n": 75,
+          "initial": 64,
+          "last": 69,
+          "lost": 1,
+          "gained": 6
+        }
+      },
+      "retest": {
+        "inclined-plane-friction-named-surfaces": 3,
+        "test-conductivity": 0
+      },
+      "excluding_both_last": [
+        1.4423,
+        -2.8846,
+        6.7308
+      ],
+      "excluding_one_topic": {
+        "Biology": [
+          8.3333,
+          -0.5208,
+          19.5312
+        ],
+        "Classification": [
+          8.2386,
+          -1.4205,
+          20.1705
+        ],
+        "Electricity": [
+          5.7692,
+          -2.1635,
+          15.8654
+        ],
+        "Forces": [
+          1.8229,
+          -2.0833,
+          6.5104
+        ],
+        "Measurement": [
+          7.2917,
+          -1.0417,
+          18.4896
+        ]
+      },
+      "growth": [
+        6.25,
+        -1.0417,
+        15.4167
+      ]
+    },
+    "D": {
+      "total": {
+        "n": 448,
+        "initial": 94,
+        "last": 107,
+        "lost": 13,
+        "gained": 26
+      },
+      "per_native_pair": {
+        "00": {
+          "n": 324,
+          "initial": 8,
+          "last": 14,
+          "lost": 4,
+          "gained": 10
+        },
+        "01": {
+          "n": 26,
+          "initial": 6,
+          "last": 16,
+          "lost": 1,
+          "gained": 11
+        },
+        "10": {
+          "n": 23,
+          "initial": 14,
+          "last": 10,
+          "lost": 6,
+          "gained": 2
+        },
+        "11": {
+          "n": 75,
+          "initial": 66,
+          "last": 67,
+          "lost": 2,
+          "gained": 3
+        }
+      },
+      "retest": {
+        "inclined-plane-friction-named-surfaces": 3,
+        "test-conductivity": 0
+      },
+      "excluding_both_last": [
+        0.9615,
+        -2.1635,
+        4.5673
+      ],
+      "excluding_one_topic": {
+        "Biology": [
+          6.5104,
+          0.2604,
+          14.8438
+        ],
+        "Classification": [
+          5.9659,
+          -1.1364,
+          15.0568
+        ],
+        "Electricity": [
+          4.3269,
+          -1.6827,
+          12.0192
+        ],
+        "Forces": [
+          1.0417,
+          -2.0833,
+          4.6875
+        ],
+        "Measurement": [
+          5.2083,
+          -1.0417,
+          13.8021
+        ]
+      },
+      "growth": [
+        4.5833,
+        -0.8333,
+        11.6667
+      ]
+    }
+  },
+  "growth_difference": {
+    "Sg-S": [
+      11.25,
+      2.2917,
+      21.4583
+    ],
+    "Sg-C": [
+      9.7917,
+      1.875,
+      18.75
+    ],
+    "Sg-R": [
+      6.25,
+      -2.5,
+      16.4583
+    ],
+    "Sg-Su": [
+      11.0417,
+      2.7083,
+      22.9167
+    ]
+  }
+}

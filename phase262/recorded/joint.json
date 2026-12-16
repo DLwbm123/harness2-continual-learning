@@ -1,0 +1,3151 @@
+{
+  "tasks": [
+    "find-animal",
+    "find-living-thing",
+    "find-non-living-thing",
+    "find-plant",
+    "inclined-plane-determine-angle",
+    "inclined-plane-friction-named-surfaces",
+    "inclined-plane-friction-unnamed-surfaces",
+    "lifespan-longest-lived",
+    "lifespan-longest-lived-then-shortest-lived",
+    "lifespan-shortest-lived",
+    "measure-melting-point-known-substance",
+    "measure-melting-point-unknown-substance",
+    "test-conductivity",
+    "test-conductivity-of-unknown-substances",
+    "use-thermometer"
+  ],
+  "topics": {
+    "find-animal": "Classification",
+    "find-living-thing": "Classification",
+    "find-non-living-thing": "Classification",
+    "find-plant": "Classification",
+    "inclined-plane-determine-angle": "Forces",
+    "inclined-plane-friction-named-surfaces": "Forces",
+    "inclined-plane-friction-unnamed-surfaces": "Forces",
+    "lifespan-longest-lived": "Biology",
+    "lifespan-longest-lived-then-shortest-lived": "Biology",
+    "lifespan-shortest-lived": "Biology",
+    "measure-melting-point-known-substance": "Measurement",
+    "measure-melting-point-unknown-substance": "Measurement",
+    "test-conductivity": "Electricity",
+    "test-conductivity-of-unknown-substances": "Electricity",
+    "use-thermometer": "Measurement"
+  },
+  "orders": [
+    [
+      "test-conductivity",
+      "measure-melting-point-unknown-substance",
+      "find-living-thing",
+      "freeze",
+      "find-animal",
+      "measure-melting-point-known-substance",
+      "change-the-state-of-matter-of",
+      "chemistry-mix-paint-secondary-color",
+      "find-non-living-thing",
+      "chemistry-mix-paint-tertiary-color",
+      "power-component-renewable-vs-nonrenewable-energy",
+      "inclined-plane-determine-angle",
+      "test-conductivity-of-unknown-substances",
+      "boil",
+      "lifespan-longest-lived",
+      "find-plant",
+      "power-component",
+      "inclined-plane-friction-unnamed-surfaces",
+      "use-thermometer",
+      "lifespan-shortest-lived",
+      "lifespan-longest-lived-then-shortest-lived",
+      "melt",
+      "inclined-plane-friction-named-surfaces"
+    ],
+    [
+      "inclined-plane-friction-named-surfaces",
+      "melt",
+      "lifespan-longest-lived-then-shortest-lived",
+      "lifespan-shortest-lived",
+      "use-thermometer",
+      "inclined-plane-friction-unnamed-surfaces",
+      "power-component",
+      "find-plant",
+      "lifespan-longest-lived",
+      "boil",
+      "test-conductivity-of-unknown-substances",
+      "inclined-plane-determine-angle",
+      "power-component-renewable-vs-nonrenewable-energy",
+      "chemistry-mix-paint-tertiary-color",
+      "find-non-living-thing",
+      "chemistry-mix-paint-secondary-color",
+      "change-the-state-of-matter-of",
+      "measure-melting-point-known-substance",
+      "find-animal",
+      "freeze",
+      "find-living-thing",
+      "measure-melting-point-unknown-substance",
+      "test-conductivity"
+    ]
+  ],
+  "probes": {
+    "base": {
+      "commands": 109,
+      "tokens": 96602,
+      "first_conflict": 39,
+      "conflicts": 65
+    },
+    "0_S": {
+      "cost": {
+        "commands": 109,
+        "tokens": 96602,
+        "first_conflict": 24,
+        "conflicts": 35
+      },
+      "drift": {
+        "before": 65,
+        "after": 35,
+        "removed": 37,
+        "emerged": 7,
+        "same": 11,
+        "changed": 17
+      }
+    },
+    "0_R": {
+      "cost": {
+        "commands": 109,
+        "tokens": 96602,
+        "first_conflict": 17,
+        "conflicts": 28
+      },
+      "drift": {
+        "before": 65,
+        "after": 28,
+        "removed": 41,
+        "emerged": 4,
+        "same": 11,
+        "changed": 13
+      }
+    },
+    "0_D": {
+      "cost": {
+        "commands": 109,
+        "tokens": 96602,
+        "first_conflict": 18,
+        "conflicts": 29
+      },
+      "drift": {
+        "before": 65,
+        "after": 29,
+        "removed": 40,
+        "emerged": 4,
+        "same": 12,
+        "changed": 13
+      }
+    },
+    "1_S": {
+      "cost": {
+        "commands": 109,
+        "tokens": 96602,
+        "first_conflict": 30,
+        "conflicts": 46
+      },
+      "drift": {
+        "before": 65,
+        "after": 46,
+        "removed": 21,
+        "emerged": 2,
+        "same": 38,
+        "changed": 6
+      }
+    },
+    "1_R": {
+      "cost": {
+        "commands": 109,
+        "tokens": 96602,
+        "first_conflict": 15,
+        "conflicts": 32
+      },
+      "drift": {
+        "before": 65,
+        "after": 32,
+        "removed": 37,
+        "emerged": 4,
+        "same": 20,
+        "changed": 8
+      }
+    },
+    "1_D": {
+      "cost": {
+        "commands": 109,
+        "tokens": 96602,
+        "first_conflict": 14,
+        "conflicts": 32
+      },
+      "drift": {
+        "before": 65,
+        "after": 32,
+        "removed": 37,
+        "emerged": 4,
+        "same": 19,
+        "changed": 9
+      }
+    }
+  },
+  "metrics": {
+    "F": {
+      "pct": 12.0833,
+      "correct": 29,
+      "n": 240,
+      "per_order": [
+        12.0833
+      ],
+      "by_topic": {
+        "Biology": 43.75,
+        "Classification": 0.0,
+        "Electricity": 3.125,
+        "Forces": 8.3333,
+        "Measurement": 6.25
+      },
+      "topic_mean": 12.2917,
+      "first_bad": 34.5833,
+      "moved_first": 41.25,
+      "steps": 4.1208,
+      "raw": -57.8875,
+      "decoded": 16.6417,
+      "patch": {},
+      "cost": {
+        "calls": 989,
+        "prefill": 761805,
+        "decoded": 3994
+      }
+    },
+    "A": {
+      "pct": 12.5,
+      "correct": 30,
+      "n": 240,
+      "per_order": [
+        12.5
+      ],
+      "by_topic": {
+        "Biology": 45.8333,
+        "Classification": 0.0,
+        "Electricity": 3.125,
+        "Forces": 8.3333,
+        "Measurement": 6.25
+      },
+      "topic_mean": 12.7083,
+      "first_bad": 34.5833,
+      "moved_first": 41.25,
+      "steps": 4.0792,
+      "raw": -57.4708,
+      "decoded": 16.3417,
+      "patch": {},
+      "cost": {
+        "calls": 979,
+        "prefill": 752909,
+        "decoded": 3922
+      }
+    },
+    "C": {
+      "pct": 21.6667,
+      "correct": 52,
+      "n": 240,
+      "per_order": [
+        21.6667
+      ],
+      "by_topic": {
+        "Biology": 56.25,
+        "Classification": 3.125,
+        "Electricity": 9.375,
+        "Forces": 33.3333,
+        "Measurement": 8.3333
+      },
+      "topic_mean": 22.0833,
+      "first_bad": 10.8333,
+      "moved_first": 72.9167,
+      "steps": 7.5042,
+      "raw": -18.1875,
+      "decoded": 32.0042,
+      "patch": {
+        "checked": 9482,
+        "eligible": 2161,
+        "changed": 825
+      },
+      "cost": {
+        "calls": 1801,
+        "prefill": 1406184,
+        "decoded": 7681
+      }
+    },
+    "S": {
+      "pct": 23.9583,
+      "correct": 115,
+      "n": 480,
+      "per_order": [
+        31.6667,
+        16.25
+      ],
+      "by_topic": {
+        "Biology": 57.2917,
+        "Classification": 2.3438,
+        "Electricity": 12.5,
+        "Forces": 38.5417,
+        "Measurement": 12.5
+      },
+      "topic_mean": 24.6354,
+      "first_bad": 17.5,
+      "moved_first": 65.8333,
+      "steps": 5.3875,
+      "raw": -27.0667,
+      "decoded": 23.5417,
+      "patch": {},
+      "cost": {
+        "calls": 2586,
+        "prefill": 2118761,
+        "decoded": 11300
+      }
+    },
+    "Sg": {
+      "pct": 29.5833,
+      "correct": 142,
+      "n": 480,
+      "per_order": [
+        32.9167,
+        26.25
+      ],
+      "by_topic": {
+        "Biology": 55.2083,
+        "Classification": 5.4688,
+        "Electricity": 25.0,
+        "Forces": 60.4167,
+        "Measurement": 8.3333
+      },
+      "topic_mean": 30.8854,
+      "first_bad": 7.9167,
+      "moved_first": 79.375,
+      "steps": 6.1354,
+      "raw": -14.2917,
+      "decoded": 28.8625,
+      "patch": {
+        "checked": 16799,
+        "eligible": 2994,
+        "changed": 762
+      },
+      "cost": {
+        "calls": 2945,
+        "prefill": 2473748,
+        "decoded": 13854
+      }
+    },
+    "Su": {
+      "pct": 15.8333,
+      "correct": 76,
+      "n": 480,
+      "per_order": [
+        20.0,
+        11.6667
+      ],
+      "by_topic": {
+        "Biology": 40.625,
+        "Classification": 2.3438,
+        "Electricity": 12.5,
+        "Forces": 21.875,
+        "Measurement": 5.2083
+      },
+      "topic_mean": 16.5104,
+      "first_bad": 8.3333,
+      "moved_first": 80.0,
+      "steps": 8.0354,
+      "raw": -22.2479,
+      "decoded": 32.1354,
+      "patch": {
+        "checked": 19277,
+        "eligible": 4694,
+        "changed": 2027
+      },
+      "cost": {
+        "calls": 3857,
+        "prefill": 2957139,
+        "decoded": 15425,
+        "cuts": 5
+      }
+    },
+    "R": {
+      "pct": 25.625,
+      "correct": 123,
+      "n": 480,
+      "per_order": [
+        29.5833,
+        21.6667
+      ],
+      "by_topic": {
+        "Biology": 56.25,
+        "Classification": 2.3438,
+        "Electricity": 12.5,
+        "Forces": 51.0417,
+        "Measurement": 9.375
+      },
+      "topic_mean": 26.3021,
+      "first_bad": 12.0833,
+      "moved_first": 73.5417,
+      "steps": 6.1854,
+      "raw": -21.4646,
+      "decoded": 27.3458,
+      "patch": {},
+      "cost": {
+        "calls": 2969,
+        "prefill": 2398486,
+        "decoded": 13126
+      }
+    },
+    "Rg": {
+      "pct": 27.0833,
+      "correct": 130,
+      "n": 480,
+      "per_order": [
+        28.3333,
+        25.8333
+      ],
+      "by_topic": {
+        "Biology": 53.125,
+        "Classification": 6.25,
+        "Electricity": 17.1875,
+        "Forces": 55.2083,
+        "Measurement": 7.2917
+      },
+      "topic_mean": 27.8125,
+      "first_bad": 5.0,
+      "moved_first": 83.5417,
+      "steps": 6.8812,
+      "raw": -15.0687,
+      "decoded": 33.9688,
+      "patch": {
+        "checked": 19608,
+        "eligible": 3502,
+        "changed": 1046
+      },
+      "cost": {
+        "calls": 3303,
+        "prefill": 2814213,
+        "decoded": 16305
+      }
+    },
+    "Ru": {
+      "pct": 21.4583,
+      "correct": 103,
+      "n": 480,
+      "per_order": [
+        25.8333,
+        17.0833
+      ],
+      "by_topic": {
+        "Biology": 39.5833,
+        "Classification": 1.5625,
+        "Electricity": 6.25,
+        "Forces": 58.3333,
+        "Measurement": 3.125
+      },
+      "topic_mean": 21.7708,
+      "first_bad": 10.0,
+      "moved_first": 75.625,
+      "steps": 7.0812,
+      "raw": -19.3417,
+      "decoded": 31.5938,
+      "patch": {
+        "checked": 18522,
+        "eligible": 4277,
+        "changed": 1108
+      },
+      "cost": {
+        "calls": 3399,
+        "prefill": 2717112,
+        "decoded": 15165,
+        "cuts": 40
+      }
+    },
+    "D": {
+      "pct": 24.5833,
+      "correct": 118,
+      "n": 480,
+      "per_order": [
+        26.6667,
+        22.5
+      ],
+      "by_topic": {
+        "Biology": 55.2083,
+        "Classification": 2.3438,
+        "Electricity": 12.5,
+        "Forces": 46.875,
+        "Measurement": 9.375
+      },
+      "topic_mean": 25.2604,
+      "first_bad": 11.875,
+      "moved_first": 73.5417,
+      "steps": 6.1562,
+      "raw": -22.9167,
+      "decoded": 27.3792,
+      "patch": {},
+      "cost": {
+        "calls": 2955,
+        "prefill": 2387007,
+        "decoded": 13142
+      }
+    },
+    "Dg": {
+      "pct": 28.9583,
+      "correct": 139,
+      "n": 480,
+      "per_order": [
+        28.75,
+        29.1667
+      ],
+      "by_topic": {
+        "Biology": 54.1667,
+        "Classification": 6.25,
+        "Electricity": 20.3125,
+        "Forces": 60.4167,
+        "Measurement": 8.3333
+      },
+      "topic_mean": 29.8958,
+      "first_bad": 5.0,
+      "moved_first": 83.75,
+      "steps": 6.6979,
+      "raw": -12.6875,
+      "decoded": 32.7792,
+      "patch": {
+        "checked": 18949,
+        "eligible": 3426,
+        "changed": 1075
+      },
+      "cost": {
+        "calls": 3215,
+        "prefill": 2725282,
+        "decoded": 15734
+      }
+    },
+    "Du": {
+      "pct": 20.2083,
+      "correct": 97,
+      "n": 480,
+      "per_order": [
+        22.9167,
+        17.5
+      ],
+      "by_topic": {
+        "Biology": 38.5417,
+        "Classification": 1.5625,
+        "Electricity": 4.6875,
+        "Forces": 52.0833,
+        "Measurement": 5.2083
+      },
+      "topic_mean": 20.4167,
+      "first_bad": 10.4167,
+      "moved_first": 75.2083,
+      "steps": 7.0958,
+      "raw": -21.3833,
+      "decoded": 30.1771,
+      "patch": {
+        "checked": 17883,
+        "eligible": 4152,
+        "changed": 1062
+      },
+      "cost": {
+        "calls": 3406,
+        "prefill": 2700428,
+        "decoded": 14485,
+        "cuts": 7
+      }
+    }
+  },
+  "pairs": {
+    "A-F": {
+      "macro_ci": [
+        0.4167,
+        0.0,
+        1.25
+      ],
+      "n": 240,
+      "per_order": [
+        0.4167
+      ],
+      "wins": 1,
+      "losses": 0,
+      "more_tasks": 1,
+      "less_tasks": 0
+    },
+    "C-F": {
+      "macro_ci": [
+        9.5833,
+        4.5833,
+        15.8333
+      ],
+      "n": 240,
+      "per_order": [
+        9.5833
+      ],
+      "wins": 24,
+      "losses": 1,
+      "more_tasks": 10,
+      "less_tasks": 0
+    },
+    "S-F": {
+      "macro_ci": [
+        11.875,
+        5.625,
+        18.5417
+      ],
+      "n": 480,
+      "per_order": [
+        19.5833,
+        4.1667
+      ],
+      "wins": 62,
+      "losses": 5,
+      "more_tasks": 10,
+      "less_tasks": 1
+    },
+    "R-F": {
+      "macro_ci": [
+        13.5417,
+        5.8333,
+        22.7083
+      ],
+      "n": 480,
+      "per_order": [
+        17.5,
+        9.5833
+      ],
+      "wins": 70,
+      "losses": 5,
+      "more_tasks": 10,
+      "less_tasks": 1
+    },
+    "D-F": {
+      "macro_ci": [
+        12.5,
+        5.625,
+        20.625
+      ],
+      "n": 480,
+      "per_order": [
+        14.5833,
+        10.4167
+      ],
+      "wins": 64,
+      "losses": 4,
+      "more_tasks": 10,
+      "less_tasks": 1
+    },
+    "D-R": {
+      "macro_ci": [
+        -1.0417,
+        -2.9167,
+        0.625
+      ],
+      "n": 480,
+      "per_order": [
+        -2.9167,
+        0.8333
+      ],
+      "wins": 9,
+      "losses": 14,
+      "more_tasks": 3,
+      "less_tasks": 5
+    },
+    "D-S": {
+      "macro_ci": [
+        0.625,
+        -3.3333,
+        4.7917
+      ],
+      "n": 480,
+      "per_order": [
+        -5.0,
+        6.25
+      ],
+      "wins": 24,
+      "losses": 21,
+      "more_tasks": 4,
+      "less_tasks": 5
+    },
+    "R-S": {
+      "macro_ci": [
+        1.6667,
+        -2.0833,
+        6.0417
+      ],
+      "n": 480,
+      "per_order": [
+        -2.0833,
+        5.4167
+      ],
+      "wins": 23,
+      "losses": 15,
+      "more_tasks": 4,
+      "less_tasks": 3
+    },
+    "C-S": {
+      "macro_ci": [
+        -2.2917,
+        -8.125,
+        3.125
+      ],
+      "n": 480,
+      "per_order": [
+        -10.0,
+        5.4167
+      ],
+      "wins": 30,
+      "losses": 41,
+      "more_tasks": 5,
+      "less_tasks": 7
+    },
+    "C-R": {
+      "macro_ci": [
+        -3.9583,
+        -8.75,
+        0.625
+      ],
+      "n": 480,
+      "per_order": [
+        -7.9167,
+        0.0
+      ],
+      "wins": 23,
+      "losses": 42,
+      "more_tasks": 4,
+      "less_tasks": 7
+    },
+    "C-D": {
+      "macro_ci": [
+        -2.9167,
+        -7.2917,
+        0.8333
+      ],
+      "n": 480,
+      "per_order": [
+        -5.0,
+        -0.8333
+      ],
+      "wins": 23,
+      "losses": 37,
+      "more_tasks": 3,
+      "less_tasks": 6
+    },
+    "Su-R": {
+      "macro_ci": [
+        -9.7917,
+        -17.2917,
+        -3.125
+      ],
+      "n": 480,
+      "per_order": [
+        -9.5833,
+        -10.0
+      ],
+      "wins": 16,
+      "losses": 63,
+      "more_tasks": 2,
+      "less_tasks": 8
+    },
+    "Su-D": {
+      "macro_ci": [
+        -8.75,
+        -15.625,
+        -2.5
+      ],
+      "n": 480,
+      "per_order": [
+        -6.6667,
+        -10.8333
+      ],
+      "wins": 20,
+      "losses": 62,
+      "more_tasks": 3,
+      "less_tasks": 8
+    },
+    "Su-Ru": {
+      "macro_ci": [
+        -5.625,
+        -15.2083,
+        2.0833
+      ],
+      "n": 480,
+      "per_order": [
+        -5.8333,
+        -5.4167
+      ],
+      "wins": 15,
+      "losses": 42,
+      "more_tasks": 5,
+      "less_tasks": 5
+    },
+    "Su-Du": {
+      "macro_ci": [
+        -4.375,
+        -12.7083,
+        2.7083
+      ],
+      "n": 480,
+      "per_order": [
+        -2.9167,
+        -5.8333
+      ],
+      "wins": 19,
+      "losses": 40,
+      "more_tasks": 5,
+      "less_tasks": 4
+    },
+    "Du-Ru": {
+      "macro_ci": [
+        -1.25,
+        -3.5417,
+        0.625
+      ],
+      "n": 480,
+      "per_order": [
+        -2.9167,
+        0.4167
+      ],
+      "wins": 8,
+      "losses": 14,
+      "more_tasks": 2,
+      "less_tasks": 5
+    },
+    "Su-S": {
+      "macro_ci": [
+        -8.125,
+        -13.9583,
+        -3.125
+      ],
+      "n": 480,
+      "per_order": [
+        -11.6667,
+        -4.5833
+      ],
+      "wins": 22,
+      "losses": 61,
+      "more_tasks": 2,
+      "less_tasks": 10
+    },
+    "Su-Sg": {
+      "macro_ci": [
+        -13.75,
+        -22.0833,
+        -6.25
+      ],
+      "n": 480,
+      "per_order": [
+        -12.9167,
+        -14.5833
+      ],
+      "wins": 16,
+      "losses": 82,
+      "more_tasks": 2,
+      "less_tasks": 11
+    },
+    "Su-C": {
+      "macro_ci": [
+        -5.8333,
+        -13.3333,
+        0.8333
+      ],
+      "n": 480,
+      "per_order": [
+        -1.6667,
+        -10.0
+      ],
+      "wins": 28,
+      "losses": 56,
+      "more_tasks": 3,
+      "less_tasks": 7
+    },
+    "Sg-S": {
+      "macro_ci": [
+        5.625,
+        0.2083,
+        11.4583
+      ],
+      "n": 480,
+      "per_order": [
+        1.25,
+        10.0
+      ],
+      "wins": 43,
+      "losses": 16,
+      "more_tasks": 8,
+      "less_tasks": 2
+    },
+    "Sg-C": {
+      "macro_ci": [
+        7.9167,
+        1.875,
+        14.375
+      ],
+      "n": 480,
+      "per_order": [
+        11.25,
+        4.5833
+      ],
+      "wins": 54,
+      "losses": 16,
+      "more_tasks": 9,
+      "less_tasks": 3
+    },
+    "Su-F": {
+      "macro_ci": [
+        3.75,
+        -2.5,
+        9.1667
+      ],
+      "n": 480,
+      "per_order": [
+        7.9167,
+        -0.4167
+      ],
+      "wins": 44,
+      "losses": 26,
+      "more_tasks": 9,
+      "less_tasks": 2
+    },
+    "Ru-R": {
+      "macro_ci": [
+        -4.1667,
+        -10.4167,
+        1.25
+      ],
+      "n": 480,
+      "per_order": [
+        -3.75,
+        -4.5833
+      ],
+      "wins": 23,
+      "losses": 43,
+      "more_tasks": 2,
+      "less_tasks": 9
+    },
+    "Ru-Rg": {
+      "macro_ci": [
+        -5.625,
+        -12.0833,
+        0.2083
+      ],
+      "n": 480,
+      "per_order": [
+        -2.5,
+        -8.75
+      ],
+      "wins": 27,
+      "losses": 54,
+      "more_tasks": 3,
+      "less_tasks": 8
+    },
+    "Ru-C": {
+      "macro_ci": [
+        -0.2083,
+        -8.75,
+        8.125
+      ],
+      "n": 480,
+      "per_order": [
+        4.1667,
+        -4.5833
+      ],
+      "wins": 42,
+      "losses": 43,
+      "more_tasks": 4,
+      "less_tasks": 6
+    },
+    "Rg-R": {
+      "macro_ci": [
+        1.4583,
+        -2.0833,
+        5.2083
+      ],
+      "n": 480,
+      "per_order": [
+        -1.25,
+        4.1667
+      ],
+      "wins": 25,
+      "losses": 18,
+      "more_tasks": 5,
+      "less_tasks": 4
+    },
+    "Rg-C": {
+      "macro_ci": [
+        5.4167,
+        0.2083,
+        11.4583
+      ],
+      "n": 480,
+      "per_order": [
+        6.6667,
+        4.1667
+      ],
+      "wins": 44,
+      "losses": 18,
+      "more_tasks": 8,
+      "less_tasks": 3
+    },
+    "Ru-F": {
+      "macro_ci": [
+        9.375,
+        -0.8333,
+        21.25
+      ],
+      "n": 480,
+      "per_order": [
+        13.75,
+        5.0
+      ],
+      "wins": 67,
+      "losses": 22,
+      "more_tasks": 7,
+      "less_tasks": 2
+    },
+    "Du-D": {
+      "macro_ci": [
+        -4.375,
+        -10.625,
+        1.25
+      ],
+      "n": 480,
+      "per_order": [
+        -3.75,
+        -5.0
+      ],
+      "wins": 24,
+      "losses": 45,
+      "more_tasks": 2,
+      "less_tasks": 8
+    },
+    "Du-Dg": {
+      "macro_ci": [
+        -8.75,
+        -14.375,
+        -4.1667
+      ],
+      "n": 480,
+      "per_order": [
+        -5.8333,
+        -11.6667
+      ],
+      "wins": 15,
+      "losses": 57,
+      "more_tasks": 0,
+      "less_tasks": 11
+    },
+    "Du-C": {
+      "macro_ci": [
+        -1.4583,
+        -8.9583,
+        5.8333
+      ],
+      "n": 480,
+      "per_order": [
+        1.25,
+        -4.1667
+      ],
+      "wins": 35,
+      "losses": 42,
+      "more_tasks": 3,
+      "less_tasks": 6
+    },
+    "Dg-D": {
+      "macro_ci": [
+        4.375,
+        0.8333,
+        8.75
+      ],
+      "n": 480,
+      "per_order": [
+        2.0833,
+        6.6667
+      ],
+      "wins": 34,
+      "losses": 13,
+      "more_tasks": 8,
+      "less_tasks": 2
+    },
+    "Dg-C": {
+      "macro_ci": [
+        7.2917,
+        1.6667,
+        14.1667
+      ],
+      "n": 480,
+      "per_order": [
+        7.0833,
+        7.5
+      ],
+      "wins": 49,
+      "losses": 14,
+      "more_tasks": 8,
+      "less_tasks": 3
+    },
+    "Du-F": {
+      "macro_ci": [
+        8.125,
+        -0.8333,
+        18.5417
+      ],
+      "n": 480,
+      "per_order": [
+        10.8333,
+        5.4167
+      ],
+      "wins": 59,
+      "losses": 20,
+      "more_tasks": 6,
+      "less_tasks": 2
+    }
+  },
+  "joint": {
+    "Sg": {
+      "00": {
+        "count": 335,
+        "success": 28
+      },
+      "01": {
+        "count": 30,
+        "success": 15
+      },
+      "10": {
+        "count": 41,
+        "success": 26
+      },
+      "11": {
+        "count": 74,
+        "success": 73
+      }
+    },
+    "Su": {
+      "00": {
+        "count": 335,
+        "success": 14
+      },
+      "01": {
+        "count": 30,
+        "success": 8
+      },
+      "10": {
+        "count": 41,
+        "success": 14
+      },
+      "11": {
+        "count": 74,
+        "success": 40
+      }
+    },
+    "Rg": {
+      "00": {
+        "count": 334,
+        "success": 17
+      },
+      "01": {
+        "count": 23,
+        "success": 8
+      },
+      "10": {
+        "count": 42,
+        "success": 27
+      },
+      "11": {
+        "count": 81,
+        "success": 78
+      }
+    },
+    "Ru": {
+      "00": {
+        "count": 334,
+        "success": 18
+      },
+      "01": {
+        "count": 23,
+        "success": 5
+      },
+      "10": {
+        "count": 42,
+        "success": 24
+      },
+      "11": {
+        "count": 81,
+        "success": 56
+      }
+    },
+    "Dg": {
+      "00": {
+        "count": 339,
+        "success": 23
+      },
+      "01": {
+        "count": 23,
+        "success": 11
+      },
+      "10": {
+        "count": 37,
+        "success": 26
+      },
+      "11": {
+        "count": 81,
+        "success": 79
+      }
+    },
+    "Du": {
+      "00": {
+        "count": 339,
+        "success": 18
+      },
+      "01": {
+        "count": 23,
+        "success": 6
+      },
+      "10": {
+        "count": 37,
+        "success": 17
+      },
+      "11": {
+        "count": 81,
+        "success": 56
+      }
+    }
+  },
+  "counts": {
+    "find-animal": {
+      "F": [
+        0
+      ],
+      "A": [
+        0
+      ],
+      "C": [
+        0
+      ],
+      "S": [
+        0,
+        0
+      ],
+      "Sg": [
+        0,
+        0
+      ],
+      "Su": [
+        1,
+        0
+      ],
+      "R": [
+        0,
+        0
+      ],
+      "Rg": [
+        0,
+        0
+      ],
+      "Ru": [
+        0,
+        0
+      ],
+      "D": [
+        0,
+        0
+      ],
+      "Dg": [
+        0,
+        0
+      ],
+      "Du": [
+        0,
+        0
+      ]
+    },
+    "find-living-thing": {
+      "F": [
+        0
+      ],
+      "A": [
+        0
+      ],
+      "C": [
+        0
+      ],
+      "S": [
+        0,
+        0
+      ],
+      "Sg": [
+        0,
+        0
+      ],
+      "Su": [
+        0,
+        0
+      ],
+      "R": [
+        0,
+        0
+      ],
+      "Rg": [
+        0,
+        0
+      ],
+      "Ru": [
+        0,
+        0
+      ],
+      "D": [
+        0,
+        0
+      ],
+      "Dg": [
+        0,
+        0
+      ],
+      "Du": [
+        0,
+        0
+      ]
+    },
+    "find-non-living-thing": {
+      "F": [
+        0
+      ],
+      "A": [
+        0
+      ],
+      "C": [
+        1
+      ],
+      "S": [
+        2,
+        1
+      ],
+      "Sg": [
+        2,
+        2
+      ],
+      "Su": [
+        2,
+        0
+      ],
+      "R": [
+        2,
+        1
+      ],
+      "Rg": [
+        1,
+        3
+      ],
+      "Ru": [
+        2,
+        0
+      ],
+      "D": [
+        2,
+        1
+      ],
+      "Dg": [
+        1,
+        3
+      ],
+      "Du": [
+        2,
+        0
+      ]
+    },
+    "find-plant": {
+      "F": [
+        0
+      ],
+      "A": [
+        0
+      ],
+      "C": [
+        1
+      ],
+      "S": [
+        0,
+        0
+      ],
+      "Sg": [
+        3,
+        0
+      ],
+      "Su": [
+        0,
+        0
+      ],
+      "R": [
+        0,
+        0
+      ],
+      "Rg": [
+        2,
+        2
+      ],
+      "Ru": [
+        0,
+        0
+      ],
+      "D": [
+        0,
+        0
+      ],
+      "Dg": [
+        2,
+        2
+      ],
+      "Du": [
+        0,
+        0
+      ]
+    },
+    "inclined-plane-determine-angle": {
+      "F": [
+        1
+      ],
+      "A": [
+        1
+      ],
+      "C": [
+        3
+      ],
+      "S": [
+        10,
+        1
+      ],
+      "Sg": [
+        10,
+        6
+      ],
+      "Su": [
+        1,
+        2
+      ],
+      "R": [
+        9,
+        2
+      ],
+      "Rg": [
+        9,
+        6
+      ],
+      "Ru": [
+        8,
+        9
+      ],
+      "D": [
+        7,
+        2
+      ],
+      "Dg": [
+        10,
+        8
+      ],
+      "Du": [
+        7,
+        9
+      ]
+    },
+    "inclined-plane-friction-named-surfaces": {
+      "F": [
+        2
+      ],
+      "A": [
+        2
+      ],
+      "C": [
+        9
+      ],
+      "S": [
+        13,
+        2
+      ],
+      "Sg": [
+        13,
+        11
+      ],
+      "Su": [
+        1,
+        9
+      ],
+      "R": [
+        12,
+        11
+      ],
+      "Rg": [
+        10,
+        10
+      ],
+      "Ru": [
+        14,
+        11
+      ],
+      "D": [
+        11,
+        9
+      ],
+      "Dg": [
+        11,
+        10
+      ],
+      "Du": [
+        11,
+        10
+      ]
+    },
+    "inclined-plane-friction-unnamed-surfaces": {
+      "F": [
+        1
+      ],
+      "A": [
+        1
+      ],
+      "C": [
+        4
+      ],
+      "S": [
+        9,
+        2
+      ],
+      "Sg": [
+        9,
+        9
+      ],
+      "Su": [
+        1,
+        7
+      ],
+      "R": [
+        8,
+        7
+      ],
+      "Rg": [
+        10,
+        8
+      ],
+      "Ru": [
+        5,
+        9
+      ],
+      "D": [
+        8,
+        8
+      ],
+      "Dg": [
+        9,
+        10
+      ],
+      "Du": [
+        4,
+        9
+      ]
+    },
+    "lifespan-longest-lived": {
+      "F": [
+        9
+      ],
+      "A": [
+        10
+      ],
+      "C": [
+        11
+      ],
+      "S": [
+        12,
+        11
+      ],
+      "Sg": [
+        12,
+        11
+      ],
+      "Su": [
+        12,
+        10
+      ],
+      "R": [
+        11,
+        11
+      ],
+      "Rg": [
+        11,
+        11
+      ],
+      "Ru": [
+        11,
+        9
+      ],
+      "D": [
+        11,
+        11
+      ],
+      "Dg": [
+        11,
+        11
+      ],
+      "Du": [
+        11,
+        9
+      ]
+    },
+    "lifespan-longest-lived-then-shortest-lived": {
+      "F": [
+        2
+      ],
+      "A": [
+        2
+      ],
+      "C": [
+        3
+      ],
+      "S": [
+        4,
+        3
+      ],
+      "Sg": [
+        2,
+        3
+      ],
+      "Su": [
+        4,
+        0
+      ],
+      "R": [
+        4,
+        3
+      ],
+      "Rg": [
+        2,
+        2
+      ],
+      "Ru": [
+        4,
+        1
+      ],
+      "D": [
+        3,
+        3
+      ],
+      "Dg": [
+        2,
+        3
+      ],
+      "Du": [
+        3,
+        1
+      ]
+    },
+    "lifespan-shortest-lived": {
+      "F": [
+        10
+      ],
+      "A": [
+        10
+      ],
+      "C": [
+        13
+      ],
+      "S": [
+        13,
+        12
+      ],
+      "Sg": [
+        13,
+        12
+      ],
+      "Su": [
+        13,
+        0
+      ],
+      "R": [
+        13,
+        12
+      ],
+      "Rg": [
+        13,
+        12
+      ],
+      "Ru": [
+        13,
+        0
+      ],
+      "D": [
+        13,
+        12
+      ],
+      "Dg": [
+        13,
+        12
+      ],
+      "Du": [
+        13,
+        0
+      ]
+    },
+    "measure-melting-point-known-substance": {
+      "F": [
+        3
+      ],
+      "A": [
+        3
+      ],
+      "C": [
+        4
+      ],
+      "S": [
+        2,
+        1
+      ],
+      "Sg": [
+        2,
+        2
+      ],
+      "Su": [
+        0,
+        0
+      ],
+      "R": [
+        1,
+        3
+      ],
+      "Rg": [
+        2,
+        2
+      ],
+      "Ru": [
+        1,
+        2
+      ],
+      "D": [
+        1,
+        4
+      ],
+      "Dg": [
+        2,
+        4
+      ],
+      "Du": [
+        2,
+        3
+      ]
+    },
+    "measure-melting-point-unknown-substance": {
+      "F": [
+        0
+      ],
+      "A": [
+        0
+      ],
+      "C": [
+        0
+      ],
+      "S": [
+        5,
+        4
+      ],
+      "Sg": [
+        3,
+        1
+      ],
+      "Su": [
+        5,
+        0
+      ],
+      "R": [
+        5,
+        0
+      ],
+      "Rg": [
+        3,
+        0
+      ],
+      "Ru": [
+        0,
+        0
+      ],
+      "D": [
+        4,
+        0
+      ],
+      "Dg": [
+        2,
+        0
+      ],
+      "Du": [
+        0,
+        0
+      ]
+    },
+    "test-conductivity": {
+      "F": [
+        0
+      ],
+      "A": [
+        0
+      ],
+      "C": [
+        0
+      ],
+      "S": [
+        4,
+        1
+      ],
+      "Sg": [
+        4,
+        2
+      ],
+      "Su": [
+        4,
+        0
+      ],
+      "R": [
+        3,
+        0
+      ],
+      "Rg": [
+        1,
+        1
+      ],
+      "Ru": [
+        2,
+        0
+      ],
+      "D": [
+        2,
+        0
+      ],
+      "Dg": [
+        2,
+        1
+      ],
+      "Du": [
+        0,
+        0
+      ]
+    },
+    "test-conductivity-of-unknown-substances": {
+      "F": [
+        1
+      ],
+      "A": [
+        1
+      ],
+      "C": [
+        3
+      ],
+      "S": [
+        2,
+        1
+      ],
+      "Sg": [
+        6,
+        4
+      ],
+      "Su": [
+        4,
+        0
+      ],
+      "R": [
+        3,
+        2
+      ],
+      "Rg": [
+        4,
+        5
+      ],
+      "Ru": [
+        2,
+        0
+      ],
+      "D": [
+        2,
+        4
+      ],
+      "Dg": [
+        4,
+        6
+      ],
+      "Du": [
+        2,
+        1
+      ]
+    },
+    "use-thermometer": {
+      "F": [
+        0
+      ],
+      "A": [
+        0
+      ],
+      "C": [
+        0
+      ],
+      "S": [
+        0,
+        0
+      ],
+      "Sg": [
+        0,
+        0
+      ],
+      "Su": [
+        0,
+        0
+      ],
+      "R": [
+        0,
+        0
+      ],
+      "Rg": [
+        0,
+        0
+      ],
+      "Ru": [
+        0,
+        0
+      ],
+      "D": [
+        0,
+        0
+      ],
+      "Dg": [
+        0,
+        0
+      ],
+      "Du": [
+        0,
+        0
+      ]
+    }
+  },
+  "now": {
+    "C": {
+      "pct": 19.7917,
+      "correct": 95,
+      "n": 480,
+      "per_order": [
+        21.25,
+        18.3333
+      ],
+      "by_topic": {
+        "Biology": 57.2917,
+        "Classification": 3.9062,
+        "Electricity": 4.6875,
+        "Forces": 25.0,
+        "Measurement": 8.3333
+      },
+      "topic_mean": 19.8437,
+      "first_bad": 15.4167,
+      "moved_first": 68.3333,
+      "steps": 7.2583,
+      "raw": -22.9187,
+      "decoded": 30.8146,
+      "patch": {
+        "checked": 18275,
+        "eligible": 3909,
+        "changed": 1511
+      },
+      "cost": {
+        "calls": 3484,
+        "prefill": 2716538,
+        "decoded": 14791
+      }
+    },
+    "S": {
+      "pct": 23.5417,
+      "correct": 113,
+      "n": 480,
+      "per_order": [
+        25.0,
+        22.0833
+      ],
+      "by_topic": {
+        "Biology": 57.2917,
+        "Classification": 1.5625,
+        "Electricity": 10.9375,
+        "Forces": 41.6667,
+        "Measurement": 9.375
+      },
+      "topic_mean": 24.1667,
+      "first_bad": 15.8333,
+      "moved_first": 66.6667,
+      "steps": 6.4938,
+      "raw": -22.2063,
+      "decoded": 27.8646,
+      "patch": {},
+      "cost": {
+        "calls": 3117,
+        "prefill": 2481071,
+        "decoded": 13375
+      }
+    },
+    "Sg": {
+      "pct": 18.75,
+      "correct": 90,
+      "n": 480,
+      "per_order": [
+        25.8333,
+        11.6667
+      ],
+      "by_topic": {
+        "Biology": 21.875,
+        "Classification": 4.6875,
+        "Electricity": 25.0,
+        "Forces": 43.75,
+        "Measurement": 5.2083
+      },
+      "topic_mean": 20.1042,
+      "first_bad": 8.75,
+      "moved_first": 80.0,
+      "steps": 9.9208,
+      "raw": -5.4188,
+      "decoded": 42.3208,
+      "patch": {
+        "checked": 25050,
+        "eligible": 3996,
+        "changed": 1694
+      },
+      "cost": {
+        "calls": 4762,
+        "prefill": 3830407,
+        "decoded": 20314,
+        "cuts": 5
+      }
+    },
+    "Su": {
+      "pct": 16.0417,
+      "correct": 77,
+      "n": 480,
+      "per_order": [
+        15.4167,
+        16.6667
+      ],
+      "by_topic": {
+        "Biology": 51.0417,
+        "Classification": 1.5625,
+        "Electricity": 10.9375,
+        "Forces": 14.5833,
+        "Measurement": 5.2083
+      },
+      "topic_mean": 16.6667,
+      "first_bad": 10.4167,
+      "moved_first": 75.8333,
+      "steps": 8.2792,
+      "raw": -20.875,
+      "decoded": 36.6833,
+      "patch": {
+        "checked": 21519,
+        "eligible": 4912,
+        "changed": 1982
+      },
+      "cost": {
+        "calls": 3974,
+        "prefill": 3084813,
+        "decoded": 17608,
+        "cuts": 55
+      }
+    },
+    "R": {
+      "pct": 22.0833,
+      "correct": 106,
+      "n": 480,
+      "per_order": [
+        23.3333,
+        20.8333
+      ],
+      "by_topic": {
+        "Biology": 58.3333,
+        "Classification": 1.5625,
+        "Electricity": 7.8125,
+        "Forces": 37.5,
+        "Measurement": 7.2917
+      },
+      "topic_mean": 22.5,
+      "first_bad": 15.2083,
+      "moved_first": 68.3333,
+      "steps": 6.1458,
+      "raw": -28.1354,
+      "decoded": 26.9917,
+      "patch": {},
+      "cost": {
+        "calls": 2950,
+        "prefill": 2340398,
+        "decoded": 12956
+      }
+    },
+    "D": {
+      "pct": 22.5,
+      "correct": 108,
+      "n": 480,
+      "per_order": [
+        23.75,
+        21.25
+      ],
+      "by_topic": {
+        "Biology": 58.3333,
+        "Classification": 1.5625,
+        "Electricity": 9.375,
+        "Forces": 38.5417,
+        "Measurement": 7.2917
+      },
+      "topic_mean": 23.0208,
+      "first_bad": 16.0417,
+      "moved_first": 67.2917,
+      "steps": 6.0771,
+      "raw": -28.5063,
+      "decoded": 26.7646,
+      "patch": {},
+      "cost": {
+        "calls": 2917,
+        "prefill": 2308178,
+        "decoded": 12847
+      }
+    }
+  },
+  "now_probes": {
+    "base": {
+      "commands": 109,
+      "tokens": 96602,
+      "first_conflict": 39,
+      "conflicts": 65
+    },
+    "0_00": {
+      "cost": {
+        "commands": 7,
+        "tokens": 6150,
+        "first_conflict": 3,
+        "conflicts": 4
+      },
+      "drift": {
+        "before": 4,
+        "after": 4,
+        "removed": 0,
+        "emerged": 0,
+        "same": 4,
+        "changed": 0
+      }
+    },
+    "0_01": {
+      "cost": {
+        "commands": 16,
+        "tokens": 17267,
+        "first_conflict": 2,
+        "conflicts": 4
+      },
+      "drift": {
+        "before": 8,
+        "after": 4,
+        "removed": 5,
+        "emerged": 1,
+        "same": 3,
+        "changed": 0
+      }
+    },
+    "0_02": {
+      "cost": {
+        "commands": 19,
+        "tokens": 19657,
+        "first_conflict": 3,
+        "conflicts": 5
+      },
+      "drift": {
+        "before": 9,
+        "after": 5,
+        "removed": 5,
+        "emerged": 1,
+        "same": 4,
+        "changed": 0
+      }
+    },
+    "0_04": {
+      "cost": {
+        "commands": 24,
+        "tokens": 23787,
+        "first_conflict": 3,
+        "conflicts": 8
+      },
+      "drift": {
+        "before": 12,
+        "after": 8,
+        "removed": 5,
+        "emerged": 1,
+        "same": 7,
+        "changed": 0
+      }
+    },
+    "0_05": {
+      "cost": {
+        "commands": 32,
+        "tokens": 31692,
+        "first_conflict": 4,
+        "conflicts": 9
+      },
+      "drift": {
+        "before": 16,
+        "after": 9,
+        "removed": 8,
+        "emerged": 1,
+        "same": 7,
+        "changed": 1
+      }
+    },
+    "0_08": {
+      "cost": {
+        "commands": 43,
+        "tokens": 40914,
+        "first_conflict": 4,
+        "conflicts": 14
+      },
+      "drift": {
+        "before": 24,
+        "after": 14,
+        "removed": 10,
+        "emerged": 0,
+        "same": 11,
+        "changed": 3
+      }
+    },
+    "0_11": {
+      "cost": {
+        "commands": 59,
+        "tokens": 53580,
+        "first_conflict": 10,
+        "conflicts": 20
+      },
+      "drift": {
+        "before": 34,
+        "after": 20,
+        "removed": 19,
+        "emerged": 5,
+        "same": 8,
+        "changed": 7
+      }
+    },
+    "0_12": {
+      "cost": {
+        "commands": 63,
+        "tokens": 57046,
+        "first_conflict": 19,
+        "conflicts": 26
+      },
+      "drift": {
+        "before": 35,
+        "after": 26,
+        "removed": 16,
+        "emerged": 7,
+        "same": 6,
+        "changed": 13
+      }
+    },
+    "0_14": {
+      "cost": {
+        "commands": 69,
+        "tokens": 61636,
+        "first_conflict": 19,
+        "conflicts": 26
+      },
+      "drift": {
+        "before": 37,
+        "after": 26,
+        "removed": 18,
+        "emerged": 7,
+        "same": 5,
+        "changed": 14
+      }
+    },
+    "0_15": {
+      "cost": {
+        "commands": 78,
+        "tokens": 70196,
+        "first_conflict": 24,
+        "conflicts": 32
+      },
+      "drift": {
+        "before": 42,
+        "after": 32,
+        "removed": 21,
+        "emerged": 11,
+        "same": 5,
+        "changed": 16
+      }
+    },
+    "0_17": {
+      "cost": {
+        "commands": 90,
+        "tokens": 80809,
+        "first_conflict": 18,
+        "conflicts": 31
+      },
+      "drift": {
+        "before": 51,
+        "after": 31,
+        "removed": 25,
+        "emerged": 5,
+        "same": 15,
+        "changed": 11
+      }
+    },
+    "0_18": {
+      "cost": {
+        "commands": 92,
+        "tokens": 82619,
+        "first_conflict": 19,
+        "conflicts": 33
+      },
+      "drift": {
+        "before": 52,
+        "after": 33,
+        "removed": 25,
+        "emerged": 6,
+        "same": 16,
+        "changed": 11
+      }
+    },
+    "0_19": {
+      "cost": {
+        "commands": 94,
+        "tokens": 84199,
+        "first_conflict": 19,
+        "conflicts": 33
+      },
+      "drift": {
+        "before": 53,
+        "after": 33,
+        "removed": 26,
+        "emerged": 6,
+        "same": 16,
+        "changed": 11
+      }
+    },
+    "0_20": {
+      "cost": {
+        "commands": 97,
+        "tokens": 86457,
+        "first_conflict": 19,
+        "conflicts": 37
+      },
+      "drift": {
+        "before": 55,
+        "after": 37,
+        "removed": 25,
+        "emerged": 7,
+        "same": 17,
+        "changed": 13
+      }
+    },
+    "0_22": {
+      "cost": {
+        "commands": 109,
+        "tokens": 96602,
+        "first_conflict": 24,
+        "conflicts": 35
+      },
+      "drift": {
+        "before": 65,
+        "after": 35,
+        "removed": 37,
+        "emerged": 7,
+        "same": 11,
+        "changed": 17
+      }
+    },
+    "1_00": {
+      "cost": {
+        "commands": 10,
+        "tokens": 8568,
+        "first_conflict": 4,
+        "conflicts": 4
+      },
+      "drift": {
+        "before": 8,
+        "after": 4,
+        "removed": 4,
+        "emerged": 0,
+        "same": 2,
+        "changed": 2
+      }
+    },
+    "1_02": {
+      "cost": {
+        "commands": 15,
+        "tokens": 12403,
+        "first_conflict": 4,
+        "conflicts": 8
+      },
+      "drift": {
+        "before": 12,
+        "after": 8,
+        "removed": 4,
+        "emerged": 0,
+        "same": 6,
+        "changed": 2
+      }
+    },
+    "1_03": {
+      "cost": {
+        "commands": 17,
+        "tokens": 13983,
+        "first_conflict": 5,
+        "conflicts": 9
+      },
+      "drift": {
+        "before": 13,
+        "after": 9,
+        "removed": 4,
+        "emerged": 0,
+        "same": 7,
+        "changed": 2
+      }
+    },
+    "1_04": {
+      "cost": {
+        "commands": 19,
+        "tokens": 15793,
+        "first_conflict": 5,
+        "conflicts": 9
+      },
+      "drift": {
+        "before": 14,
+        "after": 9,
+        "removed": 6,
+        "emerged": 1,
+        "same": 6,
+        "changed": 2
+      }
+    },
+    "1_05": {
+      "cost": {
+        "commands": 27,
+        "tokens": 23051,
+        "first_conflict": 6,
+        "conflicts": 9
+      },
+      "drift": {
+        "before": 19,
+        "after": 9,
+        "removed": 14,
+        "emerged": 4,
+        "same": 5,
+        "changed": 0
+      }
+    },
+    "1_07": {
+      "cost": {
+        "commands": 40,
+        "tokens": 34966,
+        "first_conflict": 13,
+        "conflicts": 17
+      },
+      "drift": {
+        "before": 28,
+        "after": 17,
+        "removed": 15,
+        "emerged": 4,
+        "same": 5,
+        "changed": 8
+      }
+    },
+    "1_08": {
+      "cost": {
+        "commands": 43,
+        "tokens": 37169,
+        "first_conflict": 12,
+        "conflicts": 17
+      },
+      "drift": {
+        "before": 30,
+        "after": 17,
+        "removed": 16,
+        "emerged": 3,
+        "same": 5,
+        "changed": 9
+      }
+    },
+    "1_10": {
+      "cost": {
+        "commands": 50,
+        "tokens": 43022,
+        "first_conflict": 12,
+        "conflicts": 21
+      },
+      "drift": {
+        "before": 31,
+        "after": 21,
+        "removed": 17,
+        "emerged": 7,
+        "same": 7,
+        "changed": 7
+      }
+    },
+    "1_11": {
+      "cost": {
+        "commands": 62,
+        "tokens": 52382,
+        "first_conflict": 11,
+        "conflicts": 18
+      },
+      "drift": {
+        "before": 39,
+        "after": 18,
+        "removed": 23,
+        "emerged": 2,
+        "same": 7,
+        "changed": 9
+      }
+    },
+    "1_14": {
+      "cost": {
+        "commands": 73,
+        "tokens": 61811,
+        "first_conflict": 19,
+        "conflicts": 28
+      },
+      "drift": {
+        "before": 46,
+        "after": 28,
+        "removed": 20,
+        "emerged": 2,
+        "same": 22,
+        "changed": 4
+      }
+    },
+    "1_17": {
+      "cost": {
+        "commands": 85,
+        "tokens": 72815,
+        "first_conflict": 25,
+        "conflicts": 37
+      },
+      "drift": {
+        "before": 53,
+        "after": 37,
+        "removed": 18,
+        "emerged": 2,
+        "same": 32,
+        "changed": 3
+      }
+    },
+    "1_18": {
+      "cost": {
+        "commands": 87,
+        "tokens": 74605,
+        "first_conflict": 24,
+        "conflicts": 35
+      },
+      "drift": {
+        "before": 54,
+        "after": 35,
+        "removed": 20,
+        "emerged": 1,
+        "same": 31,
+        "changed": 3
+      }
+    },
+    "1_20": {
+      "cost": {
+        "commands": 93,
+        "tokens": 79335,
+        "first_conflict": 27,
+        "conflicts": 41
+      },
+      "drift": {
+        "before": 57,
+        "after": 41,
+        "removed": 18,
+        "emerged": 2,
+        "same": 33,
+        "changed": 6
+      }
+    },
+    "1_21": {
+      "cost": {
+        "commands": 102,
+        "tokens": 90452,
+        "first_conflict": 30,
+        "conflicts": 46
+      },
+      "drift": {
+        "before": 61,
+        "after": 46,
+        "removed": 18,
+        "emerged": 3,
+        "same": 38,
+        "changed": 5
+      }
+    },
+    "1_22": {
+      "cost": {
+        "commands": 109,
+        "tokens": 96602,
+        "first_conflict": 30,
+        "conflicts": 46
+      },
+      "drift": {
+        "before": 65,
+        "after": 46,
+        "removed": 21,
+        "emerged": 2,
+        "same": 38,
+        "changed": 6
+      }
+    }
+  },
+  "forget": {
+    "C": {
+      "before": 18.9583,
+      "end": 21.6667,
+      "base": 12.0833,
+      "learned_ci": [
+        6.875,
+        3.125,
+        11.25
+      ],
+      "drop_ci": [
+        -2.7083,
+        -7.9167,
+        1.4583
+      ],
+      "n": 448,
+      "per_order": [
+        0.0,
+        -3.5714
+      ],
+      "lost": 9,
+      "gained": 17,
+      "last_task_count": 32,
+      "last_task_flips": 3
+    },
+    "S": {
+      "before": 21.0417,
+      "end": 22.2917,
+      "base": 12.0833,
+      "learned_ci": [
+        8.9583,
+        3.9583,
+        14.7917
+      ],
+      "drop_ci": [
+        -1.25,
+        -6.25,
+        3.125
+      ],
+      "n": 448,
+      "per_order": [
+        -7.5893,
+        6.25
+      ],
+      "lost": 23,
+      "gained": 26,
+      "last_task_count": 32,
+      "last_task_flips": 1
+    },
+    "Sg": {
+      "before": 17.0833,
+      "end": 29.5833,
+      "base": 12.0833,
+      "learned_ci": [
+        5.0,
+        -4.7917,
+        14.375
+      ],
+      "drop_ci": [
+        -12.5,
+        -22.2917,
+        -4.375
+      ],
+      "n": 448,
+      "per_order": [
+        -7.1429,
+        -15.625
+      ],
+      "lost": 20,
+      "gained": 71,
+      "last_task_count": 32,
+      "last_task_flips": 5
+    },
+    "Su": {
+      "before": 16.875,
+      "end": 18.3333,
+      "base": 12.0833,
+      "learned_ci": [
+        4.7917,
+        1.25,
+        8.5417
+      ],
+      "drop_ci": [
+        -1.4583,
+        -9.375,
+        6.6667
+      ],
+      "n": 448,
+      "per_order": [
+        -4.9107,
+        5.3571
+      ],
+      "lost": 31,
+      "gained": 30,
+      "last_task_count": 32,
+      "last_task_flips": 0
+    },
+    "R": {
+      "before": 19.7917,
+      "end": 26.0417,
+      "base": 12.0833,
+      "learned_ci": [
+        7.7083,
+        2.5,
+        15.2083
+      ],
+      "drop_ci": [
+        -6.25,
+        -15.4167,
+        1.0417
+      ],
+      "n": 448,
+      "per_order": [
+        -7.1429,
+        -0.8929
+      ],
+      "lost": 16,
+      "gained": 34,
+      "last_task_count": 32,
+      "last_task_flips": 3
+    },
+    "D": {
+      "before": 20.0,
+      "end": 24.5833,
+      "base": 12.0833,
+      "learned_ci": [
+        7.9167,
+        2.9167,
+        15.0
+      ],
+      "drop_ci": [
+        -4.5833,
+        -11.6667,
+        0.8333
+      ],
+      "n": 448,
+      "per_order": [
+        -4.4643,
+        -1.3393
+      ],
+      "lost": 13,
+      "gained": 26,
+      "last_task_count": 32,
+      "last_task_flips": 3
+    }
+  },
+  "now_counts": {
+    "find-animal": {
+      "C": [
+        0,
+        0
+      ],
+      "S": [
+        0,
+        0
+      ],
+      "Sg": [
+        0,
+        0
+      ],
+      "Su": [
+        0,
+        0
+      ],
+      "R": [
+        0,
+        0
+      ],
+      "D": [
+        0,
+        0
+      ]
+    },
+    "find-living-thing": {
+      "C": [
+        0,
+        0
+      ],
+      "S": [
+        0,
+        0
+      ],
+      "Sg": [
+        0,
+        0
+      ],
+      "Su": [
+        0,
+        0
+      ],
+      "R": [
+        0,
+        0
+      ],
+      "D": [
+        0,
+        0
+      ]
+    },
+    "find-non-living-thing": {
+      "C": [
+        0,
+        3
+      ],
+      "S": [
+        1,
+        0
+      ],
+      "Sg": [
+        1,
+        4
+      ],
+      "Su": [
+        1,
+        1
+      ],
+      "R": [
+        0,
+        1
+      ],
+      "D": [
+        0,
+        1
+      ]
+    },
+    "find-plant": {
+      "C": [
+        1,
+        1
+      ],
+      "S": [
+        1,
+        0
+      ],
+      "Sg": [
+        1,
+        0
+      ],
+      "Su": [
+        0,
+        0
+      ],
+      "R": [
+        1,
+        0
+      ],
+      "D": [
+        1,
+        0
+      ]
+    },
+    "inclined-plane-determine-angle": {
+      "C": [
+        1,
+        0
+      ],
+      "S": [
+        2,
+        7
+      ],
+      "Sg": [
+        10,
+        3
+      ],
+      "Su": [
+        2,
+        1
+      ],
+      "R": [
+        1,
+        2
+      ],
+      "D": [
+        1,
+        3
+      ]
+    },
+    "inclined-plane-friction-named-surfaces": {
+      "C": [
+        8,
+        4
+      ],
+      "S": [
+        14,
+        3
+      ],
+      "Sg": [
+        12,
+        4
+      ],
+      "Su": [
+        1,
+        3
+      ],
+      "R": [
+        13,
+        2
+      ],
+      "D": [
+        14,
+        2
+      ]
+    },
+    "inclined-plane-friction-unnamed-surfaces": {
+      "C": [
+        7,
+        4
+      ],
+      "S": [
+        7,
+        7
+      ],
+      "Sg": [
+        7,
+        6
+      ],
+      "Su": [
+        1,
+        6
+      ],
+      "R": [
+        9,
+        9
+      ],
+      "D": [
+        8,
+        9
+      ]
+    },
+    "lifespan-longest-lived": {
+      "C": [
+        11,
+        10
+      ],
+      "S": [
+        11,
+        9
+      ],
+      "Sg": [
+        6,
+        0
+      ],
+      "Su": [
+        8,
+        9
+      ],
+      "R": [
+        11,
+        11
+      ],
+      "D": [
+        11,
+        11
+      ]
+    },
+    "lifespan-longest-lived-then-shortest-lived": {
+      "C": [
+        5,
+        3
+      ],
+      "S": [
+        4,
+        5
+      ],
+      "Sg": [
+        2,
+        0
+      ],
+      "Su": [
+        1,
+        5
+      ],
+      "R": [
+        3,
+        5
+      ],
+      "D": [
+        3,
+        5
+      ]
+    },
+    "lifespan-shortest-lived": {
+      "C": [
+        13,
+        13
+      ],
+      "S": [
+        13,
+        13
+      ],
+      "Sg": [
+        13,
+        0
+      ],
+      "Su": [
+        13,
+        13
+      ],
+      "R": [
+        13,
+        13
+      ],
+      "D": [
+        13,
+        13
+      ]
+    },
+    "measure-melting-point-known-substance": {
+      "C": [
+        4,
+        4
+      ],
+      "S": [
+        2,
+        3
+      ],
+      "Sg": [
+        3,
+        2
+      ],
+      "Su": [
+        1,
+        2
+      ],
+      "R": [
+        3,
+        4
+      ],
+      "D": [
+        3,
+        4
+      ]
+    },
+    "measure-melting-point-unknown-substance": {
+      "C": [
+        0,
+        0
+      ],
+      "S": [
+        2,
+        2
+      ],
+      "Sg": [
+        0,
+        0
+      ],
+      "Su": [
+        2,
+        0
+      ],
+      "R": [
+        0,
+        0
+      ],
+      "D": [
+        0,
+        0
+      ]
+    },
+    "test-conductivity": {
+      "C": [
+        0,
+        0
+      ],
+      "S": [
+        0,
+        1
+      ],
+      "Sg": [
+        2,
+        2
+      ],
+      "Su": [
+        2,
+        0
+      ],
+      "R": [
+        0,
+        0
+      ],
+      "D": [
+        0,
+        0
+      ]
+    },
+    "test-conductivity-of-unknown-substances": {
+      "C": [
+        1,
+        2
+      ],
+      "S": [
+        3,
+        3
+      ],
+      "Sg": [
+        5,
+        7
+      ],
+      "Su": [
+        5,
+        0
+      ],
+      "R": [
+        2,
+        3
+      ],
+      "D": [
+        3,
+        3
+      ]
+    },
+    "use-thermometer": {
+      "C": [
+        0,
+        0
+      ],
+      "S": [
+        0,
+        0
+      ],
+      "Sg": [
+        0,
+        0
+      ],
+      "Su": [
+        0,
+        0
+      ],
+      "R": [
+        0,
+        0
+      ],
+      "D": [
+        0,
+        0
+      ]
+    }
+  },
+  "extra_drop": {
+    "Su-S": [
+      -0.2083,
+      -8.75,
+      7.7083
+    ],
+    "Su-Sg": [
+      11.0417,
+      2.7083,
+      22.9167
+    ],
+    "Su-C": [
+      1.25,
+      -4.7917,
+      8.75
+    ],
+    "D-R": [
+      1.6667,
+      -0.625,
+      3.9635
+    ]
+  }
+}

@@ -1,0 +1,993 @@
+{
+  "metrics": {
+    "F": {
+      "pct": 12.5,
+      "correct": 30,
+      "n": 240,
+      "topic_avg": 13.125,
+      "per_topic": {
+        "Biology": 41.6667,
+        "Classification": 0.0,
+        "Electricity": 9.375,
+        "Forces": 8.3333,
+        "Measurement": 6.25
+      },
+      "per_variant": [
+        12.5
+      ],
+      "by3": 9.58333,
+      "by6": 10.83333,
+      "by12": 11.66667,
+      "steps": 4.12083,
+      "first_bad": 34.58333,
+      "move": 41.25,
+      "raw": -58.78333,
+      "decoded": 20.55
+    },
+    "A": {
+      "pct": 13.3333,
+      "correct": 32,
+      "n": 240,
+      "topic_avg": 13.9583,
+      "per_topic": {
+        "Biology": 45.8333,
+        "Classification": 0.0,
+        "Electricity": 9.375,
+        "Forces": 8.3333,
+        "Measurement": 6.25
+      },
+      "per_variant": [
+        13.3333
+      ],
+      "by3": 10.41667,
+      "by6": 11.66667,
+      "by12": 12.5,
+      "steps": 4.17083,
+      "first_bad": 34.16667,
+      "move": 41.25,
+      "raw": -56.03333,
+      "decoded": 20.725
+    },
+    "C": {
+      "pct": 20.8333,
+      "correct": 50,
+      "n": 240,
+      "topic_avg": 21.3542,
+      "per_topic": {
+        "Biology": 58.3333,
+        "Classification": 4.6875,
+        "Electricity": 12.5,
+        "Forces": 22.9167,
+        "Measurement": 8.3333
+      },
+      "per_variant": [
+        20.8333
+      ],
+      "by3": 11.66667,
+      "by6": 15.83333,
+      "by12": 18.33333,
+      "steps": 7.59583,
+      "first_bad": 11.25,
+      "move": 72.91667,
+      "raw": -18.33333,
+      "decoded": 39.4875
+    },
+    "X": {
+      "pct": 18.75,
+      "correct": 45,
+      "n": 240,
+      "topic_avg": 19.375,
+      "per_topic": {
+        "Biology": 56.25,
+        "Classification": 3.125,
+        "Electricity": 12.5,
+        "Forces": 18.75,
+        "Measurement": 6.25
+      },
+      "per_variant": [
+        18.75
+      ],
+      "by3": 13.33333,
+      "by6": 14.58333,
+      "by12": 15.83333,
+      "steps": 7.69167,
+      "first_bad": 12.5,
+      "move": 72.5,
+      "raw": -21.5875,
+      "decoded": 40.0
+    },
+    "Y": {
+      "pct": 17.9167,
+      "correct": 43,
+      "n": 240,
+      "topic_avg": 18.4375,
+      "per_topic": {
+        "Biology": 58.3333,
+        "Classification": 4.6875,
+        "Electricity": 12.5,
+        "Forces": 10.4167,
+        "Measurement": 6.25
+      },
+      "per_variant": [
+        17.9167
+      ],
+      "by3": 13.75,
+      "by6": 14.58333,
+      "by12": 16.25,
+      "steps": 5.32917,
+      "first_bad": 20.0,
+      "move": 63.33333,
+      "raw": -39.47083,
+      "decoded": 27.4833
+    },
+    "N": {
+      "pct": 14.5833,
+      "correct": 35,
+      "n": 240,
+      "topic_avg": 14.7917,
+      "per_topic": {
+        "Biology": 60.4167,
+        "Classification": 0.0,
+        "Electricity": 3.125,
+        "Forces": 8.3333,
+        "Measurement": 2.0833
+      },
+      "per_variant": [
+        14.5833
+      ],
+      "by3": 12.91667,
+      "by6": 14.16667,
+      "by12": 14.16667,
+      "steps": 5.6125,
+      "first_bad": 23.33333,
+      "move": 61.66667,
+      "raw": -40.68333,
+      "decoded": 27.6708
+    },
+    "E": {
+      "pct": 17.0833,
+      "correct": 41,
+      "n": 240,
+      "topic_avg": 17.8125,
+      "per_topic": {
+        "Biology": 58.3333,
+        "Classification": 1.5625,
+        "Electricity": 12.5,
+        "Forces": 10.4167,
+        "Measurement": 6.25
+      },
+      "per_variant": [
+        17.0833
+      ],
+      "by3": 13.75,
+      "by6": 14.58333,
+      "by12": 15.41667,
+      "steps": 4.89583,
+      "first_bad": 19.58333,
+      "move": 63.75,
+      "raw": -44.44167,
+      "decoded": 25.2583
+    },
+    "T": {
+      "pct": 16.25,
+      "correct": 39,
+      "n": 240,
+      "topic_avg": 16.7708,
+      "per_topic": {
+        "Biology": 58.3333,
+        "Classification": 1.5625,
+        "Electricity": 9.375,
+        "Forces": 8.3333,
+        "Measurement": 6.25
+      },
+      "per_variant": [
+        16.25
+      ],
+      "by3": 11.66667,
+      "by6": 14.16667,
+      "by12": 15.41667,
+      "steps": 4.675,
+      "first_bad": 34.16667,
+      "move": 41.66667,
+      "raw": -45.01667,
+      "decoded": 23.6042
+    },
+    "U": {
+      "pct": 15.2778,
+      "correct": 110,
+      "n": 720,
+      "topic_avg": 15.6597,
+      "per_topic": {
+        "Biology": 57.6389,
+        "Classification": 1.5625,
+        "Electricity": 7.2917,
+        "Forces": 8.3333,
+        "Measurement": 3.4722
+      },
+      "per_variant": [
+        17.9167,
+        14.5833,
+        13.3333
+      ],
+      "by3": 12.77778,
+      "by6": 13.75,
+      "by12": 14.30556,
+      "steps": 5.07222,
+      "first_bad": 25.97222,
+      "move": 55.27778,
+      "raw": -44.94444,
+      "decoded": 25.5056
+    },
+    "W": {
+      "pct": 17.6042,
+      "correct": 169,
+      "n": 960,
+      "topic_avg": 18.0729,
+      "per_topic": {
+        "Biology": 57.8125,
+        "Classification": 3.9062,
+        "Electricity": 10.9375,
+        "Forces": 11.4583,
+        "Measurement": 6.25
+      },
+      "per_variant": [
+        18.3333,
+        17.0833,
+        17.5,
+        17.5
+      ],
+      "by3": 13.54167,
+      "by6": 14.58333,
+      "by12": 16.14583,
+      "steps": 5.27708,
+      "first_bad": 21.66667,
+      "move": 61.45833,
+      "raw": -40.49063,
+      "decoded": 27.0896
+    }
+  },
+  "pairs": {
+    "Y-F": {
+      "macro_ci": [
+        5.4167,
+        2.0833,
+        9.5833
+      ],
+      "by_topic": {
+        "Biology": 16.6667,
+        "Classification": 4.6875,
+        "Electricity": 3.125,
+        "Forces": 2.0833,
+        "Measurement": 0.0
+      },
+      "topic_mean_ci": [
+        5.3125,
+        1.3542,
+        11.0417
+      ],
+      "improved": 13,
+      "lost": 0,
+      "n": 240,
+      "more": 7,
+      "less": 0
+    },
+    "Y-A": {
+      "macro_ci": [
+        4.5833,
+        1.6667,
+        8.3333
+      ],
+      "by_topic": {
+        "Biology": 12.5,
+        "Classification": 4.6875,
+        "Electricity": 3.125,
+        "Forces": 2.0833,
+        "Measurement": 0.0
+      },
+      "topic_mean_ci": [
+        4.4792,
+        1.3542,
+        8.5417
+      ],
+      "improved": 11,
+      "lost": 0,
+      "n": 240,
+      "more": 7,
+      "less": 0
+    },
+    "Y-X": {
+      "macro_ci": [
+        -0.8333,
+        -4.1667,
+        1.6667
+      ],
+      "by_topic": {
+        "Biology": 2.0833,
+        "Classification": 1.5625,
+        "Electricity": 0.0,
+        "Forces": -8.3333,
+        "Measurement": 0.0
+      },
+      "topic_mean_ci": [
+        -0.9375,
+        -4.6875,
+        1.4583
+      ],
+      "improved": 3,
+      "lost": 5,
+      "n": 240,
+      "more": 2,
+      "less": 2
+    },
+    "Y-N": {
+      "macro_ci": [
+        3.3333,
+        0.8333,
+        6.25
+      ],
+      "by_topic": {
+        "Biology": -2.0833,
+        "Classification": 4.6875,
+        "Electricity": 9.375,
+        "Forces": 2.0833,
+        "Measurement": 4.1667
+      },
+      "topic_mean_ci": [
+        3.6458,
+        0.4167,
+        6.875
+      ],
+      "improved": 9,
+      "lost": 1,
+      "n": 240,
+      "more": 6,
+      "less": 1
+    },
+    "Y-U": {
+      "macro_ci": [
+        2.6389,
+        0.9722,
+        4.3056
+      ],
+      "by_topic": {
+        "Biology": 0.6944,
+        "Classification": 3.125,
+        "Electricity": 5.2083,
+        "Forces": 2.0833,
+        "Measurement": 2.7778
+      },
+      "topic_mean_ci": [
+        2.7778,
+        1.5972,
+        4.0972
+      ],
+      "improved": 21,
+      "lost": 2,
+      "n": 720,
+      "more": 7,
+      "less": 1
+    },
+    "C-F": {
+      "macro_ci": [
+        8.3333,
+        3.75,
+        13.75
+      ],
+      "by_topic": {
+        "Biology": 16.6667,
+        "Classification": 4.6875,
+        "Electricity": 3.125,
+        "Forces": 14.5833,
+        "Measurement": 2.0833
+      },
+      "topic_mean_ci": [
+        8.2292,
+        3.0208,
+        13.5417
+      ],
+      "improved": 21,
+      "lost": 1,
+      "n": 240,
+      "more": 9,
+      "less": 0
+    },
+    "X-F": {
+      "macro_ci": [
+        6.25,
+        2.0833,
+        11.25
+      ],
+      "by_topic": {
+        "Biology": 14.5833,
+        "Classification": 3.125,
+        "Electricity": 3.125,
+        "Forces": 10.4167,
+        "Measurement": 0.0
+      },
+      "topic_mean_ci": [
+        6.25,
+        1.875,
+        11.25
+      ],
+      "improved": 16,
+      "lost": 1,
+      "n": 240,
+      "more": 7,
+      "less": 0
+    },
+    "W-Y": {
+      "macro_ci": [
+        -0.3125,
+        -1.0417,
+        0.3125
+      ],
+      "by_topic": {
+        "Biology": -0.5208,
+        "Classification": -0.7812,
+        "Electricity": -1.5625,
+        "Forces": 1.0417,
+        "Measurement": 0.0
+      },
+      "topic_mean_ci": [
+        -0.3646,
+        -1.0937,
+        0.4688
+      ],
+      "improved": 4,
+      "lost": 7,
+      "n": 960,
+      "more": 2,
+      "less": 3
+    },
+    "W-N": {
+      "macro_ci": [
+        3.0208,
+        0.4167,
+        5.625
+      ],
+      "by_topic": {
+        "Biology": -2.6042,
+        "Classification": 3.9062,
+        "Electricity": 7.8125,
+        "Forces": 3.125,
+        "Measurement": 4.1667
+      },
+      "topic_mean_ci": [
+        3.2812,
+        0.0521,
+        6.0937
+      ],
+      "improved": 34,
+      "lost": 5,
+      "n": 960,
+      "more": 7,
+      "less": 1
+    },
+    "E-F": {
+      "macro_ci": [
+        4.5833,
+        1.25,
+        8.3333
+      ],
+      "by_topic": {
+        "Biology": 16.6667,
+        "Classification": 1.5625,
+        "Electricity": 3.125,
+        "Forces": 2.0833,
+        "Measurement": 0.0
+      },
+      "topic_mean_ci": [
+        4.6875,
+        0.9375,
+        10.7292
+      ],
+      "improved": 11,
+      "lost": 0,
+      "n": 240,
+      "more": 6,
+      "less": 0
+    },
+    "T-F": {
+      "macro_ci": [
+        3.75,
+        0.8333,
+        7.5
+      ],
+      "by_topic": {
+        "Biology": 16.6667,
+        "Classification": 1.5625,
+        "Electricity": 0.0,
+        "Forces": 0.0,
+        "Measurement": 0.0
+      },
+      "topic_mean_ci": [
+        3.6458,
+        0.0,
+        10.3125
+      ],
+      "improved": 9,
+      "lost": 0,
+      "n": 240,
+      "more": 4,
+      "less": 0
+    },
+    "Y-E": {
+      "macro_ci": [
+        0.8333,
+        -0.8333,
+        2.5
+      ],
+      "by_topic": {
+        "Biology": 0.0,
+        "Classification": 3.125,
+        "Electricity": 0.0,
+        "Forces": 0.0,
+        "Measurement": 0.0
+      },
+      "topic_mean_ci": [
+        0.625,
+        0.0,
+        1.875
+      ],
+      "improved": 3,
+      "lost": 1,
+      "n": 240,
+      "more": 3,
+      "less": 1
+    },
+    "Y-T": {
+      "macro_ci": [
+        1.6667,
+        0.0,
+        3.3333
+      ],
+      "by_topic": {
+        "Biology": 0.0,
+        "Classification": 3.125,
+        "Electricity": 3.125,
+        "Forces": 2.0833,
+        "Measurement": 0.0
+      },
+      "topic_mean_ci": [
+        1.6667,
+        0.4167,
+        2.9167
+      ],
+      "improved": 5,
+      "lost": 1,
+      "n": 240,
+      "more": 5,
+      "less": 1
+    },
+    "A-F": {
+      "macro_ci": [
+        0.8333,
+        0.0,
+        2.5
+      ],
+      "by_topic": {
+        "Biology": 4.1667,
+        "Classification": 0.0,
+        "Electricity": 0.0,
+        "Forces": 0.0,
+        "Measurement": 0.0
+      },
+      "topic_mean_ci": [
+        0.8333,
+        0.0,
+        2.5
+      ],
+      "improved": 2,
+      "lost": 0,
+      "n": 240,
+      "more": 1,
+      "less": 0
+    }
+  },
+  "by_task": {
+    "test-conductivity": {
+      "topic": "Electricity",
+      "correct": {
+        "W0": 1,
+        "U0": 1,
+        "W1": 1,
+        "U2": 0,
+        "N": 0,
+        "E": 1,
+        "A": 1,
+        "F": 1,
+        "Y": 1,
+        "X": 1,
+        "T": 1,
+        "C": 1,
+        "U1": 0,
+        "W3": 1,
+        "W2": 1
+      }
+    },
+    "inclined-plane-friction-unnamed-surfaces": {
+      "topic": "Forces",
+      "correct": {
+        "W1": 2,
+        "C": 6,
+        "W2": 2,
+        "W3": 2,
+        "U1": 1,
+        "F": 1,
+        "E": 2,
+        "A": 1,
+        "Y": 2,
+        "T": 1,
+        "W0": 3,
+        "X": 5,
+        "U2": 1,
+        "N": 1,
+        "U0": 1
+      }
+    },
+    "lifespan-shortest-lived": {
+      "topic": "Biology",
+      "correct": {
+        "Y": 13,
+        "N": 13,
+        "C": 13,
+        "W0": 13,
+        "U0": 13,
+        "A": 9,
+        "U1": 12,
+        "E": 13,
+        "U2": 12,
+        "W1": 13,
+        "W2": 13,
+        "F": 9,
+        "T": 12,
+        "W3": 13,
+        "X": 13
+      }
+    },
+    "lifespan-longest-lived-then-shortest-lived": {
+      "topic": "Biology",
+      "correct": {
+        "W0": 5,
+        "Y": 4,
+        "A": 3,
+        "N": 5,
+        "X": 3,
+        "C": 4,
+        "W1": 2,
+        "E": 5,
+        "U0": 5,
+        "T": 5,
+        "W3": 4,
+        "F": 3,
+        "W2": 4,
+        "U1": 4,
+        "U2": 4
+      }
+    },
+    "find-plant": {
+      "topic": "Classification",
+      "correct": {
+        "U2": 0,
+        "W1": 1,
+        "W2": 1,
+        "T": 0,
+        "Y": 1,
+        "U1": 0,
+        "W0": 1,
+        "X": 1,
+        "C": 1,
+        "N": 0,
+        "F": 0,
+        "A": 0,
+        "E": 0,
+        "U0": 1,
+        "W3": 1
+      }
+    },
+    "find-living-thing": {
+      "topic": "Classification",
+      "correct": {
+        "W1": 0,
+        "W0": 0,
+        "N": 0,
+        "A": 0,
+        "Y": 0,
+        "X": 0,
+        "U2": 0,
+        "U1": 0,
+        "C": 0,
+        "F": 0,
+        "U0": 0,
+        "E": 0,
+        "W2": 0,
+        "W3": 0,
+        "T": 0
+      }
+    },
+    "test-conductivity-of-unknown-substances": {
+      "topic": "Electricity",
+      "correct": {
+        "X": 3,
+        "A": 2,
+        "U1": 3,
+        "W1": 3,
+        "F": 2,
+        "W0": 2,
+        "E": 3,
+        "N": 1,
+        "Y": 3,
+        "W3": 3,
+        "C": 3,
+        "T": 2,
+        "W2": 2,
+        "U2": 0,
+        "U0": 3
+      }
+    },
+    "inclined-plane-friction-named-surfaces": {
+      "topic": "Forces",
+      "correct": {
+        "Y": 2,
+        "T": 2,
+        "W3": 2,
+        "U2": 2,
+        "W0": 2,
+        "N": 2,
+        "F": 2,
+        "U0": 2,
+        "X": 3,
+        "W1": 2,
+        "W2": 2,
+        "A": 2,
+        "U1": 2,
+        "E": 2,
+        "C": 4
+      }
+    },
+    "measure-melting-point-unknown-substance": {
+      "topic": "Measurement",
+      "correct": {
+        "X": 0,
+        "W1": 0,
+        "U0": 0,
+        "W3": 0,
+        "W2": 0,
+        "E": 0,
+        "T": 0,
+        "F": 0,
+        "U1": 0,
+        "N": 0,
+        "U2": 0,
+        "Y": 0,
+        "W0": 0,
+        "A": 0,
+        "C": 0
+      }
+    },
+    "find-non-living-thing": {
+      "topic": "Classification",
+      "correct": {
+        "E": 1,
+        "Y": 2,
+        "W2": 2,
+        "N": 0,
+        "U1": 0,
+        "U0": 2,
+        "X": 1,
+        "F": 0,
+        "W0": 1,
+        "T": 1,
+        "C": 2,
+        "W1": 2,
+        "A": 0,
+        "U2": 0,
+        "W3": 1
+      }
+    },
+    "find-animal": {
+      "topic": "Classification",
+      "correct": {
+        "E": 0,
+        "W0": 0,
+        "U0": 0,
+        "W3": 0,
+        "X": 0,
+        "U1": 0,
+        "N": 0,
+        "F": 0,
+        "A": 0,
+        "Y": 0,
+        "W1": 0,
+        "C": 0,
+        "U2": 0,
+        "T": 0,
+        "W2": 0
+      }
+    },
+    "use-thermometer": {
+      "topic": "Measurement",
+      "correct": {
+        "X": 0,
+        "N": 0,
+        "T": 0,
+        "A": 0,
+        "U2": 0,
+        "W1": 0,
+        "U0": 0,
+        "W0": 0,
+        "W3": 0,
+        "F": 0,
+        "C": 0,
+        "W2": 0,
+        "U1": 0,
+        "Y": 0,
+        "E": 0
+      }
+    },
+    "lifespan-longest-lived": {
+      "topic": "Biology",
+      "correct": {
+        "U0": 11,
+        "N": 11,
+        "W3": 11,
+        "W1": 11,
+        "W0": 11,
+        "U1": 11,
+        "F": 8,
+        "W2": 11,
+        "A": 10,
+        "E": 10,
+        "U2": 11,
+        "C": 11,
+        "Y": 11,
+        "T": 11,
+        "X": 11
+      }
+    },
+    "inclined-plane-determine-angle": {
+      "topic": "Forces",
+      "correct": {
+        "T": 1,
+        "Y": 1,
+        "X": 1,
+        "F": 1,
+        "W1": 1,
+        "W0": 2,
+        "C": 1,
+        "W2": 1,
+        "W3": 1,
+        "U0": 1,
+        "E": 1,
+        "A": 1,
+        "U1": 1,
+        "U2": 1,
+        "N": 1
+      }
+    },
+    "measure-melting-point-known-substance": {
+      "topic": "Measurement",
+      "correct": {
+        "W1": 3,
+        "W0": 3,
+        "Y": 3,
+        "N": 1,
+        "X": 3,
+        "C": 4,
+        "U2": 1,
+        "W2": 3,
+        "U1": 1,
+        "W3": 3,
+        "T": 3,
+        "E": 3,
+        "U0": 3,
+        "F": 3,
+        "A": 3
+      }
+    }
+  },
+  "source": {
+    "Biology": {
+      "sources": 20,
+      "targets": 3,
+      "points": 123,
+      "moved": [
+        103,
+        100,
+        96
+      ]
+    },
+    "Classification": {
+      "sources": 19,
+      "targets": 4,
+      "points": 110,
+      "moved": [
+        86,
+        85,
+        87
+      ]
+    },
+    "Electricity": {
+      "sources": 19,
+      "targets": 2,
+      "points": 115,
+      "moved": [
+        93,
+        92,
+        97
+      ]
+    },
+    "Forces": {
+      "sources": 20,
+      "targets": 3,
+      "points": 106,
+      "moved": [
+        88,
+        84,
+        86
+      ]
+    },
+    "Measurement": {
+      "sources": 20,
+      "targets": 3,
+      "points": 112,
+      "moved": [
+        93,
+        93,
+        93
+      ]
+    }
+  },
+  "costs": {
+    "W": {
+      "calls": 5066,
+      "prefill": 4006280,
+      "decoded": 26006
+    },
+    "Y": {
+      "calls": 1279,
+      "prefill": 1017779,
+      "decoded": 6596
+    },
+    "U": {
+      "calls": 3652,
+      "prefill": 2874438,
+      "decoded": 18364
+    },
+    "X": {
+      "calls": 1846,
+      "prefill": 1442473,
+      "decoded": 9600
+    },
+    "C": {
+      "calls": 1823,
+      "prefill": 1421463,
+      "decoded": 9477
+    },
+    "E": {
+      "calls": 1175,
+      "prefill": 929356,
+      "decoded": 6062
+    },
+    "N": {
+      "calls": 1347,
+      "prefill": 1068107,
+      "decoded": 6641
+    },
+    "T": {
+      "calls": 1122,
+      "prefill": 879324,
+      "decoded": 5665
+    },
+    "A": {
+      "calls": 1001,
+      "prefill": 769409,
+      "decoded": 4974
+    },
+    "F": {
+      "calls": 989,
+      "prefill": 761455,
+      "decoded": 4932
+    }
+  }
+}

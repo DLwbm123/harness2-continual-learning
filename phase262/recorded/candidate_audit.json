@@ -1,0 +1,78 @@
+[
+  {
+    "all": {
+      "count": 294,
+      "first": 260,
+      "types": 20,
+      "from_focus": 196,
+      "to_task": 8,
+      "to_reset": 0,
+      "to_move": 110,
+      "to_pick": 26,
+      "blank": 6,
+      "pairs": 72
+    },
+    "random": {
+      "count": 85,
+      "first": 78,
+      "types": 17,
+      "from_focus": 59,
+      "to_task": 3,
+      "to_reset": 0,
+      "to_move": 38,
+      "to_pick": 8,
+      "blank": 2,
+      "pairs": 30
+    },
+    "effect": {
+      "count": 85,
+      "first": 81,
+      "types": 17,
+      "from_focus": 54,
+      "to_task": 0,
+      "to_reset": 0,
+      "to_move": 42,
+      "to_pick": 19,
+      "blank": 0,
+      "pairs": 20
+    }
+  },
+  {
+    "all": {
+      "count": 286,
+      "first": 257,
+      "types": 20,
+      "from_focus": 179,
+      "to_task": 0,
+      "to_reset": 0,
+      "to_move": 107,
+      "to_pick": 31,
+      "blank": 5,
+      "pairs": 65
+    },
+    "random": {
+      "count": 89,
+      "first": 85,
+      "types": 13,
+      "from_focus": 61,
+      "to_task": 0,
+      "to_reset": 0,
+      "to_move": 35,
+      "to_pick": 18,
+      "blank": 1,
+      "pairs": 25
+    },
+    "effect": {
+      "count": 89,
+      "first": 87,
+      "types": 13,
+      "from_focus": 59,
+      "to_task": 0,
+      "to_reset": 0,
+      "to_move": 47,
+      "to_pick": 26,
+      "blank": 0,
+      "pairs": 14
+    }
+  }
+]

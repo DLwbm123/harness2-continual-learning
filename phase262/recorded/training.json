@@ -1,0 +1,211 @@
+{
+  "265_plain": {
+    "changed_state": 10,
+    "completed": 4,
+    "first_negative": 23,
+    "gain_vs_direct": 0,
+    "loss_vs_direct": 0,
+    "mean_clipped": 11.6087,
+    "mean_raw": -71.0,
+    "n": 46,
+    "negative": 38,
+    "pct": 8.6957,
+    "steps": 174
+  },
+  "265_review": {
+    "changed_state": 11,
+    "completed": 5,
+    "first_negative": 20,
+    "gain_vs_direct": 2,
+    "loss_vs_direct": 1,
+    "mean_clipped": 12.3261,
+    "mean_raw": -70.2826,
+    "n": 46,
+    "negative": 38,
+    "pct": 10.8696,
+    "steps": 141
+  },
+  "266_plain": {
+    "changed_state": 9,
+    "completed": 4,
+    "first_negative": 26,
+    "gain_vs_direct": 1,
+    "loss_vs_direct": 1,
+    "mean_clipped": 14.5652,
+    "mean_raw": -59.3478,
+    "n": 46,
+    "negative": 34,
+    "pct": 8.6957,
+    "steps": 207
+  },
+  "266_review": {
+    "changed_state": 9,
+    "completed": 4,
+    "first_negative": 25,
+    "gain_vs_direct": 1,
+    "loss_vs_direct": 1,
+    "mean_clipped": 14.5652,
+    "mean_raw": -57.1739,
+    "n": 46,
+    "negative": 33,
+    "pct": 8.6957,
+    "steps": 230
+  },
+  "267_plan": {
+    "changed_state": 43,
+    "completed": 7,
+    "first_negative": 9,
+    "gain_vs_direct": 4,
+    "loss_vs_direct": 1,
+    "mean_clipped": 26.087,
+    "mean_raw": -34.7826,
+    "n": 46,
+    "negative": 28,
+    "pct": 15.2174,
+    "steps": 328
+  },
+  "268": {
+    "changed": 9,
+    "fixed": 2,
+    "initial_ok": 127,
+    "n": 132,
+    "recovered": 2,
+    "revised_ok": 129
+  },
+  "269": {
+    "injection_check": 2.0,
+    "matched": {
+      "leave_out": {
+        "B": 8,
+        "C": 22,
+        "R": 4,
+        "pairs": 64
+      },
+      "pooled": {
+        "B": 9,
+        "C": 43,
+        "R": 4,
+        "pairs": 64
+      }
+    },
+    "stream": [
+      {
+        "D_end": 5,
+        "D_immediate": 6,
+        "D_norm": 14.8454,
+        "D_pre": 3,
+        "R_end": 4,
+        "R_immediate": 5,
+        "R_norm": 13.5695,
+        "R_pre": 3,
+        "S_end": 5,
+        "S_immediate": 6,
+        "S_norm": 12.9334,
+        "S_pre": 2,
+        "edits": 64,
+        "gap_median": 9.375,
+        "gap_over_cap": 45,
+        "harmful": 18,
+        "helpful": 30,
+        "new": 10,
+        "relative_matrix_change": 0.22502,
+        "rows": 136
+      },
+      {
+        "D_end": 4,
+        "D_immediate": 5,
+        "D_norm": 13.8247,
+        "D_pre": 3,
+        "R_end": 4,
+        "R_immediate": 5,
+        "R_norm": 13.5695,
+        "R_pre": 3,
+        "S_end": 4,
+        "S_immediate": 5,
+        "S_norm": 12.4264,
+        "S_pre": 3,
+        "edits": 64,
+        "gap_median": 9.375,
+        "gap_over_cap": 45,
+        "harmful": 29,
+        "helpful": 28,
+        "new": 8,
+        "relative_matrix_change": 0.20144,
+        "rows": 136
+      }
+    ],
+    "totals": {
+      "edits": 64,
+      "labels": 109,
+      "points": 136
+    }
+  },
+  "270": {
+    "injection_check": 2.0,
+    "matched": {
+      "leave_out": {
+        "B": 4,
+        "C": 9,
+        "R": 5,
+        "pairs": 37
+      },
+      "pooled": {
+        "B": 16,
+        "C": 34,
+        "R": 17,
+        "pairs": 37
+      }
+    },
+    "stream": [
+      {
+        "D_end": 16,
+        "D_immediate": 18,
+        "D_norm": 6.2868,
+        "D_pre": 3,
+        "R_end": 17,
+        "R_immediate": 17,
+        "R_norm": 6.3031,
+        "R_pre": 3,
+        "S_end": 16,
+        "S_immediate": 19,
+        "S_norm": 6.0273,
+        "S_pre": 3,
+        "edits": 37,
+        "gap_median": 1.0,
+        "gap_over_cap": 5,
+        "harmful": 15,
+        "helpful": 10,
+        "new": 41,
+        "relative_matrix_change": 0.15915,
+        "rows": 417
+      },
+      {
+        "D_end": 16,
+        "D_immediate": 18,
+        "D_norm": 5.865,
+        "D_pre": 4,
+        "R_end": 17,
+        "R_immediate": 17,
+        "R_norm": 6.3031,
+        "R_pre": 4,
+        "S_end": 16,
+        "S_immediate": 19,
+        "S_norm": 5.8625,
+        "S_pre": 3,
+        "edits": 37,
+        "gap_median": 1.0,
+        "gap_over_cap": 5,
+        "harmful": 19,
+        "helpful": 8,
+        "new": 38,
+        "relative_matrix_change": 0.12378,
+        "rows": 417
+      }
+    ],
+    "totals": {
+      "edits": 37,
+      "labels": 129,
+      "points": 417
+    }
+  }
+}

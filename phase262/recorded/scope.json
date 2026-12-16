@@ -1,0 +1,362 @@
+{
+  "coverage": {
+    "Biology": {
+      "types": 3,
+      "cases": 30
+    },
+    "Chemistry": {
+      "types": 2,
+      "cases": 12
+    },
+    "Classification": {
+      "types": 4,
+      "cases": 40
+    },
+    "Electricity": {
+      "types": 4,
+      "cases": 24
+    },
+    "Forces": {
+      "types": 3,
+      "cases": 30
+    },
+    "Matter": {
+      "types": 4,
+      "cases": 16
+    },
+    "Measurement": {
+      "types": 3,
+      "cases": 30
+    }
+  },
+  "rates": {
+    "Biology": {
+      "F": 36.66667,
+      "J": 36.66667,
+      "B": 43.33333,
+      "N": 43.33333,
+      "C": 50.0,
+      "V": 50.0,
+      "X": 50.0,
+      "Z": 43.33333,
+      "H": 60.0,
+      "P": 56.66667
+    },
+    "Chemistry": {
+      "F": 0.0,
+      "J": 0.0,
+      "B": 0.0,
+      "N": 0.0,
+      "C": 0.0,
+      "V": 0.0,
+      "X": 0.0,
+      "Z": 0.0,
+      "H": 0.0,
+      "P": 0.0
+    },
+    "Classification": {
+      "F": 0.0,
+      "J": 0.0,
+      "B": 0.0,
+      "N": 0.0,
+      "C": 7.5,
+      "V": 1.875,
+      "X": 2.5,
+      "Z": 0.0,
+      "H": 0.0,
+      "P": 0.0
+    },
+    "Electricity": {
+      "F": 0.0,
+      "J": 2.5,
+      "B": 5.0,
+      "N": 5.0,
+      "C": 10.0,
+      "V": 7.5,
+      "X": 10.0,
+      "Z": 5.0,
+      "H": 0.0,
+      "P": 5.0
+    },
+    "Forces": {
+      "F": 3.33333,
+      "J": 6.66667,
+      "B": 10.0,
+      "N": 10.0,
+      "C": 6.66667,
+      "V": 20.83333,
+      "X": 20.0,
+      "Z": 10.0,
+      "H": 36.66667,
+      "P": 36.66667
+    },
+    "Matter": {
+      "F": 0.0,
+      "J": 0.0,
+      "B": 0.0,
+      "N": 0.0,
+      "C": 0.0,
+      "V": 0.0,
+      "X": 0.0,
+      "Z": 0.0,
+      "H": 0.0,
+      "P": 0.0
+    },
+    "Measurement": {
+      "F": 10.0,
+      "J": 13.33333,
+      "B": 13.33333,
+      "N": 10.0,
+      "C": 10.0,
+      "V": 10.0,
+      "X": 10.0,
+      "Z": 10.0,
+      "H": 3.33333,
+      "P": 3.33333
+    }
+  },
+  "pairs": {
+    "C-F": {
+      "per_topic": {
+        "Biology": 13.33333,
+        "Chemistry": 0.0,
+        "Classification": 7.5,
+        "Electricity": 10.0,
+        "Forces": 3.33333,
+        "Matter": 0.0,
+        "Measurement": 0.0
+      },
+      "without_topic": {
+        "Biology": 4.0,
+        "Chemistry": 5.71429,
+        "Classification": 4.73684,
+        "Electricity": 4.21053,
+        "Forces": 5.5,
+        "Matter": 6.31579,
+        "Measurement": 6.0
+      },
+      "mean_across_topics": 4.88095
+    },
+    "V-F": {
+      "per_topic": {
+        "Biology": 13.33333,
+        "Chemistry": 0.0,
+        "Classification": 1.875,
+        "Electricity": 7.5,
+        "Forces": 17.5,
+        "Matter": 0.0,
+        "Measurement": 0.0
+      },
+      "without_topic": {
+        "Biology": 4.5,
+        "Chemistry": 6.19048,
+        "Classification": 6.44737,
+        "Electricity": 5.26316,
+        "Forces": 3.875,
+        "Matter": 6.84211,
+        "Measurement": 6.5
+      },
+      "mean_across_topics": 5.74405
+    },
+    "V-C": {
+      "per_topic": {
+        "Biology": 0.0,
+        "Chemistry": 0.0,
+        "Classification": -5.625,
+        "Electricity": -2.5,
+        "Forces": 14.16667,
+        "Matter": 0.0,
+        "Measurement": 0.0
+      },
+      "without_topic": {
+        "Biology": 0.5,
+        "Chemistry": 0.47619,
+        "Classification": 1.71053,
+        "Electricity": 1.05263,
+        "Forces": -1.625,
+        "Matter": 0.52632,
+        "Measurement": 0.5
+      },
+      "mean_across_topics": 0.8631
+    },
+    "X-F": {
+      "per_topic": {
+        "Biology": 13.33333,
+        "Chemistry": 0.0,
+        "Classification": 2.5,
+        "Electricity": 10.0,
+        "Forces": 16.66667,
+        "Matter": 0.0,
+        "Measurement": 0.0
+      },
+      "without_topic": {
+        "Biology": 5.0,
+        "Chemistry": 6.66667,
+        "Classification": 6.84211,
+        "Electricity": 5.26316,
+        "Forces": 4.5,
+        "Matter": 7.36842,
+        "Measurement": 7.0
+      },
+      "mean_across_topics": 6.07143
+    },
+    "X-Z": {
+      "per_topic": {
+        "Biology": 6.66667,
+        "Chemistry": 0.0,
+        "Classification": 2.5,
+        "Electricity": 5.0,
+        "Forces": 10.0,
+        "Matter": 0.0,
+        "Measurement": 0.0
+      },
+      "without_topic": {
+        "Biology": 3.0,
+        "Chemistry": 3.80952,
+        "Classification": 3.68421,
+        "Electricity": 3.15789,
+        "Forces": 2.5,
+        "Matter": 4.21053,
+        "Measurement": 4.0
+      },
+      "mean_across_topics": 3.45238
+    }
+  },
+  "changes": {
+    "C": {
+      "base_to_start": {
+        "n": 728,
+        "before": 60,
+        "after": 101,
+        "lost": 1,
+        "gained": 42,
+        "preserved": 59
+      },
+      "first": {
+        "n": 728,
+        "before": 101,
+        "after": 100,
+        "lost": 10,
+        "gained": 9,
+        "preserved": 91
+      },
+      "second": {
+        "n": 728,
+        "before": 100,
+        "after": 105,
+        "lost": 4,
+        "gained": 9,
+        "preserved": 96
+      },
+      "both": {
+        "n": 728,
+        "before": 101,
+        "after": 105,
+        "lost": 7,
+        "gained": 11,
+        "preserved": 94
+      },
+      "old": {
+        "n": 716,
+        "before": 105,
+        "after": 108,
+        "lost": 12,
+        "gained": 15,
+        "preserved": 93
+      },
+      "last": {
+        "n": 12,
+        "before": 0,
+        "after": 0,
+        "lost": 0,
+        "gained": 0,
+        "preserved": 0
+      }
+    },
+    "V": {
+      "base_to_start": {
+        "n": 728,
+        "before": 60,
+        "after": 92,
+        "lost": 0,
+        "gained": 32,
+        "preserved": 60
+      },
+      "first": {
+        "n": 728,
+        "before": 92,
+        "after": 102,
+        "lost": 4,
+        "gained": 14,
+        "preserved": 88
+      },
+      "second": {
+        "n": 728,
+        "before": 102,
+        "after": 100,
+        "lost": 9,
+        "gained": 7,
+        "preserved": 93
+      },
+      "both": {
+        "n": 728,
+        "before": 92,
+        "after": 100,
+        "lost": 8,
+        "gained": 16,
+        "preserved": 84
+      },
+      "old": {
+        "n": 716,
+        "before": 100,
+        "after": 112,
+        "lost": 7,
+        "gained": 19,
+        "preserved": 93
+      },
+      "last": {
+        "n": 12,
+        "before": 0,
+        "after": 0,
+        "lost": 0,
+        "gained": 0,
+        "preserved": 0
+      }
+    },
+    "old_joint": {
+      "00": {
+        "n": 605,
+        "c_only": 9,
+        "v_only": 8,
+        "both": 5,
+        "neither": 583
+      },
+      "10": {
+        "n": 11,
+        "c_only": 2,
+        "v_only": 2,
+        "both": 4,
+        "neither": 3
+      },
+      "11": {
+        "n": 94,
+        "c_only": 1,
+        "v_only": 3,
+        "both": 86,
+        "neither": 4
+      },
+      "01": {
+        "n": 6,
+        "c_only": 1,
+        "v_only": 4,
+        "both": 0,
+        "neither": 1
+      }
+    },
+    "drop_v_minus_c": [
+      -1.02273,
+      -4.36817,
+      1.79775
+    ]
+  }
+}

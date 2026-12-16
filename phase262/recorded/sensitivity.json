@@ -1,0 +1,436 @@
+{
+  "Sg-F": {
+    "macro_ci": [
+      17.5,
+      8.3333,
+      27.7083
+    ],
+    "order_net": [
+      50,
+      34
+    ],
+    "positive_tasks": 11,
+    "negative_tasks": 1,
+    "per_topic_order_net": {
+      "Biology": [
+        6,
+        5
+      ],
+      "Classification": [
+        5,
+        2
+      ],
+      "Electricity": [
+        9,
+        5
+      ],
+      "Forces": [
+        28,
+        22
+      ],
+      "Measurement": [
+        2,
+        0
+      ]
+    },
+    "omitting_one_topic": {
+      "Biology": [
+        19.0104,
+        7.8125,
+        31.7708
+      ],
+      "Classification": [
+        21.875,
+        10.5114,
+        34.6591
+      ],
+      "Electricity": [
+        16.8269,
+        6.4904,
+        28.6058
+      ],
+      "Forces": [
+        8.8542,
+        3.8997,
+        14.0625
+      ],
+      "Measurement": [
+        21.3542,
+        11.1979,
+        33.0729
+      ]
+    }
+  },
+  "Sg-S": {
+    "macro_ci": [
+      5.625,
+      0.2083,
+      11.4583
+    ],
+    "order_net": [
+      3,
+      24
+    ],
+    "positive_tasks": 8,
+    "negative_tasks": 2,
+    "per_topic_order_net": {
+      "Biology": [
+        -2,
+        0
+      ],
+      "Classification": [
+        3,
+        1
+      ],
+      "Electricity": [
+        4,
+        4
+      ],
+      "Forces": [
+        0,
+        21
+      ],
+      "Measurement": [
+        -2,
+        -2
+      ]
+    },
+    "omitting_one_topic": {
+      "Biology": [
+        7.5521,
+        1.0417,
+        14.0625
+      ],
+      "Classification": [
+        6.5341,
+        -0.8523,
+        14.2116
+      ],
+      "Electricity": [
+        4.5673,
+        -1.2019,
+        10.8173
+      ],
+      "Forces": [
+        1.5625,
+        -3.125,
+        6.5104
+      ],
+      "Measurement": [
+        8.0729,
+        2.3438,
+        14.3229
+      ]
+    }
+  },
+  "Sg-R": {
+    "macro_ci": [
+      3.9583,
+      0.8333,
+      7.2917
+    ],
+    "order_net": [
+      8,
+      11
+    ],
+    "positive_tasks": 8,
+    "negative_tasks": 2,
+    "per_topic_order_net": {
+      "Biology": [
+        -1,
+        0
+      ],
+      "Classification": [
+        3,
+        1
+      ],
+      "Electricity": [
+        4,
+        4
+      ],
+      "Forces": [
+        3,
+        6
+      ],
+      "Measurement": [
+        -1,
+        0
+      ]
+    },
+    "omitting_one_topic": {
+      "Biology": [
+        5.2083,
+        1.8229,
+        8.8542
+      ],
+      "Classification": [
+        4.2614,
+        0.2841,
+        8.2386
+      ],
+      "Electricity": [
+        2.6442,
+        -0.2404,
+        5.7692
+      ],
+      "Forces": [
+        2.6042,
+        -0.5208,
+        5.9896
+      ],
+      "Measurement": [
+        5.2083,
+        1.8164,
+        8.8542
+      ]
+    }
+  },
+  "Sg-Rg": {
+    "macro_ci": [
+      2.5,
+      0.625,
+      4.7917
+    ],
+    "order_net": [
+      11,
+      1
+    ],
+    "positive_tasks": 7,
+    "negative_tasks": 1,
+    "per_topic_order_net": {
+      "Biology": [
+        1,
+        1
+      ],
+      "Classification": [
+        2,
+        -3
+      ],
+      "Electricity": [
+        5,
+        0
+      ],
+      "Forces": [
+        3,
+        2
+      ],
+      "Measurement": [
+        0,
+        1
+      ]
+    },
+    "omitting_one_topic": {
+      "Biology": [
+        2.6042,
+        0.2604,
+        5.4688
+      ],
+      "Classification": [
+        3.6932,
+        1.4205,
+        6.5341
+      ],
+      "Electricity": [
+        1.6827,
+        0.0,
+        3.8462
+      ],
+      "Forces": [
+        1.8229,
+        0.0,
+        4.1667
+      ],
+      "Measurement": [
+        2.8646,
+        0.5208,
+        5.7292
+      ]
+    }
+  },
+  "Sg-Dg": {
+    "macro_ci": [
+      0.625,
+      -1.6667,
+      3.125
+    ],
+    "order_net": [
+      10,
+      -7
+    ],
+    "positive_tasks": 4,
+    "negative_tasks": 4,
+    "per_topic_order_net": {
+      "Biology": [
+        1,
+        0
+      ],
+      "Classification": [
+        2,
+        -3
+      ],
+      "Electricity": [
+        4,
+        -1
+      ],
+      "Forces": [
+        2,
+        -2
+      ],
+      "Measurement": [
+        1,
+        -1
+      ]
+    },
+    "omitting_one_topic": {
+      "Biology": [
+        0.5208,
+        -2.0833,
+        3.3854
+      ],
+      "Classification": [
+        1.1364,
+        -1.9886,
+        4.2614
+      ],
+      "Electricity": [
+        0.0,
+        -2.1635,
+        2.4038
+      ],
+      "Forces": [
+        0.7812,
+        -1.3021,
+        3.125
+      ],
+      "Measurement": [
+        0.7812,
+        -1.5625,
+        3.3854
+      ]
+    }
+  },
+  "Sg-C": {
+    "macro_ci": [
+      7.9167,
+      1.875,
+      14.375
+    ],
+    "order_net": [
+      27,
+      11
+    ],
+    "positive_tasks": 9,
+    "negative_tasks": 3,
+    "per_topic_order_net": {
+      "Biology": [
+        0,
+        -1
+      ],
+      "Classification": [
+        3,
+        0
+      ],
+      "Electricity": [
+        7,
+        3
+      ],
+      "Forces": [
+        16,
+        10
+      ],
+      "Measurement": [
+        1,
+        -1
+      ]
+    },
+    "omitting_one_topic": {
+      "Biology": [
+        10.1562,
+        3.125,
+        17.4479
+      ],
+      "Classification": [
+        9.9432,
+        1.9886,
+        17.8977
+      ],
+      "Electricity": [
+        6.7308,
+        0.2404,
+        13.9423
+      ],
+      "Forces": [
+        3.125,
+        -1.3021,
+        7.8125
+      ],
+      "Measurement": [
+        9.8958,
+        3.3854,
+        16.9271
+      ]
+    }
+  },
+  "Su-Sg": {
+    "macro_ci": [
+      -13.75,
+      -22.0833,
+      -6.25
+    ],
+    "order_net": [
+      -31,
+      -35
+    ],
+    "positive_tasks": 2,
+    "negative_tasks": 11,
+    "per_topic_order_net": {
+      "Biology": [
+        2,
+        -16
+      ],
+      "Classification": [
+        -2,
+        -2
+      ],
+      "Electricity": [
+        -2,
+        -6
+      ],
+      "Forces": [
+        -29,
+        -8
+      ],
+      "Measurement": [
+        0,
+        -3
+      ]
+    },
+    "omitting_one_topic": {
+      "Biology": [
+        -13.5417,
+        -22.9167,
+        -5.2083
+      ],
+      "Classification": [
+        -17.6136,
+        -27.8409,
+        -7.9545
+      ],
+      "Electricity": [
+        -13.9423,
+        -23.7981,
+        -5.2885
+      ],
+      "Forces": [
+        -7.5521,
+        -14.3229,
+        -2.0833
+      ],
+      "Measurement": [
+        -16.4062,
+        -26.0417,
+        -7.5521
+      ]
+    }
+  }
+}

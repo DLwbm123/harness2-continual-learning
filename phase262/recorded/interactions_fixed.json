@@ -1,0 +1,275 @@
+{
+  "by_task": {
+    "boil": {
+      "blocked_extra": 8,
+      "steps": 4,
+      "prefix": 4,
+      "requests": 4,
+      "executed": 1,
+      "visible": 0,
+      "anchors": 3,
+      "edits": 1,
+      "effective": 0
+    },
+    "change-the-state-of-matter-of": {
+      "blocked_extra": 4,
+      "steps": 2,
+      "prefix": 2,
+      "requests": 2,
+      "executed": 0,
+      "visible": 0,
+      "anchors": 2
+    },
+    "chemistry-mix-paint-secondary-color": {
+      "blocked_extra": 60,
+      "steps": 34,
+      "prefix": 34,
+      "requests": 34,
+      "executed": 29,
+      "visible": 4,
+      "anchors": 11,
+      "edits": 28,
+      "effective": 4
+    },
+    "chemistry-mix-paint-tertiary-color": {
+      "blocked_extra": 32,
+      "steps": 20,
+      "prefix": 20,
+      "requests": 19,
+      "executed": 18,
+      "visible": 0,
+      "anchors": 5,
+      "edits": 18,
+      "effective": 0
+    },
+    "find-animal": {
+      "blocked_extra": 8,
+      "steps": 4,
+      "prefix": 4,
+      "requests": 4,
+      "executed": 1,
+      "visible": 0,
+      "anchors": 3,
+      "edits": 1,
+      "effective": 0
+    },
+    "find-living-thing": {
+      "blocked_extra": 20,
+      "steps": 10,
+      "prefix": 10,
+      "requests": 10,
+      "executed": 7,
+      "visible": 1,
+      "anchors": 3,
+      "edits": 7,
+      "effective": 1
+    },
+    "find-non-living-thing": {
+      "blocked_extra": 70,
+      "steps": 36,
+      "prefix": 36,
+      "requests": 36,
+      "executed": 33,
+      "visible": 18,
+      "anchors": 4,
+      "edits": 33,
+      "effective": 18
+    },
+    "find-plant": {
+      "blocked_extra": 32,
+      "steps": 16,
+      "prefix": 16,
+      "requests": 16,
+      "executed": 4,
+      "visible": 0,
+      "anchors": 13,
+      "edits": 4,
+      "effective": 0
+    },
+    "freeze": {
+      "blocked_extra": 4,
+      "steps": 2,
+      "prefix": 2,
+      "requests": 2,
+      "executed": 0,
+      "visible": 0,
+      "anchors": 2
+    },
+    "inclined-plane-determine-angle": {
+      "blocked_extra": 72,
+      "steps": 36,
+      "prefix": 36,
+      "requests": 36,
+      "executed": 26,
+      "visible": 13,
+      "anchors": 10,
+      "edits": 26,
+      "effective": 13
+    },
+    "inclined-plane-friction-named-surfaces": {
+      "blocked_extra": 34,
+      "steps": 17,
+      "prefix": 17,
+      "requests": 17,
+      "executed": 6,
+      "visible": 4,
+      "anchors": 12,
+      "edits": 6,
+      "effective": 4
+    },
+    "inclined-plane-friction-unnamed-surfaces": {
+      "blocked_extra": 72,
+      "steps": 36,
+      "prefix": 36,
+      "requests": 36,
+      "executed": 31,
+      "visible": 17,
+      "anchors": 5,
+      "edits": 31,
+      "effective": 17
+    },
+    "lifespan-longest-lived": {
+      "blocked_extra": 16,
+      "steps": 8,
+      "prefix": 8,
+      "requests": 8,
+      "executed": 4,
+      "visible": 0,
+      "anchors": 4,
+      "edits": 4,
+      "effective": 0
+    },
+    "lifespan-longest-lived-then-shortest-lived": {
+      "blocked_extra": 20,
+      "steps": 10,
+      "prefix": 10,
+      "requests": 10,
+      "executed": 4,
+      "visible": 2,
+      "anchors": 6,
+      "edits": 4,
+      "effective": 2
+    },
+    "lifespan-shortest-lived": {
+      "blocked_extra": 26,
+      "steps": 13,
+      "prefix": 13,
+      "requests": 13,
+      "executed": 9,
+      "visible": 5,
+      "anchors": 4,
+      "edits": 9,
+      "effective": 5
+    },
+    "measure-melting-point-known-substance": {
+      "blocked_extra": 46,
+      "steps": 23,
+      "prefix": 23,
+      "requests": 23,
+      "executed": 16,
+      "visible": 6,
+      "anchors": 7,
+      "edits": 16,
+      "effective": 6
+    },
+    "measure-melting-point-unknown-substance": {
+      "blocked_extra": 72,
+      "steps": 36,
+      "prefix": 36,
+      "requests": 36,
+      "executed": 31,
+      "visible": 12,
+      "anchors": 7,
+      "edits": 31,
+      "effective": 12
+    },
+    "melt": {
+      "blocked_extra": 4,
+      "steps": 2,
+      "prefix": 2,
+      "requests": 2,
+      "executed": 0,
+      "visible": 0,
+      "anchors": 2
+    },
+    "power-component": {
+      "blocked_extra": 40,
+      "steps": 20,
+      "prefix": 20,
+      "requests": 20,
+      "executed": 16,
+      "visible": 1,
+      "anchors": 4,
+      "edits": 16,
+      "effective": 1
+    },
+    "power-component-renewable-vs-nonrenewable-energy": {
+      "blocked_extra": 38,
+      "steps": 20,
+      "prefix": 20,
+      "requests": 20,
+      "executed": 9,
+      "visible": 2,
+      "anchors": 15,
+      "edits": 9,
+      "effective": 2
+    },
+    "test-conductivity": {
+      "blocked_extra": 72,
+      "steps": 36,
+      "prefix": 36,
+      "requests": 36,
+      "executed": 17,
+      "visible": 0,
+      "anchors": 28,
+      "edits": 17,
+      "effective": 0
+    },
+    "test-conductivity-of-unknown-substances": {
+      "blocked_extra": 72,
+      "steps": 36,
+      "prefix": 36,
+      "requests": 36,
+      "executed": 13,
+      "visible": 0,
+      "anchors": 26,
+      "edits": 13,
+      "effective": 0
+    },
+    "use-thermometer": {
+      "blocked_extra": 46,
+      "steps": 23,
+      "prefix": 23,
+      "requests": 23,
+      "executed": 12,
+      "visible": 4,
+      "anchors": 11,
+      "edits": 12,
+      "effective": 4
+    }
+  },
+  "gate": {
+    "count": 89,
+    "tasks": 13,
+    "different": 46,
+    "rejected": 197,
+    "continue_run": true
+  },
+  "total": {
+    "blocked_extra": 868,
+    "steps": 444,
+    "prefix": 444,
+    "requests": 443,
+    "executed": 287,
+    "visible": 89,
+    "anchors": 187,
+    "edits": 286,
+    "effective": 89
+  },
+  "stats": {
+    "calls": 887,
+    "prefill": 724120,
+    "decoded": 13315,
+    "cuts": 22
+  }
+}

@@ -1,0 +1,278 @@
+{
+  "S": {
+    "acquired": {
+      "n": 60,
+      "native_success": 60,
+      "head_alone": 21,
+      "fixed": 45,
+      "refreshed": 21,
+      "wins": 4,
+      "losses": 28,
+      "orders": [
+        -17,
+        -7
+      ],
+      "contribution_ci": [
+        -5.0,
+        -9.375,
+        -1.0417
+      ]
+    },
+    "unresolved": {
+      "n": 360,
+      "native_success": 0,
+      "head_alone": 25,
+      "fixed": 41,
+      "refreshed": 22,
+      "wins": 11,
+      "losses": 30,
+      "orders": [
+        -12,
+        -7
+      ],
+      "contribution_ci": [
+        -3.9583,
+        -8.125,
+        0.4167
+      ]
+    },
+    "retained": {
+      "n": 53,
+      "native_success": 53,
+      "head_alone": 51,
+      "fixed": 52,
+      "refreshed": 32,
+      "wins": 1,
+      "losses": 21,
+      "orders": [
+        -2,
+        -18
+      ],
+      "contribution_ci": [
+        -4.1667,
+        -8.9583,
+        -0.625
+      ]
+    },
+    "regression": {
+      "n": 5,
+      "native_success": 0,
+      "head_alone": 5,
+      "fixed": 2,
+      "refreshed": 0,
+      "wins": 0,
+      "losses": 2,
+      "orders": [
+        0,
+        -2
+      ],
+      "contribution_ci": [
+        -0.4167,
+        -1.0417,
+        0.0
+      ]
+    },
+    "unstable": {
+      "n": 2,
+      "native_success": 2,
+      "head_alone": 2,
+      "fixed": 2,
+      "refreshed": 1,
+      "wins": 0,
+      "losses": 1,
+      "orders": [
+        0,
+        -1
+      ],
+      "contribution_ci": [
+        -0.2083,
+        -0.625,
+        0.0
+      ]
+    }
+  },
+  "R": {
+    "acquired": {
+      "n": 68,
+      "native_success": 68,
+      "head_alone": 28,
+      "fixed": 52,
+      "refreshed": 45,
+      "wins": 11,
+      "losses": 18,
+      "orders": [
+        -3,
+        -4
+      ],
+      "contribution_ci": [
+        -1.4583,
+        -3.75,
+        1.0417
+      ]
+    },
+    "unresolved": {
+      "n": 352,
+      "native_success": 0,
+      "head_alone": 18,
+      "fixed": 24,
+      "refreshed": 21,
+      "wins": 14,
+      "losses": 17,
+      "orders": [
+        -3,
+        0
+      ],
+      "contribution_ci": [
+        -0.625,
+        -4.5833,
+        3.125
+      ]
+    },
+    "retained": {
+      "n": 53,
+      "native_success": 53,
+      "head_alone": 51,
+      "fixed": 51,
+      "refreshed": 34,
+      "wins": 1,
+      "losses": 18,
+      "orders": [
+        0,
+        -17
+      ],
+      "contribution_ci": [
+        -3.5417,
+        -8.3333,
+        0.0
+      ]
+    },
+    "regression": {
+      "n": 5,
+      "native_success": 0,
+      "head_alone": 5,
+      "fixed": 1,
+      "refreshed": 2,
+      "wins": 1,
+      "losses": 0,
+      "orders": [
+        0,
+        1
+      ],
+      "contribution_ci": [
+        0.2083,
+        0.0,
+        0.625
+      ]
+    },
+    "unstable": {
+      "n": 2,
+      "native_success": 2,
+      "head_alone": 2,
+      "fixed": 2,
+      "refreshed": 1,
+      "wins": 0,
+      "losses": 1,
+      "orders": [
+        0,
+        -1
+      ],
+      "contribution_ci": [
+        -0.2083,
+        -0.625,
+        0.0
+      ]
+    }
+  },
+  "D": {
+    "acquired": {
+      "n": 62,
+      "native_success": 62,
+      "head_alone": 27,
+      "fixed": 52,
+      "refreshed": 36,
+      "wins": 3,
+      "losses": 19,
+      "orders": [
+        -9,
+        -7
+      ],
+      "contribution_ci": [
+        -3.3333,
+        -6.0417,
+        -1.0417
+      ]
+    },
+    "unresolved": {
+      "n": 358,
+      "native_success": 0,
+      "head_alone": 19,
+      "fixed": 33,
+      "refreshed": 22,
+      "wins": 9,
+      "losses": 20,
+      "orders": [
+        -6,
+        -5
+      ],
+      "contribution_ci": [
+        -2.2917,
+        -5.2083,
+        0.625
+      ]
+    },
+    "retained": {
+      "n": 54,
+      "native_success": 54,
+      "head_alone": 52,
+      "fixed": 51,
+      "refreshed": 36,
+      "wins": 2,
+      "losses": 17,
+      "orders": [
+        1,
+        -16
+      ],
+      "contribution_ci": [
+        -3.125,
+        -8.1302,
+        0.2083
+      ]
+    },
+    "regression": {
+      "n": 4,
+      "native_success": 0,
+      "head_alone": 4,
+      "fixed": 1,
+      "refreshed": 2,
+      "wins": 1,
+      "losses": 0,
+      "orders": [
+        0,
+        1
+      ],
+      "contribution_ci": [
+        0.2083,
+        0.0,
+        0.625
+      ]
+    },
+    "unstable": {
+      "n": 2,
+      "native_success": 2,
+      "head_alone": 2,
+      "fixed": 2,
+      "refreshed": 1,
+      "wins": 0,
+      "losses": 1,
+      "orders": [
+        0,
+        -1
+      ],
+      "contribution_ci": [
+        -0.2083,
+        -0.625,
+        0.0
+      ]
+    }
+  }
+}
