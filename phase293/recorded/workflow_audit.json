@@ -1,0 +1,261 @@
+{
+  "seed": {
+    "state": "s1",
+    "core_unchanged": true,
+    "nodes": [
+      {
+        "when": "first_request",
+        "mode": "instruction",
+        "copied": true
+      },
+      {
+        "when": "tool_result",
+        "mode": "adviser",
+        "copied": true
+      },
+      {
+        "when": "tool_result",
+        "mode": "adviser",
+        "copied": true
+      },
+      {
+        "when": "tool_error",
+        "mode": "adviser",
+        "copied": true
+      },
+      {
+        "when": "follow_up",
+        "mode": "instruction",
+        "copied": true
+      }
+    ],
+    "groups": {
+      "simple_main": {
+        "first_tool": {
+          "n": 34,
+          "no_tool": 13,
+          "only_identity_lookup_first": 21,
+          "tool_requested": 21,
+          "later_product_lookup": 10,
+          "later_order_lookup": 20
+        },
+        "adviser_counts": {
+          "0": 13,
+          "3": 14,
+          "2": 7
+        }
+      },
+      "complex_main": {
+        "first_tool": {
+          "n": 64,
+          "only_identity_lookup_first": 42,
+          "tool_requested": 43,
+          "later_product_lookup": 27,
+          "later_order_lookup": 41,
+          "no_tool": 21
+        },
+        "adviser_counts": {
+          "2": 18,
+          "0": 21,
+          "3": 25
+        }
+      }
+    }
+  },
+  "vanilla": {
+    "state": "v1",
+    "core_unchanged": true,
+    "nodes": [
+      {
+        "when": "first_request",
+        "mode": "instruction",
+        "copied": true
+      },
+      {
+        "when": "tool_result",
+        "mode": "adviser",
+        "copied": true
+      },
+      {
+        "when": "tool_result",
+        "mode": "adviser",
+        "copied": true
+      },
+      {
+        "when": "tool_error",
+        "mode": "adviser",
+        "copied": true
+      },
+      {
+        "when": "follow_up",
+        "mode": "instruction",
+        "copied": true
+      },
+      {
+        "when": "tool_result",
+        "mode": "adviser",
+        "copied": false
+      }
+    ],
+    "groups": {
+      "simple_main": {
+        "first_tool": {
+          "n": 34,
+          "no_tool": 17,
+          "only_identity_lookup_first": 17,
+          "tool_requested": 17,
+          "later_product_lookup": 10,
+          "later_order_lookup": 15
+        },
+        "adviser_counts": {
+          "0": 17,
+          "4": 13,
+          "3": 4
+        }
+      },
+      "simple_fixed": {
+        "first_tool": {
+          "n": 34,
+          "no_tool": 13,
+          "only_identity_lookup_first": 21,
+          "tool_requested": 21,
+          "later_product_lookup": 11,
+          "later_order_lookup": 20
+        },
+        "adviser_counts": {
+          "0": 13,
+          "4": 15,
+          "3": 6
+        }
+      },
+      "complex_main": {
+        "first_tool": {
+          "n": 64,
+          "only_identity_lookup_first": 41,
+          "tool_requested": 41,
+          "later_product_lookup": 28,
+          "later_order_lookup": 38,
+          "no_tool": 23
+        },
+        "adviser_counts": {
+          "3": 13,
+          "0": 23,
+          "4": 28
+        }
+      },
+      "complex_fixed": {
+        "first_tool": {
+          "n": 64,
+          "only_identity_lookup_first": 43,
+          "tool_requested": 43,
+          "later_product_lookup": 30,
+          "later_order_lookup": 42,
+          "no_tool": 21
+        },
+        "adviser_counts": {
+          "3": 17,
+          "0": 21,
+          "4": 26
+        }
+      }
+    }
+  },
+  "protected": {
+    "state": "p2",
+    "core_unchanged": false,
+    "nodes": [
+      {
+        "when": "first_request",
+        "mode": "instruction",
+        "copied": false
+      },
+      {
+        "when": "tool_result",
+        "mode": "adviser",
+        "copied": false
+      },
+      {
+        "when": "tool_result",
+        "mode": "adviser",
+        "copied": true
+      },
+      {
+        "when": "tool_error",
+        "mode": "adviser",
+        "copied": true
+      },
+      {
+        "when": "follow_up",
+        "mode": "instruction",
+        "copied": true
+      },
+      {
+        "when": "tool_result",
+        "mode": "adviser",
+        "copied": false
+      }
+    ],
+    "groups": {
+      "simple_main": {
+        "first_tool": {
+          "n": 34,
+          "no_tool": 11,
+          "only_identity_lookup_first": 22,
+          "tool_requested": 23,
+          "later_product_lookup": 8,
+          "later_order_lookup": 18
+        },
+        "adviser_counts": {
+          "0": 11,
+          "3": 12,
+          "4": 11
+        }
+      },
+      "simple_fixed": {
+        "first_tool": {
+          "n": 34,
+          "no_tool": 13,
+          "only_identity_lookup_first": 21,
+          "tool_requested": 21,
+          "later_product_lookup": 9,
+          "later_order_lookup": 20
+        },
+        "adviser_counts": {
+          "0": 13,
+          "3": 8,
+          "4": 13
+        }
+      },
+      "complex_main": {
+        "first_tool": {
+          "n": 64,
+          "only_identity_lookup_first": 47,
+          "tool_requested": 47,
+          "later_product_lookup": 32,
+          "later_order_lookup": 46,
+          "no_tool": 17
+        },
+        "adviser_counts": {
+          "3": 17,
+          "0": 17,
+          "4": 30
+        }
+      },
+      "complex_fixed": {
+        "first_tool": {
+          "n": 64,
+          "only_identity_lookup_first": 42,
+          "tool_requested": 43,
+          "later_product_lookup": 33,
+          "later_order_lookup": 43,
+          "no_tool": 21
+        },
+        "adviser_counts": {
+          "3": 14,
+          "0": 21,
+          "4": 29
+        }
+      }
+    }
+  }
+}

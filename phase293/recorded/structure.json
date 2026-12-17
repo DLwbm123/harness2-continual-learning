@@ -1,0 +1,16 @@
+{
+ "simple": {
+  "train": 22,
+  "test": 12,
+  "mean_actions": 4.0588235294117645,
+  "mean_nl": 0.29411764705882354,
+  "mean_request_words": 38.11764705882353
+ },
+ "complex": {
+  "train": 52,
+  "test": 28,
+  "mean_actions": 5.15,
+  "mean_nl": 0.6375,
+  "mean_request_words": 75.0375
+ }
+}

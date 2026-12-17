@@ -1,0 +1,10 @@
+loguru==0.7.3
+deepdiff==8.6.1
+orderly-set==5.5.0
+toml==0.10.2
+addict==2.4.0
+docstring-parser==0.17.0
+pandas==2.3.3
+python-dateutil==2.9.0.post0
+pytz==2025.2
+tzdata==2025.2

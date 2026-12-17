@@ -1,0 +1,61 @@
+{
+ "selected": {
+  "raw": "raw",
+  "seed": "raw",
+  "vanilla": "raw",
+  "protected": "raw"
+ },
+ "reason": "local adviser count limit",
+ "first_proposal_adviser_counts": {
+  "s": 3,
+  "v": 5,
+  "p": 4
+ },
+ "history": {
+  "s": [
+   {
+    "round": 1,
+    "parent": "raw",
+    "state": "raw",
+    "valid": false,
+    "fit_ok": 6,
+    "fit_n": 14,
+    "val_ok": 0,
+    "val_n": 8,
+    "core_chars": 0,
+    "nodes": 0,
+    "advisers": 0
+   }
+  ],
+  "v": [
+   {
+    "round": 1,
+    "parent": "raw",
+    "state": "raw",
+    "valid": false,
+    "fit_ok": 4,
+    "fit_n": 10,
+    "val_ok": 1,
+    "val_n": 6,
+    "core_chars": 0,
+    "nodes": 0,
+    "advisers": 0
+   }
+  ],
+  "p": [
+   {
+    "round": 1,
+    "parent": "raw",
+    "state": "raw",
+    "valid": false,
+    "fit_ok": 4,
+    "fit_n": 10,
+    "val_ok": 1,
+    "val_n": 6,
+    "core_chars": 0,
+    "nodes": 0,
+    "advisers": 0
+   }
+  ]
+ }
+}

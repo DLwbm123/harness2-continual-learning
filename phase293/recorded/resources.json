@@ -1,0 +1,152 @@
+{
+ "device_index": 7,
+ "deadline": 1797576787,
+ "wall_seconds": 25945,
+ "total_allocated": 101478400,
+ "usage_by_attempt": [
+  {
+   "exit_codes": [
+    "1",
+    "0"
+   ],
+   "sample_peak": 69029888,
+   "final_allocated": 69050368,
+   "budget_start": 1797496987,
+   "guard_start": 1797497236,
+   "last_log_utc": 1797501777,
+   "guard_samples": 298,
+   "root_delta_max_vs_start": 68952064,
+   "episodes_on_disk": {
+    "raw": 114
+   },
+   "reused_raw_episodes": 0,
+   "token_usage": {
+    "classifier": {
+     "calls": 23,
+     "input": 20976,
+     "generated": 4230,
+     "limit": 0
+    },
+    "user_simulator_response": {
+     "calls": 459,
+     "input": 562112,
+     "generated": 57356,
+     "limit": 25
+    },
+    "agent_response": {
+     "calls": 894,
+     "input": 6903838,
+     "generated": 100106,
+     "limit": 0
+    },
+    "nl_assertions_eval": {
+     "calls": 40,
+     "input": 112095,
+     "generated": 6713,
+     "limit": 0
+    },
+    "optimizer": {
+     "calls": 4,
+     "input": 24110,
+     "generated": 1539,
+     "limit": 0
+    }
+   }
+  },
+  {
+   "exit_codes": [
+    "0"
+   ],
+   "sample_peak": 21712896,
+   "final_allocated": 21716992,
+   "budget_start": 1797496987,
+   "guard_start": 1797501879,
+   "last_log_utc": 1797516941,
+   "guard_samples": 995,
+   "root_delta_max_vs_start": 90636288,
+   "episodes_on_disk": {
+    "raw": 114,
+    "s1": 108,
+    "p2": 114,
+    "p1": 16,
+    "v1": 114
+   },
+   "reused_raw_episodes": 114,
+   "token_usage": {
+    "user_simulator_response": {
+     "calls": 1483,
+     "input": 1771058,
+     "generated": 168123,
+     "limit": 49
+    },
+    "agent_response": {
+     "calls": 2919,
+     "input": 22830034,
+     "generated": 335785,
+     "limit": 0
+    },
+    "adviser": {
+     "calls": 787,
+     "input": 1572677,
+     "generated": 51865,
+     "limit": 80
+    },
+    "nl_assertions_eval": {
+     "calls": 120,
+     "input": 381739,
+     "generated": 20606,
+     "limit": 0
+    },
+    "optimizer": {
+     "calls": 8,
+     "input": 52659,
+     "generated": 3957,
+     "limit": 0
+    }
+   }
+  },
+  {
+   "exit_codes": [
+    "0"
+   ],
+   "sample_peak": 10706944,
+   "final_allocated": 10711040,
+   "budget_start": 1797496987,
+   "guard_start": 1797516998,
+   "last_log_utc": 1797522932,
+   "guard_samples": 393,
+   "root_delta_max_vs_start": 101396480,
+   "episodes_on_disk": {
+    "p2": 55,
+    "v1": 47
+   },
+   "reused_raw_episodes": 0,
+   "token_usage": {
+    "agent_response": {
+     "calls": 1299,
+     "input": 10272019,
+     "generated": 154396,
+     "limit": 1
+    },
+    "user_simulator_response": {
+     "calls": 509,
+     "input": 751829,
+     "generated": 64508,
+     "limit": 14
+    },
+    "adviser": {
+     "calls": 370,
+     "input": 734175,
+     "generated": 25419,
+     "limit": 48
+    },
+    "nl_assertions_eval": {
+     "calls": 31,
+     "input": 147042,
+     "generated": 6586,
+     "limit": 0
+    }
+   }
+  }
+ ]
+}

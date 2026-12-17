@@ -1,0 +1,31 @@
+{
+ "state": "v1",
+ "history": [
+  {
+   "round": 1,
+   "parent": "s1",
+   "state": "v1",
+   "valid": true,
+   "fit_ok": 6,
+   "fit_n": 10,
+   "val_ok": 2,
+   "val_n": 6,
+   "core_chars": 433,
+   "nodes": 6,
+   "advisers": 4
+  },
+  {
+   "round": 2,
+   "parent": "v1",
+   "state": "v1",
+   "valid": false,
+   "fit_ok": 2,
+   "fit_n": 10,
+   "val_ok": 2,
+   "val_n": 6,
+   "core_chars": 433,
+   "nodes": 6,
+   "advisers": 4
+  }
+ ]
+}
