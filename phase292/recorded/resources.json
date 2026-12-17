@@ -1,0 +1,21 @@
+{
+  "after_exit_run_bytes": 386797568,
+  "exits": [
+    0,
+    0
+  ],
+  "elapsed_s": 2780.5,
+  "hard_timeout_s": 81500,
+  "model_process_s": [
+    223.57,
+    2180.6
+  ],
+  "peak_torch_GB": 13.260450304,
+  "max_sampled_run_bytes": 386793472,
+  "final_sampled_run_bytes": 386793472,
+  "max_sampled_project_increment_bytes": 386785280,
+  "guard_samples": 164,
+  "disk_stop_bytes": 40000000000,
+  "budget_bytes": 50000000000,
+  "gpus": 1
+}

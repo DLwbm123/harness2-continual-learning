@@ -1,0 +1,5 @@
+# Data and scope
+
+The paired per-item indicators and summary statistics here are derived from [MedMCQA by Pal et al. (2022)](https://proceedings.mlr.press/v174/pal22a.html), [dataset revision 91c6572](https://huggingface.co/datasets/openlifescienceai/medmcqa/tree/91c6572c454088bf71b679ad90aa8dffcd0d5868) under the [Apache License 2.0](../../UPSTREAM-LICENSE). The study filters and deduplicates examples, constructs a fresh held-out set inside the training partition, and converts generated responses to correctness, parsing and length indicators. Group order is preserved for paired comparisons. No exam items, choices, answer keys, rationales, raw model responses, model checkpoints, account details or credentials are distributed here.
+
+The base model is [Qwen3-4B-Instruct-2507](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507). The design follows the model experiment of [Yu et al.](https://arxiv.org/pdf/2605.09315#page=21) with a different backbone, split and implementation. Details are in the [local protocol fixed before scoring](../LOCK.md). The dataset and model authors have not endorsed this study.

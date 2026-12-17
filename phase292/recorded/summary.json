@@ -1,0 +1,570 @@
+{
+  "points": {
+    "s0": {
+      "correct": [
+        183,
+        239,
+        170
+      ],
+      "macro": 61.66666666666667,
+      "invalid": [
+        10,
+        10,
+        7
+      ],
+      "capped": [
+        8,
+        9,
+        4
+      ]
+    },
+    "a": {
+      "correct": [
+        186,
+        243,
+        167
+      ],
+      "macro": 62.083333333333336,
+      "invalid": [
+        5,
+        9,
+        6
+      ],
+      "capped": [
+        4,
+        8,
+        4
+      ]
+    },
+    "b": {
+      "correct": [
+        183,
+        241,
+        159
+      ],
+      "macro": 60.729166666666664,
+      "invalid": [
+        5,
+        8,
+        7
+      ],
+      "capped": [
+        2,
+        8,
+        3
+      ]
+    },
+    "be": {
+      "correct": [
+        185,
+        243,
+        162
+      ],
+      "macro": 61.458333333333336,
+      "invalid": [
+        6,
+        9,
+        6
+      ],
+      "capped": [
+        4,
+        8,
+        4
+      ]
+    },
+    "c": {
+      "correct": [
+        181,
+        243,
+        161
+      ],
+      "macro": 60.9375,
+      "invalid": [
+        7,
+        10,
+        3
+      ],
+      "capped": [
+        5,
+        9,
+        2
+      ]
+    },
+    "ce": {
+      "correct": [
+        180,
+        245,
+        161
+      ],
+      "macro": 61.04166666666667,
+      "invalid": [
+        7,
+        8,
+        7
+      ],
+      "capped": [
+        6,
+        8,
+        4
+      ]
+    }
+  },
+  "branches": {
+    "ordinary": {
+      "immediate": [
+        186,
+        241,
+        161
+      ],
+      "before": [
+        183,
+        243,
+        159
+      ],
+      "in_block": [
+        {
+          "gain": 10,
+          "loss": 7,
+          "pp": 0.9375,
+          "low": -1.5625,
+          "high": 3.4375,
+          "net": 3,
+          "n": 320
+        },
+        {
+          "gain": 3,
+          "loss": 5,
+          "pp": -0.625,
+          "low": -2.5,
+          "high": 0.9375,
+          "net": -2,
+          "n": 320
+        },
+        {
+          "gain": 10,
+          "loss": 8,
+          "pp": 0.625,
+          "low": -1.875,
+          "high": 3.125,
+          "net": 2,
+          "n": 320
+        }
+      ],
+      "on_previous_after_B": {
+        "gain": 9,
+        "loss": 12,
+        "pp": -0.9375,
+        "low": -3.75,
+        "high": 1.875,
+        "net": -3,
+        "n": 320
+      },
+      "on_previous_after_C": {
+        "gain": 16,
+        "loss": 16,
+        "pp": 0.0,
+        "low": -1.71875,
+        "high": 1.71875,
+        "net": 0,
+        "n": 640
+      },
+      "retention": {
+        "gain": 16,
+        "loss": 19,
+        "pp": -0.46875,
+        "low": -2.1875,
+        "high": 1.40625,
+        "net": -3,
+        "n": 640
+      },
+      "forgetting": {
+        "pp": 0.46875,
+        "low": -1.25,
+        "high": 2.34375,
+        "net": 3,
+        "n": 640
+      },
+      "drop_per_old": [
+        {
+          "pp": 1.5625,
+          "low": -1.25,
+          "high": 4.375,
+          "net": 5,
+          "n": 320
+        },
+        {
+          "pp": -0.625,
+          "low": -2.8125,
+          "high": 1.5625,
+          "net": -2,
+          "n": 320
+        }
+      ],
+      "vs_frozen": {
+        "gain": 23,
+        "loss": 30,
+        "pp": -0.7291666666666666,
+        "low": -2.1875,
+        "high": 0.7291666666666666,
+        "net": -7,
+        "n": 960
+      },
+      "vs_frozen_by_subject": [
+        {
+          "gain": 8,
+          "loss": 10,
+          "pp": -0.625,
+          "low": -3.125,
+          "high": 1.875,
+          "net": -2,
+          "n": 320
+        },
+        {
+          "gain": 7,
+          "loss": 3,
+          "pp": 1.25,
+          "low": -0.625,
+          "high": 3.125,
+          "net": 4,
+          "n": 320
+        },
+        {
+          "gain": 8,
+          "loss": 17,
+          "pp": -2.8125,
+          "low": -5.9375,
+          "high": 0.3125,
+          "net": -9,
+          "n": 320
+        }
+      ],
+      "retention_by_subject": [
+        {
+          "gain": 9,
+          "loss": 14,
+          "pp": -1.5625,
+          "low": -4.375,
+          "high": 1.25,
+          "net": -5,
+          "n": 320
+        },
+        {
+          "gain": 7,
+          "loss": 5,
+          "pp": 0.625,
+          "low": -1.5625,
+          "high": 2.8125,
+          "net": 2,
+          "n": 320
+        }
+      ]
+    },
+    "ewc": {
+      "immediate": [
+        186,
+        243,
+        161
+      ],
+      "before": [
+        183,
+        243,
+        162
+      ],
+      "in_block": [
+        {
+          "gain": 10,
+          "loss": 7,
+          "pp": 0.9375,
+          "low": -1.5625,
+          "high": 3.4375,
+          "net": 3,
+          "n": 320
+        },
+        {
+          "gain": 5,
+          "loss": 5,
+          "pp": 0.0,
+          "low": -1.875,
+          "high": 1.875,
+          "net": 0,
+          "n": 320
+        },
+        {
+          "gain": 10,
+          "loss": 11,
+          "pp": -0.3125,
+          "low": -3.125,
+          "high": 2.5,
+          "net": -1,
+          "n": 320
+        }
+      ],
+      "on_previous_after_B": {
+        "gain": 11,
+        "loss": 12,
+        "pp": -0.3125,
+        "low": -3.125,
+        "high": 2.5,
+        "net": -1,
+        "n": 320
+      },
+      "on_previous_after_C": {
+        "gain": 14,
+        "loss": 17,
+        "pp": -0.46875,
+        "low": -2.1875,
+        "high": 1.25,
+        "net": -3,
+        "n": 640
+      },
+      "retention": {
+        "gain": 14,
+        "loss": 18,
+        "pp": -0.625,
+        "low": -2.34375,
+        "high": 1.09375,
+        "net": -4,
+        "n": 640
+      },
+      "forgetting": {
+        "pp": 0.625,
+        "low": -1.09375,
+        "high": 2.34375,
+        "net": 4,
+        "n": 640
+      },
+      "drop_per_old": [
+        {
+          "pp": 1.875,
+          "low": -0.9375,
+          "high": 4.6875,
+          "net": 6,
+          "n": 320
+        },
+        {
+          "pp": -0.625,
+          "low": -2.5,
+          "high": 1.25,
+          "net": -2,
+          "n": 320
+        }
+      ],
+      "vs_frozen": {
+        "gain": 28,
+        "loss": 34,
+        "pp": -0.625,
+        "low": -2.1875,
+        "high": 0.9375,
+        "net": -6,
+        "n": 960
+      },
+      "vs_frozen_by_subject": [
+        {
+          "gain": 10,
+          "loss": 13,
+          "pp": -0.9375,
+          "low": -3.75,
+          "high": 1.875,
+          "net": -3,
+          "n": 320
+        },
+        {
+          "gain": 9,
+          "loss": 3,
+          "pp": 1.875,
+          "low": -0.3125,
+          "high": 4.0625,
+          "net": 6,
+          "n": 320
+        },
+        {
+          "gain": 9,
+          "loss": 18,
+          "pp": -2.8125,
+          "low": -5.9375,
+          "high": 0.3125,
+          "net": -9,
+          "n": 320
+        }
+      ],
+      "retention_by_subject": [
+        {
+          "gain": 8,
+          "loss": 14,
+          "pp": -1.875,
+          "low": -4.6875,
+          "high": 0.9375,
+          "net": -6,
+          "n": 320
+        },
+        {
+          "gain": 6,
+          "loss": 4,
+          "pp": 0.625,
+          "low": -1.25,
+          "high": 2.5,
+          "net": 2,
+          "n": 320
+        }
+      ]
+    }
+  },
+  "comparison": {
+    "terminal": {
+      "gain": 26,
+      "loss": 25,
+      "pp": 0.10416666666666667,
+      "low": -1.3541666666666667,
+      "high": 1.5625,
+      "net": 1,
+      "n": 960
+    },
+    "terminal_old": {
+      "gain": 17,
+      "loss": 16,
+      "pp": 0.15625,
+      "low": -1.5625,
+      "high": 2.03125,
+      "net": 1,
+      "n": 640
+    },
+    "terminal_per_subject": [
+      {
+        "gain": 8,
+        "loss": 9,
+        "pp": -0.3125,
+        "low": -2.8125,
+        "high": 2.1875,
+        "net": -1,
+        "n": 320
+      },
+      {
+        "gain": 9,
+        "loss": 7,
+        "pp": 0.625,
+        "low": -1.875,
+        "high": 3.125,
+        "net": 2,
+        "n": 320
+      },
+      {
+        "gain": 9,
+        "loss": 9,
+        "pp": 0.0,
+        "low": -2.5,
+        "high": 2.5,
+        "net": 0,
+        "n": 320
+      }
+    ],
+    "after_B": {
+      "gain": 20,
+      "loss": 13,
+      "pp": 0.7291666666666666,
+      "low": -0.4166666666666667,
+      "high": 1.875,
+      "net": 7,
+      "n": 960
+    },
+    "after_B_per_subject": [
+      {
+        "gain": 8,
+        "loss": 6,
+        "pp": 0.625,
+        "low": -1.5625,
+        "high": 2.8125,
+        "net": 2,
+        "n": 320
+      },
+      {
+        "gain": 5,
+        "loss": 3,
+        "pp": 0.625,
+        "low": -0.9375,
+        "high": 2.5,
+        "net": 2,
+        "n": 320
+      },
+      {
+        "gain": 7,
+        "loss": 4,
+        "pp": 0.9375,
+        "low": -0.9375,
+        "high": 3.125,
+        "net": 3,
+        "n": 320
+      }
+    ],
+    "less_forgetting": {
+      "pp": -0.15625,
+      "low": -2.03125,
+      "high": 1.71875,
+      "net": -1,
+      "n": 640
+    },
+    "less_forgetting_per_old": [
+      {
+        "pp": -0.3125,
+        "low": -2.8125,
+        "high": 2.1875,
+        "net": -1,
+        "n": 320
+      },
+      {
+        "pp": 0.0,
+        "low": -2.8125,
+        "high": 2.8125,
+        "net": 0,
+        "n": 320
+      }
+    ],
+    "old_immediate_difference": {
+      "pp": 0.3125,
+      "low": -0.46875,
+      "high": 1.25,
+      "net": 2,
+      "n": 640
+    }
+  },
+  "old_outcome_diagnostic": {
+    "correct_in_both": {
+      "n": 424,
+      "ordinary": 406,
+      "ewc": 407
+    },
+    "incorrect_in_both": {
+      "n": 208,
+      "ordinary": 13,
+      "ewc": 12
+    },
+    "different_at_acquisition": {
+      "n": 8,
+      "ordinary": 5,
+      "ewc": 6
+    }
+  },
+  "format_diagnostic": {
+    "all": {
+      "n_both_valid": 929,
+      "net_both_valid": 3,
+      "net_other": -2,
+      "other_n": 31
+    },
+    "vanilla_vs_frozen": {
+      "n_both_valid": 925,
+      "net_both_valid": -7,
+      "net_other": 0,
+      "other_n": 35
+    },
+    "ewc_vs_frozen": {
+      "n_both_valid": 923,
+      "net_both_valid": -7,
+      "net_other": 1,
+      "other_n": 37
+    }
+  },
+  "bootstrap": {
+    "replicates": 20000,
+    "seed": 292171
+  }
+}
