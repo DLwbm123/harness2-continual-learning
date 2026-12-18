@@ -1,0 +1,72 @@
+{
+  "physical_gpu": 7,
+  "budget_start": 1797596049,
+  "deadline": 1797675849,
+  "exits": [
+    "0",
+    "0"
+  ],
+  "wall_seconds": 12111,
+  "peak_dir_with_final": 18087936,
+  "peak_root_sampled_delta": 18046976,
+  "final_allocated": 18087936,
+  "observations": 794,
+  "episodes": {
+    "f": 64,
+    "n": 98,
+    "s1": 10,
+    "p3": 6,
+    "p1": 16,
+    "j": 63
+  },
+  "model_usage": {
+    "teacher": {
+      "calls": 17,
+      "input": 57087,
+      "generated": 1682,
+      "limit": 0
+    },
+    "probe": {
+      "calls": 387,
+      "input": 2681422,
+      "generated": 387,
+      "limit": 387
+    },
+    "isolation_check": {
+      "calls": 5,
+      "input": 19220,
+      "generated": 5,
+      "limit": 5
+    },
+    "optimizer": {
+      "calls": 3,
+      "input": 26288,
+      "generated": 1362,
+      "limit": 0
+    },
+    "user_simulator_response": {
+      "calls": 1115,
+      "input": 1449002,
+      "generated": 123323,
+      "limit": 20
+    },
+    "agent_response": {
+      "calls": 2592,
+      "input": 20315035,
+      "generated": 297398,
+      "limit": 0
+    },
+    "adviser": {
+      "calls": 546,
+      "input": 1076361,
+      "generated": 35688,
+      "limit": 50
+    },
+    "nl_assertions_eval": {
+      "calls": 78,
+      "input": 313333,
+      "generated": 14481,
+      "limit": 0
+    }
+  }
+}

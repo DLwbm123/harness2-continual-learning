@@ -1,0 +1,42 @@
+{
+  "natural-complex": {
+    "routed_user_simulator_response": 276,
+    "routed_agent_response": 574,
+    "routed_adviser": 110,
+    "routed_nl_assertions_eval": 23,
+    "branch_positions": 255,
+    "argmax_flips": 0,
+    "nonzero": 255,
+    "absolute_max_sum": 60.678699689917266
+  },
+  "joint-complex": {
+    "routed_agent_response": 584,
+    "routed_user_simulator_response": 225,
+    "routed_adviser": 115,
+    "branch_positions": 244,
+    "argmax_flips": 0,
+    "nonzero": 244,
+    "absolute_max_sum": 58.710664455313236,
+    "routed_nl_assertions_eval": 13
+  },
+  "natural-simple": {
+    "routed_user_simulator_response": 115,
+    "routed_agent_response": 202,
+    "routed_adviser": 51,
+    "branch_positions": 88,
+    "argmax_flips": 0,
+    "nonzero": 88,
+    "absolute_max_sum": 21.428741064853966,
+    "routed_nl_assertions_eval": 9
+  },
+  "joint-simple": {
+    "routed_agent_response": 198,
+    "routed_user_simulator_response": 74,
+    "routed_adviser": 52,
+    "branch_positions": 74,
+    "argmax_flips": 0,
+    "nonzero": 74,
+    "absolute_max_sum": 17.851154294330627,
+    "routed_nl_assertions_eval": 5
+  }
+}

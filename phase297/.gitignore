@@ -1,0 +1,12 @@
+source/
+record/
+output/
+cache/
+deps/
+tmp/
+*.log
+*.jsonl
+__pycache__/
+*.pt
+*.trace
+*.judge

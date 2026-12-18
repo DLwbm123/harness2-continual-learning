@@ -1,0 +1,391 @@
+{
+  "simple": {
+    "openers": {
+      "one_side_no_opportunity": 11,
+      "same_opening": 4
+    },
+    "first_user_flags": {
+      "shared": {
+        "out_of_scope": 1,
+        "no_agent": 13,
+        "terminal_at_end": 13,
+        "nonempty_text": 13,
+        "has_question_mark": 10,
+        "db_failed": 12,
+        "success": 0,
+        "stop": 12
+      },
+      "natural": {
+        "stop": 14,
+        "no_agent": 14,
+        "terminal_at_end": 14,
+        "nonempty_text": 14,
+        "has_question_mark": 9,
+        "db_failed": 11,
+        "success": 2
+      }
+    },
+    "first_observed_difference": {
+      "protected": {
+        "same": {
+          "total": 13,
+          "no_score_change": 13
+        },
+        "user": {
+          "total": 2,
+          "no_score_change": 2
+        },
+        "agent_speech": {
+          "total": 9,
+          "no_score_change": 7,
+          "loss": 2
+        },
+        "agent_comment": {
+          "total": 5,
+          "no_score_change": 4,
+          "loss": 1
+        },
+        "tool_name": {
+          "total": 2,
+          "gain": 1,
+          "no_score_change": 1
+        },
+        "tool_or_speech": {
+          "total": 3,
+          "no_score_change": 3
+        }
+      },
+      "vanilla": {
+        "same": {
+          "total": 13,
+          "no_score_change": 13
+        },
+        "tool_or_speech": {
+          "total": 6,
+          "no_score_change": 5,
+          "loss": 1
+        },
+        "agent_comment": {
+          "total": 9,
+          "no_score_change": 6,
+          "loss": 3
+        },
+        "agent_speech": {
+          "total": 4,
+          "no_score_change": 2,
+          "loss": 2
+        },
+        "tool_arguments": {
+          "total": 1,
+          "no_score_change": 1
+        },
+        "tool_name": {
+          "total": 1,
+          "no_score_change": 1
+        }
+      },
+      "fast": {
+        "same": {
+          "total": 13,
+          "no_score_change": 13
+        },
+        "tool_or_speech": {
+          "total": 4,
+          "loss": 2,
+          "no_score_change": 1,
+          "gain": 1
+        },
+        "agent_speech": {
+          "total": 10,
+          "no_score_change": 8,
+          "loss": 2
+        },
+        "agent_comment": {
+          "total": 4,
+          "no_score_change": 3,
+          "loss": 1
+        },
+        "user": {
+          "total": 2,
+          "no_score_change": 2
+        },
+        "tool_name": {
+          "total": 1,
+          "no_score_change": 1
+        }
+      }
+    },
+    "first_action_difference": {
+      "protected": {
+        "same": {
+          "total": 16,
+          "no_score_change": 16
+        },
+        "arguments": {
+          "total": 5,
+          "no_score_change": 5
+        },
+        "tool_name": {
+          "total": 11,
+          "no_score_change": 8,
+          "gain": 1,
+          "loss": 2
+        },
+        "length": {
+          "total": 2,
+          "no_score_change": 1,
+          "loss": 1
+        }
+      },
+      "vanilla": {
+        "same": {
+          "total": 16,
+          "no_score_change": 16
+        },
+        "tool_name": {
+          "total": 10,
+          "no_score_change": 8,
+          "loss": 2
+        },
+        "length": {
+          "total": 4,
+          "no_score_change": 2,
+          "loss": 2
+        },
+        "arguments": {
+          "total": 4,
+          "no_score_change": 2,
+          "loss": 2
+        }
+      },
+      "fast": {
+        "same": {
+          "total": 18,
+          "no_score_change": 18
+        },
+        "tool_name": {
+          "total": 8,
+          "loss": 2,
+          "no_score_change": 5,
+          "gain": 1
+        },
+        "arguments": {
+          "total": 5,
+          "no_score_change": 4,
+          "loss": 1
+        },
+        "length": {
+          "total": 3,
+          "loss": 2,
+          "no_score_change": 1
+        }
+      }
+    }
+  },
+  "complex": {
+    "openers": {
+      "same_opening": 2,
+      "one_side_no_opportunity": 15
+    },
+    "first_user_flags": {
+      "shared": {
+        "stop": 21,
+        "no_agent": 21,
+        "terminal_at_end": 21,
+        "nonempty_text": 21,
+        "has_question_mark": 19,
+        "db_failed": 20,
+        "success": 1
+      },
+      "natural": {
+        "stop": 22,
+        "no_agent": 22,
+        "terminal_at_end": 22,
+        "nonempty_text": 22,
+        "has_question_mark": 18,
+        "db_failed": 21,
+        "success": 1
+      }
+    },
+    "first_observed_difference": {
+      "protected": {
+        "agent_comment": {
+          "total": 8,
+          "no_score_change": 7,
+          "loss": 1
+        },
+        "same": {
+          "total": 21,
+          "no_score_change": 21
+        },
+        "agent_speech": {
+          "total": 12,
+          "no_score_change": 8,
+          "loss": 3,
+          "gain": 1
+        },
+        "tool_arguments": {
+          "total": 2,
+          "loss": 1,
+          "no_score_change": 1
+        },
+        "tool_or_speech": {
+          "total": 13,
+          "no_score_change": 10,
+          "gain": 2,
+          "loss": 1
+        },
+        "tool_name": {
+          "total": 4,
+          "no_score_change": 3,
+          "loss": 1
+        },
+        "user": {
+          "total": 4,
+          "no_score_change": 4
+        }
+      },
+      "vanilla": {
+        "agent_comment": {
+          "total": 16,
+          "no_score_change": 12,
+          "gain": 1,
+          "loss": 3
+        },
+        "same": {
+          "total": 21,
+          "no_score_change": 21
+        },
+        "tool_or_speech": {
+          "total": 14,
+          "no_score_change": 9,
+          "gain": 3,
+          "loss": 2
+        },
+        "agent_speech": {
+          "total": 7,
+          "gain": 1,
+          "no_score_change": 5,
+          "loss": 1
+        },
+        "tool_name": {
+          "total": 4,
+          "no_score_change": 3,
+          "loss": 1
+        },
+        "tool_arguments": {
+          "total": 2,
+          "no_score_change": 1,
+          "gain": 1
+        }
+      },
+      "fast": {
+        "agent_comment": {
+          "total": 7,
+          "no_score_change": 6,
+          "loss": 1
+        },
+        "same": {
+          "total": 21,
+          "no_score_change": 21
+        },
+        "agent_speech": {
+          "total": 18,
+          "no_score_change": 12,
+          "gain": 2,
+          "loss": 4
+        },
+        "tool_arguments": {
+          "total": 1,
+          "no_score_change": 1
+        },
+        "tool_or_speech": {
+          "total": 9,
+          "no_score_change": 6,
+          "loss": 1,
+          "gain": 2
+        },
+        "tool_name": {
+          "total": 3,
+          "no_score_change": 2,
+          "gain": 1
+        },
+        "user": {
+          "total": 5,
+          "no_score_change": 5
+        }
+      }
+    },
+    "first_action_difference": {
+      "protected": {
+        "length": {
+          "total": 4,
+          "no_score_change": 3,
+          "loss": 1
+        },
+        "same": {
+          "total": 24,
+          "no_score_change": 23,
+          "loss": 1
+        },
+        "tool_name": {
+          "total": 22,
+          "no_score_change": 17,
+          "gain": 3,
+          "loss": 2
+        },
+        "arguments": {
+          "total": 14,
+          "loss": 3,
+          "no_score_change": 11
+        }
+      },
+      "vanilla": {
+        "same": {
+          "total": 27,
+          "no_score_change": 26,
+          "loss": 1
+        },
+        "tool_name": {
+          "total": 22,
+          "no_score_change": 15,
+          "gain": 2,
+          "loss": 5
+        },
+        "arguments": {
+          "total": 12,
+          "no_score_change": 8,
+          "gain": 4
+        },
+        "length": {
+          "total": 3,
+          "no_score_change": 2,
+          "loss": 1
+        }
+      },
+      "fast": {
+        "length": {
+          "total": 4,
+          "no_score_change": 3,
+          "loss": 1
+        },
+        "same": {
+          "total": 25,
+          "no_score_change": 24,
+          "loss": 1
+        },
+        "tool_name": {
+          "total": 25,
+          "no_score_change": 19,
+          "gain": 2,
+          "loss": 4
+        },
+        "arguments": {
+          "total": 10,
+          "no_score_change": 7,
+          "gain": 3
+        }
+      }
+    }
+  }
+}

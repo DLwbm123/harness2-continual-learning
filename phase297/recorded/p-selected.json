@@ -1,0 +1,44 @@
+{
+  "state": "p1",
+  "history": [
+    {
+      "round": 1,
+      "parent": "s1",
+      "state": "p1",
+      "valid": true,
+      "fit_ok": 6,
+      "fit_n": 10,
+      "val_ok": 2,
+      "val_n": 6,
+      "core_chars": 311,
+      "nodes": 5,
+      "advisers": 3
+    },
+    {
+      "round": 2,
+      "parent": "p1",
+      "state": "p1",
+      "valid": true,
+      "fit_ok": 4,
+      "fit_n": 10,
+      "val_ok": 2,
+      "val_n": 6,
+      "core_chars": 311,
+      "nodes": 5,
+      "advisers": 3
+    },
+    {
+      "round": 3,
+      "parent": "p1",
+      "state": "p3",
+      "valid": true,
+      "fit_ok": 4,
+      "fit_n": 10,
+      "val_ok": 1,
+      "val_n": 6,
+      "core_chars": 311,
+      "nodes": 6,
+      "advisers": 4
+    }
+  ]
+}

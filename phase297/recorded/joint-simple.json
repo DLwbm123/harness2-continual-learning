@@ -1,0 +1,635 @@
+{
+  "rows": [
+    {
+      "id": "14",
+      "ok": 0,
+      "db": 0.0,
+      "nl": 1.0,
+      "assertions": 0,
+      "end": "user_stop",
+      "turns": 2,
+      "tools": 0,
+      "errors": 0,
+      "malformed": 0,
+      "calls": {
+        "user_simulator_response": 1
+      },
+      "retry": 0
+    },
+    {
+      "id": "15",
+      "ok": 0,
+      "db": 0.0,
+      "nl": 1.0,
+      "assertions": 0,
+      "end": "user_stop",
+      "turns": 14,
+      "tools": 4,
+      "errors": 0,
+      "malformed": 1,
+      "calls": {
+        "user_simulator_response": 3,
+        "agent_response": 6,
+        "adviser": 2
+      },
+      "retry": 0
+    },
+    {
+      "id": "23",
+      "ok": 0,
+      "db": 0.0,
+      "nl": 1.0,
+      "assertions": 0,
+      "end": "user_stop",
+      "turns": 2,
+      "tools": 0,
+      "errors": 0,
+      "malformed": 0,
+      "calls": {
+        "user_simulator_response": 1
+      },
+      "retry": 0
+    },
+    {
+      "id": "30",
+      "ok": 0,
+      "db": 0.0,
+      "nl": 1.0,
+      "assertions": 0,
+      "end": "user_stop",
+      "turns": 36,
+      "tools": 11,
+      "errors": 0,
+      "malformed": 1,
+      "calls": {
+        "user_simulator_response": 7,
+        "agent_response": 17,
+        "adviser": 2
+      },
+      "retry": 0
+    },
+    {
+      "id": "44",
+      "ok": 1,
+      "db": 1.0,
+      "nl": 1.0,
+      "assertions": 1,
+      "end": "user_stop",
+      "turns": 22,
+      "tools": 6,
+      "errors": 1,
+      "malformed": 0,
+      "calls": {
+        "user_simulator_response": 5,
+        "agent_response": 10,
+        "adviser": 3,
+        "nl_assertions_eval": 1
+      },
+      "retry": 0
+    },
+    {
+      "id": "48",
+      "ok": 1,
+      "db": 1.0,
+      "nl": 1.0,
+      "assertions": 0,
+      "end": "user_stop",
+      "turns": 22,
+      "tools": 6,
+      "errors": 0,
+      "malformed": 0,
+      "calls": {
+        "user_simulator_response": 5,
+        "agent_response": 10,
+        "adviser": 2
+      },
+      "retry": 0
+    },
+    {
+      "id": "50",
+      "ok": 1,
+      "db": 1.0,
+      "nl": 1.0,
+      "assertions": 0,
+      "end": "user_stop",
+      "turns": 14,
+      "tools": 4,
+      "errors": 1,
+      "malformed": 0,
+      "calls": {
+        "user_simulator_response": 3,
+        "agent_response": 6,
+        "adviser": 3
+      },
+      "retry": 0
+    },
+    {
+      "id": "57",
+      "ok": 0,
+      "db": 0.0,
+      "nl": 1.0,
+      "assertions": 0,
+      "end": "user_stop",
+      "turns": 22,
+      "tools": 5,
+      "errors": 1,
+      "malformed": 0,
+      "calls": {
+        "user_simulator_response": 6,
+        "agent_response": 10,
+        "adviser": 3
+      },
+      "retry": 0
+    },
+    {
+      "id": "66",
+      "ok": 0,
+      "db": 0.0,
+      "nl": 1.0,
+      "assertions": 0,
+      "end": "user_stop",
+      "turns": 2,
+      "tools": 0,
+      "errors": 0,
+      "malformed": 0,
+      "calls": {
+        "user_simulator_response": 1
+      },
+      "retry": 0
+    },
+    {
+      "id": "67",
+      "ok": 0,
+      "db": 1.0,
+      "nl": 0.0,
+      "assertions": 1,
+      "end": "user_stop",
+      "turns": 2,
+      "tools": 0,
+      "errors": 0,
+      "malformed": 0,
+      "calls": {
+        "user_simulator_response": 1,
+        "nl_assertions_eval": 1
+      },
+      "retry": 0
+    },
+    {
+      "id": "69",
+      "ok": 0,
+      "db": 0.0,
+      "nl": 1.0,
+      "assertions": 0,
+      "end": "user_stop",
+      "turns": 2,
+      "tools": 0,
+      "errors": 0,
+      "malformed": 0,
+      "calls": {
+        "user_simulator_response": 1
+      },
+      "retry": 0
+    },
+    {
+      "id": "73",
+      "ok": 1,
+      "db": 1.0,
+      "nl": 1.0,
+      "assertions": 0,
+      "end": "user_stop",
+      "turns": 22,
+      "tools": 5,
+      "errors": 1,
+      "malformed": 0,
+      "calls": {
+        "user_simulator_response": 6,
+        "agent_response": 10,
+        "adviser": 3
+      },
+      "retry": 0
+    },
+    {
+      "id": "75",
+      "ok": 0,
+      "db": 0.0,
+      "nl": 1.0,
+      "assertions": 0,
+      "end": "user_stop",
+      "turns": 2,
+      "tools": 0,
+      "errors": 0,
+      "malformed": 0,
+      "calls": {
+        "user_simulator_response": 1
+      },
+      "retry": 0
+    },
+    {
+      "id": "80",
+      "ok": 0,
+      "db": 0.0,
+      "nl": 1.0,
+      "assertions": 0,
+      "end": "user_stop",
+      "turns": 20,
+      "tools": 6,
+      "errors": 3,
+      "malformed": 1,
+      "calls": {
+        "user_simulator_response": 4,
+        "agent_response": 9,
+        "adviser": 3
+      },
+      "retry": 0
+    },
+    {
+      "id": "81",
+      "ok": 0,
+      "db": 0.0,
+      "nl": 1.0,
+      "assertions": 0,
+      "end": "user_stop",
+      "turns": 24,
+      "tools": 7,
+      "errors": 0,
+      "malformed": 1,
+      "calls": {
+        "user_simulator_response": 5,
+        "agent_response": 11,
+        "adviser": 2
+      },
+      "retry": 0
+    },
+    {
+      "id": "85",
+      "ok": 0,
+      "db": 0.0,
+      "nl": 1.0,
+      "assertions": 0,
+      "end": "user_stop",
+      "turns": 24,
+      "tools": 9,
+      "errors": 1,
+      "malformed": 0,
+      "calls": {
+        "user_simulator_response": 3,
+        "agent_response": 11,
+        "adviser": 3
+      },
+      "retry": 0
+    },
+    {
+      "id": "87",
+      "ok": 0,
+      "db": 0.0,
+      "nl": 1.0,
+      "assertions": 0,
+      "end": "user_stop",
+      "turns": 2,
+      "tools": 0,
+      "errors": 0,
+      "malformed": 0,
+      "calls": {
+        "user_simulator_response": 1
+      },
+      "retry": 0
+    },
+    {
+      "id": "88",
+      "ok": 0,
+      "db": 0.0,
+      "nl": 1.0,
+      "assertions": 0,
+      "end": "user_stop",
+      "turns": 22,
+      "tools": 5,
+      "errors": 1,
+      "malformed": 0,
+      "calls": {
+        "user_simulator_response": 6,
+        "agent_response": 10,
+        "adviser": 3
+      },
+      "retry": 0
+    },
+    {
+      "id": "93",
+      "ok": 0,
+      "db": 0.0,
+      "nl": 1.0,
+      "assertions": 0,
+      "end": "user_stop",
+      "turns": 2,
+      "tools": 0,
+      "errors": 0,
+      "malformed": 0,
+      "calls": {
+        "user_simulator_response": 1
+      },
+      "retry": 0
+    },
+    {
+      "id": "105",
+      "ok": 0,
+      "db": 1.0,
+      "nl": 0.0,
+      "assertions": 1,
+      "end": "user_stop",
+      "turns": 28,
+      "tools": 7,
+      "errors": 2,
+      "malformed": 0,
+      "calls": {
+        "user_simulator_response": 7,
+        "agent_response": 13,
+        "adviser": 3,
+        "nl_assertions_eval": 1
+      },
+      "retry": 0
+    },
+    {
+      "id": "106",
+      "ok": 0,
+      "db": 0.0,
+      "nl": 0.0,
+      "assertions": 1,
+      "end": "user_stop",
+      "turns": 2,
+      "tools": 0,
+      "errors": 0,
+      "malformed": 0,
+      "calls": {
+        "user_simulator_response": 1,
+        "nl_assertions_eval": 1
+      },
+      "retry": 0
+    },
+    {
+      "id": "113",
+      "ok": 1,
+      "db": 1.0,
+      "nl": 1.0,
+      "assertions": 1,
+      "end": "user_stop",
+      "turns": 24,
+      "tools": 8,
+      "errors": 0,
+      "malformed": 1,
+      "calls": {
+        "user_simulator_response": 4,
+        "agent_response": 11,
+        "adviser": 2,
+        "nl_assertions_eval": 1
+      },
+      "retry": 0
+    },
+    {
+      "id": "17",
+      "ok": 0,
+      "db": 0.0,
+      "nl": 1.0,
+      "assertions": 0,
+      "end": "user_stop",
+      "turns": 2,
+      "tools": 0,
+      "errors": 0,
+      "malformed": 0,
+      "calls": {
+        "user_simulator_response": 1
+      },
+      "retry": 0
+    },
+    {
+      "id": "40",
+      "ok": 1,
+      "db": 1.0,
+      "nl": 1.0,
+      "assertions": 2,
+      "end": "user_stop",
+      "turns": 20,
+      "tools": 5,
+      "errors": 1,
+      "malformed": 0,
+      "calls": {
+        "user_simulator_response": 5,
+        "agent_response": 9,
+        "adviser": 3,
+        "nl_assertions_eval": 1
+      },
+      "retry": 0
+    },
+    {
+      "id": "49",
+      "ok": 0,
+      "db": 0.0,
+      "nl": 1.0,
+      "assertions": 0,
+      "end": "user_stop",
+      "turns": 26,
+      "tools": 9,
+      "errors": 0,
+      "malformed": 1,
+      "calls": {
+        "user_simulator_response": 4,
+        "agent_response": 12,
+        "adviser": 2
+      },
+      "retry": 0
+    },
+    {
+      "id": "51",
+      "ok": 1,
+      "db": 1.0,
+      "nl": 1.0,
+      "assertions": 0,
+      "end": "user_stop",
+      "turns": 22,
+      "tools": 6,
+      "errors": 1,
+      "malformed": 0,
+      "calls": {
+        "user_simulator_response": 5,
+        "agent_response": 10,
+        "adviser": 3
+      },
+      "retry": 0
+    },
+    {
+      "id": "53",
+      "ok": 0,
+      "db": 0.0,
+      "nl": 1.0,
+      "assertions": 0,
+      "end": "user_stop",
+      "turns": 2,
+      "tools": 0,
+      "errors": 0,
+      "malformed": 0,
+      "calls": {
+        "user_simulator_response": 1
+      },
+      "retry": 0
+    },
+    {
+      "id": "60",
+      "ok": 0,
+      "db": 0.0,
+      "nl": 1.0,
+      "assertions": 1,
+      "end": "user_stop",
+      "turns": 16,
+      "tools": 5,
+      "errors": 1,
+      "malformed": 0,
+      "calls": {
+        "user_simulator_response": 3,
+        "agent_response": 7,
+        "adviser": 3,
+        "nl_assertions_eval": 1
+      },
+      "retry": 0
+    },
+    {
+      "id": "61",
+      "ok": 0,
+      "db": 0.0,
+      "nl": 1.0,
+      "assertions": 0,
+      "end": "user_stop",
+      "turns": 2,
+      "tools": 0,
+      "errors": 0,
+      "malformed": 0,
+      "calls": {
+        "user_simulator_response": 1
+      },
+      "retry": 0
+    },
+    {
+      "id": "64",
+      "ok": 0,
+      "db": 0.0,
+      "nl": 1.0,
+      "assertions": 0,
+      "end": "user_stop",
+      "turns": 24,
+      "tools": 7,
+      "errors": 0,
+      "malformed": 0,
+      "calls": {
+        "user_simulator_response": 5,
+        "agent_response": 11,
+        "adviser": 2
+      },
+      "retry": 0
+    },
+    {
+      "id": "65",
+      "ok": 1,
+      "db": 1.0,
+      "nl": 1.0,
+      "assertions": 0,
+      "end": "user_stop",
+      "turns": 14,
+      "tools": 3,
+      "errors": 0,
+      "malformed": 0,
+      "calls": {
+        "user_simulator_response": 4,
+        "agent_response": 6,
+        "adviser": 2
+      },
+      "retry": 0
+    },
+    {
+      "id": "68",
+      "ok": 1,
+      "db": 1.0,
+      "nl": 1.0,
+      "assertions": 1,
+      "end": "user_stop",
+      "turns": 12,
+      "tools": 3,
+      "errors": 0,
+      "malformed": 1,
+      "calls": {
+        "user_simulator_response": 3,
+        "agent_response": 5,
+        "adviser": 2,
+        "nl_assertions_eval": 1
+      },
+      "retry": 0
+    },
+    {
+      "id": "77",
+      "ok": 1,
+      "db": 1.0,
+      "nl": 1.0,
+      "assertions": 0,
+      "end": "user_stop",
+      "turns": 20,
+      "tools": 6,
+      "errors": 1,
+      "malformed": 0,
+      "calls": {
+        "user_simulator_response": 4,
+        "agent_response": 9,
+        "adviser": 3
+      },
+      "retry": 0
+    },
+    {
+      "id": "108",
+      "ok": 0,
+      "db": 0.0,
+      "nl": 0.0,
+      "assertions": 1,
+      "end": "user_stop",
+      "turns": 2,
+      "tools": 0,
+      "errors": 0,
+      "malformed": 0,
+      "calls": {
+        "user_simulator_response": 1,
+        "nl_assertions_eval": 1
+      },
+      "retry": 0
+    }
+  ],
+  "route": {
+    "14": "early",
+    "15": "replay",
+    "23": "early",
+    "30": "replay",
+    "44": "replay",
+    "48": "replay",
+    "50": "replay",
+    "57": "replay",
+    "66": "early",
+    "67": "early",
+    "69": "early",
+    "73": "replay",
+    "75": "early",
+    "80": "replay",
+    "81": "replay",
+    "85": "replay",
+    "87": "early",
+    "88": "replay",
+    "93": "early",
+    "105": "replay",
+    "106": "early",
+    "113": "replay",
+    "17": "early",
+    "40": "replay",
+    "49": "replay",
+    "51": "replay",
+    "53": "early",
+    "60": "replay",
+    "61": "early",
+    "64": "replay",
+    "65": "replay",
+    "68": "exact",
+    "77": "replay",
+    "108": "early"
+  }
+}
