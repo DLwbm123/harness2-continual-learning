@@ -1,0 +1,51 @@
+{
+  "old": {
+    "order": [
+      "b_base_early",
+      "m_seq_early",
+      "m_joint_early",
+      "m_seq_late",
+      "m_joint_late",
+      "f_seq_late",
+      "f_slow_late",
+      "f_fast_late",
+      "f_joint_late"
+    ],
+    "patterns": {
+      "000000000": 11,
+      "111111111": 32,
+      "010000000": 1,
+      "001010111": 1,
+      "111000000": 1
+    },
+    "transitions": {
+      "initial|date|11|exact|wrong_value": 1,
+      "seq_change|date|11|exact|wrong_value": 1,
+      "initial|quantity|11|abstention|exact": 1,
+      "end|quantity|11|abstention|exact": 1,
+      "seq_change|quantity|10|unit_omitted|abstention": 1,
+      "joint_change|quantity|10|unit_omitted|abstention": 1
+    }
+  },
+  "new": {
+    "order": [
+      "b_base_new",
+      "f_seq_new",
+      "f_slow_new",
+      "f_current_new",
+      "f_random_new",
+      "f_similar_new",
+      "f_fast_new",
+      "f_joint_new"
+    ],
+    "patterns": {
+      "11111111": 21,
+      "00011011": 1,
+      "00000000": 7,
+      "11101111": 1
+    },
+    "transitions": {
+      "end|date|1|wrong_value|exact": 1
+    }
+  }
+}

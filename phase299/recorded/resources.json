@@ -1,0 +1,50 @@
+{
+  "elapsed": 287,
+  "attempts": [
+    {
+      "id": 1,
+      "exit": 0
+    }
+  ],
+  "usage": {
+    "evaluation": {
+      "n": 976,
+      "input": 1644324,
+      "output": 9292,
+      "truncated": 0
+    },
+    "draft": {
+      "n": 80,
+      "input": 130879,
+      "output": 778,
+      "truncated": 4
+    },
+    "review": {
+      "n": 80,
+      "input": 139581,
+      "output": 3930,
+      "truncated": 7
+    },
+    "u_student": {
+      "n": 266,
+      "input": 437238,
+      "output": 266,
+      "truncated": 266
+    },
+    "u_teacher": {
+      "n": 266,
+      "input": 453981,
+      "output": 266,
+      "truncated": 266
+    },
+    "merge": {
+      "n": 5,
+      "input": 6025,
+      "output": 360,
+      "truncated": 0
+    }
+  },
+  "guard_max": 10797056,
+  "project_delta_max": 10780672,
+  "final_bytes": 10801152
+}
