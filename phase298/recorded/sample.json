@@ -1,0 +1,30 @@
+{
+  "counts": {
+    "train0": 2100,
+    "test0": 526,
+    "train1": 2101,
+    "test1": 526,
+    "train2": 2099,
+    "test2": 525,
+    "train3": 2098,
+    "test3": 525
+  },
+  "seed": 29819,
+  "unique_ids": 10500,
+  "prompt_overlap": 0,
+  "unique_eval_prompts": 192,
+  "tools": [
+    4797,
+    4720,
+    4966,
+    4651
+  ],
+  "shared_names": [
+    607,
+    687,
+    660,
+    691,
+    609,
+    686
+  ]
+}

@@ -1,0 +1,973 @@
+{
+  "arms": {
+    "base": {
+      "acquired": {
+        "calls_by_task": [
+          [
+            20,
+            27
+          ],
+          [
+            16,
+            24
+          ],
+          [
+            15,
+            18
+          ],
+          [
+            22,
+            33
+          ]
+        ],
+        "calls_correct": 73,
+        "n_calls": 102,
+        "fallback_correct": 6,
+        "n_fallback": 90,
+        "missing_call": 2,
+        "predicted_call_on_fallback": 34,
+        "logit_changes": 0,
+        "hook_rows": 0,
+        "reused_blocks": 0,
+        "call_outcomes": {
+          "values": 19,
+          "correct": 73,
+          "parameter_names": 3,
+          "name_or_count": 5,
+          "no_parsed_call": 2
+        },
+        "multiple_calls": {
+          "values": 6,
+          "correct": 20,
+          "parameter_names": 3,
+          "name_or_count": 5,
+          "no_parsed_call": 1
+        }
+      },
+      "final": {
+        "calls_by_task": [
+          [
+            20,
+            27
+          ],
+          [
+            16,
+            24
+          ],
+          [
+            15,
+            18
+          ],
+          [
+            22,
+            33
+          ]
+        ],
+        "calls_correct": 73,
+        "n_calls": 102,
+        "fallback_correct": 6,
+        "n_fallback": 90,
+        "missing_call": 2,
+        "predicted_call_on_fallback": 34,
+        "logit_changes": 0,
+        "hook_rows": 0,
+        "reused_blocks": 0,
+        "call_outcomes": {
+          "values": 19,
+          "correct": 73,
+          "parameter_names": 3,
+          "name_or_count": 5,
+          "no_parsed_call": 2
+        },
+        "multiple_calls": {
+          "values": 6,
+          "correct": 20,
+          "parameter_names": 3,
+          "name_or_count": 5,
+          "no_parsed_call": 1
+        }
+      },
+      "old_call_change": {
+        "n": 69,
+        "gained": 0,
+        "lost": 0,
+        "pp": 0.0,
+        "paired95_pp": [
+          0.0,
+          0.0
+        ],
+        "two_sided_exact": 1.0
+      },
+      "call_gain_at_fit": {
+        "n": 102,
+        "gained": 0,
+        "lost": 0,
+        "pp": 0.0,
+        "paired95_pp": [
+          0.0,
+          0.0
+        ],
+        "two_sided_exact": 1.0
+      },
+      "call_gain_final": {
+        "n": 102,
+        "gained": 0,
+        "lost": 0,
+        "pp": 0.0,
+        "paired95_pp": [
+          0.0,
+          0.0
+        ],
+        "two_sided_exact": 1.0
+      },
+      "old_calls_frozen_acquired_final": {
+        "000": 18,
+        "111": 51
+      }
+    },
+    "useq": {
+      "acquired": {
+        "calls_by_task": [
+          [
+            20,
+            27
+          ],
+          [
+            17,
+            24
+          ],
+          [
+            15,
+            18
+          ],
+          [
+            25,
+            33
+          ]
+        ],
+        "calls_correct": 77,
+        "n_calls": 102,
+        "fallback_correct": 6,
+        "n_fallback": 90,
+        "missing_call": 2,
+        "predicted_call_on_fallback": 34,
+        "logit_changes": 13,
+        "hook_rows": 9463,
+        "reused_blocks": 0,
+        "call_outcomes": {
+          "values": 19,
+          "correct": 77,
+          "parameter_names": 2,
+          "name_or_count": 2,
+          "no_parsed_call": 2
+        },
+        "multiple_calls": {
+          "values": 6,
+          "correct": 24,
+          "parameter_names": 2,
+          "name_or_count": 2,
+          "no_parsed_call": 1
+        }
+      },
+      "final": {
+        "calls_by_task": [
+          [
+            20,
+            27
+          ],
+          [
+            17,
+            24
+          ],
+          [
+            15,
+            18
+          ],
+          [
+            25,
+            33
+          ]
+        ],
+        "calls_correct": 77,
+        "n_calls": 102,
+        "fallback_correct": 6,
+        "n_fallback": 90,
+        "missing_call": 2,
+        "predicted_call_on_fallback": 35,
+        "logit_changes": 13,
+        "hook_rows": 9476,
+        "reused_blocks": 0,
+        "call_outcomes": {
+          "values": 19,
+          "correct": 77,
+          "parameter_names": 2,
+          "name_or_count": 2,
+          "no_parsed_call": 2
+        },
+        "multiple_calls": {
+          "values": 6,
+          "correct": 24,
+          "parameter_names": 2,
+          "name_or_count": 2,
+          "no_parsed_call": 1
+        }
+      },
+      "old_call_change": {
+        "n": 69,
+        "gained": 0,
+        "lost": 0,
+        "pp": 0.0,
+        "paired95_pp": [
+          0.0,
+          0.0
+        ],
+        "two_sided_exact": 1.0
+      },
+      "call_gain_at_fit": {
+        "n": 102,
+        "gained": 4,
+        "lost": 0,
+        "pp": 3.9216,
+        "paired95_pp": [
+          0.9804,
+          7.8431
+        ],
+        "two_sided_exact": 0.125
+      },
+      "call_gain_final": {
+        "n": 102,
+        "gained": 4,
+        "lost": 0,
+        "pp": 3.9216,
+        "paired95_pp": [
+          0.9804,
+          7.8431
+        ],
+        "two_sided_exact": 0.125
+      },
+      "old_calls_frozen_acquired_final": {
+        "000": 17,
+        "011": 1,
+        "111": 51
+      }
+    },
+    "uslow": {
+      "acquired": {
+        "calls_by_task": [
+          [
+            20,
+            27
+          ],
+          [
+            17,
+            24
+          ],
+          [
+            15,
+            18
+          ],
+          [
+            25,
+            33
+          ]
+        ],
+        "calls_correct": 77,
+        "n_calls": 102,
+        "fallback_correct": 6,
+        "n_fallback": 90,
+        "missing_call": 2,
+        "predicted_call_on_fallback": 34,
+        "logit_changes": 13,
+        "hook_rows": 9463,
+        "reused_blocks": 4,
+        "call_outcomes": {
+          "values": 19,
+          "correct": 77,
+          "parameter_names": 2,
+          "name_or_count": 2,
+          "no_parsed_call": 2
+        },
+        "multiple_calls": {
+          "values": 6,
+          "correct": 24,
+          "parameter_names": 2,
+          "name_or_count": 2,
+          "no_parsed_call": 1
+        }
+      },
+      "final": {
+        "calls_by_task": [
+          [
+            20,
+            27
+          ],
+          [
+            17,
+            24
+          ],
+          [
+            15,
+            18
+          ],
+          [
+            25,
+            33
+          ]
+        ],
+        "calls_correct": 77,
+        "n_calls": 102,
+        "fallback_correct": 6,
+        "n_fallback": 90,
+        "missing_call": 2,
+        "predicted_call_on_fallback": 35,
+        "logit_changes": 13,
+        "hook_rows": 9476,
+        "reused_blocks": 4,
+        "call_outcomes": {
+          "values": 19,
+          "correct": 77,
+          "parameter_names": 2,
+          "name_or_count": 2,
+          "no_parsed_call": 2
+        },
+        "multiple_calls": {
+          "values": 6,
+          "correct": 24,
+          "parameter_names": 2,
+          "name_or_count": 2,
+          "no_parsed_call": 1
+        }
+      },
+      "old_call_change": {
+        "n": 69,
+        "gained": 0,
+        "lost": 0,
+        "pp": 0.0,
+        "paired95_pp": [
+          0.0,
+          0.0
+        ],
+        "two_sided_exact": 1.0
+      },
+      "call_gain_at_fit": {
+        "n": 102,
+        "gained": 4,
+        "lost": 0,
+        "pp": 3.9216,
+        "paired95_pp": [
+          0.9804,
+          7.8431
+        ],
+        "two_sided_exact": 0.125
+      },
+      "call_gain_final": {
+        "n": 102,
+        "gained": 4,
+        "lost": 0,
+        "pp": 3.9216,
+        "paired95_pp": [
+          0.9804,
+          7.8431
+        ],
+        "two_sided_exact": 0.125
+      },
+      "old_calls_frozen_acquired_final": {
+        "000": 17,
+        "011": 1,
+        "111": 51
+      }
+    },
+    "ufast": {
+      "acquired": {
+        "calls_by_task": [
+          [
+            22,
+            27
+          ],
+          [
+            18,
+            24
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            25,
+            33
+          ]
+        ],
+        "calls_correct": 82,
+        "n_calls": 102,
+        "fallback_correct": 6,
+        "n_fallback": 90,
+        "missing_call": 1,
+        "predicted_call_on_fallback": 42,
+        "logit_changes": 0,
+        "hook_rows": 0,
+        "reused_blocks": 0,
+        "call_outcomes": {
+          "values": 16,
+          "correct": 82,
+          "parameter_names": 2,
+          "name_or_count": 1,
+          "no_parsed_call": 1
+        },
+        "multiple_calls": {
+          "values": 6,
+          "correct": 25,
+          "parameter_names": 2,
+          "name_or_count": 1,
+          "no_parsed_call": 1
+        }
+      },
+      "final": {
+        "calls_by_task": [
+          [
+            21,
+            27
+          ],
+          [
+            18,
+            24
+          ],
+          [
+            16,
+            18
+          ],
+          [
+            25,
+            33
+          ]
+        ],
+        "calls_correct": 80,
+        "n_calls": 102,
+        "fallback_correct": 5,
+        "n_fallback": 90,
+        "missing_call": 1,
+        "predicted_call_on_fallback": 43,
+        "logit_changes": 0,
+        "hook_rows": 0,
+        "reused_blocks": 0,
+        "call_outcomes": {
+          "values": 17,
+          "correct": 80,
+          "name_or_count": 2,
+          "parameter_names": 2,
+          "no_parsed_call": 1
+        },
+        "multiple_calls": {
+          "values": 6,
+          "correct": 25,
+          "parameter_names": 2,
+          "name_or_count": 1,
+          "no_parsed_call": 1
+        }
+      },
+      "old_call_change": {
+        "n": 69,
+        "gained": 0,
+        "lost": 2,
+        "pp": -2.8986,
+        "paired95_pp": [
+          -7.2464,
+          0.0
+        ],
+        "two_sided_exact": 0.5
+      },
+      "call_gain_at_fit": {
+        "n": 102,
+        "gained": 9,
+        "lost": 0,
+        "pp": 8.8235,
+        "paired95_pp": [
+          3.9216,
+          14.7059
+        ],
+        "two_sided_exact": 0.0039062
+      },
+      "call_gain_final": {
+        "n": 102,
+        "gained": 7,
+        "lost": 0,
+        "pp": 6.8627,
+        "paired95_pp": [
+          1.9608,
+          11.7647
+        ],
+        "two_sided_exact": 0.015625
+      },
+      "old_calls_frozen_acquired_final": {
+        "000": 12,
+        "010": 2,
+        "011": 4,
+        "111": 51
+      }
+    },
+    "ujoint": {
+      "acquired": {
+        "calls_by_task": [
+          [
+            22,
+            27
+          ],
+          [
+            18,
+            24
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            25,
+            33
+          ]
+        ],
+        "calls_correct": 82,
+        "n_calls": 102,
+        "fallback_correct": 6,
+        "n_fallback": 90,
+        "missing_call": 0,
+        "predicted_call_on_fallback": 45,
+        "logit_changes": 8,
+        "hook_rows": 9379,
+        "reused_blocks": 0,
+        "call_outcomes": {
+          "values": 16,
+          "correct": 82,
+          "parameter_names": 2,
+          "name_or_count": 2
+        },
+        "multiple_calls": {
+          "values": 6,
+          "correct": 25,
+          "parameter_names": 2,
+          "name_or_count": 2
+        }
+      },
+      "final": {
+        "calls_by_task": [
+          [
+            21,
+            27
+          ],
+          [
+            17,
+            24
+          ],
+          [
+            16,
+            18
+          ],
+          [
+            25,
+            33
+          ]
+        ],
+        "calls_correct": 79,
+        "n_calls": 102,
+        "fallback_correct": 5,
+        "n_fallback": 90,
+        "missing_call": 0,
+        "predicted_call_on_fallback": 43,
+        "logit_changes": 16,
+        "hook_rows": 9753,
+        "reused_blocks": 0,
+        "call_outcomes": {
+          "values": 17,
+          "correct": 79,
+          "name_or_count": 4,
+          "parameter_names": 2
+        },
+        "multiple_calls": {
+          "values": 6,
+          "correct": 24,
+          "name_or_count": 3,
+          "parameter_names": 2
+        }
+      },
+      "old_call_change": {
+        "n": 69,
+        "gained": 0,
+        "lost": 3,
+        "pp": -4.3478,
+        "paired95_pp": [
+          -10.1449,
+          0.0
+        ],
+        "two_sided_exact": 0.25
+      },
+      "call_gain_at_fit": {
+        "n": 102,
+        "gained": 9,
+        "lost": 0,
+        "pp": 8.8235,
+        "paired95_pp": [
+          3.9216,
+          14.7059
+        ],
+        "two_sided_exact": 0.0039062
+      },
+      "call_gain_final": {
+        "n": 102,
+        "gained": 7,
+        "lost": 1,
+        "pp": 5.8824,
+        "paired95_pp": [
+          0.9804,
+          11.7647
+        ],
+        "two_sided_exact": 0.0703125
+      },
+      "old_calls_frozen_acquired_final": {
+        "000": 12,
+        "010": 2,
+        "011": 4,
+        "110": 1,
+        "111": 50
+      }
+    },
+    "gseq": {
+      "acquired": {
+        "calls_by_task": [
+          [
+            20,
+            27
+          ],
+          [
+            17,
+            24
+          ],
+          [
+            15,
+            18
+          ],
+          [
+            25,
+            33
+          ]
+        ],
+        "calls_correct": 77,
+        "n_calls": 102,
+        "fallback_correct": 6,
+        "n_fallback": 90,
+        "missing_call": 2,
+        "predicted_call_on_fallback": 34,
+        "logit_changes": 18,
+        "hook_rows": 9490,
+        "reused_blocks": 0,
+        "call_outcomes": {
+          "values": 19,
+          "correct": 77,
+          "parameter_names": 2,
+          "name_or_count": 2,
+          "no_parsed_call": 2
+        },
+        "multiple_calls": {
+          "values": 6,
+          "correct": 24,
+          "parameter_names": 2,
+          "name_or_count": 2,
+          "no_parsed_call": 1
+        }
+      },
+      "final": {
+        "calls_by_task": [
+          [
+            20,
+            27
+          ],
+          [
+            17,
+            24
+          ],
+          [
+            15,
+            18
+          ],
+          [
+            25,
+            33
+          ]
+        ],
+        "calls_correct": 77,
+        "n_calls": 102,
+        "fallback_correct": 6,
+        "n_fallback": 90,
+        "missing_call": 2,
+        "predicted_call_on_fallback": 34,
+        "logit_changes": 22,
+        "hook_rows": 9760,
+        "reused_blocks": 0,
+        "call_outcomes": {
+          "values": 19,
+          "correct": 77,
+          "parameter_names": 2,
+          "name_or_count": 2,
+          "no_parsed_call": 2
+        },
+        "multiple_calls": {
+          "values": 6,
+          "correct": 24,
+          "parameter_names": 2,
+          "name_or_count": 2,
+          "no_parsed_call": 1
+        }
+      },
+      "old_call_change": {
+        "n": 69,
+        "gained": 0,
+        "lost": 0,
+        "pp": 0.0,
+        "paired95_pp": [
+          0.0,
+          0.0
+        ],
+        "two_sided_exact": 1.0
+      },
+      "call_gain_at_fit": {
+        "n": 102,
+        "gained": 4,
+        "lost": 0,
+        "pp": 3.9216,
+        "paired95_pp": [
+          0.9804,
+          7.8431
+        ],
+        "two_sided_exact": 0.125
+      },
+      "call_gain_final": {
+        "n": 102,
+        "gained": 4,
+        "lost": 0,
+        "pp": 3.9216,
+        "paired95_pp": [
+          0.9804,
+          7.8431
+        ],
+        "two_sided_exact": 0.125
+      },
+      "old_calls_frozen_acquired_final": {
+        "000": 17,
+        "011": 1,
+        "111": 51
+      }
+    },
+    "gslow": {
+      "acquired": {
+        "calls_by_task": [
+          [
+            20,
+            27
+          ],
+          [
+            17,
+            24
+          ],
+          [
+            15,
+            18
+          ],
+          [
+            25,
+            33
+          ]
+        ],
+        "calls_correct": 77,
+        "n_calls": 102,
+        "fallback_correct": 6,
+        "n_fallback": 90,
+        "missing_call": 2,
+        "predicted_call_on_fallback": 35,
+        "logit_changes": 23,
+        "hook_rows": 9375,
+        "reused_blocks": 2,
+        "call_outcomes": {
+          "values": 19,
+          "correct": 77,
+          "parameter_names": 2,
+          "name_or_count": 2,
+          "no_parsed_call": 2
+        },
+        "multiple_calls": {
+          "values": 6,
+          "correct": 24,
+          "parameter_names": 2,
+          "name_or_count": 2,
+          "no_parsed_call": 1
+        }
+      },
+      "final": {
+        "calls_by_task": [
+          [
+            20,
+            27
+          ],
+          [
+            17,
+            24
+          ],
+          [
+            15,
+            18
+          ],
+          [
+            25,
+            33
+          ]
+        ],
+        "calls_correct": 77,
+        "n_calls": 102,
+        "fallback_correct": 6,
+        "n_fallback": 90,
+        "missing_call": 2,
+        "predicted_call_on_fallback": 34,
+        "logit_changes": 23,
+        "hook_rows": 9713,
+        "reused_blocks": 0,
+        "call_outcomes": {
+          "values": 19,
+          "correct": 77,
+          "parameter_names": 2,
+          "name_or_count": 2,
+          "no_parsed_call": 2
+        },
+        "multiple_calls": {
+          "values": 6,
+          "correct": 24,
+          "parameter_names": 2,
+          "name_or_count": 2,
+          "no_parsed_call": 1
+        }
+      },
+      "old_call_change": {
+        "n": 69,
+        "gained": 0,
+        "lost": 0,
+        "pp": 0.0,
+        "paired95_pp": [
+          0.0,
+          0.0
+        ],
+        "two_sided_exact": 1.0
+      },
+      "call_gain_at_fit": {
+        "n": 102,
+        "gained": 4,
+        "lost": 0,
+        "pp": 3.9216,
+        "paired95_pp": [
+          0.9804,
+          7.8431
+        ],
+        "two_sided_exact": 0.125
+      },
+      "call_gain_final": {
+        "n": 102,
+        "gained": 4,
+        "lost": 0,
+        "pp": 3.9216,
+        "paired95_pp": [
+          0.9804,
+          7.8431
+        ],
+        "two_sided_exact": 0.125
+      },
+      "old_calls_frozen_acquired_final": {
+        "000": 17,
+        "011": 1,
+        "111": 51
+      }
+    }
+  },
+  "paired_calls": {
+    "uslow-useq": {
+      "n": 102,
+      "gained": 0,
+      "lost": 0,
+      "pp": 0.0,
+      "paired95_pp": [
+        0.0,
+        0.0
+      ],
+      "two_sided_exact": 1.0
+    },
+    "ujoint-ufast": {
+      "n": 102,
+      "gained": 0,
+      "lost": 1,
+      "pp": -0.9804,
+      "paired95_pp": [
+        -2.9412,
+        0.0
+      ],
+      "two_sided_exact": 1.0
+    },
+    "ujoint-useq": {
+      "n": 102,
+      "gained": 3,
+      "lost": 1,
+      "pp": 1.9608,
+      "paired95_pp": [
+        -1.9608,
+        5.8824
+      ],
+      "two_sided_exact": 0.625
+    },
+    "ujoint-uslow": {
+      "n": 102,
+      "gained": 3,
+      "lost": 1,
+      "pp": 1.9608,
+      "paired95_pp": [
+        -1.9608,
+        5.8824
+      ],
+      "two_sided_exact": 0.625
+    },
+    "gslow-gseq": {
+      "n": 102,
+      "gained": 0,
+      "lost": 0,
+      "pp": 0.0,
+      "paired95_pp": [
+        0.0,
+        0.0
+      ],
+      "two_sided_exact": 1.0
+    },
+    "gslow-uslow": {
+      "n": 102,
+      "gained": 0,
+      "lost": 0,
+      "pp": 0.0,
+      "paired95_pp": [
+        0.0,
+        0.0
+      ],
+      "two_sided_exact": 1.0
+    },
+    "gseq-useq": {
+      "n": 102,
+      "gained": 0,
+      "lost": 0,
+      "pp": 0.0,
+      "paired95_pp": [
+        0.0,
+        0.0
+      ],
+      "two_sided_exact": 1.0
+    }
+  },
+  "final_call_success_pattern_base_seq_fast_joint": {
+    "0000": 22,
+    "1111": 72,
+    "0011": 3,
+    "1110": 1,
+    "0111": 4
+  },
+  "fast_correct_joint_wrong_counts": {
+    "4_to_2": 1
+  }
+}

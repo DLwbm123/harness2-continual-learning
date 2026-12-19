@@ -1,0 +1,79 @@
+{
+  "measured": 1797672128,
+  "start": 1797671395,
+  "max_bytes": 15429632,
+  "max_project_increase": 15405056,
+  "usage": {
+    "evaluation": {
+      "n": 1776,
+      "input": 932884,
+      "output": 85543,
+      "truncated": 0
+    },
+    "draft": {
+      "n": 80,
+      "input": 52497,
+      "output": 3088,
+      "truncated": 0
+    },
+    "review": {
+      "n": 80,
+      "input": 62388,
+      "output": 4484,
+      "truncated": 13
+    },
+    "u_student": {
+      "n": 320,
+      "input": 215850,
+      "output": 320,
+      "truncated": 320
+    },
+    "u_teacher": {
+      "n": 320,
+      "input": 236286,
+      "output": 320,
+      "truncated": 320
+    },
+    "merge": {
+      "n": 4,
+      "input": 5212,
+      "output": 362,
+      "truncated": 0
+    },
+    "g_student": {
+      "n": 320,
+      "input": 215850,
+      "output": 320,
+      "truncated": 320
+    },
+    "g_teacher": {
+      "n": 320,
+      "input": 252870,
+      "output": 320,
+      "truncated": 320
+    }
+  },
+  "attempts": [
+    {
+      "id": "1",
+      "exit": 1,
+      "end": 1797671538
+    },
+    {
+      "id": "2",
+      "exit": 0,
+      "end": 1797671675
+    },
+    {
+      "id": "3",
+      "exit": 0,
+      "end": 1797671949
+    },
+    {
+      "id": "4",
+      "exit": 0,
+      "end": 1797672122
+    }
+  ],
+  "directory_bytes_after_exit": 15433728
+}
