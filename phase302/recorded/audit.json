@@ -1,0 +1,716 @@
+{
+  "training_episodes": 252,
+  "test_episodes": 630,
+  "official_reports": 45,
+  "unique_test_items": 14,
+  "acquisition": [
+    {
+      "seed": 11,
+      "arm": "base",
+      "endings": {
+        "answer": 18,
+        "dangling": 7,
+        "tool_limit": 2,
+        "incomplete": 1
+      },
+      "solved": 2
+    },
+    {
+      "seed": 11,
+      "arm": "memory",
+      "endings": {
+        "answer": 15,
+        "dangling": 13
+      },
+      "solved": 3
+    },
+    {
+      "seed": 11,
+      "arm": "joint",
+      "endings": {
+        "answer": 17,
+        "dangling": 11
+      },
+      "solved": 1
+    },
+    {
+      "seed": 23,
+      "arm": "base",
+      "endings": {
+        "answer": 17,
+        "dangling": 8,
+        "tool_limit": 2,
+        "incomplete": 1
+      },
+      "solved": 2
+    },
+    {
+      "seed": 23,
+      "arm": "memory",
+      "endings": {
+        "dangling": 28
+      },
+      "solved": 0
+    },
+    {
+      "seed": 23,
+      "arm": "joint",
+      "endings": {
+        "dangling": 28
+      },
+      "solved": 0
+    },
+    {
+      "seed": 37,
+      "arm": "base",
+      "endings": {
+        "dangling": 8,
+        "answer": 17,
+        "tool_limit": 2,
+        "incomplete": 1
+      },
+      "solved": 2
+    },
+    {
+      "seed": 37,
+      "arm": "memory",
+      "endings": {
+        "dangling": 28
+      },
+      "solved": 0
+    },
+    {
+      "seed": 37,
+      "arm": "joint",
+      "endings": {
+        "dangling": 28
+      },
+      "solved": 0
+    }
+  ],
+  "evaluations": [
+    {
+      "seed": 11,
+      "n": 0,
+      "arm": "base",
+      "endings": {
+        "incomplete": 1,
+        "answer": 10,
+        "tool_limit": 1,
+        "dangling": 2
+      },
+      "unique_call_sequences": 5
+    },
+    {
+      "seed": 11,
+      "n": 0,
+      "arm": "memory",
+      "endings": {
+        "answer": 8,
+        "dangling": 5,
+        "tool_limit": 1
+      },
+      "unique_call_sequences": 3
+    },
+    {
+      "seed": 11,
+      "n": 0,
+      "arm": "joint",
+      "endings": {
+        "answer": 8,
+        "dangling": 5,
+        "tool_limit": 1
+      },
+      "unique_call_sequences": 3
+    },
+    {
+      "seed": 11,
+      "n": 7,
+      "arm": "base",
+      "endings": {
+        "answer": 8,
+        "dangling": 5,
+        "incomplete": 1
+      },
+      "unique_call_sequences": 3
+    },
+    {
+      "seed": 11,
+      "n": 7,
+      "arm": "memory",
+      "endings": {
+        "answer": 6,
+        "dangling": 8
+      },
+      "unique_call_sequences": 1
+    },
+    {
+      "seed": 11,
+      "n": 7,
+      "arm": "joint",
+      "endings": {
+        "answer": 12,
+        "dangling": 2
+      },
+      "unique_call_sequences": 1
+    },
+    {
+      "seed": 11,
+      "n": 14,
+      "arm": "base",
+      "endings": {
+        "answer": 8,
+        "dangling": 5,
+        "tool_limit": 1
+      },
+      "unique_call_sequences": 3
+    },
+    {
+      "seed": 11,
+      "n": 14,
+      "arm": "memory",
+      "endings": {
+        "answer": 7,
+        "dangling": 7
+      },
+      "unique_call_sequences": 1
+    },
+    {
+      "seed": 11,
+      "n": 14,
+      "arm": "joint",
+      "endings": {
+        "answer": 7,
+        "dangling": 7
+      },
+      "unique_call_sequences": 1
+    },
+    {
+      "seed": 11,
+      "n": 21,
+      "arm": "base",
+      "endings": {
+        "answer": 8,
+        "dangling": 5,
+        "tool_limit": 1
+      },
+      "unique_call_sequences": 3
+    },
+    {
+      "seed": 11,
+      "n": 21,
+      "arm": "memory",
+      "endings": {
+        "answer": 2,
+        "dangling": 12
+      },
+      "unique_call_sequences": 1
+    },
+    {
+      "seed": 11,
+      "n": 21,
+      "arm": "joint",
+      "endings": {
+        "answer": 8,
+        "dangling": 6
+      },
+      "unique_call_sequences": 1
+    },
+    {
+      "seed": 11,
+      "n": 28,
+      "arm": "base",
+      "endings": {
+        "answer": 8,
+        "dangling": 5,
+        "tool_limit": 1
+      },
+      "unique_call_sequences": 3,
+      "sensitivity_only": {
+        "wins": 3,
+        "amr": 0.24776301957899047,
+        "pooled": 0.21212121212121213
+      }
+    },
+    {
+      "seed": 11,
+      "n": 28,
+      "arm": "memory",
+      "endings": {
+        "answer": 4,
+        "dangling": 10
+      },
+      "unique_call_sequences": 1,
+      "sensitivity_only": {
+        "wins": 2,
+        "amr": 0.18113912222534173,
+        "pooled": 0.13570487483530963
+      }
+    },
+    {
+      "seed": 11,
+      "n": 28,
+      "arm": "joint",
+      "endings": {
+        "answer": 4,
+        "dangling": 10
+      },
+      "unique_call_sequences": 1,
+      "sensitivity_only": {
+        "wins": 2,
+        "amr": 0.18113912222534173,
+        "pooled": 0.13570487483530963
+      }
+    },
+    {
+      "seed": 23,
+      "n": 0,
+      "arm": "base",
+      "endings": {
+        "answer": 8,
+        "dangling": 5,
+        "incomplete": 1
+      },
+      "unique_call_sequences": 3
+    },
+    {
+      "seed": 23,
+      "n": 0,
+      "arm": "memory",
+      "endings": {
+        "answer": 8,
+        "dangling": 5,
+        "incomplete": 1
+      },
+      "unique_call_sequences": 3
+    },
+    {
+      "seed": 23,
+      "n": 0,
+      "arm": "joint",
+      "endings": {
+        "answer": 8,
+        "dangling": 5,
+        "tool_limit": 1
+      },
+      "unique_call_sequences": 3
+    },
+    {
+      "seed": 23,
+      "n": 7,
+      "arm": "base",
+      "endings": {
+        "answer": 8,
+        "dangling": 5,
+        "tool_limit": 1
+      },
+      "unique_call_sequences": 3
+    },
+    {
+      "seed": 23,
+      "n": 7,
+      "arm": "memory",
+      "endings": {
+        "dangling": 14
+      },
+      "unique_call_sequences": 1
+    },
+    {
+      "seed": 23,
+      "n": 7,
+      "arm": "joint",
+      "endings": {
+        "dangling": 14
+      },
+      "unique_call_sequences": 1
+    },
+    {
+      "seed": 23,
+      "n": 14,
+      "arm": "base",
+      "endings": {
+        "answer": 8,
+        "dangling": 5,
+        "tool_limit": 1
+      },
+      "unique_call_sequences": 3
+    },
+    {
+      "seed": 23,
+      "n": 14,
+      "arm": "memory",
+      "endings": {
+        "dangling": 14
+      },
+      "unique_call_sequences": 1
+    },
+    {
+      "seed": 23,
+      "n": 14,
+      "arm": "joint",
+      "endings": {
+        "dangling": 14
+      },
+      "unique_call_sequences": 1
+    },
+    {
+      "seed": 23,
+      "n": 21,
+      "arm": "base",
+      "endings": {
+        "answer": 8,
+        "dangling": 5,
+        "tool_limit": 1
+      },
+      "unique_call_sequences": 3
+    },
+    {
+      "seed": 23,
+      "n": 21,
+      "arm": "memory",
+      "endings": {
+        "dangling": 14
+      },
+      "unique_call_sequences": 1
+    },
+    {
+      "seed": 23,
+      "n": 21,
+      "arm": "joint",
+      "endings": {
+        "dangling": 14
+      },
+      "unique_call_sequences": 1
+    },
+    {
+      "seed": 23,
+      "n": 28,
+      "arm": "base",
+      "endings": {
+        "answer": 8,
+        "dangling": 5,
+        "tool_limit": 1
+      },
+      "unique_call_sequences": 3,
+      "sensitivity_only": {
+        "wins": 3,
+        "amr": 0.24776301957899047,
+        "pooled": 0.21212121212121213
+      }
+    },
+    {
+      "seed": 23,
+      "n": 28,
+      "arm": "memory",
+      "endings": {
+        "dangling": 14
+      },
+      "unique_call_sequences": 1,
+      "sensitivity_only": {
+        "wins": 2,
+        "amr": 0.18113912222534173,
+        "pooled": 0.13570487483530963
+      }
+    },
+    {
+      "seed": 23,
+      "n": 28,
+      "arm": "joint",
+      "endings": {
+        "dangling": 14
+      },
+      "unique_call_sequences": 1,
+      "sensitivity_only": {
+        "wins": 2,
+        "amr": 0.18113912222534173,
+        "pooled": 0.13570487483530963
+      }
+    },
+    {
+      "seed": 37,
+      "n": 0,
+      "arm": "base",
+      "endings": {
+        "dangling": 5,
+        "answer": 8,
+        "tool_limit": 1
+      },
+      "unique_call_sequences": 3
+    },
+    {
+      "seed": 37,
+      "n": 0,
+      "arm": "memory",
+      "endings": {
+        "dangling": 5,
+        "answer": 8,
+        "tool_limit": 1
+      },
+      "unique_call_sequences": 3
+    },
+    {
+      "seed": 37,
+      "n": 0,
+      "arm": "joint",
+      "endings": {
+        "dangling": 5,
+        "answer": 8,
+        "tool_limit": 1
+      },
+      "unique_call_sequences": 3
+    },
+    {
+      "seed": 37,
+      "n": 7,
+      "arm": "base",
+      "endings": {
+        "dangling": 5,
+        "answer": 8,
+        "tool_limit": 1
+      },
+      "unique_call_sequences": 3
+    },
+    {
+      "seed": 37,
+      "n": 7,
+      "arm": "memory",
+      "endings": {
+        "dangling": 14
+      },
+      "unique_call_sequences": 1
+    },
+    {
+      "seed": 37,
+      "n": 7,
+      "arm": "joint",
+      "endings": {
+        "dangling": 14
+      },
+      "unique_call_sequences": 1
+    },
+    {
+      "seed": 37,
+      "n": 14,
+      "arm": "base",
+      "endings": {
+        "dangling": 5,
+        "answer": 8,
+        "tool_limit": 1
+      },
+      "unique_call_sequences": 3
+    },
+    {
+      "seed": 37,
+      "n": 14,
+      "arm": "memory",
+      "endings": {
+        "dangling": 14
+      },
+      "unique_call_sequences": 1
+    },
+    {
+      "seed": 37,
+      "n": 14,
+      "arm": "joint",
+      "endings": {
+        "dangling": 14
+      },
+      "unique_call_sequences": 1
+    },
+    {
+      "seed": 37,
+      "n": 21,
+      "arm": "base",
+      "endings": {
+        "dangling": 5,
+        "answer": 8,
+        "tool_limit": 1
+      },
+      "unique_call_sequences": 3
+    },
+    {
+      "seed": 37,
+      "n": 21,
+      "arm": "memory",
+      "endings": {
+        "dangling": 14
+      },
+      "unique_call_sequences": 1
+    },
+    {
+      "seed": 37,
+      "n": 21,
+      "arm": "joint",
+      "endings": {
+        "dangling": 14
+      },
+      "unique_call_sequences": 1
+    },
+    {
+      "seed": 37,
+      "n": 28,
+      "arm": "base",
+      "endings": {
+        "dangling": 5,
+        "answer": 8,
+        "tool_limit": 1
+      },
+      "unique_call_sequences": 3,
+      "sensitivity_only": {
+        "wins": 3,
+        "amr": 0.24776301957899047,
+        "pooled": 0.21212121212121213
+      }
+    },
+    {
+      "seed": 37,
+      "n": 28,
+      "arm": "memory",
+      "endings": {
+        "dangling": 14
+      },
+      "unique_call_sequences": 1,
+      "sensitivity_only": {
+        "wins": 6,
+        "amr": 0.4680472594300978,
+        "pooled": 0.538866930171278
+      }
+    },
+    {
+      "seed": 37,
+      "n": 28,
+      "arm": "joint",
+      "endings": {
+        "dangling": 14
+      },
+      "unique_call_sequences": 1,
+      "sensitivity_only": {
+        "wins": 6,
+        "amr": 0.4680472594300978,
+        "pooled": 0.538866930171278
+      }
+    }
+  ],
+  "paired": [
+    {
+      "seed": 11,
+      "n": 0,
+      "same_calls": 10,
+      "same_end": 8,
+      "different_score": 6,
+      "different_score_same_calls_and_end": 0
+    },
+    {
+      "seed": 11,
+      "n": 7,
+      "same_calls": 14,
+      "same_end": 6,
+      "different_score": 8,
+      "different_score_same_calls_and_end": 0
+    },
+    {
+      "seed": 11,
+      "n": 14,
+      "same_calls": 14,
+      "same_end": 8,
+      "different_score": 6,
+      "different_score_same_calls_and_end": 0
+    },
+    {
+      "seed": 11,
+      "n": 21,
+      "same_calls": 14,
+      "same_end": 8,
+      "different_score": 6,
+      "different_score_same_calls_and_end": 0
+    },
+    {
+      "seed": 11,
+      "n": 28,
+      "same_calls": 14,
+      "same_end": 10,
+      "different_score": 4,
+      "different_score_same_calls_and_end": 0
+    },
+    {
+      "seed": 23,
+      "n": 0,
+      "same_calls": 13,
+      "same_end": 13,
+      "different_score": 0,
+      "different_score_same_calls_and_end": 0
+    },
+    {
+      "seed": 23,
+      "n": 7,
+      "same_calls": 14,
+      "same_end": 14,
+      "different_score": 0,
+      "different_score_same_calls_and_end": 0
+    },
+    {
+      "seed": 23,
+      "n": 14,
+      "same_calls": 14,
+      "same_end": 14,
+      "different_score": 0,
+      "different_score_same_calls_and_end": 0
+    },
+    {
+      "seed": 23,
+      "n": 21,
+      "same_calls": 14,
+      "same_end": 14,
+      "different_score": 0,
+      "different_score_same_calls_and_end": 0
+    },
+    {
+      "seed": 23,
+      "n": 28,
+      "same_calls": 14,
+      "same_end": 14,
+      "different_score": 0,
+      "different_score_same_calls_and_end": 0
+    },
+    {
+      "seed": 37,
+      "n": 0,
+      "same_calls": 14,
+      "same_end": 14,
+      "different_score": 0,
+      "different_score_same_calls_and_end": 0
+    },
+    {
+      "seed": 37,
+      "n": 7,
+      "same_calls": 14,
+      "same_end": 14,
+      "different_score": 0,
+      "different_score_same_calls_and_end": 0
+    },
+    {
+      "seed": 37,
+      "n": 14,
+      "same_calls": 14,
+      "same_end": 14,
+      "different_score": 0,
+      "different_score_same_calls_and_end": 0
+    },
+    {
+      "seed": 37,
+      "n": 21,
+      "same_calls": 14,
+      "same_end": 14,
+      "different_score": 0,
+      "different_score_same_calls_and_end": 0
+    },
+    {
+      "seed": 37,
+      "n": 28,
+      "same_calls": 14,
+      "same_end": 14,
+      "different_score": 0,
+      "different_score_same_calls_and_end": 0
+    }
+  ]
+}
