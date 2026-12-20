@@ -1,0 +1,129 @@
+{
+  "terminal": [
+    {
+      "position": 1,
+      "memory": {
+        "decisions": 2,
+        "unique_tools": 1,
+        "stopped": true,
+        "flips": 0,
+        "correct": 0,
+        "applicable": 87
+      },
+      "joint": {
+        "decisions": 18,
+        "unique_tools": 3,
+        "stopped": false,
+        "flips": 0,
+        "correct": 0,
+        "applicable": 87
+      },
+      "changed": true
+    },
+    {
+      "position": 5,
+      "memory": {
+        "decisions": 7,
+        "unique_tools": 5,
+        "stopped": true,
+        "flips": 0,
+        "correct": 73,
+        "applicable": 73
+      },
+      "joint": {
+        "decisions": 6,
+        "unique_tools": 5,
+        "stopped": true,
+        "flips": 0,
+        "correct": 73,
+        "applicable": 73
+      },
+      "changed": true
+    },
+    {
+      "position": 7,
+      "memory": {
+        "decisions": 10,
+        "unique_tools": 9,
+        "stopped": true,
+        "flips": 0,
+        "correct": 6,
+        "applicable": 87
+      },
+      "joint": {
+        "decisions": 18,
+        "unique_tools": 2,
+        "stopped": false,
+        "flips": 0,
+        "correct": 0,
+        "applicable": 87
+      },
+      "changed": true
+    },
+    {
+      "position": 8,
+      "memory": {
+        "decisions": 3,
+        "unique_tools": 2,
+        "stopped": true,
+        "flips": 0,
+        "correct": 1,
+        "applicable": 101
+      },
+      "joint": {
+        "decisions": 4,
+        "unique_tools": 3,
+        "stopped": true,
+        "flips": 0,
+        "correct": 1,
+        "applicable": 101
+      },
+      "changed": true
+    },
+    {
+      "position": 9,
+      "memory": {
+        "decisions": 6,
+        "unique_tools": 5,
+        "stopped": true,
+        "flips": 0,
+        "correct": 5,
+        "applicable": 129
+      },
+      "joint": {
+        "decisions": 7,
+        "unique_tools": 5,
+        "stopped": true,
+        "flips": 1,
+        "correct": 5,
+        "applicable": 129
+      },
+      "changed": true
+    },
+    {
+      "position": 10,
+      "memory": {
+        "decisions": 3,
+        "unique_tools": 2,
+        "stopped": true,
+        "flips": 0,
+        "correct": 1,
+        "applicable": 101
+      },
+      "joint": {
+        "decisions": 4,
+        "unique_tools": 3,
+        "stopped": true,
+        "flips": 0,
+        "correct": 1,
+        "applicable": 101
+      },
+      "changed": true
+    }
+  ],
+  "acquisition_full": {
+    "base": 0,
+    "memory": 1,
+    "joint": 1
+  }
+}
