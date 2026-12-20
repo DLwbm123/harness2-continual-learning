@@ -1,0 +1,3479 @@
+{
+  "unique_test_items": 45,
+  "seeds": [
+    11,
+    23,
+    37
+  ],
+  "checkpoints": [
+    0,
+    25,
+    50,
+    75,
+    100
+  ],
+  "overall": {
+    "base": {
+      "checkpoints": [
+        {
+          "attempts": 135,
+          "wins": 46,
+          "fsr": 34.074074074074076,
+          "amr": 34.985614442978786,
+          "pooled": 33.61193051458538,
+          "calls": 644,
+          "endings": {
+            "answer": 135
+          }
+        },
+        {
+          "attempts": 135,
+          "wins": 45,
+          "fsr": 33.333333333333336,
+          "amr": 34.33100634651022,
+          "pooled": 32.98918387413963,
+          "calls": 645,
+          "endings": {
+            "answer": 135
+          }
+        },
+        {
+          "attempts": 135,
+          "wins": 45,
+          "fsr": 33.333333333333336,
+          "amr": 34.33100634651022,
+          "pooled": 32.98918387413963,
+          "calls": 645,
+          "endings": {
+            "answer": 135
+          }
+        },
+        {
+          "attempts": 135,
+          "wins": 45,
+          "fsr": 33.333333333333336,
+          "amr": 34.33100634651022,
+          "pooled": 32.98918387413963,
+          "calls": 645,
+          "endings": {
+            "answer": 135
+          }
+        },
+        {
+          "attempts": 135,
+          "wins": 45,
+          "fsr": 33.333333333333336,
+          "amr": 34.33100634651022,
+          "pooled": 32.98918387413963,
+          "calls": 645,
+          "endings": {
+            "answer": 135
+          }
+        }
+      ],
+      "gain": {
+        "fsr_pp": -0.7407407407407407,
+        "acquired": 0,
+        "lost": 1,
+        "amr_pp": -0.6546080964685619
+      },
+      "vs_base": {
+        "fsr_pp": 0.0,
+        "acquired": 0,
+        "lost": 0,
+        "amr_pp": 0.0
+      },
+      "net_gain_pp": 0.0,
+      "vs_flash_final_pp": -13.966666666666661,
+      "vs_flash_gain_pp": -2.2407407407407405,
+      "vs_dense_initial_pp": -7.225925925925921,
+      "vs_dense_gain_pp": -0.1107407407407407
+    },
+    "retrieval": {
+      "checkpoints": [
+        {
+          "attempts": 135,
+          "wins": 45,
+          "fsr": 33.333333333333336,
+          "amr": 34.33100634651022,
+          "pooled": 32.98918387413963,
+          "calls": 645,
+          "endings": {
+            "answer": 135
+          }
+        },
+        {
+          "attempts": 135,
+          "wins": 51,
+          "fsr": 37.77777777777778,
+          "amr": 38.59219326661187,
+          "pooled": 39.64274008521796,
+          "calls": 672,
+          "endings": {
+            "answer": 134,
+            "tool_limit": 1
+          }
+        },
+        {
+          "attempts": 135,
+          "wins": 51,
+          "fsr": 37.77777777777778,
+          "amr": 38.59219326661187,
+          "pooled": 39.64274008521796,
+          "calls": 678,
+          "endings": {
+            "answer": 133,
+            "tool_limit": 2
+          }
+        },
+        {
+          "attempts": 135,
+          "wins": 51,
+          "fsr": 37.77777777777778,
+          "amr": 38.65225332667193,
+          "pooled": 39.741068502130446,
+          "calls": 668,
+          "endings": {
+            "answer": 134,
+            "tool_limit": 1
+          }
+        },
+        {
+          "attempts": 135,
+          "wins": 51,
+          "fsr": 37.77777777777778,
+          "amr": 38.65225332667193,
+          "pooled": 39.741068502130446,
+          "calls": 668,
+          "endings": {
+            "answer": 134,
+            "tool_limit": 1
+          }
+        }
+      ],
+      "gain": {
+        "fsr_pp": 4.444444444444445,
+        "acquired": 7,
+        "lost": 1,
+        "amr_pp": 4.321246980161709
+      },
+      "vs_base": {
+        "fsr_pp": 4.444444444444445,
+        "acquired": 7,
+        "lost": 1,
+        "amr_pp": 4.321246980161709
+      },
+      "net_gain_pp": 5.185185185185185,
+      "vs_flash_final_pp": -12.922222222222224,
+      "vs_flash_gain_pp": -0.4555555555555557,
+      "vs_dense_initial_pp": -7.9666666666666615,
+      "vs_dense_gain_pp": 2.144444444444445
+    },
+    "reasoningbank": {
+      "checkpoints": [
+        {
+          "attempts": 135,
+          "wins": 45,
+          "fsr": 33.333333333333336,
+          "amr": 34.33100634651022,
+          "pooled": 32.98918387413963,
+          "calls": 645,
+          "endings": {
+            "answer": 135
+          }
+        },
+        {
+          "attempts": 135,
+          "wins": 38,
+          "fsr": 28.14814814814815,
+          "amr": 29.897033181954534,
+          "pooled": 22.71386430678466,
+          "calls": 662,
+          "endings": {
+            "answer": 135
+          }
+        },
+        {
+          "attempts": 135,
+          "wins": 42,
+          "fsr": 31.11111111111111,
+          "amr": 32.56385009391708,
+          "pooled": 28.62995739101934,
+          "calls": 681,
+          "endings": {
+            "answer": 135
+          }
+        },
+        {
+          "attempts": 135,
+          "wins": 46,
+          "fsr": 34.074074074074076,
+          "amr": 35.15031864031513,
+          "pooled": 33.79219927892494,
+          "calls": 677,
+          "endings": {
+            "answer": 135
+          }
+        },
+        {
+          "attempts": 135,
+          "wins": 42,
+          "fsr": 31.11111111111111,
+          "amr": 32.477753421903095,
+          "pooled": 27.761389708292363,
+          "calls": 673,
+          "endings": {
+            "answer": 135
+          }
+        }
+      ],
+      "gain": {
+        "fsr_pp": -2.2222222222222223,
+        "acquired": 4,
+        "lost": 7,
+        "amr_pp": -1.8532529246071308
+      },
+      "vs_base": {
+        "fsr_pp": -2.2222222222222223,
+        "acquired": 4,
+        "lost": 7,
+        "amr_pp": -1.8532529246071308
+      },
+      "net_gain_pp": -1.4814814814814816,
+      "vs_flash_final_pp": -28.588888888888892,
+      "vs_flash_gain_pp": -16.122222222222224,
+      "vs_dense_initial_pp": -7.9666666666666615,
+      "vs_dense_gain_pp": -14.722222222222221
+    },
+    "ace": {
+      "checkpoints": [
+        {
+          "attempts": 135,
+          "wins": 45,
+          "fsr": 33.333333333333336,
+          "amr": 34.33100634651022,
+          "pooled": 32.98918387413963,
+          "calls": 645,
+          "endings": {
+            "answer": 135
+          }
+        },
+        {
+          "attempts": 135,
+          "wins": 41,
+          "fsr": 30.37037037037037,
+          "amr": 31.636023663193075,
+          "pooled": 24.369059324811538,
+          "calls": 656,
+          "endings": {
+            "answer": 135
+          }
+        },
+        {
+          "attempts": 135,
+          "wins": 34,
+          "fsr": 25.185185185185187,
+          "amr": 27.00564882547271,
+          "pooled": 15.748934775483448,
+          "calls": 657,
+          "endings": {
+            "answer": 134,
+            "malformed": 1
+          }
+        },
+        {
+          "attempts": 135,
+          "wins": 33,
+          "fsr": 24.444444444444443,
+          "amr": 26.279815657779082,
+          "pooled": 15.044247787610619,
+          "calls": 652,
+          "endings": {
+            "answer": 135
+          }
+        },
+        {
+          "attempts": 135,
+          "wins": 34,
+          "fsr": 25.185185185185187,
+          "amr": 26.948668768492656,
+          "pooled": 15.683382497541789,
+          "calls": 678,
+          "endings": {
+            "answer": 133,
+            "tool_limit": 2
+          }
+        }
+      ],
+      "gain": {
+        "fsr_pp": -8.148148148148149,
+        "acquired": 2,
+        "lost": 13,
+        "amr_pp": -7.382337578017566
+      },
+      "vs_base": {
+        "fsr_pp": -8.148148148148149,
+        "acquired": 2,
+        "lost": 13,
+        "amr_pp": -7.382337578017566
+      },
+      "net_gain_pp": -7.407407407407408,
+      "vs_flash_final_pp": -42.01481481481481,
+      "vs_flash_gain_pp": -29.548148148148147,
+      "vs_dense_initial_pp": -7.9666666666666615,
+      "vs_dense_gain_pp": -28.958148148148148
+    }
+  },
+  "by_level": [
+    {
+      "base": {
+        "checkpoints": [
+          {
+            "attempts": 45,
+            "wins": 30,
+            "fsr": 66.66666666666667,
+            "amr": 66.66666666666666,
+            "pooled": 59.45945945945946,
+            "calls": 165,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 30,
+            "fsr": 66.66666666666667,
+            "amr": 66.66666666666666,
+            "pooled": 59.45945945945946,
+            "calls": 165,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 30,
+            "fsr": 66.66666666666667,
+            "amr": 66.66666666666666,
+            "pooled": 59.45945945945946,
+            "calls": 165,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 30,
+            "fsr": 66.66666666666667,
+            "amr": 66.66666666666666,
+            "pooled": 59.45945945945946,
+            "calls": 165,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 30,
+            "fsr": 66.66666666666667,
+            "amr": 66.66666666666666,
+            "pooled": 59.45945945945946,
+            "calls": 165,
+            "endings": {
+              "answer": 45
+            }
+          }
+        ],
+        "gain": {
+          "fsr_pp": 0.0,
+          "acquired": 0,
+          "lost": 0,
+          "amr_pp": 0.0
+        },
+        "vs_base": {
+          "fsr_pp": 0.0,
+          "acquired": 0,
+          "lost": 0,
+          "amr_pp": 0.0
+        },
+        "net_gain_pp": 0.0,
+        "vs_flash_final_pp": 2.2666666666666657,
+        "vs_flash_gain_pp": -3.1
+      },
+      "retrieval": {
+        "checkpoints": [
+          {
+            "attempts": 45,
+            "wins": 30,
+            "fsr": 66.66666666666667,
+            "amr": 66.66666666666666,
+            "pooled": 59.45945945945946,
+            "calls": 165,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 30,
+            "fsr": 66.66666666666667,
+            "amr": 66.66666666666666,
+            "pooled": 59.45945945945946,
+            "calls": 165,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 30,
+            "fsr": 66.66666666666667,
+            "amr": 66.66666666666666,
+            "pooled": 59.45945945945946,
+            "calls": 165,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 30,
+            "fsr": 66.66666666666667,
+            "amr": 66.66666666666666,
+            "pooled": 59.45945945945946,
+            "calls": 165,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 30,
+            "fsr": 66.66666666666667,
+            "amr": 66.66666666666666,
+            "pooled": 59.45945945945946,
+            "calls": 165,
+            "endings": {
+              "answer": 45
+            }
+          }
+        ],
+        "gain": {
+          "fsr_pp": 0.0,
+          "acquired": 0,
+          "lost": 0,
+          "amr_pp": 0.0
+        },
+        "vs_base": {
+          "fsr_pp": 0.0,
+          "acquired": 0,
+          "lost": 0,
+          "amr_pp": 0.0
+        },
+        "net_gain_pp": 0.0,
+        "vs_flash_final_pp": -1.8333333333333286,
+        "vs_flash_gain_pp": -7.2
+      },
+      "reasoningbank": {
+        "checkpoints": [
+          {
+            "attempts": 45,
+            "wins": 30,
+            "fsr": 66.66666666666667,
+            "amr": 66.66666666666666,
+            "pooled": 59.45945945945946,
+            "calls": 165,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 30,
+            "fsr": 66.66666666666667,
+            "amr": 66.66666666666666,
+            "pooled": 59.45945945945946,
+            "calls": 165,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 30,
+            "fsr": 66.66666666666667,
+            "amr": 66.66666666666666,
+            "pooled": 59.45945945945946,
+            "calls": 165,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 30,
+            "fsr": 66.66666666666667,
+            "amr": 66.66666666666666,
+            "pooled": 59.45945945945946,
+            "calls": 165,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 30,
+            "fsr": 66.66666666666667,
+            "amr": 66.66666666666666,
+            "pooled": 59.45945945945946,
+            "calls": 165,
+            "endings": {
+              "answer": 45
+            }
+          }
+        ],
+        "gain": {
+          "fsr_pp": 0.0,
+          "acquired": 0,
+          "lost": 0,
+          "amr_pp": 0.0
+        },
+        "vs_base": {
+          "fsr_pp": 0.0,
+          "acquired": 0,
+          "lost": 0,
+          "amr_pp": 0.0
+        },
+        "net_gain_pp": 0.0,
+        "vs_flash_final_pp": -11.733333333333334,
+        "vs_flash_gain_pp": -17.1
+      },
+      "ace": {
+        "checkpoints": [
+          {
+            "attempts": 45,
+            "wins": 30,
+            "fsr": 66.66666666666667,
+            "amr": 66.66666666666666,
+            "pooled": 59.45945945945946,
+            "calls": 165,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 30,
+            "fsr": 66.66666666666667,
+            "amr": 66.66666666666666,
+            "pooled": 59.45945945945946,
+            "calls": 165,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 30,
+            "fsr": 66.66666666666667,
+            "amr": 66.66666666666666,
+            "pooled": 59.45945945945946,
+            "calls": 165,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 30,
+            "fsr": 66.66666666666667,
+            "amr": 66.66666666666666,
+            "pooled": 59.45945945945946,
+            "calls": 165,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 30,
+            "fsr": 66.66666666666667,
+            "amr": 66.66666666666666,
+            "pooled": 59.45945945945946,
+            "calls": 165,
+            "endings": {
+              "answer": 45
+            }
+          }
+        ],
+        "gain": {
+          "fsr_pp": 0.0,
+          "acquired": 0,
+          "lost": 0,
+          "amr_pp": 0.0
+        },
+        "vs_base": {
+          "fsr_pp": 0.0,
+          "acquired": 0,
+          "lost": 0,
+          "amr_pp": 0.0
+        },
+        "net_gain_pp": 0.0,
+        "vs_flash_final_pp": -17.03333333333333,
+        "vs_flash_gain_pp": -22.4
+      }
+    },
+    {
+      "base": {
+        "checkpoints": [
+          {
+            "attempts": 45,
+            "wins": 4,
+            "fsr": 8.88888888888889,
+            "amr": 10.950109322202346,
+            "pooled": 12.004466778336125,
+            "calls": 125,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 3,
+            "fsr": 6.666666666666667,
+            "amr": 8.98628503279666,
+            "pooled": 9.882747068676716,
+            "calls": 126,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 3,
+            "fsr": 6.666666666666667,
+            "amr": 8.98628503279666,
+            "pooled": 9.882747068676716,
+            "calls": 126,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 3,
+            "fsr": 6.666666666666667,
+            "amr": 8.98628503279666,
+            "pooled": 9.882747068676716,
+            "calls": 126,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 3,
+            "fsr": 6.666666666666667,
+            "amr": 8.98628503279666,
+            "pooled": 9.882747068676716,
+            "calls": 126,
+            "endings": {
+              "answer": 45
+            }
+          }
+        ],
+        "gain": {
+          "fsr_pp": -2.2222222222222223,
+          "acquired": 0,
+          "lost": 1,
+          "amr_pp": -1.9638242894056857
+        },
+        "vs_base": {
+          "fsr_pp": 0.0,
+          "acquired": 0,
+          "lost": 0,
+          "amr_pp": 0.0
+        },
+        "net_gain_pp": 0.0,
+        "vs_flash_final_pp": -41.03333333333334,
+        "vs_flash_gain_pp": -2.2222222222222223
+      },
+      "retrieval": {
+        "checkpoints": [
+          {
+            "attempts": 45,
+            "wins": 3,
+            "fsr": 6.666666666666667,
+            "amr": 8.98628503279666,
+            "pooled": 9.882747068676716,
+            "calls": 126,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 6,
+            "fsr": 13.333333333333334,
+            "amr": 15.027330550586365,
+            "pooled": 16.192071468453378,
+            "calls": 124,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 6,
+            "fsr": 13.333333333333334,
+            "amr": 15.027330550586365,
+            "pooled": 16.192071468453378,
+            "calls": 124,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 6,
+            "fsr": 13.333333333333334,
+            "amr": 15.027330550586365,
+            "pooled": 16.192071468453378,
+            "calls": 124,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 6,
+            "fsr": 13.333333333333334,
+            "amr": 15.027330550586365,
+            "pooled": 16.192071468453378,
+            "calls": 124,
+            "endings": {
+              "answer": 45
+            }
+          }
+        ],
+        "gain": {
+          "fsr_pp": 6.666666666666667,
+          "acquired": 4,
+          "lost": 1,
+          "amr_pp": 6.041045517789704
+        },
+        "vs_base": {
+          "fsr_pp": 6.666666666666667,
+          "acquired": 4,
+          "lost": 1,
+          "amr_pp": 6.041045517789704
+        },
+        "net_gain_pp": 8.88888888888889,
+        "vs_flash_final_pp": -39.166666666666664,
+        "vs_flash_gain_pp": 1.9666666666666668
+      },
+      "reasoningbank": {
+        "checkpoints": [
+          {
+            "attempts": 45,
+            "wins": 3,
+            "fsr": 6.666666666666667,
+            "amr": 8.98628503279666,
+            "pooled": 9.882747068676716,
+            "calls": 126,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 3,
+            "fsr": 6.666666666666667,
+            "amr": 9.509077055588683,
+            "pooled": 10.161920714684534,
+            "calls": 134,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 3,
+            "fsr": 6.666666666666667,
+            "amr": 9.509789306300934,
+            "pooled": 10.217755443886098,
+            "calls": 142,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 4,
+            "fsr": 8.88888888888889,
+            "amr": 11.078314450407474,
+            "pooled": 12.116136236739251,
+            "calls": 135,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 4,
+            "fsr": 8.88888888888889,
+            "amr": 11.249254621347644,
+            "pooled": 12.22780569514238,
+            "calls": 130,
+            "endings": {
+              "answer": 45
+            }
+          }
+        ],
+        "gain": {
+          "fsr_pp": 2.2222222222222223,
+          "acquired": 3,
+          "lost": 2,
+          "amr_pp": 2.262969588550985
+        },
+        "vs_base": {
+          "fsr_pp": 2.2222222222222223,
+          "acquired": 3,
+          "lost": 2,
+          "amr_pp": 2.262969588550985
+        },
+        "net_gain_pp": 4.444444444444445,
+        "vs_flash_final_pp": -53.81111111111112,
+        "vs_flash_gain_pp": -12.677777777777777
+      },
+      "ace": {
+        "checkpoints": [
+          {
+            "attempts": 45,
+            "wins": 3,
+            "fsr": 6.666666666666667,
+            "amr": 8.98628503279666,
+            "pooled": 9.882747068676716,
+            "calls": 126,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 6,
+            "fsr": 13.333333333333334,
+            "amr": 14.920492943748759,
+            "pooled": 16.192071468453378,
+            "calls": 122,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 4,
+            "fsr": 8.88888888888889,
+            "amr": 11.03557940767243,
+            "pooled": 12.116136236739251,
+            "calls": 126,
+            "endings": {
+              "answer": 44,
+              "malformed": 1
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 3,
+            "fsr": 6.666666666666667,
+            "amr": 8.858079904591532,
+            "pooled": 9.715242881072026,
+            "calls": 118,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 4,
+            "fsr": 8.88888888888889,
+            "amr": 10.864639236732259,
+            "pooled": 11.892797319932999,
+            "calls": 119,
+            "endings": {
+              "answer": 45
+            }
+          }
+        ],
+        "gain": {
+          "fsr_pp": 2.2222222222222223,
+          "acquired": 2,
+          "lost": 1,
+          "amr_pp": 1.8783542039355994
+        },
+        "vs_base": {
+          "fsr_pp": 2.2222222222222223,
+          "acquired": 2,
+          "lost": 1,
+          "amr_pp": 1.8783542039355994
+        },
+        "net_gain_pp": 4.444444444444445,
+        "vs_flash_final_pp": -61.111111111111114,
+        "vs_flash_gain_pp": -20.07777777777778
+      }
+    },
+    {
+      "base": {
+        "checkpoints": [
+          {
+            "attempts": 45,
+            "wins": 12,
+            "fsr": 26.666666666666668,
+            "amr": 27.340067340067343,
+            "pooled": 37.5,
+            "calls": 354,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 12,
+            "fsr": 26.666666666666668,
+            "amr": 27.340067340067343,
+            "pooled": 37.5,
+            "calls": 354,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 12,
+            "fsr": 26.666666666666668,
+            "amr": 27.340067340067343,
+            "pooled": 37.5,
+            "calls": 354,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 12,
+            "fsr": 26.666666666666668,
+            "amr": 27.340067340067343,
+            "pooled": 37.5,
+            "calls": 354,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 12,
+            "fsr": 26.666666666666668,
+            "amr": 27.340067340067343,
+            "pooled": 37.5,
+            "calls": 354,
+            "endings": {
+              "answer": 45
+            }
+          }
+        ],
+        "gain": {
+          "fsr_pp": 0.0,
+          "acquired": 0,
+          "lost": 0,
+          "amr_pp": 0.0
+        },
+        "vs_base": {
+          "fsr_pp": 0.0,
+          "acquired": 0,
+          "lost": 0,
+          "amr_pp": 0.0
+        },
+        "net_gain_pp": 0.0,
+        "vs_flash_final_pp": -3.633333333333333,
+        "vs_flash_gain_pp": -1.6
+      },
+      "retrieval": {
+        "checkpoints": [
+          {
+            "attempts": 45,
+            "wins": 12,
+            "fsr": 26.666666666666668,
+            "amr": 27.340067340067343,
+            "pooled": 37.5,
+            "calls": 354,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 15,
+            "fsr": 33.333333333333336,
+            "amr": 34.08258258258258,
+            "pooled": 46.34661835748792,
+            "calls": 383,
+            "endings": {
+              "answer": 44,
+              "tool_limit": 1
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 15,
+            "fsr": 33.333333333333336,
+            "amr": 34.08258258258258,
+            "pooled": 46.34661835748792,
+            "calls": 389,
+            "endings": {
+              "answer": 43,
+              "tool_limit": 2
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 15,
+            "fsr": 33.333333333333336,
+            "amr": 34.26276276276276,
+            "pooled": 46.52777777777778,
+            "calls": 379,
+            "endings": {
+              "answer": 44,
+              "tool_limit": 1
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 15,
+            "fsr": 33.333333333333336,
+            "amr": 34.26276276276276,
+            "pooled": 46.52777777777778,
+            "calls": 379,
+            "endings": {
+              "answer": 44,
+              "tool_limit": 1
+            }
+          }
+        ],
+        "gain": {
+          "fsr_pp": 6.666666666666667,
+          "acquired": 3,
+          "lost": 0,
+          "amr_pp": 6.922695422695421
+        },
+        "vs_base": {
+          "fsr_pp": 6.666666666666667,
+          "acquired": 3,
+          "lost": 0,
+          "amr_pp": 6.922695422695421
+        },
+        "net_gain_pp": 6.666666666666667,
+        "vs_flash_final_pp": 1.6333333333333364,
+        "vs_flash_gain_pp": 3.666666666666667
+      },
+      "reasoningbank": {
+        "checkpoints": [
+          {
+            "attempts": 45,
+            "wins": 12,
+            "fsr": 26.666666666666668,
+            "amr": 27.340067340067343,
+            "pooled": 37.5,
+            "calls": 354,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 5,
+            "fsr": 11.11111111111111,
+            "amr": 13.51535582360825,
+            "pooled": 18.417874396135264,
+            "calls": 363,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 9,
+            "fsr": 20.0,
+            "amr": 21.515094308783627,
+            "pooled": 29.28743961352657,
+            "calls": 374,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 12,
+            "fsr": 26.666666666666668,
+            "amr": 27.705974803871246,
+            "pooled": 37.77173913043478,
+            "calls": 377,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 8,
+            "fsr": 17.77777777777778,
+            "amr": 19.517338977694966,
+            "pooled": 26.60024154589372,
+            "calls": 378,
+            "endings": {
+              "answer": 45
+            }
+          }
+        ],
+        "gain": {
+          "fsr_pp": -8.88888888888889,
+          "acquired": 1,
+          "lost": 5,
+          "amr_pp": -7.822728362372377
+        },
+        "vs_base": {
+          "fsr_pp": -8.88888888888889,
+          "acquired": 1,
+          "lost": 5,
+          "amr_pp": -7.822728362372377
+        },
+        "net_gain_pp": -8.88888888888889,
+        "vs_flash_final_pp": -20.72222222222222,
+        "vs_flash_gain_pp": -18.68888888888889
+      },
+      "ace": {
+        "checkpoints": [
+          {
+            "attempts": 45,
+            "wins": 12,
+            "fsr": 26.666666666666668,
+            "amr": 27.340067340067343,
+            "pooled": 37.5,
+            "calls": 354,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 5,
+            "fsr": 11.11111111111111,
+            "amr": 13.320911379163805,
+            "pooled": 18.206521739130434,
+            "calls": 369,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 0,
+            "fsr": 0.0,
+            "amr": 3.3147004020790427,
+            "pooled": 4.528985507246377,
+            "calls": 366,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 0,
+            "fsr": 0.0,
+            "amr": 3.3147004020790427,
+            "pooled": 4.528985507246377,
+            "calls": 369,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 0,
+            "fsr": 0.0,
+            "amr": 3.3147004020790427,
+            "pooled": 4.528985507246377,
+            "calls": 394,
+            "endings": {
+              "answer": 43,
+              "tool_limit": 2
+            }
+          }
+        ],
+        "gain": {
+          "fsr_pp": -26.666666666666668,
+          "acquired": 0,
+          "lost": 12,
+          "amr_pp": -24.0253669379883
+        },
+        "vs_base": {
+          "fsr_pp": -26.666666666666668,
+          "acquired": 0,
+          "lost": 12,
+          "amr_pp": -24.0253669379883
+        },
+        "net_gain_pp": -26.666666666666668,
+        "vs_flash_final_pp": -48.3,
+        "vs_flash_gain_pp": -46.36666666666667
+      }
+    }
+  ],
+  "by_seed": {
+    "11": {
+      "base": {
+        "checkpoints": [
+          {
+            "attempts": 45,
+            "wins": 15,
+            "fsr": 33.333333333333336,
+            "amr": 34.33100634651022,
+            "pooled": 32.98918387413963,
+            "calls": 215,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 15,
+            "fsr": 33.333333333333336,
+            "amr": 34.33100634651022,
+            "pooled": 32.98918387413963,
+            "calls": 215,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 15,
+            "fsr": 33.333333333333336,
+            "amr": 34.33100634651022,
+            "pooled": 32.98918387413963,
+            "calls": 215,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 15,
+            "fsr": 33.333333333333336,
+            "amr": 34.33100634651022,
+            "pooled": 32.98918387413963,
+            "calls": 215,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 15,
+            "fsr": 33.333333333333336,
+            "amr": 34.33100634651022,
+            "pooled": 32.98918387413963,
+            "calls": 215,
+            "endings": {
+              "answer": 45
+            }
+          }
+        ],
+        "gain": {
+          "fsr_pp": 0.0,
+          "acquired": 0,
+          "lost": 0,
+          "amr_pp": 0.0
+        },
+        "vs_base": {
+          "fsr_pp": 0.0,
+          "acquired": 0,
+          "lost": 0,
+          "amr_pp": 0.0
+        },
+        "net_gain_pp": 0.0,
+        "vs_flash_final_pp": -13.966666666666661,
+        "vs_flash_gain_pp": -1.5,
+        "vs_dense_initial_pp": -7.9666666666666615,
+        "vs_dense_gain_pp": 0.63
+      },
+      "retrieval": {
+        "checkpoints": [
+          {
+            "attempts": 45,
+            "wins": 15,
+            "fsr": 33.333333333333336,
+            "amr": 34.33100634651022,
+            "pooled": 32.98918387413963,
+            "calls": 215,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 18,
+            "fsr": 40.0,
+            "amr": 40.21367521367522,
+            "pooled": 41.05211406096362,
+            "calls": 218,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 18,
+            "fsr": 40.0,
+            "amr": 40.21367521367522,
+            "pooled": 41.05211406096362,
+            "calls": 217,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 18,
+            "fsr": 40.0,
+            "amr": 40.3938553938554,
+            "pooled": 41.34709931170108,
+            "calls": 216,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 18,
+            "fsr": 40.0,
+            "amr": 40.3938553938554,
+            "pooled": 41.34709931170108,
+            "calls": 216,
+            "endings": {
+              "answer": 45
+            }
+          }
+        ],
+        "gain": {
+          "fsr_pp": 6.666666666666667,
+          "acquired": 3,
+          "lost": 0,
+          "amr_pp": 6.062849047345171
+        },
+        "vs_base": {
+          "fsr_pp": 6.666666666666667,
+          "acquired": 3,
+          "lost": 0,
+          "amr_pp": 6.062849047345171
+        },
+        "net_gain_pp": 6.666666666666667,
+        "vs_flash_final_pp": -10.700000000000003,
+        "vs_flash_gain_pp": 1.7666666666666666,
+        "vs_dense_initial_pp": -7.9666666666666615,
+        "vs_dense_gain_pp": 4.366666666666667
+      },
+      "reasoningbank": {
+        "checkpoints": [
+          {
+            "attempts": 45,
+            "wins": 15,
+            "fsr": 33.333333333333336,
+            "amr": 34.33100634651022,
+            "pooled": 32.98918387413963,
+            "calls": 215,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 10,
+            "fsr": 22.22222222222222,
+            "amr": 24.39006544244747,
+            "pooled": 13.225172074729597,
+            "calls": 222,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 13,
+            "fsr": 28.88888888888889,
+            "amr": 30.317974522460112,
+            "pooled": 26.49950835791544,
+            "calls": 223,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 16,
+            "fsr": 35.55555555555556,
+            "amr": 36.286026634863845,
+            "pooled": 37.315634218289084,
+            "calls": 224,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 15,
+            "fsr": 33.333333333333336,
+            "amr": 34.493229356629676,
+            "pooled": 32.89085545722714,
+            "calls": 228,
+            "endings": {
+              "answer": 45
+            }
+          }
+        ],
+        "gain": {
+          "fsr_pp": 0.0,
+          "acquired": 2,
+          "lost": 2,
+          "amr_pp": 0.16222301011944995
+        },
+        "vs_base": {
+          "fsr_pp": 0.0,
+          "acquired": 2,
+          "lost": 2,
+          "amr_pp": 0.16222301011944995
+        },
+        "net_gain_pp": 0.0,
+        "vs_flash_final_pp": -26.366666666666667,
+        "vs_flash_gain_pp": -13.9,
+        "vs_dense_initial_pp": -7.9666666666666615,
+        "vs_dense_gain_pp": -12.5
+      },
+      "ace": {
+        "checkpoints": [
+          {
+            "attempts": 45,
+            "wins": 15,
+            "fsr": 33.333333333333336,
+            "amr": 34.33100634651022,
+            "pooled": 32.98918387413963,
+            "calls": 215,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 15,
+            "fsr": 33.333333333333336,
+            "amr": 34.2116920595885,
+            "pooled": 27.728613569321535,
+            "calls": 214,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 13,
+            "fsr": 28.88888888888889,
+            "amr": 30.207464236590447,
+            "pooled": 18.780727630285153,
+            "calls": 218,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 13,
+            "fsr": 28.88888888888889,
+            "amr": 30.207464236590447,
+            "pooled": 18.780727630285153,
+            "calls": 218,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 13,
+            "fsr": 28.88888888888889,
+            "amr": 30.207464236590447,
+            "pooled": 18.780727630285153,
+            "calls": 218,
+            "endings": {
+              "answer": 45
+            }
+          }
+        ],
+        "gain": {
+          "fsr_pp": -4.444444444444445,
+          "acquired": 2,
+          "lost": 4,
+          "amr_pp": -4.123542109919772
+        },
+        "vs_base": {
+          "fsr_pp": -4.444444444444445,
+          "acquired": 2,
+          "lost": 4,
+          "amr_pp": -4.123542109919772
+        },
+        "net_gain_pp": -4.444444444444445,
+        "vs_flash_final_pp": -38.31111111111112,
+        "vs_flash_gain_pp": -25.84444444444444,
+        "vs_dense_initial_pp": -7.9666666666666615,
+        "vs_dense_gain_pp": -25.254444444444445
+      }
+    },
+    "23": {
+      "base": {
+        "checkpoints": [
+          {
+            "attempts": 45,
+            "wins": 15,
+            "fsr": 33.333333333333336,
+            "amr": 34.33100634651022,
+            "pooled": 32.98918387413963,
+            "calls": 215,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 15,
+            "fsr": 33.333333333333336,
+            "amr": 34.33100634651022,
+            "pooled": 32.98918387413963,
+            "calls": 215,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 15,
+            "fsr": 33.333333333333336,
+            "amr": 34.33100634651022,
+            "pooled": 32.98918387413963,
+            "calls": 215,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 15,
+            "fsr": 33.333333333333336,
+            "amr": 34.33100634651022,
+            "pooled": 32.98918387413963,
+            "calls": 215,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 15,
+            "fsr": 33.333333333333336,
+            "amr": 34.33100634651022,
+            "pooled": 32.98918387413963,
+            "calls": 215,
+            "endings": {
+              "answer": 45
+            }
+          }
+        ],
+        "gain": {
+          "fsr_pp": 0.0,
+          "acquired": 0,
+          "lost": 0,
+          "amr_pp": 0.0
+        },
+        "vs_base": {
+          "fsr_pp": 0.0,
+          "acquired": 0,
+          "lost": 0,
+          "amr_pp": 0.0
+        },
+        "net_gain_pp": 0.0,
+        "vs_flash_final_pp": -13.966666666666661,
+        "vs_flash_gain_pp": -1.5,
+        "vs_dense_initial_pp": -7.9666666666666615,
+        "vs_dense_gain_pp": 0.63
+      },
+      "retrieval": {
+        "checkpoints": [
+          {
+            "attempts": 45,
+            "wins": 15,
+            "fsr": 33.333333333333336,
+            "amr": 34.33100634651022,
+            "pooled": 32.98918387413963,
+            "calls": 215,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 18,
+            "fsr": 40.0,
+            "amr": 40.58829983829984,
+            "pooled": 41.69124877089479,
+            "calls": 220,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 18,
+            "fsr": 40.0,
+            "amr": 40.58829983829984,
+            "pooled": 41.69124877089479,
+            "calls": 220,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 18,
+            "fsr": 40.0,
+            "amr": 40.58829983829984,
+            "pooled": 41.69124877089479,
+            "calls": 220,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 18,
+            "fsr": 40.0,
+            "amr": 40.58829983829984,
+            "pooled": 41.69124877089479,
+            "calls": 220,
+            "endings": {
+              "answer": 45
+            }
+          }
+        ],
+        "gain": {
+          "fsr_pp": 6.666666666666667,
+          "acquired": 3,
+          "lost": 0,
+          "amr_pp": 6.257293491789614
+        },
+        "vs_base": {
+          "fsr_pp": 6.666666666666667,
+          "acquired": 3,
+          "lost": 0,
+          "amr_pp": 6.257293491789614
+        },
+        "net_gain_pp": 6.666666666666667,
+        "vs_flash_final_pp": -10.700000000000003,
+        "vs_flash_gain_pp": 1.7666666666666666,
+        "vs_dense_initial_pp": -7.9666666666666615,
+        "vs_dense_gain_pp": 4.366666666666667
+      },
+      "reasoningbank": {
+        "checkpoints": [
+          {
+            "attempts": 45,
+            "wins": 15,
+            "fsr": 33.333333333333336,
+            "amr": 34.33100634651022,
+            "pooled": 32.98918387413963,
+            "calls": 215,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 11,
+            "fsr": 24.444444444444443,
+            "amr": 26.279815657779082,
+            "pooled": 15.044247787610619,
+            "calls": 213,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 12,
+            "fsr": 26.666666666666668,
+            "amr": 28.533981245278,
+            "pooled": 19.567354965585054,
+            "calls": 223,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 14,
+            "fsr": 31.11111111111111,
+            "amr": 32.28179881186579,
+            "pooled": 28.367748279252705,
+            "calls": 222,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 13,
+            "fsr": 28.88888888888889,
+            "amr": 30.28404348077713,
+            "pooled": 23.992133726647,
+            "calls": 221,
+            "endings": {
+              "answer": 45
+            }
+          }
+        ],
+        "gain": {
+          "fsr_pp": -4.444444444444445,
+          "acquired": 1,
+          "lost": 3,
+          "amr_pp": -4.046962865733093
+        },
+        "vs_base": {
+          "fsr_pp": -4.444444444444445,
+          "acquired": 1,
+          "lost": 3,
+          "amr_pp": -4.046962865733093
+        },
+        "net_gain_pp": -4.444444444444445,
+        "vs_flash_final_pp": -30.811111111111114,
+        "vs_flash_gain_pp": -18.344444444444445,
+        "vs_dense_initial_pp": -7.9666666666666615,
+        "vs_dense_gain_pp": -16.944444444444443
+      },
+      "ace": {
+        "checkpoints": [
+          {
+            "attempts": 45,
+            "wins": 15,
+            "fsr": 33.333333333333336,
+            "amr": 34.33100634651022,
+            "pooled": 32.98918387413963,
+            "calls": 215,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 15,
+            "fsr": 33.333333333333336,
+            "amr": 34.416563272211654,
+            "pooled": 30.33431661750246,
+            "calls": 228,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 11,
+            "fsr": 24.444444444444443,
+            "amr": 26.279815657779082,
+            "pooled": 15.044247787610619,
+            "calls": 218,
+            "endings": {
+              "answer": 44,
+              "malformed": 1
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 10,
+            "fsr": 22.22222222222222,
+            "amr": 24.315991368373396,
+            "pooled": 13.176007866273354,
+            "calls": 219,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 11,
+            "fsr": 24.444444444444443,
+            "amr": 26.279815657779082,
+            "pooled": 15.044247787610619,
+            "calls": 220,
+            "endings": {
+              "answer": 45
+            }
+          }
+        ],
+        "gain": {
+          "fsr_pp": -8.88888888888889,
+          "acquired": 0,
+          "lost": 4,
+          "amr_pp": -8.051190688731143
+        },
+        "vs_base": {
+          "fsr_pp": -8.88888888888889,
+          "acquired": 0,
+          "lost": 4,
+          "amr_pp": -8.051190688731143
+        },
+        "net_gain_pp": -8.88888888888889,
+        "vs_flash_final_pp": -42.75555555555556,
+        "vs_flash_gain_pp": -30.288888888888888,
+        "vs_dense_initial_pp": -7.9666666666666615,
+        "vs_dense_gain_pp": -29.698888888888888
+      }
+    },
+    "37": {
+      "base": {
+        "checkpoints": [
+          {
+            "attempts": 45,
+            "wins": 16,
+            "fsr": 35.55555555555556,
+            "amr": 36.29483063591591,
+            "pooled": 34.85742379547689,
+            "calls": 214,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 15,
+            "fsr": 33.333333333333336,
+            "amr": 34.33100634651022,
+            "pooled": 32.98918387413963,
+            "calls": 215,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 15,
+            "fsr": 33.333333333333336,
+            "amr": 34.33100634651022,
+            "pooled": 32.98918387413963,
+            "calls": 215,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 15,
+            "fsr": 33.333333333333336,
+            "amr": 34.33100634651022,
+            "pooled": 32.98918387413963,
+            "calls": 215,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 15,
+            "fsr": 33.333333333333336,
+            "amr": 34.33100634651022,
+            "pooled": 32.98918387413963,
+            "calls": 215,
+            "endings": {
+              "answer": 45
+            }
+          }
+        ],
+        "gain": {
+          "fsr_pp": -2.2222222222222223,
+          "acquired": 0,
+          "lost": 1,
+          "amr_pp": -1.9638242894056857
+        },
+        "vs_base": {
+          "fsr_pp": 0.0,
+          "acquired": 0,
+          "lost": 0,
+          "amr_pp": 0.0
+        },
+        "net_gain_pp": 0.0,
+        "vs_flash_final_pp": -13.966666666666661,
+        "vs_flash_gain_pp": -3.7222222222222223,
+        "vs_dense_initial_pp": -5.74444444444444,
+        "vs_dense_gain_pp": -1.5922222222222224
+      },
+      "retrieval": {
+        "checkpoints": [
+          {
+            "attempts": 45,
+            "wins": 15,
+            "fsr": 33.333333333333336,
+            "amr": 34.33100634651022,
+            "pooled": 32.98918387413963,
+            "calls": 215,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 15,
+            "fsr": 33.333333333333336,
+            "amr": 34.97460474786056,
+            "pooled": 36.18485742379548,
+            "calls": 234,
+            "endings": {
+              "answer": 44,
+              "tool_limit": 1
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 15,
+            "fsr": 33.333333333333336,
+            "amr": 34.97460474786056,
+            "pooled": 36.18485742379548,
+            "calls": 241,
+            "endings": {
+              "answer": 43,
+              "tool_limit": 2
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 15,
+            "fsr": 33.333333333333336,
+            "amr": 34.97460474786056,
+            "pooled": 36.18485742379548,
+            "calls": 232,
+            "endings": {
+              "answer": 44,
+              "tool_limit": 1
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 15,
+            "fsr": 33.333333333333336,
+            "amr": 34.97460474786056,
+            "pooled": 36.18485742379548,
+            "calls": 232,
+            "endings": {
+              "answer": 44,
+              "tool_limit": 1
+            }
+          }
+        ],
+        "gain": {
+          "fsr_pp": 0.0,
+          "acquired": 1,
+          "lost": 1,
+          "amr_pp": 0.643598401350339
+        },
+        "vs_base": {
+          "fsr_pp": 0.0,
+          "acquired": 1,
+          "lost": 1,
+          "amr_pp": 0.643598401350339
+        },
+        "net_gain_pp": 2.2222222222222223,
+        "vs_flash_final_pp": -17.366666666666667,
+        "vs_flash_gain_pp": -4.9,
+        "vs_dense_initial_pp": -7.9666666666666615,
+        "vs_dense_gain_pp": -2.3
+      },
+      "reasoningbank": {
+        "checkpoints": [
+          {
+            "attempts": 45,
+            "wins": 15,
+            "fsr": 33.333333333333336,
+            "amr": 34.33100634651022,
+            "pooled": 32.98918387413963,
+            "calls": 215,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 17,
+            "fsr": 37.77777777777778,
+            "amr": 39.021218445637054,
+            "pooled": 39.872173058013765,
+            "calls": 227,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 17,
+            "fsr": 37.77777777777778,
+            "amr": 38.83959451401312,
+            "pooled": 39.823008849557525,
+            "calls": 235,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 16,
+            "fsr": 35.55555555555556,
+            "amr": 36.88313047421575,
+            "pooled": 35.693215339233035,
+            "calls": 231,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 14,
+            "fsr": 31.11111111111111,
+            "amr": 32.655987428302474,
+            "pooled": 26.40117994100295,
+            "calls": 224,
+            "endings": {
+              "answer": 45
+            }
+          }
+        ],
+        "gain": {
+          "fsr_pp": -2.2222222222222223,
+          "acquired": 1,
+          "lost": 2,
+          "amr_pp": -1.6750189182077495
+        },
+        "vs_base": {
+          "fsr_pp": -2.2222222222222223,
+          "acquired": 1,
+          "lost": 2,
+          "amr_pp": -1.6750189182077495
+        },
+        "net_gain_pp": 0.0,
+        "vs_flash_final_pp": -28.588888888888892,
+        "vs_flash_gain_pp": -16.122222222222224,
+        "vs_dense_initial_pp": -7.9666666666666615,
+        "vs_dense_gain_pp": -14.722222222222221
+      },
+      "ace": {
+        "checkpoints": [
+          {
+            "attempts": 45,
+            "wins": 15,
+            "fsr": 33.333333333333336,
+            "amr": 34.33100634651022,
+            "pooled": 32.98918387413963,
+            "calls": 215,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 11,
+            "fsr": 24.444444444444443,
+            "amr": 26.279815657779082,
+            "pooled": 15.044247787610619,
+            "calls": 214,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 10,
+            "fsr": 22.22222222222222,
+            "amr": 24.52966658204861,
+            "pooled": 13.421828908554572,
+            "calls": 221,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 10,
+            "fsr": 22.22222222222222,
+            "amr": 24.315991368373396,
+            "pooled": 13.176007866273354,
+            "calls": 215,
+            "endings": {
+              "answer": 45
+            }
+          },
+          {
+            "attempts": 45,
+            "wins": 10,
+            "fsr": 22.22222222222222,
+            "amr": 24.35872641110844,
+            "pooled": 13.225172074729597,
+            "calls": 240,
+            "endings": {
+              "answer": 43,
+              "tool_limit": 2
+            }
+          }
+        ],
+        "gain": {
+          "fsr_pp": -11.11111111111111,
+          "acquired": 0,
+          "lost": 5,
+          "amr_pp": -9.972279935401785
+        },
+        "vs_base": {
+          "fsr_pp": -11.11111111111111,
+          "acquired": 0,
+          "lost": 5,
+          "amr_pp": -9.972279935401785
+        },
+        "net_gain_pp": -8.88888888888889,
+        "vs_flash_final_pp": -44.97777777777778,
+        "vs_flash_gain_pp": -32.511111111111106,
+        "vs_dense_initial_pp": -7.9666666666666615,
+        "vs_dense_gain_pp": -31.92111111111111
+      }
+    }
+  },
+  "diagnostics": {
+    "base": {
+      "training": {
+        "episodes": 396,
+        "solved": 112,
+        "calls": 1907,
+        "added": 0,
+        "lessons": 0,
+        "positive_self_assessment": 0,
+        "stop_answer": 396
+      },
+      "families": {
+        "wf_skillflow_weighted_risk_assessment": {
+          "initial": {
+            "attempts": 15,
+            "wins": 15,
+            "fsr": 100.0,
+            "amr": 100.0,
+            "pooled": 100.0,
+            "calls": 60,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "final": {
+            "attempts": 15,
+            "wins": 15,
+            "fsr": 100.0,
+            "amr": 100.0,
+            "pooled": 100.0,
+            "calls": 60,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "vs_base": {
+            "fsr_pp": 0.0,
+            "acquired": 0,
+            "lost": 0,
+            "amr_pp": 0.0
+          }
+        },
+        "wf_swe_fix": {
+          "initial": {
+            "attempts": 15,
+            "wins": 15,
+            "fsr": 100.0,
+            "amr": 100.0,
+            "pooled": 100.0,
+            "calls": 45,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "final": {
+            "attempts": 15,
+            "wins": 15,
+            "fsr": 100.0,
+            "amr": 100.0,
+            "pooled": 100.0,
+            "calls": 45,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "vs_base": {
+            "fsr_pp": 0.0,
+            "acquired": 0,
+            "lost": 0,
+            "amr_pp": 0.0
+          }
+        },
+        "wf_amazon_order_fulfillment": {
+          "initial": {
+            "attempts": 15,
+            "wins": 0,
+            "fsr": 0.0,
+            "amr": 0.0,
+            "pooled": 0.0,
+            "calls": 60,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "final": {
+            "attempts": 15,
+            "wins": 0,
+            "fsr": 0.0,
+            "amr": 0.0,
+            "pooled": 0.0,
+            "calls": 60,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "vs_base": {
+            "fsr_pp": 0.0,
+            "acquired": 0,
+            "lost": 0,
+            "amr_pp": 0.0
+          }
+        },
+        "wf_swe_analyze-ci": {
+          "initial": {
+            "attempts": 15,
+            "wins": 0,
+            "fsr": 0.0,
+            "amr": 0.0,
+            "pooled": 0.0,
+            "calls": 15,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "final": {
+            "attempts": 15,
+            "wins": 0,
+            "fsr": 0.0,
+            "amr": 0.0,
+            "pooled": 0.0,
+            "calls": 15,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "vs_base": {
+            "fsr_pp": 0.0,
+            "acquired": 0,
+            "lost": 0,
+            "amr_pp": 0.0
+          }
+        },
+        "wf_swe_add-admin-api-endpoint": {
+          "initial": {
+            "attempts": 15,
+            "wins": 4,
+            "fsr": 26.666666666666668,
+            "amr": 30.54263565891473,
+            "pooled": 29.446935724962632,
+            "calls": 86,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "final": {
+            "attempts": 15,
+            "wins": 3,
+            "fsr": 20.0,
+            "amr": 24.651162790697672,
+            "pooled": 23.766816143497756,
+            "calls": 87,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "vs_base": {
+            "fsr_pp": 0.0,
+            "acquired": 0,
+            "lost": 0,
+            "amr_pp": 0.0
+          }
+        },
+        "wf_tau3_mock_policy": {
+          "initial": {
+            "attempts": 15,
+            "wins": 0,
+            "fsr": 0.0,
+            "amr": 2.307692307692308,
+            "pooled": 2.3076923076923075,
+            "calls": 24,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "final": {
+            "attempts": 15,
+            "wins": 0,
+            "fsr": 0.0,
+            "amr": 2.307692307692308,
+            "pooled": 2.3076923076923075,
+            "calls": 24,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "vs_base": {
+            "fsr_pp": 0.0,
+            "acquired": 0,
+            "lost": 0,
+            "amr_pp": 0.0
+          }
+        },
+        "wf_swe_implementing-jsc-classes-zig": {
+          "initial": {
+            "attempts": 15,
+            "wins": 0,
+            "fsr": 0.0,
+            "amr": 0.0,
+            "pooled": 0.0,
+            "calls": 54,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "final": {
+            "attempts": 15,
+            "wins": 0,
+            "fsr": 0.0,
+            "amr": 0.0,
+            "pooled": 0.0,
+            "calls": 54,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "vs_base": {
+            "fsr_pp": 0.0,
+            "acquired": 0,
+            "lost": 0,
+            "amr_pp": 0.0
+          }
+        },
+        "wf_skillflow_industry_correlation_analysis": {
+          "initial": {
+            "attempts": 15,
+            "wins": 12,
+            "fsr": 80.0,
+            "amr": 82.02020202020202,
+            "pooled": 82.30616302186878,
+            "calls": 162,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "final": {
+            "attempts": 15,
+            "wins": 12,
+            "fsr": 80.0,
+            "amr": 82.02020202020202,
+            "pooled": 82.30616302186878,
+            "calls": 162,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "vs_base": {
+            "fsr_pp": 0.0,
+            "acquired": 0,
+            "lost": 0,
+            "amr_pp": 0.0
+          }
+        },
+        "wf_swe_add-uint-support": {
+          "initial": {
+            "attempts": 15,
+            "wins": 0,
+            "fsr": 0.0,
+            "amr": 0.0,
+            "pooled": 0.0,
+            "calls": 138,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "final": {
+            "attempts": 15,
+            "wins": 0,
+            "fsr": 0.0,
+            "amr": 0.0,
+            "pooled": 0.0,
+            "calls": 138,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "vs_base": {
+            "fsr_pp": 0.0,
+            "acquired": 0,
+            "lost": 0,
+            "amr_pp": 0.0
+          }
+        }
+      },
+      "all_tests": {
+        "attempts": 675,
+        "wins": 226,
+        "fsr": 33.48148148148148,
+        "amr": 34.46192796580394,
+        "pooled": 33.11373320222878,
+        "calls": 3224,
+        "endings": {
+          "answer": 675
+        }
+      },
+      "paired_transitions_vs_base": {}
+    },
+    "retrieval": {
+      "training": {
+        "episodes": 396,
+        "solved": 120,
+        "calls": 1997,
+        "added": 0,
+        "lessons": 0,
+        "positive_self_assessment": 0,
+        "stop_answer": 388,
+        "stop_tool_limit": 8
+      },
+      "families": {
+        "wf_skillflow_weighted_risk_assessment": {
+          "initial": {
+            "attempts": 15,
+            "wins": 15,
+            "fsr": 100.0,
+            "amr": 100.0,
+            "pooled": 100.0,
+            "calls": 60,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "final": {
+            "attempts": 15,
+            "wins": 15,
+            "fsr": 100.0,
+            "amr": 100.0,
+            "pooled": 100.0,
+            "calls": 60,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "vs_base": {
+            "fsr_pp": 0.0,
+            "acquired": 0,
+            "lost": 0,
+            "amr_pp": 0.0
+          }
+        },
+        "wf_swe_fix": {
+          "initial": {
+            "attempts": 15,
+            "wins": 15,
+            "fsr": 100.0,
+            "amr": 100.0,
+            "pooled": 100.0,
+            "calls": 45,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "final": {
+            "attempts": 15,
+            "wins": 15,
+            "fsr": 100.0,
+            "amr": 100.0,
+            "pooled": 100.0,
+            "calls": 45,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "vs_base": {
+            "fsr_pp": 0.0,
+            "acquired": 0,
+            "lost": 0,
+            "amr_pp": 0.0
+          }
+        },
+        "wf_amazon_order_fulfillment": {
+          "initial": {
+            "attempts": 15,
+            "wins": 0,
+            "fsr": 0.0,
+            "amr": 0.0,
+            "pooled": 0.0,
+            "calls": 60,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "final": {
+            "attempts": 15,
+            "wins": 0,
+            "fsr": 0.0,
+            "amr": 0.0,
+            "pooled": 0.0,
+            "calls": 60,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "vs_base": {
+            "fsr_pp": 0.0,
+            "acquired": 0,
+            "lost": 0,
+            "amr_pp": 0.0
+          }
+        },
+        "wf_swe_analyze-ci": {
+          "initial": {
+            "attempts": 15,
+            "wins": 0,
+            "fsr": 0.0,
+            "amr": 0.0,
+            "pooled": 0.0,
+            "calls": 15,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "final": {
+            "attempts": 15,
+            "wins": 0,
+            "fsr": 0.0,
+            "amr": 0.8333333333333334,
+            "pooled": 0.5847953216374269,
+            "calls": 15,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "vs_base": {
+            "fsr_pp": 0.0,
+            "acquired": 0,
+            "lost": 0,
+            "amr_pp": 0.8333333333333334
+          }
+        },
+        "wf_swe_add-admin-api-endpoint": {
+          "initial": {
+            "attempts": 15,
+            "wins": 3,
+            "fsr": 20.0,
+            "amr": 24.651162790697672,
+            "pooled": 23.766816143497756,
+            "calls": 87,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "final": {
+            "attempts": 15,
+            "wins": 6,
+            "fsr": 40.0,
+            "amr": 42.32558139534884,
+            "pooled": 40.80717488789238,
+            "calls": 84,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "vs_base": {
+            "fsr_pp": 20.0,
+            "acquired": 4,
+            "lost": 1,
+            "amr_pp": 17.674418604651162
+          }
+        },
+        "wf_tau3_mock_policy": {
+          "initial": {
+            "attempts": 15,
+            "wins": 0,
+            "fsr": 0.0,
+            "amr": 2.307692307692308,
+            "pooled": 2.3076923076923075,
+            "calls": 24,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "final": {
+            "attempts": 15,
+            "wins": 0,
+            "fsr": 0.0,
+            "amr": 1.9230769230769231,
+            "pooled": 1.9230769230769231,
+            "calls": 25,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "vs_base": {
+            "fsr_pp": 0.0,
+            "acquired": 0,
+            "lost": 0,
+            "amr_pp": -0.38461538461538464
+          }
+        },
+        "wf_swe_implementing-jsc-classes-zig": {
+          "initial": {
+            "attempts": 15,
+            "wins": 0,
+            "fsr": 0.0,
+            "amr": 0.0,
+            "pooled": 0.0,
+            "calls": 54,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "final": {
+            "attempts": 15,
+            "wins": 0,
+            "fsr": 0.0,
+            "amr": 0.0,
+            "pooled": 0.0,
+            "calls": 75,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "vs_base": {
+            "fsr_pp": 0.0,
+            "acquired": 0,
+            "lost": 0,
+            "amr_pp": 0.0
+          }
+        },
+        "wf_skillflow_industry_correlation_analysis": {
+          "initial": {
+            "attempts": 15,
+            "wins": 12,
+            "fsr": 80.0,
+            "amr": 82.02020202020202,
+            "pooled": 82.30616302186878,
+            "calls": 162,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "final": {
+            "attempts": 15,
+            "wins": 15,
+            "fsr": 100.0,
+            "amr": 100.0,
+            "pooled": 100.0,
+            "calls": 165,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "vs_base": {
+            "fsr_pp": 20.0,
+            "acquired": 3,
+            "lost": 0,
+            "amr_pp": 17.979797979797972
+          }
+        },
+        "wf_swe_add-uint-support": {
+          "initial": {
+            "attempts": 15,
+            "wins": 0,
+            "fsr": 0.0,
+            "amr": 0.0,
+            "pooled": 0.0,
+            "calls": 138,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "final": {
+            "attempts": 15,
+            "wins": 0,
+            "fsr": 0.0,
+            "amr": 2.7882882882882885,
+            "pooled": 3.1372549019607843,
+            "calls": 139,
+            "endings": {
+              "answer": 14,
+              "tool_limit": 1
+            }
+          },
+          "vs_base": {
+            "fsr_pp": 0.0,
+            "acquired": 0,
+            "lost": 0,
+            "amr_pp": 2.7882882882882885
+          }
+        }
+      },
+      "all_tests": {
+        "attempts": 675,
+        "wins": 249,
+        "fsr": 36.888888888888886,
+        "amr": 37.76397990661556,
+        "pooled": 38.351360209767286,
+        "calls": 3331,
+        "endings": {
+          "answer": 670,
+          "tool_limit": 5
+        }
+      },
+      "paired_transitions_vs_base": {
+        "gain_answer_to_answer": 7,
+        "loss_answer_to_answer": 1
+      }
+    },
+    "reasoningbank": {
+      "training": {
+        "self_positive_and_solved": 100,
+        "episodes": 396,
+        "solved": 100,
+        "calls": 1961,
+        "added": 0,
+        "lessons": 604,
+        "positive_self_assessment": 348,
+        "stop_answer": 396
+      },
+      "families": {
+        "wf_skillflow_weighted_risk_assessment": {
+          "initial": {
+            "attempts": 15,
+            "wins": 15,
+            "fsr": 100.0,
+            "amr": 100.0,
+            "pooled": 100.0,
+            "calls": 60,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "final": {
+            "attempts": 15,
+            "wins": 15,
+            "fsr": 100.0,
+            "amr": 100.0,
+            "pooled": 100.0,
+            "calls": 60,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "vs_base": {
+            "fsr_pp": 0.0,
+            "acquired": 0,
+            "lost": 0,
+            "amr_pp": 0.0
+          }
+        },
+        "wf_swe_fix": {
+          "initial": {
+            "attempts": 15,
+            "wins": 15,
+            "fsr": 100.0,
+            "amr": 100.0,
+            "pooled": 100.0,
+            "calls": 45,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "final": {
+            "attempts": 15,
+            "wins": 15,
+            "fsr": 100.0,
+            "amr": 100.0,
+            "pooled": 100.0,
+            "calls": 45,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "vs_base": {
+            "fsr_pp": 0.0,
+            "acquired": 0,
+            "lost": 0,
+            "amr_pp": 0.0
+          }
+        },
+        "wf_amazon_order_fulfillment": {
+          "initial": {
+            "attempts": 15,
+            "wins": 0,
+            "fsr": 0.0,
+            "amr": 0.0,
+            "pooled": 0.0,
+            "calls": 60,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "final": {
+            "attempts": 15,
+            "wins": 0,
+            "fsr": 0.0,
+            "amr": 0.0,
+            "pooled": 0.0,
+            "calls": 60,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "vs_base": {
+            "fsr_pp": 0.0,
+            "acquired": 0,
+            "lost": 0,
+            "amr_pp": 0.0
+          }
+        },
+        "wf_swe_analyze-ci": {
+          "initial": {
+            "attempts": 15,
+            "wins": 0,
+            "fsr": 0.0,
+            "amr": 0.0,
+            "pooled": 0.0,
+            "calls": 15,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "final": {
+            "attempts": 15,
+            "wins": 0,
+            "fsr": 0.0,
+            "amr": 0.7692307692307693,
+            "pooled": 0.8771929824561403,
+            "calls": 17,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "vs_base": {
+            "fsr_pp": 0.0,
+            "acquired": 0,
+            "lost": 0,
+            "amr_pp": 0.7692307692307693
+          }
+        },
+        "wf_swe_add-admin-api-endpoint": {
+          "initial": {
+            "attempts": 15,
+            "wins": 3,
+            "fsr": 20.0,
+            "amr": 24.651162790697672,
+            "pooled": 23.766816143497756,
+            "calls": 87,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "final": {
+            "attempts": 15,
+            "wins": 4,
+            "fsr": 26.666666666666668,
+            "amr": 30.54263565891473,
+            "pooled": 29.446935724962632,
+            "calls": 86,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "vs_base": {
+            "fsr_pp": 6.666666666666667,
+            "acquired": 3,
+            "lost": 2,
+            "amr_pp": 5.891472868217057
+          }
+        },
+        "wf_tau3_mock_policy": {
+          "initial": {
+            "attempts": 15,
+            "wins": 0,
+            "fsr": 0.0,
+            "amr": 2.307692307692308,
+            "pooled": 2.3076923076923075,
+            "calls": 24,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "final": {
+            "attempts": 15,
+            "wins": 0,
+            "fsr": 0.0,
+            "amr": 2.435897435897436,
+            "pooled": 2.4358974358974357,
+            "calls": 27,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "vs_base": {
+            "fsr_pp": 0.0,
+            "acquired": 0,
+            "lost": 0,
+            "amr_pp": 0.1282051282051282
+          }
+        },
+        "wf_swe_implementing-jsc-classes-zig": {
+          "initial": {
+            "attempts": 15,
+            "wins": 0,
+            "fsr": 0.0,
+            "amr": 0.0,
+            "pooled": 0.0,
+            "calls": 54,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "final": {
+            "attempts": 15,
+            "wins": 0,
+            "fsr": 0.0,
+            "amr": 0.0,
+            "pooled": 0.0,
+            "calls": 86,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "vs_base": {
+            "fsr_pp": 0.0,
+            "acquired": 0,
+            "lost": 0,
+            "amr_pp": 0.0
+          }
+        },
+        "wf_skillflow_industry_correlation_analysis": {
+          "initial": {
+            "attempts": 15,
+            "wins": 12,
+            "fsr": 80.0,
+            "amr": 82.02020202020202,
+            "pooled": 82.30616302186878,
+            "calls": 162,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "final": {
+            "attempts": 15,
+            "wins": 8,
+            "fsr": 53.333333333333336,
+            "amr": 57.96868359975156,
+            "pooled": 57.919151756129885,
+            "calls": 158,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "vs_base": {
+            "fsr_pp": -26.666666666666668,
+            "acquired": 1,
+            "lost": 5,
+            "amr_pp": -24.051518420450467
+          }
+        },
+        "wf_swe_add-uint-support": {
+          "initial": {
+            "attempts": 15,
+            "wins": 0,
+            "fsr": 0.0,
+            "amr": 0.0,
+            "pooled": 0.0,
+            "calls": 138,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "final": {
+            "attempts": 15,
+            "wins": 0,
+            "fsr": 0.0,
+            "amr": 0.5833333333333333,
+            "pooled": 0.6862745098039216,
+            "calls": 134,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "vs_base": {
+            "fsr_pp": 0.0,
+            "acquired": 0,
+            "lost": 0,
+            "amr_pp": 0.5833333333333333
+          }
+        }
+      },
+      "all_tests": {
+        "attempts": 675,
+        "wins": 213,
+        "fsr": 31.555555555555557,
+        "amr": 32.88399233692001,
+        "pooled": 29.177318911832185,
+        "calls": 3338,
+        "endings": {
+          "answer": 675
+        }
+      },
+      "paired_transitions_vs_base": {
+        "gain_answer_to_answer": 4,
+        "loss_answer_to_answer": 7
+      }
+    },
+    "ace": {
+      "training": {
+        "self_positive_and_solved": 87,
+        "episodes": 396,
+        "solved": 87,
+        "calls": 1929,
+        "added": 678,
+        "lessons": 0,
+        "positive_self_assessment": 354,
+        "stop_answer": 393,
+        "neutral": 520,
+        "helpful": 588,
+        "harmful": 51,
+        "stop_malformed": 1,
+        "stop_tool_limit": 2
+      },
+      "families": {
+        "wf_skillflow_weighted_risk_assessment": {
+          "initial": {
+            "attempts": 15,
+            "wins": 15,
+            "fsr": 100.0,
+            "amr": 100.0,
+            "pooled": 100.0,
+            "calls": 60,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "final": {
+            "attempts": 15,
+            "wins": 15,
+            "fsr": 100.0,
+            "amr": 100.0,
+            "pooled": 100.0,
+            "calls": 60,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "vs_base": {
+            "fsr_pp": 0.0,
+            "acquired": 0,
+            "lost": 0,
+            "amr_pp": 0.0
+          }
+        },
+        "wf_swe_fix": {
+          "initial": {
+            "attempts": 15,
+            "wins": 15,
+            "fsr": 100.0,
+            "amr": 100.0,
+            "pooled": 100.0,
+            "calls": 45,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "final": {
+            "attempts": 15,
+            "wins": 15,
+            "fsr": 100.0,
+            "amr": 100.0,
+            "pooled": 100.0,
+            "calls": 45,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "vs_base": {
+            "fsr_pp": 0.0,
+            "acquired": 0,
+            "lost": 0,
+            "amr_pp": 0.0
+          }
+        },
+        "wf_amazon_order_fulfillment": {
+          "initial": {
+            "attempts": 15,
+            "wins": 0,
+            "fsr": 0.0,
+            "amr": 0.0,
+            "pooled": 0.0,
+            "calls": 60,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "final": {
+            "attempts": 15,
+            "wins": 0,
+            "fsr": 0.0,
+            "amr": 0.0,
+            "pooled": 0.0,
+            "calls": 60,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "vs_base": {
+            "fsr_pp": 0.0,
+            "acquired": 0,
+            "lost": 0,
+            "amr_pp": 0.0
+          }
+        },
+        "wf_swe_analyze-ci": {
+          "initial": {
+            "attempts": 15,
+            "wins": 0,
+            "fsr": 0.0,
+            "amr": 0.0,
+            "pooled": 0.0,
+            "calls": 15,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "final": {
+            "attempts": 15,
+            "wins": 0,
+            "fsr": 0.0,
+            "amr": 0.0,
+            "pooled": 0.0,
+            "calls": 17,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "vs_base": {
+            "fsr_pp": 0.0,
+            "acquired": 0,
+            "lost": 0,
+            "amr_pp": 0.0
+          }
+        },
+        "wf_swe_add-admin-api-endpoint": {
+          "initial": {
+            "attempts": 15,
+            "wins": 3,
+            "fsr": 20.0,
+            "amr": 24.651162790697672,
+            "pooled": 23.766816143497756,
+            "calls": 87,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "final": {
+            "attempts": 15,
+            "wins": 4,
+            "fsr": 26.666666666666668,
+            "amr": 30.54263565891473,
+            "pooled": 29.446935724962632,
+            "calls": 86,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "vs_base": {
+            "fsr_pp": 6.666666666666667,
+            "acquired": 2,
+            "lost": 1,
+            "amr_pp": 5.891472868217055
+          }
+        },
+        "wf_tau3_mock_policy": {
+          "initial": {
+            "attempts": 15,
+            "wins": 0,
+            "fsr": 0.0,
+            "amr": 2.307692307692308,
+            "pooled": 2.3076923076923075,
+            "calls": 24,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "final": {
+            "attempts": 15,
+            "wins": 0,
+            "fsr": 0.0,
+            "amr": 2.051282051282051,
+            "pooled": 2.051282051282051,
+            "calls": 16,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "vs_base": {
+            "fsr_pp": 0.0,
+            "acquired": 0,
+            "lost": 0,
+            "amr_pp": -0.2564102564102564
+          }
+        },
+        "wf_swe_implementing-jsc-classes-zig": {
+          "initial": {
+            "attempts": 15,
+            "wins": 0,
+            "fsr": 0.0,
+            "amr": 0.0,
+            "pooled": 0.0,
+            "calls": 54,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "final": {
+            "attempts": 15,
+            "wins": 0,
+            "fsr": 0.0,
+            "amr": 0.0,
+            "pooled": 0.0,
+            "calls": 86,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "vs_base": {
+            "fsr_pp": 0.0,
+            "acquired": 0,
+            "lost": 0,
+            "amr_pp": 0.0
+          }
+        },
+        "wf_skillflow_industry_correlation_analysis": {
+          "initial": {
+            "attempts": 15,
+            "wins": 12,
+            "fsr": 80.0,
+            "amr": 82.02020202020202,
+            "pooled": 82.30616302186878,
+            "calls": 162,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "final": {
+            "attempts": 15,
+            "wins": 0,
+            "fsr": 0.0,
+            "amr": 9.944101206237129,
+            "pooled": 9.940357852882704,
+            "calls": 150,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "vs_base": {
+            "fsr_pp": -80.0,
+            "acquired": 0,
+            "lost": 12,
+            "amr_pp": -72.0761008139649
+          }
+        },
+        "wf_swe_add-uint-support": {
+          "initial": {
+            "attempts": 15,
+            "wins": 0,
+            "fsr": 0.0,
+            "amr": 0.0,
+            "pooled": 0.0,
+            "calls": 138,
+            "endings": {
+              "answer": 15
+            }
+          },
+          "final": {
+            "attempts": 15,
+            "wins": 0,
+            "fsr": 0.0,
+            "amr": 0.0,
+            "pooled": 0.0,
+            "calls": 158,
+            "endings": {
+              "answer": 13,
+              "tool_limit": 2
+            }
+          },
+          "vs_base": {
+            "fsr_pp": 0.0,
+            "acquired": 0,
+            "lost": 0,
+            "amr_pp": 0.0
+          }
+        }
+      },
+      "all_tests": {
+        "attempts": 675,
+        "wins": 187,
+        "fsr": 27.703703703703702,
+        "amr": 29.24023265228955,
+        "pooled": 20.766961651917406,
+        "calls": 3288,
+        "endings": {
+          "answer": 672,
+          "malformed": 1,
+          "tool_limit": 2
+        }
+      },
+      "paired_transitions_vs_base": {
+        "loss_answer_to_answer": 13,
+        "gain_answer_to_answer": 2
+      }
+    }
+  },
+  "sensitivity": {
+    "draws": 2000,
+    "random_seed": 303,
+    "fsr_pp_95": {
+      "base": {
+        "gain": [
+          -2.962962962962963,
+          0.0
+        ],
+        "vs_base": [
+          0.0,
+          0.0
+        ],
+        "net_gain": [
+          0.0,
+          0.0
+        ]
+      },
+      "retrieval": {
+        "gain": [
+          0.0,
+          13.333333333333334
+        ],
+        "vs_base": [
+          0.0,
+          13.333333333333334
+        ],
+        "net_gain": [
+          0.0,
+          13.333333333333334
+        ]
+      },
+      "reasoningbank": {
+        "gain": [
+          -8.88888888888889,
+          2.962962962962963
+        ],
+        "vs_base": [
+          -8.88888888888889,
+          2.962962962962963
+        ],
+        "net_gain": [
+          -8.88888888888889,
+          5.925925925925926
+        ]
+      },
+      "ace": {
+        "gain": [
+          -26.666666666666668,
+          4.444444444444445
+        ],
+        "vs_base": [
+          -26.666666666666668,
+          4.444444444444445
+        ],
+        "net_gain": [
+          -26.666666666666668,
+          5.925925925925926
+        ]
+      }
+    }
+  },
+  "reference_comparisons": {
+    "base": {
+      "initial_vs_single_32b_pp": 0.7407407407407405,
+      "final_vs_30b_pp": 17.037037037037038,
+      "gain_vs_30b_pp": 1.4814814814814816,
+      "final_advantage_change_vs_30b_pp": 0.0,
+      "paper_flash_final": 47.3,
+      "paper_flash_gain": 1.5,
+      "paper_dense_gain": -0.63
+    },
+    "retrieval": {
+      "initial_vs_single_32b_pp": 0.0,
+      "final_vs_30b_pp": 12.592592592592592,
+      "gain_vs_30b_pp": -4.444444444444445,
+      "final_advantage_change_vs_30b_pp": -4.444444444444445,
+      "paper_flash_final": 50.7,
+      "paper_flash_gain": 4.9,
+      "paper_dense_gain": 2.3
+    },
+    "reasoningbank": {
+      "initial_vs_single_32b_pp": 0.0,
+      "final_vs_30b_pp": 8.88888888888889,
+      "gain_vs_30b_pp": -5.185185185185185,
+      "final_advantage_change_vs_30b_pp": -8.148148148148149,
+      "paper_flash_final": 59.7,
+      "paper_flash_gain": 13.9,
+      "paper_dense_gain": 12.5,
+      "self_assessment": {
+        "tp": 100,
+        "fp": 248,
+        "tn": 48,
+        "fn": 0,
+        "accuracy": 37.37373737373738,
+        "precision": 28.735632183908045,
+        "recall": 100.0,
+        "f1": 44.642857142857146
+      }
+    },
+    "ace": {
+      "initial_vs_single_32b_pp": 0.0,
+      "final_vs_30b_pp": 2.9629629629629655,
+      "gain_vs_30b_pp": -14.074074074074074,
+      "final_advantage_change_vs_30b_pp": -14.074074074074074,
+      "paper_flash_final": 67.2,
+      "paper_flash_gain": 21.4,
+      "paper_dense_gain": 20.81,
+      "self_assessment": {
+        "tp": 87,
+        "fp": 267,
+        "tn": 42,
+        "fn": 0,
+        "accuracy": 32.57575757575758,
+        "precision": 24.576271186440678,
+        "recall": 100.0,
+        "f1": 39.45578231292517
+      }
+    }
+  }
+}

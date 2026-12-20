@@ -1,0 +1,150 @@
+{
+  "public_graph_counts": [
+    33,
+    47,
+    25,
+    10
+  ],
+  "graph_size_14": 0,
+  "graph_size_587_budgets": [
+    [
+      904,
+      452
+    ]
+  ],
+  "table12_whole_family_matches": {
+    "tau": {
+      "matched_budgets": 0,
+      "with_family_maxima": 0
+    },
+    "sop": {
+      "matched_budgets": 1,
+      "with_family_maxima": 0
+    }
+  },
+  "families": [
+    {
+      "family": "wf_skillflow_weighted_risk_assessment",
+      "graph": 7,
+      "expanded": 20,
+      "previous_bucket": 0,
+      "paper_bucket": -1,
+      "learning": 12,
+      "test_count": 5,
+      "multiple_paths_same_template": 0,
+      "templates": 3,
+      "max_op_share": 0.2,
+      "missing_last_amr": 0.15
+    },
+    {
+      "family": "wf_swe_fix",
+      "graph": 7,
+      "expanded": 22,
+      "previous_bucket": 0,
+      "paper_bucket": -1,
+      "learning": 12,
+      "test_count": 5,
+      "multiple_paths_same_template": 0,
+      "templates": 3,
+      "max_op_share": 0.16666666666666666,
+      "missing_last_amr": 0.10101010101010101
+    },
+    {
+      "family": "wf_amazon_order_fulfillment",
+      "graph": 9,
+      "expanded": 27,
+      "previous_bucket": 0,
+      "paper_bucket": -1,
+      "learning": 20,
+      "test_count": 5,
+      "multiple_paths_same_template": 0,
+      "templates": 3,
+      "max_op_share": 0.14814814814814814,
+      "missing_last_amr": 0.1111111111111111
+    },
+    {
+      "family": "wf_swe_analyze-ci",
+      "graph": 11,
+      "expanded": 37,
+      "previous_bucket": 1,
+      "paper_bucket": -1,
+      "learning": 12,
+      "test_count": 5,
+      "multiple_paths_same_template": 3,
+      "templates": 3,
+      "max_op_share": 0.125,
+      "missing_last_amr": 0.0686965811965812
+    },
+    {
+      "family": "wf_swe_add-admin-api-endpoint",
+      "graph": 17,
+      "expanded": 57,
+      "previous_bucket": 1,
+      "paper_bucket": 0,
+      "learning": 12,
+      "test_count": 5,
+      "multiple_paths_same_template": 3,
+      "templates": 3,
+      "max_op_share": 0.11627906976744186,
+      "missing_last_amr": 0.08906481939633845
+    },
+    {
+      "family": "wf_tau3_mock_policy",
+      "graph": 17,
+      "expanded": 56,
+      "previous_bucket": 1,
+      "paper_bucket": 0,
+      "learning": 20,
+      "test_count": 5,
+      "multiple_paths_same_template": 0,
+      "templates": 3,
+      "max_op_share": 0.11538461538461539,
+      "missing_last_amr": 0.09615384615384616
+    },
+    {
+      "family": "wf_swe_implementing-jsc-classes-zig",
+      "graph": 24,
+      "expanded": 89,
+      "previous_bucket": 2,
+      "paper_bucket": 0,
+      "learning": 12,
+      "test_count": 5,
+      "multiple_paths_same_template": 3,
+      "templates": 3,
+      "max_op_share": 0.09259259259259259,
+      "missing_last_amr": 0.0664488017429194
+    },
+    {
+      "family": "wf_skillflow_industry_correlation_analysis",
+      "graph": 32,
+      "expanded": 107,
+      "previous_bucket": 2,
+      "paper_bucket": 0,
+      "learning": 12,
+      "test_count": 5,
+      "multiple_paths_same_template": 0,
+      "templates": 3,
+      "max_op_share": 0.1111111111111111,
+      "missing_last_amr": 0.09904873982543885
+    },
+    {
+      "family": "wf_swe_add-uint-support",
+      "graph": 29,
+      "expanded": 102,
+      "previous_bucket": 2,
+      "paper_bucket": 0,
+      "learning": 20,
+      "test_count": 5,
+      "multiple_paths_same_template": 3,
+      "templates": 3,
+      "max_op_share": 0.11538461538461539,
+      "missing_last_amr": 0.08582986832986833
+    }
+  ],
+  "acquisition": 132,
+  "full_pass": 132,
+  "missing_last_pass": 0,
+  "kept_call_fraction": 0.7819832524377979,
+  "missing_last_amr": 0.09661458356025045,
+  "max_op_share": 0.2
+}
