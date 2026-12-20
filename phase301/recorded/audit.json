@@ -1,0 +1,98 @@
+{
+  "terminal": [
+    {
+      "position": 2,
+      "memory": {
+        "decisions": 6,
+        "unique_tools": 5,
+        "stopped": true,
+        "flips": 0,
+        "correct": 5,
+        "applicable": 129
+      },
+      "joint": {
+        "decisions": 5,
+        "unique_tools": 4,
+        "stopped": true,
+        "flips": 0,
+        "correct": 4,
+        "applicable": 129
+      },
+      "changed": true
+    },
+    {
+      "position": 9,
+      "memory": {
+        "decisions": 6,
+        "unique_tools": 5,
+        "stopped": true,
+        "flips": 0,
+        "correct": 5,
+        "applicable": 129
+      },
+      "joint": {
+        "decisions": 5,
+        "unique_tools": 4,
+        "stopped": true,
+        "flips": 0,
+        "correct": 4,
+        "applicable": 129
+      },
+      "changed": true
+    },
+    {
+      "position": 13,
+      "memory": {
+        "decisions": 6,
+        "unique_tools": 5,
+        "stopped": true,
+        "flips": 0,
+        "correct": 5,
+        "applicable": 125
+      },
+      "joint": {
+        "decisions": 5,
+        "unique_tools": 4,
+        "stopped": true,
+        "flips": 1,
+        "correct": 4,
+        "applicable": 125
+      },
+      "changed": true
+    }
+  ],
+  "acquisition_full": {
+    "base": 0,
+    "memory": 0,
+    "joint": 0
+  },
+  "posthoc_coverage": {
+    "base": {
+      "tasks": 14,
+      "required": 106,
+      "matched": 47,
+      "missing_any": 14,
+      "extra_any": 6,
+      "missing_and_extra": 6,
+      "exact_multiset": 0
+    },
+    "memory": {
+      "tasks": 14,
+      "required": 106,
+      "matched": 47,
+      "missing_any": 14,
+      "extra_any": 8,
+      "missing_and_extra": 8,
+      "exact_multiset": 0
+    },
+    "joint": {
+      "tasks": 14,
+      "required": 106,
+      "matched": 44,
+      "missing_any": 14,
+      "extra_any": 8,
+      "missing_and_extra": 8,
+      "exact_multiset": 0
+    }
+  }
+}
