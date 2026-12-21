@@ -1,0 +1,469 @@
+{
+  "n": 45,
+  "choice": 1,
+  "arms": {
+    "A": {
+      "success": 15,
+      "fsr": 33.33333333333333,
+      "amr": 34.33100634651022,
+      "pooled": 32.98918387413963,
+      "calls": 215,
+      "stop": {
+        "answer": 45
+      },
+      "by_family": [
+        5,
+        5,
+        0,
+        0,
+        1,
+        0,
+        0,
+        4,
+        0
+      ]
+    },
+    "B": {
+      "success": 13,
+      "fsr": 28.888888888888886,
+      "amr": 30.207464236590447,
+      "pooled": 18.780727630285153,
+      "calls": 217,
+      "stop": {
+        "answer": 45
+      },
+      "by_family": [
+        5,
+        5,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "C1": {
+      "success": 13,
+      "fsr": 28.888888888888886,
+      "amr": 30.207464236590447,
+      "pooled": 18.780727630285153,
+      "calls": 217,
+      "stop": {
+        "answer": 45
+      },
+      "by_family": [
+        5,
+        5,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "D1": {
+      "success": 16,
+      "fsr": 35.55555555555556,
+      "amr": 36.29483063591591,
+      "pooled": 34.85742379547689,
+      "calls": 214,
+      "stop": {
+        "answer": 45
+      },
+      "by_family": [
+        5,
+        5,
+        0,
+        0,
+        2,
+        0,
+        0,
+        4,
+        0
+      ]
+    },
+    "E1": {
+      "success": 15,
+      "fsr": 33.33333333333333,
+      "amr": 34.33100634651022,
+      "pooled": 32.98918387413963,
+      "calls": 215,
+      "stop": {
+        "answer": 45
+      },
+      "by_family": [
+        5,
+        5,
+        0,
+        0,
+        1,
+        0,
+        0,
+        4,
+        0
+      ]
+    },
+    "C2": {
+      "success": 13,
+      "fsr": 28.888888888888886,
+      "amr": 30.207464236590447,
+      "pooled": 18.780727630285153,
+      "calls": 217,
+      "stop": {
+        "answer": 45
+      },
+      "by_family": [
+        5,
+        5,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "D2": {
+      "success": 16,
+      "fsr": 35.55555555555556,
+      "amr": 36.29483063591591,
+      "pooled": 34.85742379547689,
+      "calls": 214,
+      "stop": {
+        "answer": 45
+      },
+      "by_family": [
+        5,
+        5,
+        0,
+        0,
+        2,
+        0,
+        0,
+        4,
+        0
+      ]
+    },
+    "E2": {
+      "success": 16,
+      "fsr": 35.55555555555556,
+      "amr": 36.29483063591591,
+      "pooled": 34.85742379547689,
+      "calls": 214,
+      "stop": {
+        "answer": 45
+      },
+      "by_family": [
+        5,
+        5,
+        0,
+        0,
+        2,
+        0,
+        0,
+        4,
+        0
+      ]
+    }
+  },
+  "pairs": {
+    "B-A": {
+      "gain": 2,
+      "loss": 4,
+      "pp": -4.444444444444445,
+      "wins_by_family": 1,
+      "losses_by_family": 1,
+      "family_interval": [
+        -26.666666666666668,
+        13.333333333333334
+      ]
+    },
+    "B-C1": {
+      "gain": 0,
+      "loss": 0,
+      "pp": 0,
+      "wins_by_family": 0,
+      "losses_by_family": 0,
+      "family_interval": [
+        0,
+        0
+      ]
+    },
+    "C1-A": {
+      "gain": 2,
+      "loss": 4,
+      "pp": -4.444444444444445,
+      "wins_by_family": 1,
+      "losses_by_family": 1,
+      "family_interval": [
+        -26.666666666666668,
+        13.333333333333334
+      ]
+    },
+    "D1-A": {
+      "gain": 1,
+      "loss": 0,
+      "pp": 2.2222222222222223,
+      "wins_by_family": 1,
+      "losses_by_family": 0,
+      "family_interval": [
+        0,
+        6.666666666666667
+      ]
+    },
+    "D1-B": {
+      "gain": 4,
+      "loss": 1,
+      "pp": 6.666666666666667,
+      "wins_by_family": 1,
+      "losses_by_family": 1,
+      "family_interval": [
+        -6.666666666666667,
+        26.666666666666668
+      ]
+    },
+    "D1-E1": {
+      "gain": 1,
+      "loss": 0,
+      "pp": 2.2222222222222223,
+      "wins_by_family": 1,
+      "losses_by_family": 0,
+      "family_interval": [
+        0,
+        6.666666666666667
+      ]
+    },
+    "E1-A": {
+      "gain": 0,
+      "loss": 0,
+      "pp": 0,
+      "wins_by_family": 0,
+      "losses_by_family": 0,
+      "family_interval": [
+        0,
+        0
+      ]
+    },
+    "B-C2": {
+      "gain": 0,
+      "loss": 0,
+      "pp": 0,
+      "wins_by_family": 0,
+      "losses_by_family": 0,
+      "family_interval": [
+        0,
+        0
+      ]
+    },
+    "C2-A": {
+      "gain": 2,
+      "loss": 4,
+      "pp": -4.444444444444445,
+      "wins_by_family": 1,
+      "losses_by_family": 1,
+      "family_interval": [
+        -26.666666666666668,
+        13.333333333333334
+      ]
+    },
+    "D2-A": {
+      "gain": 1,
+      "loss": 0,
+      "pp": 2.2222222222222223,
+      "wins_by_family": 1,
+      "losses_by_family": 0,
+      "family_interval": [
+        0,
+        6.666666666666667
+      ]
+    },
+    "D2-B": {
+      "gain": 4,
+      "loss": 1,
+      "pp": 6.666666666666667,
+      "wins_by_family": 1,
+      "losses_by_family": 1,
+      "family_interval": [
+        -6.666666666666667,
+        26.666666666666668
+      ]
+    },
+    "D2-E2": {
+      "gain": 0,
+      "loss": 0,
+      "pp": 0,
+      "wins_by_family": 0,
+      "losses_by_family": 0,
+      "family_interval": [
+        0,
+        0
+      ]
+    },
+    "E2-A": {
+      "gain": 1,
+      "loss": 0,
+      "pp": 2.2222222222222223,
+      "wins_by_family": 1,
+      "losses_by_family": 0,
+      "family_interval": [
+        0,
+        6.666666666666667
+      ]
+    }
+  },
+  "groups": {
+    "A0B0": {
+      "n": 28,
+      "A": 0,
+      "B": 0,
+      "C1": 0,
+      "D1": 0,
+      "E1": 0,
+      "C2": 0,
+      "D2": 0,
+      "E2": 0
+    },
+    "A0B1": {
+      "n": 2,
+      "A": 0,
+      "B": 2,
+      "C1": 2,
+      "D1": 1,
+      "E1": 0,
+      "C2": 2,
+      "D2": 1,
+      "E2": 1
+    },
+    "A1B0": {
+      "n": 4,
+      "A": 4,
+      "B": 0,
+      "C1": 0,
+      "D1": 4,
+      "E1": 4,
+      "C2": 0,
+      "D2": 4,
+      "E2": 4
+    },
+    "A1B1": {
+      "n": 11,
+      "A": 11,
+      "B": 11,
+      "C1": 11,
+      "D1": 11,
+      "E1": 11,
+      "C2": 11,
+      "D2": 11,
+      "E2": 11
+    }
+  },
+  "behavior": {
+    "hits": 43,
+    "reproduced": 43,
+    "tool_turns": 19,
+    "scan_different_actions": 19,
+    "test_energy_fraction": {
+      "D1": 0.11926422054122636,
+      "D2": 0.20465850816379122
+    },
+    "still_split": 43,
+    "scan": {
+      "A": {
+        "passed": 15,
+        "changed": 0
+      },
+      "B": {
+        "passed": 13,
+        "changed": 0
+      }
+    },
+    "branches": {
+      "A": {
+        "token_change": 0,
+        "output_change": 0,
+        "action_trace_change": 0,
+        "regenerated_diff": 0,
+        "actual_nonzero": 0,
+        "mean_applied_norm": 0.0,
+        "max_rel_drift": 0.004226190969347954,
+        "max_relative_roundoff": 0
+      },
+      "B": {
+        "token_change": 0,
+        "output_change": 0,
+        "action_trace_change": 0,
+        "regenerated_diff": 3,
+        "actual_nonzero": 0,
+        "mean_applied_norm": 0.0,
+        "max_rel_drift": 0.004210402257740498,
+        "max_relative_roundoff": 0
+      },
+      "C1": {
+        "token_change": 0,
+        "output_change": 3,
+        "action_trace_change": 0,
+        "regenerated_diff": 3,
+        "actual_nonzero": 43,
+        "mean_applied_norm": 3.808331700258477,
+        "max_rel_drift": 0.003841849509626627,
+        "max_relative_roundoff": 0.06548933755715029
+      },
+      "D1": {
+        "token_change": 1,
+        "output_change": 1,
+        "action_trace_change": 1,
+        "regenerated_diff": 1,
+        "actual_nonzero": 43,
+        "mean_applied_norm": 3.80831553284512,
+        "max_rel_drift": 0.0043187630362808704,
+        "max_relative_roundoff": 0.06776563071812629
+      },
+      "E1": {
+        "token_change": 1,
+        "output_change": 1,
+        "action_trace_change": 0,
+        "regenerated_diff": 1,
+        "actual_nonzero": 43,
+        "mean_applied_norm": 3.8083007651012997,
+        "max_rel_drift": 0.005112117156386375,
+        "max_relative_roundoff": 0.06923289840385102
+      },
+      "C2": {
+        "token_change": 0,
+        "output_change": 3,
+        "action_trace_change": 0,
+        "regenerated_diff": 2,
+        "actual_nonzero": 43,
+        "mean_applied_norm": 4.172332419559013,
+        "max_rel_drift": 0.006237132474780083,
+        "max_relative_roundoff": 0.32964305418437123
+      },
+      "D2": {
+        "token_change": 1,
+        "output_change": 1,
+        "action_trace_change": 1,
+        "regenerated_diff": 1,
+        "actual_nonzero": 43,
+        "mean_applied_norm": 4.17229962543866,
+        "max_rel_drift": 0.005855914670974016,
+        "max_relative_roundoff": 0.32347604057454193
+      },
+      "E2": {
+        "token_change": 1,
+        "output_change": 1,
+        "action_trace_change": 1,
+        "regenerated_diff": 1,
+        "actual_nonzero": 43,
+        "mean_applied_norm": 4.172312061887148,
+        "max_rel_drift": 0.0053000436164438725,
+        "max_relative_roundoff": 0.3255633066854023
+      }
+    }
+  },
+  "oracle_D1_or_D2": 16
+}
