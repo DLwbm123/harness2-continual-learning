@@ -1,0 +1,103 @@
+[
+  {
+    "family": 0,
+    "fit": 24,
+    "templates": {
+      "put a * in *": 10,
+      "put some * on *": 14
+    },
+    "after_pick": {
+      "examine": 3,
+      "go": 3,
+      "help": 3,
+      "inventory": 3,
+      "look": 3,
+      "move": 3
+    }
+  },
+  {
+    "family": 1,
+    "fit": 24,
+    "templates": {
+      "clean some * and put it in *": 11,
+      "put a clean * in *": 13
+    },
+    "after_pick": {
+      "close": 3,
+      "examine": 3,
+      "go": 3,
+      "help": 3,
+      "inventory": 3,
+      "look": 3,
+      "move": 3
+    }
+  },
+  {
+    "family": 2,
+    "fit": 24,
+    "templates": {
+      "heat some * and put it in *": 15,
+      "put a hot * in *": 9
+    },
+    "after_pick": {
+      "close": 3,
+      "examine": 3,
+      "go": 3,
+      "help": 3,
+      "inventory": 3,
+      "look": 3,
+      "move": 3,
+      "open": 1
+    }
+  },
+  {
+    "family": 3,
+    "fit": 24,
+    "templates": {
+      "cool some * and put it in *": 14,
+      "put a cool * in *": 10
+    },
+    "after_pick": {
+      "close": 3,
+      "examine": 3,
+      "go": 3,
+      "help": 3,
+      "inventory": 3,
+      "look": 3,
+      "move": 3,
+      "open": 1
+    }
+  },
+  {
+    "family": 4,
+    "fit": 24,
+    "templates": {
+      "look at * under the *": 12,
+      "examine the * with the *": 12
+    },
+    "after_pick": {
+      "examine": 3,
+      "go": 3,
+      "help": 3,
+      "inventory": 3,
+      "look": 3,
+      "move": 3
+    }
+  },
+  {
+    "family": 5,
+    "fit": 24,
+    "templates": {
+      "find two * and put them in *": 10,
+      "put two * in *": 14
+    },
+    "after_pick": {
+      "examine": 3,
+      "go": 3,
+      "help": 3,
+      "inventory": 3,
+      "look": 3,
+      "move": 3
+    }
+  }
+]
