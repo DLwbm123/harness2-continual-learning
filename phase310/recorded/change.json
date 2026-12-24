@@ -1,0 +1,233 @@
+{
+  "start_mismatches": {
+    "retention": 0,
+    "transfer": 0
+  },
+  "arms": {
+    "A": {
+      "placements_by_family": [
+        44,
+        20,
+        6,
+        7,
+        0,
+        71
+      ],
+      "full": [
+        5,
+        99
+      ],
+      "active": [
+        53,
+        61
+      ],
+      "transfer": {
+        "gained": 0,
+        "lost": 0,
+        "both": 18,
+        "neither": 66,
+        "pp": 0.0,
+        "net_family": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "retention": {
+        "gained": 0,
+        "lost": 0,
+        "both": 8,
+        "neither": 28,
+        "pp": 0.0,
+        "net_family": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "R": {
+      "placements_by_family": [
+        43,
+        20,
+        7,
+        7,
+        0,
+        74
+      ],
+      "full": [
+        4,
+        99
+      ],
+      "active": [
+        50,
+        61
+      ],
+      "transfer": {
+        "gained": 1,
+        "lost": 1,
+        "both": 17,
+        "neither": 65,
+        "pp": 0.0,
+        "net_family": [
+          0,
+          0,
+          -1,
+          0,
+          1,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          -3.57,
+          3.57
+        ]
+      },
+      "retention": {
+        "gained": 0,
+        "lost": 0,
+        "both": 7,
+        "neither": 29,
+        "pp": 0.0,
+        "net_family": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "S": {
+      "placements_by_family": [
+        43,
+        20,
+        8,
+        6,
+        0,
+        73
+      ],
+      "full": [
+        5,
+        100
+      ],
+      "active": [
+        60,
+        55
+      ],
+      "transfer": {
+        "gained": 0,
+        "lost": 1,
+        "both": 17,
+        "neither": 66,
+        "pp": -1.19,
+        "net_family": [
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          -3.57,
+          0.0
+        ]
+      },
+      "retention": {
+        "gained": 0,
+        "lost": 0,
+        "both": 8,
+        "neither": 28,
+        "pp": 0.0,
+        "net_family": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "H": {
+      "placements_by_family": [
+        51,
+        18,
+        9,
+        11,
+        0,
+        83
+      ],
+      "full": [
+        6,
+        115
+      ],
+      "active": [
+        61,
+        59
+      ],
+      "transfer": {
+        "gained": 0,
+        "lost": 0,
+        "both": 18,
+        "neither": 66,
+        "pp": 0.0,
+        "net_family": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "retention": {
+        "gained": 0,
+        "lost": 0,
+        "both": 8,
+        "neither": 28,
+        "pp": 0.0,
+        "net_family": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "delta_S_minus_A_wins": -1
+}

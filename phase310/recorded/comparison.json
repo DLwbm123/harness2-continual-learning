@@ -1,0 +1,1094 @@
+{
+  "before": {
+    "transfer": {
+      "wins": 18,
+      "n": 84,
+      "pct": 21.43,
+      "family": [
+        4,
+        3,
+        1,
+        0,
+        7,
+        3
+      ]
+    },
+    "retention": {
+      "wins": 8,
+      "n": 36,
+      "pct": 22.22,
+      "family": [
+        3,
+        1,
+        1,
+        1,
+        2,
+        0
+      ]
+    }
+  },
+  "arms": {
+    "A": {
+      "transfer": {
+        "wins": 18,
+        "n": 84,
+        "pct": 21.43,
+        "family": [
+          4,
+          3,
+          1,
+          0,
+          7,
+          3
+        ]
+      },
+      "retention": {
+        "wins": 8,
+        "n": 36,
+        "pct": 22.22,
+        "family": [
+          3,
+          1,
+          1,
+          1,
+          2,
+          0
+        ]
+      },
+      "total_wins": 26,
+      "first": {
+        "wins": 8,
+        "n": 36,
+        "pct": 22.22,
+        "family": [
+          3,
+          1,
+          1,
+          1,
+          2,
+          0
+        ]
+      },
+      "second": {
+        "wins": 8,
+        "n": 36,
+        "pct": 22.22,
+        "family": [
+          3,
+          1,
+          1,
+          1,
+          2,
+          0
+        ]
+      },
+      "first_vs_initial": {
+        "gained": 0,
+        "lost": 0,
+        "both": 8,
+        "neither": 28,
+        "pp": 0.0,
+        "net_family": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "final_vs_first": {
+        "gained": 0,
+        "lost": 0,
+        "both": 8,
+        "neither": 28,
+        "pp": 0.0,
+        "net_family": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "final_vs_second": {
+        "gained": 0,
+        "lost": 0,
+        "both": 8,
+        "neither": 28,
+        "pp": 0.0,
+        "net_family": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "last_family_rebatch_changes": 0,
+      "cost": {
+        "active": 61,
+        "positive": 295,
+        "full": 99,
+        "decisions": 24980,
+        "offsets": 0,
+        "flips": 0,
+        "steps": 33,
+        "nonzero_grad": 33,
+        "logp_error_max": 0,
+        "memory_peak_bytes": 43253048320,
+        "tokens_to_last_training_batch": 42473349,
+        "wall_s_no_retries": 7672.8,
+        "recorded_attempts": 36,
+        "decisions_with_retries": 24980,
+        "families": {
+          "0": {
+            "active": 9,
+            "positive": 44,
+            "full": 44,
+            "decisions": 3156,
+            "offsets": 0,
+            "flips": 0
+          },
+          "1": {
+            "active": 11,
+            "positive": 54,
+            "full": 20,
+            "decisions": 4230,
+            "offsets": 0,
+            "flips": 0
+          },
+          "2": {
+            "active": 8,
+            "positive": 34,
+            "full": 6,
+            "decisions": 4692,
+            "offsets": 0,
+            "flips": 0
+          },
+          "3": {
+            "active": 14,
+            "positive": 54,
+            "full": 7,
+            "decisions": 4701,
+            "offsets": 0,
+            "flips": 0
+          },
+          "4": {
+            "active": 5,
+            "positive": 51,
+            "full": 4,
+            "decisions": 4129,
+            "offsets": 0,
+            "flips": 0
+          },
+          "5": {
+            "active": 14,
+            "positive": 58,
+            "full": 18,
+            "decisions": 4072,
+            "offsets": 0,
+            "flips": 0
+          }
+        }
+      }
+    },
+    "R": {
+      "transfer": {
+        "wins": 18,
+        "n": 84,
+        "pct": 21.43,
+        "family": [
+          4,
+          3,
+          1,
+          0,
+          7,
+          3
+        ]
+      },
+      "retention": {
+        "wins": 7,
+        "n": 36,
+        "pct": 19.44,
+        "family": [
+          3,
+          1,
+          0,
+          1,
+          2,
+          0
+        ]
+      },
+      "total_wins": 25,
+      "first": {
+        "wins": 8,
+        "n": 36,
+        "pct": 22.22,
+        "family": [
+          3,
+          1,
+          1,
+          1,
+          2,
+          0
+        ]
+      },
+      "second": {
+        "wins": 8,
+        "n": 36,
+        "pct": 22.22,
+        "family": [
+          3,
+          1,
+          1,
+          1,
+          2,
+          0
+        ]
+      },
+      "first_vs_initial": {
+        "gained": 0,
+        "lost": 0,
+        "both": 8,
+        "neither": 28,
+        "pp": 0.0,
+        "net_family": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "final_vs_first": {
+        "gained": 0,
+        "lost": 1,
+        "both": 7,
+        "neither": 28,
+        "pp": -2.78,
+        "net_family": [
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          -8.33,
+          0.0
+        ]
+      },
+      "final_vs_second": {
+        "gained": 0,
+        "lost": 1,
+        "both": 7,
+        "neither": 28,
+        "pp": -2.78,
+        "net_family": [
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          -8.33,
+          0.0
+        ]
+      },
+      "last_family_rebatch_changes": 0,
+      "cost": {
+        "active": 61,
+        "positive": 292,
+        "full": 99,
+        "decisions": 25133,
+        "offsets": 23767,
+        "flips": 329,
+        "steps": 32,
+        "nonzero_grad": 32,
+        "logp_error_max": 0,
+        "memory_peak_bytes": 41165980160,
+        "tokens_to_last_training_batch": 42550733,
+        "wall_s_no_retries": 7673.6,
+        "recorded_attempts": 36,
+        "decisions_with_retries": 25133,
+        "families": {
+          "0": {
+            "active": 8,
+            "positive": 43,
+            "full": 43,
+            "decisions": 3168,
+            "offsets": 1802,
+            "flips": 15
+          },
+          "1": {
+            "active": 10,
+            "positive": 50,
+            "full": 20,
+            "decisions": 4268,
+            "offsets": 4268,
+            "flips": 58
+          },
+          "2": {
+            "active": 9,
+            "positive": 35,
+            "full": 7,
+            "decisions": 4695,
+            "offsets": 4695,
+            "flips": 103
+          },
+          "3": {
+            "active": 14,
+            "positive": 53,
+            "full": 7,
+            "decisions": 4762,
+            "offsets": 4762,
+            "flips": 86
+          },
+          "4": {
+            "active": 4,
+            "positive": 50,
+            "full": 4,
+            "decisions": 4129,
+            "offsets": 4129,
+            "flips": 28
+          },
+          "5": {
+            "active": 16,
+            "positive": 61,
+            "full": 18,
+            "decisions": 4111,
+            "offsets": 4111,
+            "flips": 39
+          }
+        }
+      }
+    },
+    "S": {
+      "transfer": {
+        "wins": 17,
+        "n": 84,
+        "pct": 20.24,
+        "family": [
+          4,
+          3,
+          1,
+          0,
+          6,
+          3
+        ]
+      },
+      "retention": {
+        "wins": 8,
+        "n": 36,
+        "pct": 22.22,
+        "family": [
+          3,
+          1,
+          1,
+          1,
+          2,
+          0
+        ]
+      },
+      "total_wins": 25,
+      "first": {
+        "wins": 8,
+        "n": 36,
+        "pct": 22.22,
+        "family": [
+          3,
+          1,
+          1,
+          1,
+          2,
+          0
+        ]
+      },
+      "second": {
+        "wins": 8,
+        "n": 36,
+        "pct": 22.22,
+        "family": [
+          3,
+          1,
+          1,
+          1,
+          2,
+          0
+        ]
+      },
+      "first_vs_initial": {
+        "gained": 0,
+        "lost": 0,
+        "both": 8,
+        "neither": 28,
+        "pp": 0.0,
+        "net_family": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "final_vs_first": {
+        "gained": 0,
+        "lost": 0,
+        "both": 8,
+        "neither": 28,
+        "pp": 0.0,
+        "net_family": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "final_vs_second": {
+        "gained": 0,
+        "lost": 0,
+        "both": 8,
+        "neither": 28,
+        "pp": 0.0,
+        "net_family": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "last_family_rebatch_changes": 0,
+      "cost": {
+        "active": 55,
+        "positive": 306,
+        "full": 100,
+        "decisions": 25049,
+        "offsets": 23683,
+        "flips": 1297,
+        "steps": 31,
+        "nonzero_grad": 31,
+        "logp_error_max": 0,
+        "memory_peak_bytes": 41958982144,
+        "tokens_to_last_training_batch": 41728571,
+        "wall_s_no_retries": 7328.9,
+        "recorded_attempts": 36,
+        "decisions_with_retries": 25049,
+        "families": {
+          "0": {
+            "active": 5,
+            "positive": 43,
+            "full": 43,
+            "decisions": 3200,
+            "offsets": 1834,
+            "flips": 37
+          },
+          "1": {
+            "active": 8,
+            "positive": 55,
+            "full": 20,
+            "decisions": 4314,
+            "offsets": 4314,
+            "flips": 162
+          },
+          "2": {
+            "active": 10,
+            "positive": 44,
+            "full": 8,
+            "decisions": 4654,
+            "offsets": 4654,
+            "flips": 499
+          },
+          "3": {
+            "active": 12,
+            "positive": 56,
+            "full": 6,
+            "decisions": 4631,
+            "offsets": 4631,
+            "flips": 367
+          },
+          "4": {
+            "active": 7,
+            "positive": 50,
+            "full": 5,
+            "decisions": 4122,
+            "offsets": 4122,
+            "flips": 87
+          },
+          "5": {
+            "active": 13,
+            "positive": 58,
+            "full": 18,
+            "decisions": 4128,
+            "offsets": 4128,
+            "flips": 145
+          }
+        }
+      }
+    },
+    "H": {
+      "transfer": {
+        "wins": 18,
+        "n": 84,
+        "pct": 21.43,
+        "family": [
+          4,
+          3,
+          1,
+          0,
+          7,
+          3
+        ]
+      },
+      "retention": {
+        "wins": 8,
+        "n": 36,
+        "pct": 22.22,
+        "family": [
+          3,
+          1,
+          1,
+          1,
+          2,
+          0
+        ]
+      },
+      "total_wins": 26,
+      "first": {
+        "wins": 8,
+        "n": 36,
+        "pct": 22.22,
+        "family": [
+          3,
+          1,
+          1,
+          1,
+          2,
+          0
+        ]
+      },
+      "second": {
+        "wins": 8,
+        "n": 36,
+        "pct": 22.22,
+        "family": [
+          3,
+          1,
+          1,
+          1,
+          2,
+          0
+        ]
+      },
+      "first_vs_initial": {
+        "gained": 0,
+        "lost": 0,
+        "both": 8,
+        "neither": 28,
+        "pp": 0.0,
+        "net_family": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "final_vs_first": {
+        "gained": 0,
+        "lost": 0,
+        "both": 8,
+        "neither": 28,
+        "pp": 0.0,
+        "net_family": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "final_vs_second": {
+        "gained": 0,
+        "lost": 0,
+        "both": 8,
+        "neither": 28,
+        "pp": 0.0,
+        "net_family": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "last_family_rebatch_changes": 0,
+      "cost": {
+        "active": 59,
+        "positive": 320,
+        "full": 115,
+        "decisions": 24537,
+        "offsets": 23921,
+        "flips": 2074,
+        "steps": 31,
+        "nonzero_grad": 31,
+        "logp_error_max": 0,
+        "memory_peak_bytes": 41112683520,
+        "tokens_to_last_training_batch": 40863477,
+        "wall_s_no_retries": 7209.8,
+        "recorded_attempts": 36,
+        "decisions_with_retries": 24537,
+        "families": {
+          "0": {
+            "active": 7,
+            "positive": 51,
+            "full": 51,
+            "decisions": 3006,
+            "offsets": 2390,
+            "flips": 163
+          },
+          "1": {
+            "active": 11,
+            "positive": 54,
+            "full": 18,
+            "decisions": 4235,
+            "offsets": 4235,
+            "flips": 356
+          },
+          "2": {
+            "active": 11,
+            "positive": 45,
+            "full": 9,
+            "decisions": 4580,
+            "offsets": 4580,
+            "flips": 499
+          },
+          "3": {
+            "active": 9,
+            "positive": 53,
+            "full": 11,
+            "decisions": 4645,
+            "offsets": 4645,
+            "flips": 359
+          },
+          "4": {
+            "active": 4,
+            "positive": 50,
+            "full": 6,
+            "decisions": 4071,
+            "offsets": 4071,
+            "flips": 354
+          },
+          "5": {
+            "active": 17,
+            "positive": 67,
+            "full": 20,
+            "decisions": 4000,
+            "offsets": 4000,
+            "flips": 343
+          }
+        }
+      }
+    }
+  },
+  "transfer_pairs": {
+    "A-before": {
+      "gained": 0,
+      "lost": 0,
+      "both": 18,
+      "neither": 66,
+      "pp": 0.0,
+      "net_family": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "family_bootstrap_95_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "R-before": {
+      "gained": 0,
+      "lost": 0,
+      "both": 18,
+      "neither": 66,
+      "pp": 0.0,
+      "net_family": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "family_bootstrap_95_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "S-before": {
+      "gained": 0,
+      "lost": 1,
+      "both": 17,
+      "neither": 66,
+      "pp": -1.19,
+      "net_family": [
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0
+      ],
+      "family_bootstrap_95_pp": [
+        -3.57,
+        0.0
+      ]
+    },
+    "H-before": {
+      "gained": 0,
+      "lost": 0,
+      "both": 18,
+      "neither": 66,
+      "pp": 0.0,
+      "net_family": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "family_bootstrap_95_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "S-A": {
+      "gained": 0,
+      "lost": 1,
+      "both": 17,
+      "neither": 66,
+      "pp": -1.19,
+      "net_family": [
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0
+      ],
+      "family_bootstrap_95_pp": [
+        -3.57,
+        0.0
+      ]
+    },
+    "S-R": {
+      "gained": 0,
+      "lost": 1,
+      "both": 17,
+      "neither": 66,
+      "pp": -1.19,
+      "net_family": [
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0
+      ],
+      "family_bootstrap_95_pp": [
+        -3.57,
+        0.0
+      ]
+    },
+    "S-H": {
+      "gained": 0,
+      "lost": 1,
+      "both": 17,
+      "neither": 66,
+      "pp": -1.19,
+      "net_family": [
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0
+      ],
+      "family_bootstrap_95_pp": [
+        -3.57,
+        0.0
+      ]
+    },
+    "H-A": {
+      "gained": 0,
+      "lost": 0,
+      "both": 18,
+      "neither": 66,
+      "pp": 0.0,
+      "net_family": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "family_bootstrap_95_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "R-A": {
+      "gained": 0,
+      "lost": 0,
+      "both": 18,
+      "neither": 66,
+      "pp": 0.0,
+      "net_family": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "family_bootstrap_95_pp": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "retention_pairs": {
+    "A-before": {
+      "gained": 0,
+      "lost": 0,
+      "both": 8,
+      "neither": 28,
+      "pp": 0.0,
+      "net_family": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "family_bootstrap_95_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "R-before": {
+      "gained": 0,
+      "lost": 1,
+      "both": 7,
+      "neither": 28,
+      "pp": -2.78,
+      "net_family": [
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0
+      ],
+      "family_bootstrap_95_pp": [
+        -8.33,
+        0.0
+      ]
+    },
+    "S-before": {
+      "gained": 0,
+      "lost": 0,
+      "both": 8,
+      "neither": 28,
+      "pp": 0.0,
+      "net_family": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "family_bootstrap_95_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "H-before": {
+      "gained": 0,
+      "lost": 0,
+      "both": 8,
+      "neither": 28,
+      "pp": 0.0,
+      "net_family": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "family_bootstrap_95_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "S-A": {
+      "gained": 0,
+      "lost": 0,
+      "both": 8,
+      "neither": 28,
+      "pp": 0.0,
+      "net_family": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "family_bootstrap_95_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "S-R": {
+      "gained": 1,
+      "lost": 0,
+      "both": 7,
+      "neither": 28,
+      "pp": 2.78,
+      "net_family": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "family_bootstrap_95_pp": [
+        0.0,
+        8.33
+      ]
+    },
+    "S-H": {
+      "gained": 0,
+      "lost": 0,
+      "both": 8,
+      "neither": 28,
+      "pp": 0.0,
+      "net_family": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "family_bootstrap_95_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "H-A": {
+      "gained": 0,
+      "lost": 0,
+      "both": 8,
+      "neither": 28,
+      "pp": 0.0,
+      "net_family": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "family_bootstrap_95_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "R-A": {
+      "gained": 0,
+      "lost": 1,
+      "both": 7,
+      "neither": 28,
+      "pp": -2.78,
+      "net_family": [
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0
+      ],
+      "family_bootstrap_95_pp": [
+        -8.33,
+        0.0
+      ]
+    }
+  }
+}

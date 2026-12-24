@@ -1,0 +1,162 @@
+{
+  "A": {
+    "groups": 96,
+    "per_family": [
+      {
+        "credit_changed": 16,
+        "normalized_changed": 0,
+        "activated": 0,
+        "inactive": 15,
+        "active": 9
+      },
+      {
+        "credit_changed": 8,
+        "normalized_changed": 0,
+        "activated": 0,
+        "inactive": 13,
+        "active": 11
+      },
+      {
+        "credit_changed": 3,
+        "normalized_changed": 1,
+        "activated": 0,
+        "inactive": 16,
+        "active": 8
+      },
+      {
+        "credit_changed": 4,
+        "normalized_changed": 1,
+        "activated": 0,
+        "inactive": 10,
+        "active": 14
+      }
+    ],
+    "totals": {
+      "credit_changed": 31,
+      "normalized_changed": 2,
+      "activated": 0,
+      "inactive": 54,
+      "active": 42
+    }
+  },
+  "S": {
+    "groups": 96,
+    "per_family": [
+      {
+        "credit_changed": 14,
+        "normalized_changed": 0,
+        "activated": 0,
+        "inactive": 19,
+        "active": 5
+      },
+      {
+        "credit_changed": 8,
+        "normalized_changed": 1,
+        "activated": 0,
+        "inactive": 16,
+        "active": 8
+      },
+      {
+        "credit_changed": 3,
+        "normalized_changed": 1,
+        "activated": 0,
+        "inactive": 14,
+        "active": 10
+      },
+      {
+        "credit_changed": 4,
+        "normalized_changed": 1,
+        "activated": 0,
+        "inactive": 12,
+        "active": 12
+      }
+    ],
+    "totals": {
+      "credit_changed": 29,
+      "normalized_changed": 3,
+      "activated": 0,
+      "inactive": 61,
+      "active": 35
+    }
+  },
+  "R": {
+    "groups": 96,
+    "per_family": [
+      {
+        "credit_changed": 15,
+        "normalized_changed": 0,
+        "activated": 0,
+        "inactive": 16,
+        "active": 8
+      },
+      {
+        "credit_changed": 8,
+        "normalized_changed": 1,
+        "activated": 0,
+        "inactive": 14,
+        "active": 10
+      },
+      {
+        "credit_changed": 4,
+        "normalized_changed": 1,
+        "activated": 0,
+        "inactive": 15,
+        "active": 9
+      },
+      {
+        "credit_changed": 5,
+        "normalized_changed": 0,
+        "activated": 0,
+        "inactive": 10,
+        "active": 14
+      }
+    ],
+    "totals": {
+      "credit_changed": 32,
+      "normalized_changed": 2,
+      "activated": 0,
+      "inactive": 55,
+      "active": 41
+    }
+  },
+  "H": {
+    "groups": 96,
+    "per_family": [
+      {
+        "credit_changed": 17,
+        "normalized_changed": 0,
+        "activated": 0,
+        "inactive": 17,
+        "active": 7
+      },
+      {
+        "credit_changed": 7,
+        "normalized_changed": 1,
+        "activated": 0,
+        "inactive": 13,
+        "active": 11
+      },
+      {
+        "credit_changed": 5,
+        "normalized_changed": 3,
+        "activated": 1,
+        "inactive": 13,
+        "active": 11
+      },
+      {
+        "credit_changed": 5,
+        "normalized_changed": 3,
+        "activated": 0,
+        "inactive": 15,
+        "active": 9
+      }
+    ],
+    "totals": {
+      "credit_changed": 34,
+      "normalized_changed": 7,
+      "activated": 1,
+      "inactive": 58,
+      "active": 38
+    }
+  }
+}
