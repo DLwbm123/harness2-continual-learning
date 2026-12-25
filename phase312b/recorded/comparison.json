@@ -1,0 +1,794 @@
+{
+  "cells": {
+    "BO": {
+      "wins": 18,
+      "n": 84,
+      "pct": 21.43,
+      "family": [
+        4,
+        3,
+        1,
+        0,
+        7,
+        3
+      ],
+      "stages": {
+        "success": 18,
+        "no_pickup_option": 41,
+        "missed_pickup": 1,
+        "no_transform_option": 15,
+        "missed_transform": 0,
+        "no_first_delivery": 0,
+        "no_second_pickup": 4,
+        "no_finish_option": 5,
+        "missed_finish": 0,
+        "full_without_success": 0
+      },
+      "early_failure": 0,
+      "success_below_full": 3,
+      "mean_steps": 41.81,
+      "inputs": 1971617,
+      "outputs": 3512,
+      "max_input": 1150,
+      "prior_pair_repeat_pct": 52.99,
+      "failures_repeat_pct": 54.455,
+      "wrong_after_offer": 0,
+      "free_legal_pct": 89.208,
+      "full_head_in_set_matches_pct": 99.288,
+      "unforced_selected_pct": 88.696,
+      "menu_mass_pct": 88.016,
+      "label_changed": 207,
+      "label_checks": 433,
+      "label_changed_pct": 47.806,
+      "past_expired_pct": 92.825,
+      "partial_observation_pct": 0.028,
+      "replay_held": {
+        "gained": 0,
+        "lost": 0,
+        "both": 18,
+        "neither": 66,
+        "pp": 0.0,
+        "net_family": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "replay_probe": {
+        "gained": 0,
+        "lost": 0,
+        "both": 8,
+        "neither": 28,
+        "pp": 0.0,
+        "net_family": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "reweighted_dev_pct": 20.736
+    },
+    "BH": {
+      "wins": 16,
+      "n": 84,
+      "pct": 19.05,
+      "family": [
+        4,
+        2,
+        1,
+        0,
+        5,
+        4
+      ],
+      "stages": {
+        "success": 16,
+        "no_pickup_option": 47,
+        "missed_pickup": 1,
+        "no_transform_option": 14,
+        "missed_transform": 0,
+        "no_first_delivery": 0,
+        "no_second_pickup": 3,
+        "no_finish_option": 2,
+        "missed_finish": 0,
+        "full_without_success": 1
+      },
+      "early_failure": 0,
+      "success_below_full": 2,
+      "mean_steps": 42.048,
+      "inputs": 3886992,
+      "outputs": 3532,
+      "max_input": 2048,
+      "prior_pair_repeat_pct": 67.78,
+      "failures_repeat_pct": 69.559,
+      "wrong_after_offer": 0,
+      "free_legal_pct": 97.367,
+      "full_head_in_set_matches_pct": 99.236,
+      "unforced_selected_pct": 96.574,
+      "menu_mass_pct": 96.795,
+      "label_changed": 0,
+      "label_checks": 0,
+      "label_changed_pct": null,
+      "past_expired_pct": 2.775,
+      "partial_observation_pct": 0.0,
+      "reweighted_dev_pct": 18.07
+    },
+    "BG": {
+      "wins": 39,
+      "n": 84,
+      "pct": 46.43,
+      "family": [
+        11,
+        9,
+        4,
+        4,
+        5,
+        6
+      ],
+      "stages": {
+        "success": 39,
+        "no_pickup_option": 24,
+        "missed_pickup": 5,
+        "no_transform_option": 6,
+        "missed_transform": 1,
+        "no_first_delivery": 3,
+        "no_second_pickup": 0,
+        "no_finish_option": 5,
+        "missed_finish": 0,
+        "full_without_success": 1
+      },
+      "early_failure": 0,
+      "success_below_full": 5,
+      "mean_steps": 38.464,
+      "inputs": 6193373,
+      "outputs": 847533,
+      "max_input": 3386,
+      "prior_pair_repeat_pct": 30.857,
+      "failures_repeat_pct": 37.156,
+      "wrong_after_offer": 0,
+      "calls": 4518,
+      "fallback": 294,
+      "prefix_fixed": 30,
+      "fallback_step_pct": 9.099,
+      "output_per_step": 262.31,
+      "any_fallback": {
+        "affected": 56,
+        "wins_with": 27,
+        "wins_without": 12,
+        "failed_with": 29
+      },
+      "any_prefix_fix": {
+        "affected": 11,
+        "wins_with": 0,
+        "wins_without": 39,
+        "failed_with": 11
+      },
+      "reweighted_dev_pct": 48.561
+    },
+    "DO": {
+      "wins": 27,
+      "n": 84,
+      "pct": 32.14,
+      "family": [
+        8,
+        0,
+        2,
+        2,
+        7,
+        8
+      ],
+      "stages": {
+        "success": 27,
+        "no_pickup_option": 31,
+        "missed_pickup": 1,
+        "no_transform_option": 18,
+        "missed_transform": 0,
+        "no_first_delivery": 2,
+        "no_second_pickup": 2,
+        "no_finish_option": 3,
+        "missed_finish": 0,
+        "full_without_success": 0
+      },
+      "early_failure": 0,
+      "success_below_full": 3,
+      "mean_steps": 41.167,
+      "inputs": 1945526,
+      "outputs": 3458,
+      "max_input": 1067,
+      "prior_pair_repeat_pct": 27.27,
+      "failures_repeat_pct": 29.754,
+      "wrong_after_offer": 0,
+      "free_legal_pct": 86.698,
+      "full_head_in_set_matches_pct": 99.104,
+      "unforced_selected_pct": 85.975,
+      "menu_mass_pct": 85.406,
+      "label_changed": 281,
+      "label_checks": 425,
+      "label_changed_pct": 66.118,
+      "past_expired_pct": 92.713,
+      "partial_observation_pct": 0.0,
+      "replay_held": {
+        "gained": 0,
+        "lost": 0,
+        "both": 27,
+        "neither": 57,
+        "pp": 0.0,
+        "net_family": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "replay_probe": {
+        "gained": 0,
+        "lost": 0,
+        "both": 9,
+        "neither": 27,
+        "pp": 0.0,
+        "net_family": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "reweighted_dev_pct": 28.891
+    },
+    "DH": {
+      "wins": 25,
+      "n": 84,
+      "pct": 29.76,
+      "family": [
+        7,
+        2,
+        1,
+        0,
+        7,
+        8
+      ],
+      "stages": {
+        "success": 25,
+        "no_pickup_option": 31,
+        "missed_pickup": 2,
+        "no_transform_option": 19,
+        "missed_transform": 0,
+        "no_first_delivery": 1,
+        "no_second_pickup": 3,
+        "no_finish_option": 3,
+        "missed_finish": 0,
+        "full_without_success": 0
+      },
+      "early_failure": 0,
+      "success_below_full": 3,
+      "mean_steps": 41.226,
+      "inputs": 3982380,
+      "outputs": 3463,
+      "max_input": 2048,
+      "prior_pair_repeat_pct": 36.385,
+      "failures_repeat_pct": 38.441,
+      "wrong_after_offer": 0,
+      "free_legal_pct": 95.206,
+      "full_head_in_set_matches_pct": 99.076,
+      "unforced_selected_pct": 94.311,
+      "menu_mass_pct": 94.557,
+      "label_changed": 0,
+      "label_checks": 0,
+      "label_changed_pct": null,
+      "past_expired_pct": 3.812,
+      "partial_observation_pct": 0.0,
+      "reweighted_dev_pct": 27.452
+    },
+    "DG": {
+      "wins": 48,
+      "n": 84,
+      "pct": 57.14,
+      "family": [
+        13,
+        7,
+        6,
+        6,
+        9,
+        7
+      ],
+      "stages": {
+        "success": 48,
+        "no_pickup_option": 19,
+        "missed_pickup": 6,
+        "no_transform_option": 5,
+        "missed_transform": 2,
+        "no_first_delivery": 2,
+        "no_second_pickup": 0,
+        "no_finish_option": 1,
+        "missed_finish": 1,
+        "full_without_success": 0
+      },
+      "early_failure": 0,
+      "success_below_full": 8,
+      "mean_steps": 34.321,
+      "inputs": 5285761,
+      "outputs": 762859,
+      "max_input": 3242,
+      "prior_pair_repeat_pct": 28.963,
+      "failures_repeat_pct": 36.667,
+      "wrong_after_offer": 1,
+      "calls": 4043,
+      "fallback": 264,
+      "prefix_fixed": 19,
+      "fallback_step_pct": 9.157,
+      "output_per_step": 264.61,
+      "any_fallback": {
+        "affected": 58,
+        "wins_with": 31,
+        "wins_without": 17,
+        "failed_with": 27
+      },
+      "any_prefix_fix": {
+        "affected": 8,
+        "wins_with": 1,
+        "wins_without": 47,
+        "failed_with": 7
+      },
+      "reweighted_dev_pct": 57.249
+    }
+  },
+  "pairs": {
+    "BG-BO": {
+      "gained": 26,
+      "lost": 5,
+      "both": 13,
+      "neither": 40,
+      "pp": 25.0,
+      "net_family": [
+        7,
+        6,
+        3,
+        4,
+        -2,
+        3
+      ],
+      "family_bootstrap_95_pp": [
+        7.14,
+        39.29
+      ],
+      "excl_family_pp": [
+        20.0,
+        21.429,
+        25.714,
+        24.286,
+        32.857,
+        25.714
+      ]
+    },
+    "DG-BG": {
+      "gained": 14,
+      "lost": 5,
+      "both": 34,
+      "neither": 31,
+      "pp": 10.71,
+      "net_family": [
+        2,
+        -2,
+        2,
+        2,
+        4,
+        1
+      ],
+      "family_bootstrap_95_pp": [
+        0.0,
+        20.24
+      ],
+      "excl_family_pp": [
+        10.0,
+        15.714,
+        10.0,
+        10.0,
+        7.143,
+        11.429
+      ]
+    },
+    "DG-DO": {
+      "gained": 27,
+      "lost": 6,
+      "both": 21,
+      "neither": 30,
+      "pp": 25.0,
+      "net_family": [
+        5,
+        7,
+        4,
+        4,
+        2,
+        -1
+      ],
+      "family_bootstrap_95_pp": [
+        9.52,
+        38.1
+      ],
+      "excl_family_pp": [
+        22.857,
+        20.0,
+        24.286,
+        24.286,
+        27.143,
+        31.429
+      ]
+    },
+    "BH-BO": {
+      "gained": 3,
+      "lost": 5,
+      "both": 13,
+      "neither": 63,
+      "pp": -2.38,
+      "net_family": [
+        0,
+        -1,
+        0,
+        0,
+        -2,
+        1
+      ],
+      "family_bootstrap_95_pp": [
+        -8.33,
+        2.38
+      ],
+      "excl_family_pp": [
+        -2.857,
+        -1.429,
+        -2.857,
+        -2.857,
+        0.0,
+        -4.286
+      ]
+    },
+    "DH-DO": {
+      "gained": 8,
+      "lost": 10,
+      "both": 17,
+      "neither": 49,
+      "pp": -2.38,
+      "net_family": [
+        -1,
+        2,
+        -1,
+        -2,
+        0,
+        0
+      ],
+      "family_bootstrap_95_pp": [
+        -8.33,
+        4.76
+      ],
+      "excl_family_pp": [
+        -1.429,
+        -5.714,
+        -1.429,
+        0.0,
+        -2.857,
+        -2.857
+      ]
+    },
+    "DO-BO": {
+      "gained": 15,
+      "lost": 6,
+      "both": 12,
+      "neither": 51,
+      "pp": 10.71,
+      "net_family": [
+        4,
+        -3,
+        1,
+        2,
+        0,
+        5
+      ],
+      "family_bootstrap_95_pp": [
+        -4.76,
+        25.0
+      ],
+      "excl_family_pp": [
+        7.143,
+        17.143,
+        11.429,
+        10.0,
+        12.857,
+        5.714
+      ]
+    },
+    "DH-BH": {
+      "gained": 12,
+      "lost": 3,
+      "both": 13,
+      "neither": 56,
+      "pp": 10.71,
+      "net_family": [
+        3,
+        0,
+        0,
+        0,
+        2,
+        4
+      ],
+      "family_bootstrap_95_pp": [
+        2.38,
+        20.24
+      ],
+      "excl_family_pp": [
+        8.571,
+        12.857,
+        12.857,
+        12.857,
+        10.0,
+        7.143
+      ]
+    },
+    "BG-BH": {
+      "gained": 27,
+      "lost": 4,
+      "both": 12,
+      "neither": 41,
+      "pp": 27.38,
+      "net_family": [
+        7,
+        7,
+        3,
+        4,
+        0,
+        2
+      ],
+      "family_bootstrap_95_pp": [
+        13.1,
+        41.67
+      ],
+      "excl_family_pp": [
+        22.857,
+        22.857,
+        28.571,
+        27.143,
+        32.857,
+        30.0
+      ]
+    },
+    "DG-DH": {
+      "gained": 30,
+      "lost": 7,
+      "both": 18,
+      "neither": 29,
+      "pp": 27.38,
+      "net_family": [
+        6,
+        5,
+        5,
+        6,
+        2,
+        -1
+      ],
+      "family_bootstrap_95_pp": [
+        11.9,
+        40.48
+      ],
+      "excl_family_pp": [
+        24.286,
+        25.714,
+        25.714,
+        24.286,
+        30.0,
+        34.286
+      ]
+    }
+  },
+  "posthoc_events": {
+    "any_fallback": {
+      "neither": {
+        "n": 16,
+        "gained": 1,
+        "lost": 0,
+        "same_win": 8,
+        "same_miss": 7
+      },
+      "base_only": {
+        "n": 10,
+        "gained": 2,
+        "lost": 0,
+        "same_win": 6,
+        "same_miss": 2
+      },
+      "trained_only": {
+        "n": 12,
+        "gained": 1,
+        "lost": 1,
+        "same_win": 3,
+        "same_miss": 7
+      },
+      "both": {
+        "n": 46,
+        "gained": 10,
+        "lost": 4,
+        "same_win": 17,
+        "same_miss": 15
+      }
+    },
+    "any_prefix_fix": {
+      "neither": {
+        "n": 73,
+        "gained": 12,
+        "lost": 5,
+        "same_win": 34,
+        "same_miss": 22
+      },
+      "base_only": {
+        "n": 3,
+        "gained": 1,
+        "lost": 0,
+        "same_win": 0,
+        "same_miss": 2
+      },
+      "trained_only": {
+        "n": 0,
+        "gained": 0,
+        "lost": 0,
+        "same_win": 0,
+        "same_miss": 0
+      },
+      "both": {
+        "n": 8,
+        "gained": 1,
+        "lost": 0,
+        "same_win": 0,
+        "same_miss": 7
+      }
+    }
+  },
+  "previous_training": {
+    "A": {
+      "by_family_visit": {
+        "pick_clean_then_place_in_recep": [
+          [
+            48,
+            28,
+            6,
+            6
+          ],
+          [
+            48,
+            25,
+            13,
+            12
+          ]
+        ],
+        "pick_heat_then_place_in_recep": [
+          [
+            48,
+            15,
+            5,
+            4
+          ],
+          [
+            48,
+            19,
+            3,
+            3
+          ]
+        ],
+        "pick_cool_then_place_in_recep": [
+          [
+            48,
+            31,
+            4,
+            3
+          ],
+          [
+            48,
+            21,
+            3,
+            2
+          ]
+        ]
+      },
+      "enter_take_transform_finish": [
+        288,
+        139,
+        34,
+        30
+      ],
+      "exits": [
+        149,
+        105,
+        4
+      ]
+    },
+    "D": {
+      "by_family_visit": {
+        "pick_clean_then_place_in_recep": [
+          [
+            48,
+            29,
+            8,
+            8
+          ],
+          [
+            48,
+            25,
+            19,
+            18
+          ]
+        ],
+        "pick_heat_then_place_in_recep": [
+          [
+            48,
+            15,
+            7,
+            6
+          ],
+          [
+            48,
+            19,
+            2,
+            2
+          ]
+        ],
+        "pick_cool_then_place_in_recep": [
+          [
+            48,
+            31,
+            8,
+            5
+          ],
+          [
+            48,
+            29,
+            8,
+            7
+          ]
+        ]
+      },
+      "enter_take_transform_finish": [
+        288,
+        148,
+        52,
+        46
+      ],
+      "exits": [
+        140,
+        96,
+        6
+      ]
+    }
+  },
+  "change_in_training_effect": {
+    "net_by_family": [
+      -2,
+      1,
+      1,
+      0,
+      4,
+      -4
+    ],
+    "pp": 0.0
+  }
+}
