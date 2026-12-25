@@ -1,0 +1,2382 @@
+{
+  "before": {
+    "transfer": {
+      "wins": 18,
+      "n": 84,
+      "pct": 21.43,
+      "family": [
+        4,
+        3,
+        1,
+        0,
+        7,
+        3
+      ]
+    },
+    "retention": {
+      "wins": 8,
+      "n": 36,
+      "pct": 22.22,
+      "family": [
+        3,
+        1,
+        1,
+        1,
+        2,
+        0
+      ]
+    }
+  },
+  "arms": {
+    "A": {
+      "transfer": {
+        "wins": 17,
+        "n": 84,
+        "pct": 20.24,
+        "family": [
+          4,
+          1,
+          2,
+          0,
+          6,
+          4
+        ]
+      },
+      "retention": {
+        "wins": 8,
+        "n": 36,
+        "pct": 22.22,
+        "family": [
+          2,
+          2,
+          1,
+          0,
+          3,
+          0
+        ]
+      },
+      "total_wins": 25,
+      "first": {
+        "wins": 6,
+        "n": 36,
+        "pct": 16.67,
+        "family": [
+          2,
+          2,
+          0,
+          0,
+          2,
+          0
+        ]
+      },
+      "mid": {
+        "wins": 7,
+        "n": 36,
+        "pct": 19.44,
+        "family": [
+          1,
+          2,
+          2,
+          0,
+          2,
+          0
+        ]
+      },
+      "second": {
+        "wins": 7,
+        "n": 36,
+        "pct": 19.44,
+        "family": [
+          1,
+          2,
+          1,
+          1,
+          2,
+          0
+        ]
+      },
+      "cycle1_acquisition": {
+        "gained": 1,
+        "lost": 3,
+        "both": 5,
+        "neither": 27,
+        "pp": -5.56,
+        "net_family": [
+          -1,
+          1,
+          -1,
+          -1,
+          0,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          -13.89,
+          5.56
+        ]
+      },
+      "cycle1_retention": {
+        "gained": 3,
+        "lost": 2,
+        "both": 4,
+        "neither": 27,
+        "pp": 2.78,
+        "net_family": [
+          -1,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          -8.33,
+          16.67
+        ]
+      },
+      "cycle2_acquisition": {
+        "gained": 1,
+        "lost": 1,
+        "both": 6,
+        "neither": 28,
+        "pp": 0.0,
+        "net_family": [
+          0,
+          0,
+          -1,
+          1,
+          0,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          -8.33,
+          8.33
+        ]
+      },
+      "cycle2_retention": {
+        "gained": 4,
+        "lost": 3,
+        "both": 4,
+        "neither": 25,
+        "pp": 2.78,
+        "net_family": [
+          1,
+          0,
+          0,
+          -1,
+          1,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          -5.56,
+          11.11
+        ]
+      },
+      "final_vs_first": {
+        "gained": 2,
+        "lost": 0,
+        "both": 6,
+        "neither": 28,
+        "pp": 5.56,
+        "net_family": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          0.0,
+          11.11
+        ]
+      },
+      "last_group_drift": [
+        0,
+        0
+      ],
+      "cost": {
+        "active": 63,
+        "final_active": 63,
+        "positive": 292,
+        "full": 101,
+        "placements": 157,
+        "decisions": 25189,
+        "offsets": 0,
+        "argmax_flips": 0,
+        "optimistic_tail": 1688,
+        "positive_weight": 4158,
+        "nonzero": 11108,
+        "bank_groups": 51,
+        "step_probes": 1416,
+        "step_flips": 29,
+        "backoffs": 0,
+        "steps": 32,
+        "peak_bytes": 42528006656,
+        "logp_error": 0,
+        "lr_median": 0.00032321,
+        "kl_median": 0.00207905,
+        "kl_max": 0.0192193019,
+        "batches_with_history": 33,
+        "role_gap": 0.00158,
+        "tokens_until_last_batch": 29500911,
+        "attempts": 36,
+        "decisions_including_retries": 25189,
+        "seconds": 5793.7
+      },
+      "by_family": [
+        {
+          "active": 8,
+          "final_active": 8,
+          "positive": 41,
+          "full": 41,
+          "placements": 41,
+          "decisions": 3239,
+          "offsets": 0,
+          "argmax_flips": 0,
+          "optimistic_tail": 0,
+          "positive_weight": 326,
+          "nonzero": 1276,
+          "bank_groups": 7,
+          "step_probes": 148,
+          "step_flips": 4,
+          "backoffs": 0,
+          "steps": 4,
+          "peak_bytes": 42528006656,
+          "logp_error": 0,
+          "lr_median": 0.00061638,
+          "kl_median": 0.00430405,
+          "kl_max": 0.0192193019,
+          "batches_with_history": 3,
+          "role_gap": -0.04167
+        },
+        {
+          "active": 12,
+          "final_active": 12,
+          "positive": 53,
+          "full": 18,
+          "placements": 18,
+          "decisions": 4455,
+          "offsets": 0,
+          "argmax_flips": 0,
+          "optimistic_tail": 382,
+          "positive_weight": 966,
+          "nonzero": 2166,
+          "bank_groups": 8,
+          "step_probes": 277,
+          "step_flips": 5,
+          "backoffs": 0,
+          "steps": 6,
+          "peak_bytes": 42528006656,
+          "logp_error": 0,
+          "lr_median": 0.00051224,
+          "kl_median": 0.00224537,
+          "kl_max": 0.0105337758,
+          "batches_with_history": 6,
+          "role_gap": 0.06944
+        },
+        {
+          "active": 10,
+          "final_active": 10,
+          "positive": 34,
+          "full": 7,
+          "placements": 7,
+          "decisions": 4689,
+          "offsets": 0,
+          "argmax_flips": 0,
+          "optimistic_tail": 305,
+          "positive_weight": 669,
+          "nonzero": 1869,
+          "bank_groups": 9,
+          "step_probes": 284,
+          "step_flips": 5,
+          "backoffs": 0,
+          "steps": 6,
+          "peak_bytes": 42528006656,
+          "logp_error": 0,
+          "lr_median": 0.00030462,
+          "kl_median": 0.00284253,
+          "kl_max": 0.0118624826,
+          "batches_with_history": 6,
+          "role_gap": -0.0625
+        },
+        {
+          "active": 12,
+          "final_active": 12,
+          "positive": 52,
+          "full": 5,
+          "placements": 5,
+          "decisions": 4673,
+          "offsets": 0,
+          "argmax_flips": 0,
+          "optimistic_tail": 295,
+          "positive_weight": 673,
+          "nonzero": 2173,
+          "bank_groups": 9,
+          "step_probes": 235,
+          "step_flips": 5,
+          "backoffs": 0,
+          "steps": 5,
+          "peak_bytes": 42528006656,
+          "logp_error": 0,
+          "lr_median": 0.00020425,
+          "kl_median": 0.00209163,
+          "kl_max": 0.0035452644,
+          "batches_with_history": 6,
+          "role_gap": 0.02778
+        },
+        {
+          "active": 5,
+          "final_active": 5,
+          "positive": 48,
+          "full": 4,
+          "placements": 0,
+          "decisions": 4129,
+          "offsets": 0,
+          "argmax_flips": 0,
+          "optimistic_tail": 208,
+          "positive_weight": 384,
+          "nonzero": 984,
+          "bank_groups": 4,
+          "step_probes": 221,
+          "step_flips": 0,
+          "backoffs": 0,
+          "steps": 5,
+          "peak_bytes": 42528006656,
+          "logp_error": 0,
+          "lr_median": 0.00031956,
+          "kl_median": 0.00083298,
+          "kl_max": 0.0020664631,
+          "batches_with_history": 6,
+          "role_gap": -0.02083
+        },
+        {
+          "active": 16,
+          "final_active": 16,
+          "positive": 64,
+          "full": 26,
+          "placements": 86,
+          "decisions": 4004,
+          "offsets": 0,
+          "argmax_flips": 0,
+          "optimistic_tail": 498,
+          "positive_weight": 1140,
+          "nonzero": 2640,
+          "bank_groups": 14,
+          "step_probes": 251,
+          "step_flips": 10,
+          "backoffs": 0,
+          "steps": 6,
+          "peak_bytes": 42528006656,
+          "logp_error": 0,
+          "lr_median": 0.00049567,
+          "kl_median": 0.00465318,
+          "kl_max": 0.0141198487,
+          "batches_with_history": 6,
+          "role_gap": 0.01562
+        }
+      ]
+    },
+    "P": {
+      "transfer": {
+        "wins": 18,
+        "n": 84,
+        "pct": 21.43,
+        "family": [
+          4,
+          1,
+          0,
+          1,
+          7,
+          5
+        ]
+      },
+      "retention": {
+        "wins": 8,
+        "n": 36,
+        "pct": 22.22,
+        "family": [
+          1,
+          2,
+          2,
+          0,
+          3,
+          0
+        ]
+      },
+      "total_wins": 26,
+      "first": {
+        "wins": 9,
+        "n": 36,
+        "pct": 25.0,
+        "family": [
+          3,
+          1,
+          2,
+          1,
+          2,
+          0
+        ]
+      },
+      "mid": {
+        "wins": 8,
+        "n": 36,
+        "pct": 22.22,
+        "family": [
+          3,
+          1,
+          2,
+          0,
+          2,
+          0
+        ]
+      },
+      "second": {
+        "wins": 10,
+        "n": 36,
+        "pct": 27.78,
+        "family": [
+          3,
+          2,
+          2,
+          0,
+          3,
+          0
+        ]
+      },
+      "cycle1_acquisition": {
+        "gained": 2,
+        "lost": 1,
+        "both": 7,
+        "neither": 26,
+        "pp": 2.78,
+        "net_family": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          0.0,
+          8.33
+        ]
+      },
+      "cycle1_retention": {
+        "gained": 1,
+        "lost": 2,
+        "both": 7,
+        "neither": 26,
+        "pp": -2.78,
+        "net_family": [
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          -8.33,
+          0.0
+        ]
+      },
+      "cycle2_acquisition": {
+        "gained": 3,
+        "lost": 1,
+        "both": 7,
+        "neither": 25,
+        "pp": 5.56,
+        "net_family": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          0.0,
+          11.11
+        ]
+      },
+      "cycle2_retention": {
+        "gained": 1,
+        "lost": 3,
+        "both": 7,
+        "neither": 25,
+        "pp": -5.56,
+        "net_family": [
+          -2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          -16.67,
+          0.0
+        ]
+      },
+      "final_vs_first": {
+        "gained": 2,
+        "lost": 3,
+        "both": 6,
+        "neither": 25,
+        "pp": -2.78,
+        "net_family": [
+          -2,
+          1,
+          0,
+          -1,
+          1,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          -16.67,
+          11.11
+        ]
+      },
+      "last_group_drift": [
+        0,
+        0
+      ],
+      "cost": {
+        "active": 70,
+        "final_active": 58,
+        "positive": 302,
+        "full": 115,
+        "placements": 172,
+        "decisions": 24620,
+        "offsets": 11378,
+        "argmax_flips": 253,
+        "optimistic_tail": 0,
+        "positive_weight": 2702,
+        "nonzero": 6569,
+        "bank_groups": 51,
+        "step_probes": 1425,
+        "step_flips": 13,
+        "backoffs": 1,
+        "steps": 33,
+        "peak_bytes": 38271679488,
+        "logp_error": 0,
+        "lr_median": 0.00021954,
+        "kl_median": 0.00151238,
+        "kl_max": 0.0128435375,
+        "batches_with_history": 33,
+        "role_gap": -0.00852,
+        "tokens_until_last_batch": 24817583,
+        "attempts": 36,
+        "decisions_including_retries": 24620,
+        "seconds": 5032.7
+      },
+      "by_family": [
+        {
+          "active": 9,
+          "final_active": 7,
+          "positive": 44,
+          "full": 44,
+          "placements": 44,
+          "decisions": 3139,
+          "offsets": 694,
+          "argmax_flips": 11,
+          "optimistic_tail": 0,
+          "positive_weight": 369,
+          "nonzero": 848,
+          "bank_groups": 7,
+          "step_probes": 184,
+          "step_flips": 0,
+          "backoffs": 0,
+          "steps": 5,
+          "peak_bytes": 37458305536,
+          "logp_error": 0,
+          "lr_median": 0.00049572,
+          "kl_median": 0.0016473,
+          "kl_max": 0.0026991581,
+          "batches_with_history": 3,
+          "role_gap": -0.04167
+        },
+        {
+          "active": 15,
+          "final_active": 12,
+          "positive": 56,
+          "full": 23,
+          "placements": 23,
+          "decisions": 4194,
+          "offsets": 2092,
+          "argmax_flips": 31,
+          "optimistic_tail": 0,
+          "positive_weight": 582,
+          "nonzero": 1463,
+          "bank_groups": 10,
+          "step_probes": 263,
+          "step_flips": 2,
+          "backoffs": 1,
+          "steps": 6,
+          "peak_bytes": 37458305536,
+          "logp_error": 0,
+          "lr_median": 0.00024106,
+          "kl_median": 0.00241793,
+          "kl_max": 0.0052798862,
+          "batches_with_history": 6,
+          "role_gap": -0.01389
+        },
+        {
+          "active": 11,
+          "final_active": 9,
+          "positive": 35,
+          "full": 11,
+          "placements": 11,
+          "decisions": 4558,
+          "offsets": 2283,
+          "argmax_flips": 55,
+          "optimistic_tail": 0,
+          "positive_weight": 380,
+          "nonzero": 984,
+          "bank_groups": 8,
+          "step_probes": 278,
+          "step_flips": 8,
+          "backoffs": 0,
+          "steps": 6,
+          "peak_bytes": 38271679488,
+          "logp_error": 0,
+          "lr_median": 0.00019273,
+          "kl_median": 0.00524524,
+          "kl_max": 0.0112899241,
+          "batches_with_history": 6,
+          "role_gap": 0.00694
+        },
+        {
+          "active": 14,
+          "final_active": 13,
+          "positive": 54,
+          "full": 8,
+          "placements": 8,
+          "decisions": 4644,
+          "offsets": 2322,
+          "argmax_flips": 42,
+          "optimistic_tail": 0,
+          "positive_weight": 521,
+          "nonzero": 1195,
+          "bank_groups": 10,
+          "step_probes": 281,
+          "step_flips": 1,
+          "backoffs": 0,
+          "steps": 6,
+          "peak_bytes": 38271679488,
+          "logp_error": 0,
+          "lr_median": 0.0001387,
+          "kl_median": 0.00106577,
+          "kl_max": 0.0128435375,
+          "batches_with_history": 6,
+          "role_gap": 0.00694
+        },
+        {
+          "active": 5,
+          "final_active": 4,
+          "positive": 50,
+          "full": 5,
+          "placements": 0,
+          "decisions": 4151,
+          "offsets": 2051,
+          "argmax_flips": 64,
+          "optimistic_tail": 0,
+          "positive_weight": 225,
+          "nonzero": 596,
+          "bank_groups": 2,
+          "step_probes": 173,
+          "step_flips": 2,
+          "backoffs": 0,
+          "steps": 4,
+          "peak_bytes": 38271679488,
+          "logp_error": 0,
+          "lr_median": 0.0001811,
+          "kl_median": 0.00078999,
+          "kl_max": 0.0022489303,
+          "batches_with_history": 6,
+          "role_gap": -0.01042
+        },
+        {
+          "active": 16,
+          "final_active": 13,
+          "positive": 63,
+          "full": 24,
+          "placements": 86,
+          "decisions": 3934,
+          "offsets": 1936,
+          "argmax_flips": 50,
+          "optimistic_tail": 0,
+          "positive_weight": 625,
+          "nonzero": 1483,
+          "bank_groups": 14,
+          "step_probes": 246,
+          "step_flips": 0,
+          "backoffs": 0,
+          "steps": 6,
+          "peak_bytes": 38271679488,
+          "logp_error": 0,
+          "lr_median": 0.00031782,
+          "kl_median": 0.00139123,
+          "kl_max": 0.0029116439,
+          "batches_with_history": 6,
+          "role_gap": -0.01562
+        }
+      ]
+    },
+    "D": {
+      "transfer": {
+        "wins": 27,
+        "n": 84,
+        "pct": 32.14,
+        "family": [
+          8,
+          0,
+          2,
+          2,
+          7,
+          8
+        ]
+      },
+      "retention": {
+        "wins": 9,
+        "n": 36,
+        "pct": 25.0,
+        "family": [
+          3,
+          1,
+          0,
+          1,
+          3,
+          1
+        ]
+      },
+      "total_wins": 36,
+      "first": {
+        "wins": 8,
+        "n": 36,
+        "pct": 22.22,
+        "family": [
+          3,
+          1,
+          0,
+          1,
+          2,
+          1
+        ]
+      },
+      "mid": {
+        "wins": 10,
+        "n": 36,
+        "pct": 27.78,
+        "family": [
+          4,
+          2,
+          1,
+          0,
+          2,
+          1
+        ]
+      },
+      "second": {
+        "wins": 10,
+        "n": 36,
+        "pct": 27.78,
+        "family": [
+          4,
+          2,
+          0,
+          0,
+          3,
+          1
+        ]
+      },
+      "cycle1_acquisition": {
+        "gained": 1,
+        "lost": 1,
+        "both": 7,
+        "neither": 27,
+        "pp": 0.0,
+        "net_family": [
+          0,
+          0,
+          -1,
+          0,
+          0,
+          1
+        ],
+        "family_bootstrap_95_pp": [
+          -8.33,
+          8.33
+        ]
+      },
+      "cycle1_retention": {
+        "gained": 3,
+        "lost": 1,
+        "both": 7,
+        "neither": 25,
+        "pp": 5.56,
+        "net_family": [
+          1,
+          1,
+          1,
+          -1,
+          0,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          -5.56,
+          13.89
+        ]
+      },
+      "cycle2_acquisition": {
+        "gained": 3,
+        "lost": 3,
+        "both": 7,
+        "neither": 23,
+        "pp": 0.0,
+        "net_family": [
+          0,
+          0,
+          -1,
+          0,
+          1,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          -8.33,
+          8.33
+        ]
+      },
+      "cycle2_retention": {
+        "gained": 2,
+        "lost": 3,
+        "both": 7,
+        "neither": 24,
+        "pp": -2.78,
+        "net_family": [
+          -1,
+          -1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          -11.11,
+          5.56
+        ]
+      },
+      "final_vs_first": {
+        "gained": 4,
+        "lost": 3,
+        "both": 5,
+        "neither": 24,
+        "pp": 2.78,
+        "net_family": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          0.0,
+          8.33
+        ]
+      },
+      "last_group_drift": [
+        0,
+        0
+      ],
+      "cost": {
+        "active": 71,
+        "final_active": 64,
+        "positive": 305,
+        "full": 125,
+        "placements": 175,
+        "decisions": 24574,
+        "offsets": 0,
+        "argmax_flips": 0,
+        "optimistic_tail": 0,
+        "positive_weight": 2977,
+        "nonzero": 7744,
+        "bank_groups": 57,
+        "step_probes": 1465,
+        "step_flips": 20,
+        "backoffs": 0,
+        "steps": 34,
+        "peak_bytes": 41697199616,
+        "logp_error": 0,
+        "lr_median": 0.00030127,
+        "kl_median": 0.00247377,
+        "kl_max": 0.0173490626,
+        "batches_with_history": 33,
+        "role_gap": -0.03788,
+        "tokens_until_last_batch": 25820448,
+        "attempts": 36,
+        "decisions_including_retries": 24574,
+        "seconds": 5084.3
+      },
+      "by_family": [
+        {
+          "active": 10,
+          "final_active": 7,
+          "positive": 45,
+          "full": 45,
+          "placements": 45,
+          "decisions": 3086,
+          "offsets": 0,
+          "argmax_flips": 0,
+          "optimistic_tail": 0,
+          "positive_weight": 363,
+          "nonzero": 790,
+          "bank_groups": 7,
+          "step_probes": 213,
+          "step_flips": 2,
+          "backoffs": 0,
+          "steps": 6,
+          "peak_bytes": 41697199616,
+          "logp_error": 0,
+          "lr_median": 0.0004042,
+          "kl_median": 0.00176123,
+          "kl_max": 0.0173490626,
+          "batches_with_history": 3,
+          "role_gap": -0.08333
+        },
+        {
+          "active": 14,
+          "final_active": 13,
+          "positive": 54,
+          "full": 26,
+          "placements": 26,
+          "decisions": 4099,
+          "offsets": 0,
+          "argmax_flips": 0,
+          "optimistic_tail": 0,
+          "positive_weight": 606,
+          "nonzero": 1622,
+          "bank_groups": 11,
+          "step_probes": 259,
+          "step_flips": 5,
+          "backoffs": 0,
+          "steps": 6,
+          "peak_bytes": 41697199616,
+          "logp_error": 0,
+          "lr_median": 0.00028425,
+          "kl_median": 0.00500561,
+          "kl_max": 0.0149031671,
+          "batches_with_history": 6,
+          "role_gap": -0.03472
+        },
+        {
+          "active": 10,
+          "final_active": 9,
+          "positive": 34,
+          "full": 8,
+          "placements": 8,
+          "decisions": 4649,
+          "offsets": 0,
+          "argmax_flips": 0,
+          "optimistic_tail": 0,
+          "positive_weight": 358,
+          "nonzero": 996,
+          "bank_groups": 7,
+          "step_probes": 282,
+          "step_flips": 3,
+          "backoffs": 0,
+          "steps": 6,
+          "peak_bytes": 41697199616,
+          "logp_error": 0,
+          "lr_median": 0.00020783,
+          "kl_median": 0.0017483,
+          "kl_max": 0.0035513064,
+          "batches_with_history": 6,
+          "role_gap": -0.03472
+        },
+        {
+          "active": 14,
+          "final_active": 12,
+          "positive": 60,
+          "full": 12,
+          "placements": 12,
+          "decisions": 4618,
+          "offsets": 0,
+          "argmax_flips": 0,
+          "optimistic_tail": 0,
+          "positive_weight": 648,
+          "nonzero": 1805,
+          "bank_groups": 13,
+          "step_probes": 281,
+          "step_flips": 2,
+          "backoffs": 0,
+          "steps": 6,
+          "peak_bytes": 41697199616,
+          "logp_error": 0,
+          "lr_median": 0.00021917,
+          "kl_median": 0.00218663,
+          "kl_max": 0.008710146,
+          "batches_with_history": 6,
+          "role_gap": -0.05556
+        },
+        {
+          "active": 8,
+          "final_active": 8,
+          "positive": 47,
+          "full": 9,
+          "placements": 0,
+          "decisions": 4037,
+          "offsets": 0,
+          "argmax_flips": 0,
+          "optimistic_tail": 0,
+          "positive_weight": 257,
+          "nonzero": 707,
+          "bank_groups": 4,
+          "step_probes": 174,
+          "step_flips": 2,
+          "backoffs": 0,
+          "steps": 4,
+          "peak_bytes": 41697199616,
+          "logp_error": 0,
+          "lr_median": 0.00018682,
+          "kl_median": 0.00442782,
+          "kl_max": 0.0070009798,
+          "batches_with_history": 6,
+          "role_gap": -0.02083
+        },
+        {
+          "active": 15,
+          "final_active": 15,
+          "positive": 65,
+          "full": 25,
+          "placements": 84,
+          "decisions": 4085,
+          "offsets": 0,
+          "argmax_flips": 0,
+          "optimistic_tail": 0,
+          "positive_weight": 745,
+          "nonzero": 1824,
+          "bank_groups": 15,
+          "step_probes": 256,
+          "step_flips": 6,
+          "backoffs": 0,
+          "steps": 6,
+          "peak_bytes": 41697199616,
+          "logp_error": 0,
+          "lr_median": 0.00026531,
+          "kl_median": 0.00249392,
+          "kl_max": 0.0062716729,
+          "batches_with_history": 6,
+          "role_gap": -0.02083
+        }
+      ]
+    },
+    "M": {
+      "transfer": {
+        "wins": 20,
+        "n": 84,
+        "pct": 23.81,
+        "family": [
+          6,
+          2,
+          1,
+          0,
+          6,
+          5
+        ]
+      },
+      "retention": {
+        "wins": 7,
+        "n": 36,
+        "pct": 19.44,
+        "family": [
+          0,
+          2,
+          2,
+          0,
+          3,
+          0
+        ]
+      },
+      "total_wins": 27,
+      "first": {
+        "wins": 8,
+        "n": 36,
+        "pct": 22.22,
+        "family": [
+          3,
+          1,
+          1,
+          1,
+          2,
+          0
+        ]
+      },
+      "mid": {
+        "wins": 7,
+        "n": 36,
+        "pct": 19.44,
+        "family": [
+          1,
+          2,
+          2,
+          0,
+          2,
+          0
+        ]
+      },
+      "second": {
+        "wins": 7,
+        "n": 36,
+        "pct": 19.44,
+        "family": [
+          1,
+          2,
+          1,
+          0,
+          3,
+          0
+        ]
+      },
+      "cycle1_acquisition": {
+        "gained": 1,
+        "lost": 1,
+        "both": 7,
+        "neither": 27,
+        "pp": 0.0,
+        "net_family": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "cycle1_retention": {
+        "gained": 2,
+        "lost": 3,
+        "both": 5,
+        "neither": 26,
+        "pp": -2.78,
+        "net_family": [
+          -2,
+          1,
+          1,
+          -1,
+          0,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          -16.67,
+          11.11
+        ]
+      },
+      "cycle2_acquisition": {
+        "gained": 1,
+        "lost": 1,
+        "both": 6,
+        "neither": 28,
+        "pp": 0.0,
+        "net_family": [
+          0,
+          0,
+          -1,
+          0,
+          1,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          -8.33,
+          8.33
+        ]
+      },
+      "cycle2_retention": {
+        "gained": 1,
+        "lost": 1,
+        "both": 6,
+        "neither": 28,
+        "pp": 0.0,
+        "net_family": [
+          -1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          -8.33,
+          8.33
+        ]
+      },
+      "final_vs_first": {
+        "gained": 3,
+        "lost": 4,
+        "both": 4,
+        "neither": 25,
+        "pp": -2.78,
+        "net_family": [
+          -3,
+          1,
+          1,
+          -1,
+          1,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          -25.0,
+          13.89
+        ]
+      },
+      "last_group_drift": [
+        0,
+        0
+      ],
+      "cost": {
+        "active": 71,
+        "final_active": 59,
+        "positive": 309,
+        "full": 117,
+        "placements": 175,
+        "decisions": 24764,
+        "offsets": 11511,
+        "argmax_flips": 405,
+        "optimistic_tail": 0,
+        "positive_weight": 2924,
+        "nonzero": 7335,
+        "bank_groups": 54,
+        "step_probes": 1484,
+        "step_flips": 11,
+        "backoffs": 2,
+        "steps": 34,
+        "peak_bytes": 41113923072,
+        "logp_error": 0,
+        "lr_median": 0.0002708,
+        "kl_median": 0.0017728,
+        "kl_max": 0.0166243603,
+        "batches_with_history": 33,
+        "role_gap": -0.02052,
+        "tokens_until_last_batch": 26145524,
+        "attempts": 36,
+        "decisions_including_retries": 24764,
+        "seconds": 5177.0
+      },
+      "by_family": [
+        {
+          "active": 8,
+          "final_active": 7,
+          "positive": 42,
+          "full": 42,
+          "placements": 42,
+          "decisions": 3180,
+          "offsets": 713,
+          "argmax_flips": 21,
+          "optimistic_tail": 0,
+          "positive_weight": 313,
+          "nonzero": 703,
+          "bank_groups": 6,
+          "step_probes": 145,
+          "step_flips": 0,
+          "backoffs": 0,
+          "steps": 4,
+          "peak_bytes": 41113923072,
+          "logp_error": 0,
+          "lr_median": 0.00048786,
+          "kl_median": 0.00121646,
+          "kl_max": 0.0018751602,
+          "batches_with_history": 3,
+          "role_gap": -0.04167
+        },
+        {
+          "active": 13,
+          "final_active": 10,
+          "positive": 58,
+          "full": 24,
+          "placements": 24,
+          "decisions": 4149,
+          "offsets": 2109,
+          "argmax_flips": 63,
+          "optimistic_tail": 0,
+          "positive_weight": 590,
+          "nonzero": 1417,
+          "bank_groups": 9,
+          "step_probes": 262,
+          "step_flips": 1,
+          "backoffs": 1,
+          "steps": 6,
+          "peak_bytes": 41113923072,
+          "logp_error": 0,
+          "lr_median": 0.00026885,
+          "kl_median": 0.00277372,
+          "kl_max": 0.0082270939,
+          "batches_with_history": 6,
+          "role_gap": -0.0625
+        },
+        {
+          "active": 10,
+          "final_active": 8,
+          "positive": 34,
+          "full": 9,
+          "placements": 9,
+          "decisions": 4731,
+          "offsets": 2349,
+          "argmax_flips": 89,
+          "optimistic_tail": 0,
+          "positive_weight": 471,
+          "nonzero": 1259,
+          "bank_groups": 8,
+          "step_probes": 286,
+          "step_flips": 5,
+          "backoffs": 1,
+          "steps": 6,
+          "peak_bytes": 41113923072,
+          "logp_error": 0,
+          "lr_median": 0.0002977,
+          "kl_median": 0.00300171,
+          "kl_max": 0.0034349147,
+          "batches_with_history": 6,
+          "role_gap": -0.00694
+        },
+        {
+          "active": 14,
+          "final_active": 12,
+          "positive": 54,
+          "full": 13,
+          "placements": 13,
+          "decisions": 4578,
+          "offsets": 2357,
+          "argmax_flips": 87,
+          "optimistic_tail": 0,
+          "positive_weight": 591,
+          "nonzero": 1717,
+          "bank_groups": 11,
+          "step_probes": 278,
+          "step_flips": 2,
+          "backoffs": 0,
+          "steps": 6,
+          "peak_bytes": 41113923072,
+          "logp_error": 0,
+          "lr_median": 0.00016798,
+          "kl_median": 0.0016037,
+          "kl_max": 0.0166243603,
+          "batches_with_history": 6,
+          "role_gap": -0.06944
+        },
+        {
+          "active": 9,
+          "final_active": 9,
+          "positive": 52,
+          "full": 8,
+          "placements": 0,
+          "decisions": 3995,
+          "offsets": 1958,
+          "argmax_flips": 70,
+          "optimistic_tail": 0,
+          "positive_weight": 314,
+          "nonzero": 848,
+          "bank_groups": 5,
+          "step_probes": 256,
+          "step_flips": 2,
+          "backoffs": 0,
+          "steps": 6,
+          "peak_bytes": 41113923072,
+          "logp_error": 0,
+          "lr_median": 0.00025615,
+          "kl_median": 0.00064604,
+          "kl_max": 0.0080949688,
+          "batches_with_history": 6,
+          "role_gap": 0.0
+        },
+        {
+          "active": 17,
+          "final_active": 13,
+          "positive": 69,
+          "full": 21,
+          "placements": 87,
+          "decisions": 4131,
+          "offsets": 2025,
+          "argmax_flips": 75,
+          "optimistic_tail": 0,
+          "positive_weight": 645,
+          "nonzero": 1391,
+          "bank_groups": 15,
+          "step_probes": 257,
+          "step_flips": 1,
+          "backoffs": 0,
+          "steps": 6,
+          "peak_bytes": 41113923072,
+          "logp_error": 0,
+          "lr_median": 0.00030695,
+          "kl_median": 0.00110482,
+          "kl_max": 0.0048491853,
+          "batches_with_history": 6,
+          "role_gap": 0.04688
+        }
+      ]
+    }
+  },
+  "transfer_pairs": {
+    "A-before": {
+      "gained": 4,
+      "lost": 5,
+      "both": 13,
+      "neither": 62,
+      "pp": -1.19,
+      "net_family": [
+        0,
+        -2,
+        1,
+        0,
+        -1,
+        1
+      ],
+      "family_bootstrap_95_pp": [
+        -7.14,
+        4.76
+      ],
+      "moves_by_family": [
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "excl_family_pp": [
+        -1.43,
+        1.43,
+        -2.86,
+        -1.43,
+        0.0,
+        -2.86
+      ]
+    },
+    "P-before": {
+      "gained": 5,
+      "lost": 5,
+      "both": 13,
+      "neither": 61,
+      "pp": 0.0,
+      "net_family": [
+        0,
+        -2,
+        -1,
+        1,
+        0,
+        2
+      ],
+      "family_bootstrap_95_pp": [
+        -7.14,
+        7.14
+      ],
+      "moves_by_family": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "excl_family_pp": [
+        0.0,
+        2.86,
+        1.43,
+        -1.43,
+        0.0,
+        -2.86
+      ]
+    },
+    "D-before": {
+      "gained": 15,
+      "lost": 6,
+      "both": 12,
+      "neither": 51,
+      "pp": 10.71,
+      "net_family": [
+        4,
+        -3,
+        1,
+        2,
+        0,
+        5
+      ],
+      "family_bootstrap_95_pp": [
+        -4.76,
+        25.0
+      ],
+      "moves_by_family": [
+        [
+          5,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "excl_family_pp": [
+        7.14,
+        17.14,
+        11.43,
+        10.0,
+        12.86,
+        5.71
+      ]
+    },
+    "M-before": {
+      "gained": 6,
+      "lost": 4,
+      "both": 14,
+      "neither": 60,
+      "pp": 2.38,
+      "net_family": [
+        2,
+        -1,
+        0,
+        0,
+        -1,
+        2
+      ],
+      "family_bootstrap_95_pp": [
+        -4.76,
+        9.52
+      ],
+      "moves_by_family": [
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "excl_family_pp": [
+        0.0,
+        4.29,
+        2.86,
+        2.86,
+        4.29,
+        0.0
+      ]
+    },
+    "D-A": {
+      "gained": 14,
+      "lost": 4,
+      "both": 13,
+      "neither": 53,
+      "pp": 11.9,
+      "net_family": [
+        4,
+        -1,
+        0,
+        2,
+        1,
+        4
+      ],
+      "family_bootstrap_95_pp": [
+        1.19,
+        22.62
+      ],
+      "moves_by_family": [
+        [
+          5,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "excl_family_pp": [
+        8.57,
+        15.71,
+        14.29,
+        11.43,
+        12.86,
+        8.57
+      ]
+    },
+    "M-D": {
+      "gained": 5,
+      "lost": 12,
+      "both": 15,
+      "neither": 52,
+      "pp": -8.33,
+      "net_family": [
+        -2,
+        2,
+        -1,
+        -2,
+        -1,
+        -3
+      ],
+      "family_bootstrap_95_pp": [
+        -15.48,
+        1.19
+      ],
+      "moves_by_family": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "excl_family_pp": [
+        -7.14,
+        -12.86,
+        -8.57,
+        -7.14,
+        -8.57,
+        -5.71
+      ]
+    },
+    "M-P": {
+      "gained": 7,
+      "lost": 5,
+      "both": 13,
+      "neither": 59,
+      "pp": 2.38,
+      "net_family": [
+        2,
+        1,
+        1,
+        -1,
+        -1,
+        0
+      ],
+      "family_bootstrap_95_pp": [
+        -3.57,
+        8.33
+      ],
+      "moves_by_family": [
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "excl_family_pp": [
+        0.0,
+        1.43,
+        1.43,
+        4.29,
+        4.29,
+        2.86
+      ]
+    },
+    "P-D": {
+      "gained": 5,
+      "lost": 14,
+      "both": 13,
+      "neither": 52,
+      "pp": -10.71,
+      "net_family": [
+        -4,
+        1,
+        -2,
+        -1,
+        0,
+        -3
+      ],
+      "family_bootstrap_95_pp": [
+        -20.24,
+        -1.19
+      ],
+      "moves_by_family": [
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "excl_family_pp": [
+        -7.14,
+        -14.29,
+        -10.0,
+        -11.43,
+        -12.86,
+        -8.57
+      ]
+    },
+    "M-A": {
+      "gained": 7,
+      "lost": 4,
+      "both": 13,
+      "neither": 60,
+      "pp": 3.57,
+      "net_family": [
+        2,
+        1,
+        -1,
+        0,
+        0,
+        1
+      ],
+      "family_bootstrap_95_pp": [
+        -2.38,
+        9.52
+      ],
+      "moves_by_family": [
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "excl_family_pp": [
+        1.43,
+        2.86,
+        5.71,
+        4.29,
+        4.29,
+        2.86
+      ]
+    }
+  },
+  "retention_pairs": {
+    "A-before": {
+      "gained": 3,
+      "lost": 3,
+      "both": 5,
+      "neither": 25,
+      "pp": 0.0,
+      "net_family": [
+        -1,
+        1,
+        0,
+        -1,
+        1,
+        0
+      ],
+      "family_bootstrap_95_pp": [
+        -11.11,
+        11.11
+      ],
+      "moves_by_family": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "excl_family_pp": [
+        3.33,
+        -3.33,
+        0.0,
+        3.33,
+        -3.33,
+        0.0
+      ]
+    },
+    "P-before": {
+      "gained": 4,
+      "lost": 4,
+      "both": 4,
+      "neither": 24,
+      "pp": 0.0,
+      "net_family": [
+        -2,
+        1,
+        1,
+        -1,
+        1,
+        0
+      ],
+      "family_bootstrap_95_pp": [
+        -16.67,
+        13.89
+      ],
+      "moves_by_family": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "excl_family_pp": [
+        6.67,
+        -3.33,
+        -3.33,
+        3.33,
+        -3.33,
+        0.0
+      ]
+    },
+    "D-before": {
+      "gained": 4,
+      "lost": 3,
+      "both": 5,
+      "neither": 24,
+      "pp": 2.78,
+      "net_family": [
+        0,
+        0,
+        -1,
+        0,
+        1,
+        1
+      ],
+      "family_bootstrap_95_pp": [
+        -5.56,
+        11.11
+      ],
+      "moves_by_family": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "excl_family_pp": [
+        3.33,
+        3.33,
+        6.67,
+        3.33,
+        0.0,
+        0.0
+      ]
+    },
+    "M-before": {
+      "gained": 4,
+      "lost": 5,
+      "both": 3,
+      "neither": 24,
+      "pp": -2.78,
+      "net_family": [
+        -3,
+        1,
+        1,
+        -1,
+        1,
+        0
+      ],
+      "family_bootstrap_95_pp": [
+        -25.0,
+        13.89
+      ],
+      "moves_by_family": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "excl_family_pp": [
+        6.67,
+        -6.67,
+        -6.67,
+        0.0,
+        -6.67,
+        -3.33
+      ]
+    },
+    "D-A": {
+      "gained": 4,
+      "lost": 3,
+      "both": 5,
+      "neither": 24,
+      "pp": 2.78,
+      "net_family": [
+        1,
+        -1,
+        -1,
+        1,
+        0,
+        1
+      ],
+      "family_bootstrap_95_pp": [
+        -8.33,
+        13.89
+      ],
+      "moves_by_family": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "excl_family_pp": [
+        0.0,
+        6.67,
+        6.67,
+        0.0,
+        3.33,
+        0.0
+      ]
+    },
+    "M-D": {
+      "gained": 4,
+      "lost": 6,
+      "both": 3,
+      "neither": 23,
+      "pp": -5.56,
+      "net_family": [
+        -3,
+        1,
+        2,
+        -1,
+        0,
+        -1
+      ],
+      "family_bootstrap_95_pp": [
+        -27.78,
+        13.89
+      ],
+      "moves_by_family": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "excl_family_pp": [
+        3.33,
+        -10.0,
+        -13.33,
+        -3.33,
+        -6.67,
+        -3.33
+      ]
+    },
+    "M-P": {
+      "gained": 2,
+      "lost": 3,
+      "both": 5,
+      "neither": 26,
+      "pp": -2.78,
+      "net_family": [
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "family_bootstrap_95_pp": [
+        -8.33,
+        0.0
+      ],
+      "moves_by_family": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "excl_family_pp": [
+        0.0,
+        -3.33,
+        -3.33,
+        -3.33,
+        -3.33,
+        -3.33
+      ]
+    },
+    "P-D": {
+      "gained": 4,
+      "lost": 5,
+      "both": 4,
+      "neither": 23,
+      "pp": -2.78,
+      "net_family": [
+        -2,
+        1,
+        2,
+        -1,
+        0,
+        -1
+      ],
+      "family_bootstrap_95_pp": [
+        -19.44,
+        16.67
+      ],
+      "moves_by_family": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "excl_family_pp": [
+        3.33,
+        -6.67,
+        -10.0,
+        0.0,
+        -3.33,
+        0.0
+      ]
+    },
+    "M-A": {
+      "gained": 1,
+      "lost": 2,
+      "both": 6,
+      "neither": 27,
+      "pp": -2.78,
+      "net_family": [
+        -2,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "family_bootstrap_95_pp": [
+        -16.67,
+        8.33
+      ],
+      "moves_by_family": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "excl_family_pp": [
+        3.33,
+        -3.33,
+        -6.67,
+        -3.33,
+        -3.33,
+        -3.33
+      ]
+    }
+  }
+}

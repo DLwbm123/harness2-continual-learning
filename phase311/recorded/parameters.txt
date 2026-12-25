@@ -1,0 +1,7 @@
+A steps [32] nonzero 16 qv_frobenius 1.426689 0.760757
+D steps [34] nonzero 16 qv_frobenius 1.391004 0.649234
+P steps [33] nonzero 16 qv_frobenius 1.347098 0.641064
+M steps [34] nonzero 16 qv_frobenius 1.272481 0.637886
+D vs_A cosine 0.111696 dist 2.101461
+P vs_A cosine 0.107813 dist 2.078393
+M vs_A cosine 0.120275 dist 2.021556
