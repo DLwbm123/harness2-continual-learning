@@ -1,0 +1,3363 @@
+{
+  "before": {
+    "transfer": {
+      "wins": 18,
+      "n": 84,
+      "pct": 21.43,
+      "family": [
+        4,
+        3,
+        1,
+        0,
+        7,
+        3
+      ]
+    },
+    "retention": {
+      "wins": 8,
+      "n": 36,
+      "pct": 22.22,
+      "family": [
+        3,
+        1,
+        1,
+        1,
+        2,
+        0
+      ]
+    }
+  },
+  "arms": {
+    "D": {
+      "transfer": {
+        "wins": 26,
+        "n": 84,
+        "pct": 30.95,
+        "family": [
+          9,
+          2,
+          1,
+          1,
+          7,
+          6
+        ]
+      },
+      "retention": {
+        "wins": 10,
+        "n": 36,
+        "pct": 27.78,
+        "family": [
+          3,
+          2,
+          0,
+          0,
+          3,
+          2
+        ]
+      },
+      "total_wins": 36,
+      "first": {
+        "wins": 7,
+        "n": 36,
+        "pct": 19.44,
+        "family": [
+          3,
+          1,
+          0,
+          1,
+          2,
+          0
+        ]
+      },
+      "mid": {
+        "wins": 7,
+        "n": 36,
+        "pct": 19.44,
+        "family": [
+          1,
+          1,
+          1,
+          1,
+          3,
+          0
+        ]
+      },
+      "second": {
+        "wins": 9,
+        "n": 36,
+        "pct": 25.0,
+        "family": [
+          2,
+          2,
+          0,
+          0,
+          3,
+          2
+        ]
+      },
+      "cycle1_acquisition": {
+        "gained": 0,
+        "lost": 1,
+        "both": 7,
+        "neither": 28,
+        "pp": -2.78,
+        "net_family": [
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          -8.33,
+          0.0
+        ]
+      },
+      "cycle1_retention": {
+        "gained": 2,
+        "lost": 2,
+        "both": 5,
+        "neither": 27,
+        "pp": 0.0,
+        "net_family": [
+          -2,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          -13.89,
+          11.11
+        ]
+      },
+      "cycle2_acquisition": {
+        "gained": 4,
+        "lost": 2,
+        "both": 5,
+        "neither": 25,
+        "pp": 5.56,
+        "net_family": [
+          1,
+          1,
+          -1,
+          -1,
+          0,
+          2
+        ],
+        "family_bootstrap_95_pp": [
+          -8.33,
+          19.44
+        ]
+      },
+      "cycle2_retention": {
+        "gained": 1,
+        "lost": 0,
+        "both": 9,
+        "neither": 26,
+        "pp": 2.78,
+        "net_family": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          0.0,
+          8.33
+        ]
+      },
+      "final_vs_first": {
+        "gained": 4,
+        "lost": 1,
+        "both": 6,
+        "neither": 25,
+        "pp": 8.33,
+        "net_family": [
+          0,
+          1,
+          0,
+          -1,
+          1,
+          2
+        ],
+        "family_bootstrap_95_pp": [
+          -5.56,
+          22.22
+        ]
+      },
+      "last_group_drift": [
+        0,
+        0
+      ],
+      "cost": {
+        "active": 68,
+        "final_active": 55,
+        "positive": 298,
+        "full": 108,
+        "placements": 165,
+        "decisions": 24756,
+        "offsets": 0,
+        "argmax_flips": 0,
+        "optimistic_tail": 0,
+        "positive_weight": 2806,
+        "nonzero": 7280,
+        "bank_groups": 54,
+        "step_probes": 1326,
+        "step_flips": 21,
+        "backoffs": 0,
+        "steps": 31,
+        "peak_bytes": 45300280832,
+        "logp_error": 0,
+        "lr_median": 0.00028704,
+        "kl_median": 0.00235662,
+        "kl_max": 0.0146889177,
+        "batches_with_history": 33,
+        "role_gap": 0.00915,
+        "tokens_until_last_batch": 25654699,
+        "attempts": 36,
+        "decisions_including_retries": 24756,
+        "seconds": 5168.4
+      },
+      "by_family": [
+        {
+          "active": 7,
+          "final_active": 6,
+          "positive": 41,
+          "full": 41,
+          "placements": 41,
+          "decisions": 3294,
+          "offsets": 0,
+          "argmax_flips": 0,
+          "optimistic_tail": 0,
+          "positive_weight": 396,
+          "nonzero": 832,
+          "bank_groups": 5,
+          "step_probes": 191,
+          "step_flips": 1,
+          "backoffs": 0,
+          "steps": 5,
+          "peak_bytes": 45300280832,
+          "logp_error": 0,
+          "lr_median": 0.00038135,
+          "kl_median": 0.00298586,
+          "kl_max": 0.0062680145,
+          "batches_with_history": 3,
+          "role_gap": -0.08333
+        },
+        {
+          "active": 14,
+          "final_active": 9,
+          "positive": 52,
+          "full": 20,
+          "placements": 20,
+          "decisions": 4154,
+          "offsets": 0,
+          "argmax_flips": 0,
+          "optimistic_tail": 0,
+          "positive_weight": 514,
+          "nonzero": 1489,
+          "bank_groups": 12,
+          "step_probes": 211,
+          "step_flips": 10,
+          "backoffs": 0,
+          "steps": 5,
+          "peak_bytes": 45300280832,
+          "logp_error": 0,
+          "lr_median": 0.00024568,
+          "kl_median": 0.00121872,
+          "kl_max": 0.0058636307,
+          "batches_with_history": 6,
+          "role_gap": 0.03472
+        },
+        {
+          "active": 13,
+          "final_active": 11,
+          "positive": 39,
+          "full": 8,
+          "placements": 8,
+          "decisions": 4679,
+          "offsets": 0,
+          "argmax_flips": 0,
+          "optimistic_tail": 0,
+          "positive_weight": 559,
+          "nonzero": 1389,
+          "bank_groups": 10,
+          "step_probes": 284,
+          "step_flips": 6,
+          "backoffs": 0,
+          "steps": 6,
+          "peak_bytes": 45300280832,
+          "logp_error": 0,
+          "lr_median": 0.00024932,
+          "kl_median": 0.00461523,
+          "kl_max": 0.0146889177,
+          "batches_with_history": 6,
+          "role_gap": 0.05556
+        },
+        {
+          "active": 14,
+          "final_active": 12,
+          "positive": 56,
+          "full": 7,
+          "placements": 7,
+          "decisions": 4665,
+          "offsets": 0,
+          "argmax_flips": 0,
+          "optimistic_tail": 0,
+          "positive_weight": 551,
+          "nonzero": 1443,
+          "bank_groups": 11,
+          "step_probes": 283,
+          "step_flips": 3,
+          "backoffs": 0,
+          "steps": 6,
+          "peak_bytes": 45300280832,
+          "logp_error": 0,
+          "lr_median": 0.00026107,
+          "kl_median": 0.00399561,
+          "kl_max": 0.007401849,
+          "batches_with_history": 6,
+          "role_gap": 0.00694
+        },
+        {
+          "active": 8,
+          "final_active": 7,
+          "positive": 42,
+          "full": 7,
+          "placements": 0,
+          "decisions": 4069,
+          "offsets": 0,
+          "argmax_flips": 0,
+          "optimistic_tail": 0,
+          "positive_weight": 198,
+          "nonzero": 720,
+          "bank_groups": 6,
+          "step_probes": 160,
+          "step_flips": 1,
+          "backoffs": 0,
+          "steps": 4,
+          "peak_bytes": 45300280832,
+          "logp_error": 0,
+          "lr_median": 0.00022174,
+          "kl_median": 0.00033417,
+          "kl_max": 0.000588732,
+          "batches_with_history": 6,
+          "role_gap": -0.03125
+        },
+        {
+          "active": 12,
+          "final_active": 10,
+          "positive": 68,
+          "full": 25,
+          "placements": 89,
+          "decisions": 3895,
+          "offsets": 0,
+          "argmax_flips": 0,
+          "optimistic_tail": 0,
+          "positive_weight": 588,
+          "nonzero": 1407,
+          "bank_groups": 10,
+          "step_probes": 197,
+          "step_flips": 0,
+          "backoffs": 0,
+          "steps": 5,
+          "peak_bytes": 45300280832,
+          "logp_error": 0,
+          "lr_median": 0.00046011,
+          "kl_median": 0.00235662,
+          "kl_max": 0.0103327573,
+          "batches_with_history": 6,
+          "role_gap": 0.02604
+        }
+      ]
+    },
+    "C": {
+      "transfer": {
+        "wins": 19,
+        "n": 84,
+        "pct": 22.62,
+        "family": [
+          6,
+          1,
+          2,
+          0,
+          6,
+          4
+        ]
+      },
+      "retention": {
+        "wins": 7,
+        "n": 36,
+        "pct": 19.44,
+        "family": [
+          3,
+          1,
+          0,
+          0,
+          3,
+          0
+        ]
+      },
+      "total_wins": 26,
+      "first": {
+        "wins": 10,
+        "n": 36,
+        "pct": 27.78,
+        "family": [
+          4,
+          2,
+          0,
+          1,
+          3,
+          0
+        ]
+      },
+      "mid": {
+        "wins": 13,
+        "n": 36,
+        "pct": 36.11,
+        "family": [
+          4,
+          3,
+          1,
+          1,
+          3,
+          1
+        ]
+      },
+      "second": {
+        "wins": 8,
+        "n": 36,
+        "pct": 22.22,
+        "family": [
+          3,
+          1,
+          1,
+          0,
+          3,
+          0
+        ]
+      },
+      "cycle1_acquisition": {
+        "gained": 4,
+        "lost": 2,
+        "both": 6,
+        "neither": 24,
+        "pp": 5.56,
+        "net_family": [
+          1,
+          1,
+          -1,
+          0,
+          1,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          -5.56,
+          13.89
+        ]
+      },
+      "cycle1_retention": {
+        "gained": 3,
+        "lost": 0,
+        "both": 10,
+        "neither": 23,
+        "pp": 8.33,
+        "net_family": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "family_bootstrap_95_pp": [
+          2.78,
+          13.89
+        ]
+      },
+      "cycle2_acquisition": {
+        "gained": 1,
+        "lost": 6,
+        "both": 7,
+        "neither": 22,
+        "pp": -13.89,
+        "net_family": [
+          -1,
+          -2,
+          0,
+          -1,
+          0,
+          -1
+        ],
+        "family_bootstrap_95_pp": [
+          -22.22,
+          -5.56
+        ]
+      },
+      "cycle2_retention": {
+        "gained": 0,
+        "lost": 1,
+        "both": 7,
+        "neither": 28,
+        "pp": -2.78,
+        "net_family": [
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          -8.33,
+          0.0
+        ]
+      },
+      "final_vs_first": {
+        "gained": 1,
+        "lost": 4,
+        "both": 6,
+        "neither": 25,
+        "pp": -8.33,
+        "net_family": [
+          -1,
+          -1,
+          0,
+          -1,
+          0,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          -13.89,
+          -2.78
+        ]
+      },
+      "last_group_drift": [
+        0,
+        0
+      ],
+      "cost": {
+        "active": 66,
+        "final_active": 66,
+        "positive": 324,
+        "full": 140,
+        "placements": 185,
+        "decisions": 23512,
+        "offsets": 0,
+        "argmax_flips": 0,
+        "optimistic_tail": 1521,
+        "positive_weight": 4074,
+        "nonzero": 11324,
+        "bank_groups": 60,
+        "step_probes": 1418,
+        "step_flips": 15,
+        "backoffs": 0,
+        "steps": 34,
+        "peak_bytes": 40625238016,
+        "logp_error": 0,
+        "lr_median": 0.00014421,
+        "kl_median": 0.00209637,
+        "kl_max": 0.0192851219,
+        "batches_with_history": 33,
+        "role_gap": -0.00473,
+        "tokens_until_last_batch": 28115670,
+        "attempts": 36,
+        "decisions_including_retries": 23512,
+        "seconds": 5822.3
+      },
+      "by_family": [
+        {
+          "active": 9,
+          "final_active": 9,
+          "positive": 62,
+          "full": 61,
+          "placements": 61,
+          "decisions": 2623,
+          "offsets": 0,
+          "argmax_flips": 0,
+          "optimistic_tail": 0,
+          "positive_weight": 437,
+          "nonzero": 1337,
+          "bank_groups": 10,
+          "step_probes": 161,
+          "step_flips": 1,
+          "backoffs": 0,
+          "steps": 5,
+          "peak_bytes": 40625238016,
+          "logp_error": 0,
+          "lr_median": 0.00016615,
+          "kl_median": 0.00111568,
+          "kl_max": 0.0023656922,
+          "batches_with_history": 6,
+          "role_gap": 0.03125
+        },
+        {
+          "active": 13,
+          "final_active": 13,
+          "positive": 60,
+          "full": 28,
+          "placements": 28,
+          "decisions": 3947,
+          "offsets": 0,
+          "argmax_flips": 0,
+          "optimistic_tail": 185,
+          "positive_weight": 651,
+          "nonzero": 2201,
+          "bank_groups": 12,
+          "step_probes": 252,
+          "step_flips": 2,
+          "backoffs": 0,
+          "steps": 6,
+          "peak_bytes": 40625238016,
+          "logp_error": 0,
+          "lr_median": 0.00013161,
+          "kl_median": 0.00137276,
+          "kl_max": 0.0080850425,
+          "batches_with_history": 6,
+          "role_gap": 0.01389
+        },
+        {
+          "active": 8,
+          "final_active": 8,
+          "positive": 35,
+          "full": 11,
+          "placements": 11,
+          "decisions": 4540,
+          "offsets": 0,
+          "argmax_flips": 0,
+          "optimistic_tail": 191,
+          "positive_weight": 480,
+          "nonzero": 1380,
+          "bank_groups": 6,
+          "step_probes": 232,
+          "step_flips": 3,
+          "backoffs": 0,
+          "steps": 5,
+          "peak_bytes": 40625238016,
+          "logp_error": 0,
+          "lr_median": 9.46e-05,
+          "kl_median": 0.00256073,
+          "kl_max": 0.0041302576,
+          "batches_with_history": 6,
+          "role_gap": 0.0625
+        },
+        {
+          "active": 16,
+          "final_active": 16,
+          "positive": 58,
+          "full": 7,
+          "placements": 7,
+          "decisions": 4672,
+          "offsets": 0,
+          "argmax_flips": 0,
+          "optimistic_tail": 575,
+          "positive_weight": 1222,
+          "nonzero": 3072,
+          "bank_groups": 15,
+          "step_probes": 284,
+          "step_flips": 5,
+          "backoffs": 0,
+          "steps": 6,
+          "peak_bytes": 40625238016,
+          "logp_error": 0,
+          "lr_median": 0.00015981,
+          "kl_median": 0.00620227,
+          "kl_max": 0.0084750904,
+          "batches_with_history": 6,
+          "role_gap": -0.01389
+        },
+        {
+          "active": 10,
+          "final_active": 10,
+          "positive": 51,
+          "full": 10,
+          "placements": 0,
+          "decisions": 3812,
+          "offsets": 0,
+          "argmax_flips": 0,
+          "optimistic_tail": 144,
+          "positive_weight": 452,
+          "nonzero": 1552,
+          "bank_groups": 7,
+          "step_probes": 244,
+          "step_flips": 1,
+          "backoffs": 0,
+          "steps": 6,
+          "peak_bytes": 40625238016,
+          "logp_error": 0,
+          "lr_median": 0.0001811,
+          "kl_median": 0.00186326,
+          "kl_max": 0.0144076262,
+          "batches_with_history": 6,
+          "role_gap": -0.07292
+        },
+        {
+          "active": 10,
+          "final_active": 10,
+          "positive": 58,
+          "full": 23,
+          "placements": 78,
+          "decisions": 3918,
+          "offsets": 0,
+          "argmax_flips": 0,
+          "optimistic_tail": 426,
+          "positive_weight": 832,
+          "nonzero": 1782,
+          "bank_groups": 10,
+          "step_probes": 245,
+          "step_flips": 3,
+          "backoffs": 0,
+          "steps": 6,
+          "peak_bytes": 40625238016,
+          "logp_error": 0,
+          "lr_median": 0.00025227,
+          "kl_median": 0.00478139,
+          "kl_max": 0.0192851219,
+          "batches_with_history": 3,
+          "role_gap": -0.09375
+        }
+      ]
+    },
+    "A": {
+      "transfer": {
+        "wins": 27,
+        "n": 84,
+        "pct": 32.14,
+        "family": [
+          5,
+          3,
+          3,
+          2,
+          7,
+          7
+        ]
+      },
+      "retention": {
+        "wins": 9,
+        "n": 36,
+        "pct": 25.0,
+        "family": [
+          1,
+          2,
+          2,
+          0,
+          2,
+          2
+        ]
+      },
+      "total_wins": 36,
+      "first": {
+        "wins": 9,
+        "n": 36,
+        "pct": 25.0,
+        "family": [
+          2,
+          2,
+          1,
+          0,
+          3,
+          1
+        ]
+      },
+      "mid": {
+        "wins": 9,
+        "n": 36,
+        "pct": 25.0,
+        "family": [
+          4,
+          1,
+          0,
+          0,
+          3,
+          1
+        ]
+      },
+      "second": {
+        "wins": 13,
+        "n": 36,
+        "pct": 36.11,
+        "family": [
+          2,
+          3,
+          2,
+          1,
+          3,
+          2
+        ]
+      },
+      "cycle1_acquisition": {
+        "gained": 4,
+        "lost": 3,
+        "both": 5,
+        "neither": 24,
+        "pp": 2.78,
+        "net_family": [
+          -1,
+          1,
+          0,
+          -1,
+          1,
+          1
+        ],
+        "family_bootstrap_95_pp": [
+          -8.33,
+          13.89
+        ]
+      },
+      "cycle1_retention": {
+        "gained": 2,
+        "lost": 2,
+        "both": 7,
+        "neither": 25,
+        "pp": 0.0,
+        "net_family": [
+          2,
+          -1,
+          -1,
+          0,
+          0,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          -11.11,
+          13.89
+        ]
+      },
+      "cycle2_acquisition": {
+        "gained": 7,
+        "lost": 3,
+        "both": 6,
+        "neither": 20,
+        "pp": 11.11,
+        "net_family": [
+          -2,
+          2,
+          2,
+          1,
+          0,
+          1
+        ],
+        "family_bootstrap_95_pp": [
+          -8.33,
+          27.78
+        ]
+      },
+      "cycle2_retention": {
+        "gained": 2,
+        "lost": 6,
+        "both": 7,
+        "neither": 21,
+        "pp": -11.11,
+        "net_family": [
+          -1,
+          -1,
+          0,
+          -1,
+          -1,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          -16.67,
+          -5.56
+        ]
+      },
+      "final_vs_first": {
+        "gained": 5,
+        "lost": 5,
+        "both": 4,
+        "neither": 22,
+        "pp": 0.0,
+        "net_family": [
+          -1,
+          0,
+          1,
+          0,
+          -1,
+          1
+        ],
+        "family_bootstrap_95_pp": [
+          -11.11,
+          11.11
+        ]
+      },
+      "last_group_drift": [
+        0,
+        0
+      ],
+      "cost": {
+        "active": 60,
+        "final_active": 60,
+        "positive": 315,
+        "full": 127,
+        "placements": 175,
+        "decisions": 24019,
+        "offsets": 0,
+        "argmax_flips": 0,
+        "optimistic_tail": 1386,
+        "positive_weight": 3818,
+        "nonzero": 10238,
+        "bank_groups": 61,
+        "step_probes": 1407,
+        "step_flips": 14,
+        "backoffs": 0,
+        "steps": 33,
+        "peak_bytes": 39855495680,
+        "logp_error": 0,
+        "lr_median": 0.00017869,
+        "kl_median": 0.0023941,
+        "kl_max": 0.0161522612,
+        "batches_with_history": 33,
+        "role_gap": -0.0101,
+        "tokens_until_last_batch": 28036524,
+        "attempts": 36,
+        "decisions_including_retries": 24019,
+        "seconds": 5447.8
+      },
+      "by_family": [
+        {
+          "active": 6,
+          "final_active": 6,
+          "positive": 46,
+          "full": 46,
+          "placements": 46,
+          "decisions": 3080,
+          "offsets": 0,
+          "argmax_flips": 0,
+          "optimistic_tail": 0,
+          "positive_weight": 234,
+          "nonzero": 934,
+          "bank_groups": 8,
+          "step_probes": 181,
+          "step_flips": 0,
+          "backoffs": 0,
+          "steps": 5,
+          "peak_bytes": 39855495680,
+          "logp_error": 0,
+          "lr_median": 0.0003,
+          "kl_median": 0.00301644,
+          "kl_max": 0.0161522612,
+          "batches_with_history": 3,
+          "role_gap": -0.04167
+        },
+        {
+          "active": 7,
+          "final_active": 7,
+          "positive": 56,
+          "full": 21,
+          "placements": 21,
+          "decisions": 4139,
+          "offsets": 0,
+          "argmax_flips": 0,
+          "optimistic_tail": 210,
+          "positive_weight": 488,
+          "nonzero": 1288,
+          "bank_groups": 9,
+          "step_probes": 178,
+          "step_flips": 2,
+          "backoffs": 0,
+          "steps": 4,
+          "peak_bytes": 39855495680,
+          "logp_error": 0,
+          "lr_median": 0.00029989,
+          "kl_median": 0.00620711,
+          "kl_max": 0.0075811003,
+          "batches_with_history": 6,
+          "role_gap": 0.05556
+        },
+        {
+          "active": 13,
+          "final_active": 13,
+          "positive": 44,
+          "full": 12,
+          "placements": 12,
+          "decisions": 4497,
+          "offsets": 0,
+          "argmax_flips": 0,
+          "optimistic_tail": 227,
+          "positive_weight": 894,
+          "nonzero": 2394,
+          "bank_groups": 14,
+          "step_probes": 274,
+          "step_flips": 4,
+          "backoffs": 0,
+          "steps": 6,
+          "peak_bytes": 39855495680,
+          "logp_error": 0,
+          "lr_median": 0.00014242,
+          "kl_median": 0.00194811,
+          "kl_max": 0.0143473804,
+          "batches_with_history": 6,
+          "role_gap": -0.0625
+        },
+        {
+          "active": 15,
+          "final_active": 15,
+          "positive": 57,
+          "full": 11,
+          "placements": 11,
+          "decisions": 4639,
+          "offsets": 0,
+          "argmax_flips": 0,
+          "optimistic_tail": 329,
+          "positive_weight": 1039,
+          "nonzero": 2739,
+          "bank_groups": 13,
+          "step_probes": 283,
+          "step_flips": 4,
+          "backoffs": 0,
+          "steps": 6,
+          "peak_bytes": 39855495680,
+          "logp_error": 0,
+          "lr_median": 0.00012549,
+          "kl_median": 0.00290427,
+          "kl_max": 0.0047054924,
+          "batches_with_history": 6,
+          "role_gap": -0.02778
+        },
+        {
+          "active": 8,
+          "final_active": 8,
+          "positive": 49,
+          "full": 12,
+          "placements": 0,
+          "decisions": 3822,
+          "offsets": 0,
+          "argmax_flips": 0,
+          "optimistic_tail": 167,
+          "positive_weight": 370,
+          "nonzero": 1190,
+          "bank_groups": 7,
+          "step_probes": 248,
+          "step_flips": 1,
+          "backoffs": 0,
+          "steps": 6,
+          "peak_bytes": 39855495680,
+          "logp_error": 0,
+          "lr_median": 0.00012775,
+          "kl_median": 0.00086657,
+          "kl_max": 0.0021620537,
+          "batches_with_history": 6,
+          "role_gap": -0.03125
+        },
+        {
+          "active": 11,
+          "final_active": 11,
+          "positive": 63,
+          "full": 25,
+          "placements": 85,
+          "decisions": 3842,
+          "offsets": 0,
+          "argmax_flips": 0,
+          "optimistic_tail": 453,
+          "positive_weight": 793,
+          "nonzero": 1693,
+          "bank_groups": 10,
+          "step_probes": 243,
+          "step_flips": 3,
+          "backoffs": 0,
+          "steps": 6,
+          "peak_bytes": 39855495680,
+          "logp_error": 0,
+          "lr_median": 0.00014773,
+          "kl_median": 0.00289778,
+          "kl_max": 0.0056966327,
+          "batches_with_history": 6,
+          "role_gap": 0.03125
+        }
+      ]
+    },
+    "E": {
+      "transfer": {
+        "wins": 21,
+        "n": 84,
+        "pct": 25.0,
+        "family": [
+          8,
+          2,
+          1,
+          1,
+          6,
+          3
+        ]
+      },
+      "retention": {
+        "wins": 7,
+        "n": 36,
+        "pct": 19.44,
+        "family": [
+          3,
+          1,
+          0,
+          0,
+          3,
+          0
+        ]
+      },
+      "total_wins": 28,
+      "first": {
+        "wins": 9,
+        "n": 36,
+        "pct": 25.0,
+        "family": [
+          4,
+          2,
+          0,
+          1,
+          2,
+          0
+        ]
+      },
+      "mid": {
+        "wins": 10,
+        "n": 36,
+        "pct": 27.78,
+        "family": [
+          4,
+          2,
+          1,
+          1,
+          2,
+          0
+        ]
+      },
+      "second": {
+        "wins": 8,
+        "n": 36,
+        "pct": 22.22,
+        "family": [
+          3,
+          2,
+          0,
+          0,
+          3,
+          0
+        ]
+      },
+      "cycle1_acquisition": {
+        "gained": 2,
+        "lost": 1,
+        "both": 7,
+        "neither": 26,
+        "pp": 2.78,
+        "net_family": [
+          1,
+          1,
+          -1,
+          0,
+          0,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          -5.56,
+          11.11
+        ]
+      },
+      "cycle1_retention": {
+        "gained": 1,
+        "lost": 0,
+        "both": 9,
+        "neither": 26,
+        "pp": 2.78,
+        "net_family": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          0.0,
+          8.33
+        ]
+      },
+      "cycle2_acquisition": {
+        "gained": 2,
+        "lost": 4,
+        "both": 6,
+        "neither": 24,
+        "pp": -5.56,
+        "net_family": [
+          -1,
+          0,
+          -1,
+          -1,
+          1,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          -13.89,
+          5.56
+        ]
+      },
+      "cycle2_retention": {
+        "gained": 0,
+        "lost": 1,
+        "both": 7,
+        "neither": 28,
+        "pp": -2.78,
+        "net_family": [
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          -8.33,
+          0.0
+        ]
+      },
+      "final_vs_first": {
+        "gained": 2,
+        "lost": 4,
+        "both": 5,
+        "neither": 25,
+        "pp": -5.56,
+        "net_family": [
+          -1,
+          -1,
+          0,
+          -1,
+          1,
+          0
+        ],
+        "family_bootstrap_95_pp": [
+          -13.89,
+          5.56
+        ]
+      },
+      "last_group_drift": [
+        0,
+        0
+      ],
+      "cost": {
+        "active": 79,
+        "final_active": 62,
+        "positive": 325,
+        "full": 119,
+        "placements": 173,
+        "decisions": 24214,
+        "offsets": 0,
+        "argmax_flips": 0,
+        "optimistic_tail": 0,
+        "positive_weight": 3178,
+        "nonzero": 8558,
+        "bank_groups": 56,
+        "step_probes": 1484,
+        "step_flips": 20,
+        "backoffs": 1,
+        "steps": 35,
+        "peak_bytes": 38784394752,
+        "logp_error": 0,
+        "lr_median": 0.000312,
+        "kl_median": 0.00169321,
+        "kl_max": 0.0180807208,
+        "batches_with_history": 33,
+        "role_gap": 0.00316,
+        "tokens_until_last_batch": 25457712,
+        "attempts": 36,
+        "decisions_including_retries": 24214,
+        "seconds": 5289.1
+      },
+      "by_family": [
+        {
+          "active": 12,
+          "final_active": 9,
+          "positive": 53,
+          "full": 51,
+          "placements": 51,
+          "decisions": 2919,
+          "offsets": 0,
+          "argmax_flips": 0,
+          "optimistic_tail": 0,
+          "positive_weight": 548,
+          "nonzero": 1275,
+          "bank_groups": 6,
+          "step_probes": 207,
+          "step_flips": 4,
+          "backoffs": 1,
+          "steps": 6,
+          "peak_bytes": 38784394752,
+          "logp_error": 0,
+          "lr_median": 0.00039068,
+          "kl_median": 0.00137277,
+          "kl_max": 0.0180807208,
+          "batches_with_history": 6,
+          "role_gap": 0.0625
+        },
+        {
+          "active": 16,
+          "final_active": 13,
+          "positive": 60,
+          "full": 23,
+          "placements": 23,
+          "decisions": 4113,
+          "offsets": 0,
+          "argmax_flips": 0,
+          "optimistic_tail": 0,
+          "positive_weight": 691,
+          "nonzero": 1856,
+          "bank_groups": 9,
+          "step_probes": 211,
+          "step_flips": 0,
+          "backoffs": 0,
+          "steps": 5,
+          "peak_bytes": 38784394752,
+          "logp_error": 0,
+          "lr_median": 0.00032152,
+          "kl_median": 0.00110489,
+          "kl_max": 0.0056948548,
+          "batches_with_history": 6,
+          "role_gap": 0.04167
+        },
+        {
+          "active": 10,
+          "final_active": 8,
+          "positive": 40,
+          "full": 7,
+          "placements": 7,
+          "decisions": 4649,
+          "offsets": 0,
+          "argmax_flips": 0,
+          "optimistic_tail": 0,
+          "positive_weight": 470,
+          "nonzero": 1222,
+          "bank_groups": 10,
+          "step_probes": 283,
+          "step_flips": 6,
+          "backoffs": 0,
+          "steps": 6,
+          "peak_bytes": 38784394752,
+          "logp_error": 0,
+          "lr_median": 0.00024226,
+          "kl_median": 0.00214436,
+          "kl_max": 0.0085766962,
+          "batches_with_history": 6,
+          "role_gap": -0.01389
+        },
+        {
+          "active": 17,
+          "final_active": 15,
+          "positive": 54,
+          "full": 7,
+          "placements": 7,
+          "decisions": 4673,
+          "offsets": 0,
+          "argmax_flips": 0,
+          "optimistic_tail": 0,
+          "positive_weight": 617,
+          "nonzero": 1903,
+          "bank_groups": 12,
+          "step_probes": 284,
+          "step_flips": 3,
+          "backoffs": 0,
+          "steps": 6,
+          "peak_bytes": 37527315456,
+          "logp_error": 0,
+          "lr_median": 0.00034031,
+          "kl_median": 0.00264032,
+          "kl_max": 0.0052386582,
+          "batches_with_history": 6,
+          "role_gap": -0.04167
+        },
+        {
+          "active": 8,
+          "final_active": 5,
+          "positive": 55,
+          "full": 7,
+          "placements": 0,
+          "decisions": 3960,
+          "offsets": 0,
+          "argmax_flips": 0,
+          "optimistic_tail": 0,
+          "positive_weight": 276,
+          "nonzero": 727,
+          "bank_groups": 5,
+          "step_probes": 254,
+          "step_flips": 3,
+          "backoffs": 0,
+          "steps": 6,
+          "peak_bytes": 37527315456,
+          "logp_error": 0,
+          "lr_median": 0.0003339,
+          "kl_median": 0.0010657,
+          "kl_max": 0.0069836281,
+          "batches_with_history": 6,
+          "role_gap": -0.02083
+        },
+        {
+          "active": 16,
+          "final_active": 12,
+          "positive": 63,
+          "full": 24,
+          "placements": 85,
+          "decisions": 3900,
+          "offsets": 0,
+          "argmax_flips": 0,
+          "optimistic_tail": 0,
+          "positive_weight": 576,
+          "nonzero": 1575,
+          "bank_groups": 14,
+          "step_probes": 245,
+          "step_flips": 4,
+          "backoffs": 0,
+          "steps": 6,
+          "peak_bytes": 37527315456,
+          "logp_error": 0,
+          "lr_median": 0.00029878,
+          "kl_median": 0.00317932,
+          "kl_max": 0.0157442293,
+          "batches_with_history": 3,
+          "role_gap": -0.02083
+        }
+      ]
+    }
+  },
+  "transfer_pairs": {
+    "D-before": {
+      "gained": 11,
+      "lost": 3,
+      "both": 15,
+      "neither": 55,
+      "pp": 9.52,
+      "net_family": [
+        5,
+        -1,
+        0,
+        1,
+        0,
+        3
+      ],
+      "family_bootstrap_95_pp": [
+        -1.19,
+        21.43
+      ],
+      "moves_by_family": [
+        [
+          6,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "excl_family_pp": [
+        4.29,
+        12.86,
+        11.43,
+        10.0,
+        11.43,
+        7.14
+      ]
+    },
+    "C-before": {
+      "gained": 7,
+      "lost": 6,
+      "both": 12,
+      "neither": 59,
+      "pp": 1.19,
+      "net_family": [
+        2,
+        -2,
+        1,
+        0,
+        -1,
+        1
+      ],
+      "family_bootstrap_95_pp": [
+        -7.14,
+        8.33
+      ],
+      "moves_by_family": [
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "excl_family_pp": [
+        -1.43,
+        4.29,
+        0.0,
+        1.43,
+        2.86,
+        0.0
+      ]
+    },
+    "A-before": {
+      "gained": 12,
+      "lost": 3,
+      "both": 15,
+      "neither": 54,
+      "pp": 10.71,
+      "net_family": [
+        1,
+        0,
+        2,
+        2,
+        0,
+        4
+      ],
+      "family_bootstrap_95_pp": [
+        3.57,
+        19.05
+      ],
+      "moves_by_family": [
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "excl_family_pp": [
+        11.43,
+        12.86,
+        10.0,
+        10.0,
+        12.86,
+        7.14
+      ]
+    },
+    "E-before": {
+      "gained": 6,
+      "lost": 3,
+      "both": 15,
+      "neither": 60,
+      "pp": 3.57,
+      "net_family": [
+        4,
+        -1,
+        0,
+        1,
+        -1,
+        0
+      ],
+      "family_bootstrap_95_pp": [
+        -4.76,
+        14.29
+      ],
+      "moves_by_family": [
+        [
+          4,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "excl_family_pp": [
+        -1.43,
+        5.71,
+        4.29,
+        2.86,
+        5.71,
+        4.29
+      ]
+    },
+    "D-A": {
+      "gained": 7,
+      "lost": 8,
+      "both": 19,
+      "neither": 50,
+      "pp": -1.19,
+      "net_family": [
+        4,
+        -1,
+        -2,
+        -1,
+        0,
+        -1
+      ],
+      "family_bootstrap_95_pp": [
+        -9.52,
+        11.9
+      ],
+      "moves_by_family": [
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "excl_family_pp": [
+        -7.14,
+        0.0,
+        1.43,
+        0.0,
+        -1.43,
+        0.0
+      ]
+    },
+    "E-C": {
+      "gained": 7,
+      "lost": 5,
+      "both": 14,
+      "neither": 58,
+      "pp": 2.38,
+      "net_family": [
+        2,
+        1,
+        -1,
+        1,
+        0,
+        -1
+      ],
+      "family_bootstrap_95_pp": [
+        -3.57,
+        8.33
+      ],
+      "moves_by_family": [
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "excl_family_pp": [
+        0.0,
+        1.43,
+        4.29,
+        1.43,
+        2.86,
+        4.29
+      ]
+    },
+    "E-D": {
+      "gained": 2,
+      "lost": 7,
+      "both": 19,
+      "neither": 56,
+      "pp": -5.95,
+      "net_family": [
+        -1,
+        0,
+        0,
+        0,
+        -1,
+        -3
+      ],
+      "family_bootstrap_95_pp": [
+        -13.1,
+        -1.19
+      ],
+      "moves_by_family": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "excl_family_pp": [
+        -5.71,
+        -7.14,
+        -7.14,
+        -7.14,
+        -5.71,
+        -2.86
+      ]
+    },
+    "C-A": {
+      "gained": 6,
+      "lost": 14,
+      "both": 13,
+      "neither": 51,
+      "pp": -9.52,
+      "net_family": [
+        1,
+        -2,
+        -1,
+        -2,
+        -1,
+        -3
+      ],
+      "family_bootstrap_95_pp": [
+        -15.48,
+        -2.38
+      ],
+      "moves_by_family": [
+        [
+          3,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "excl_family_pp": [
+        -12.86,
+        -8.57,
+        -10.0,
+        -8.57,
+        -10.0,
+        -7.14
+      ]
+    }
+  },
+  "retention_pairs": {
+    "D-before": {
+      "gained": 4,
+      "lost": 2,
+      "both": 6,
+      "neither": 24,
+      "pp": 5.56,
+      "net_family": [
+        0,
+        1,
+        -1,
+        -1,
+        1,
+        2
+      ],
+      "family_bootstrap_95_pp": [
+        -8.33,
+        19.44
+      ],
+      "moves_by_family": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "excl_family_pp": [
+        6.67,
+        3.33,
+        10.0,
+        10.0,
+        3.33,
+        0.0
+      ]
+    },
+    "C-before": {
+      "gained": 3,
+      "lost": 4,
+      "both": 4,
+      "neither": 25,
+      "pp": -2.78,
+      "net_family": [
+        0,
+        0,
+        -1,
+        -1,
+        1,
+        0
+      ],
+      "family_bootstrap_95_pp": [
+        -11.11,
+        5.56
+      ],
+      "moves_by_family": [
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "excl_family_pp": [
+        -3.33,
+        -3.33,
+        0.0,
+        0.0,
+        -6.67,
+        -3.33
+      ]
+    },
+    "A-before": {
+      "gained": 6,
+      "lost": 5,
+      "both": 3,
+      "neither": 22,
+      "pp": 2.78,
+      "net_family": [
+        -2,
+        1,
+        1,
+        -1,
+        0,
+        2
+      ],
+      "family_bootstrap_95_pp": [
+        -16.67,
+        19.44
+      ],
+      "moves_by_family": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "excl_family_pp": [
+        10.0,
+        0.0,
+        0.0,
+        6.67,
+        3.33,
+        -3.33
+      ]
+    },
+    "E-before": {
+      "gained": 2,
+      "lost": 3,
+      "both": 5,
+      "neither": 26,
+      "pp": -2.78,
+      "net_family": [
+        0,
+        0,
+        -1,
+        -1,
+        1,
+        0
+      ],
+      "family_bootstrap_95_pp": [
+        -11.11,
+        5.56
+      ],
+      "moves_by_family": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "excl_family_pp": [
+        -3.33,
+        -3.33,
+        0.0,
+        0.0,
+        -6.67,
+        -3.33
+      ]
+    },
+    "D-A": {
+      "gained": 6,
+      "lost": 5,
+      "both": 4,
+      "neither": 21,
+      "pp": 2.78,
+      "net_family": [
+        2,
+        0,
+        -2,
+        0,
+        1,
+        0
+      ],
+      "family_bootstrap_95_pp": [
+        -13.89,
+        19.44
+      ],
+      "moves_by_family": [
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "excl_family_pp": [
+        -3.33,
+        3.33,
+        10.0,
+        3.33,
+        0.0,
+        3.33
+      ]
+    },
+    "E-C": {
+      "gained": 1,
+      "lost": 1,
+      "both": 6,
+      "neither": 28,
+      "pp": 0.0,
+      "net_family": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "family_bootstrap_95_pp": [
+        0.0,
+        0.0
+      ],
+      "moves_by_family": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "excl_family_pp": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "E-D": {
+      "gained": 2,
+      "lost": 5,
+      "both": 5,
+      "neither": 24,
+      "pp": -8.33,
+      "net_family": [
+        0,
+        -1,
+        0,
+        0,
+        0,
+        -2
+      ],
+      "family_bootstrap_95_pp": [
+        -19.44,
+        0.0
+      ],
+      "moves_by_family": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "excl_family_pp": [
+        -10.0,
+        -6.67,
+        -10.0,
+        -10.0,
+        -10.0,
+        -3.33
+      ]
+    },
+    "C-A": {
+      "gained": 4,
+      "lost": 6,
+      "both": 3,
+      "neither": 23,
+      "pp": -5.56,
+      "net_family": [
+        2,
+        -1,
+        -2,
+        0,
+        1,
+        -2
+      ],
+      "family_bootstrap_95_pp": [
+        -25.0,
+        13.89
+      ],
+      "moves_by_family": [
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "excl_family_pp": [
+        -13.33,
+        -3.33,
+        0.0,
+        -6.67,
+        -10.0,
+        0.0
+      ]
+    }
+  },
+  "fresh_rates": {
+    "base": {
+      "wins": 26,
+      "n": 144,
+      "pct": 18.06,
+      "family": [
+        6,
+        7,
+        2,
+        2,
+        6,
+        3
+      ]
+    },
+    "priorA": {
+      "wins": 31,
+      "n": 144,
+      "pct": 21.53,
+      "family": [
+        9,
+        6,
+        4,
+        1,
+        7,
+        4
+      ]
+    },
+    "priorD": {
+      "wins": 47,
+      "n": 144,
+      "pct": 32.64,
+      "family": [
+        14,
+        6,
+        3,
+        4,
+        16,
+        4
+      ]
+    },
+    "priorM": {
+      "wins": 32,
+      "n": 144,
+      "pct": 22.22,
+      "family": [
+        8,
+        6,
+        3,
+        3,
+        8,
+        4
+      ]
+    },
+    "priorP": {
+      "wins": 27,
+      "n": 144,
+      "pct": 18.75,
+      "family": [
+        7,
+        4,
+        1,
+        3,
+        7,
+        5
+      ]
+    },
+    "D": {
+      "wins": 29,
+      "n": 144,
+      "pct": 20.14,
+      "family": [
+        8,
+        8,
+        2,
+        1,
+        6,
+        4
+      ]
+    },
+    "C": {
+      "wins": 31,
+      "n": 144,
+      "pct": 21.53,
+      "family": [
+        11,
+        4,
+        2,
+        0,
+        11,
+        3
+      ]
+    },
+    "A": {
+      "wins": 32,
+      "n": 144,
+      "pct": 22.22,
+      "family": [
+        12,
+        7,
+        1,
+        0,
+        9,
+        3
+      ]
+    },
+    "E": {
+      "wins": 34,
+      "n": 144,
+      "pct": 23.61,
+      "family": [
+        9,
+        3,
+        2,
+        4,
+        10,
+        6
+      ]
+    }
+  },
+  "fresh_pairs": {
+    "priorA-base": {
+      "gained": 12,
+      "lost": 7,
+      "both": 19,
+      "neither": 106,
+      "pp": 3.47,
+      "net_family": [
+        3,
+        -1,
+        2,
+        -1,
+        1,
+        1
+      ],
+      "family_bootstrap_95_pp": [
+        -1.39,
+        8.33
+      ],
+      "excl_family_pp": [
+        1.67,
+        5.0,
+        2.5,
+        5.0,
+        3.33,
+        3.33
+      ],
+      "moves_by_family": [
+        [
+          4,
+          1
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    "priorD-base": {
+      "gained": 30,
+      "lost": 9,
+      "both": 17,
+      "neither": 88,
+      "pp": 14.58,
+      "net_family": [
+        8,
+        -1,
+        1,
+        2,
+        10,
+        1
+      ],
+      "family_bootstrap_95_pp": [
+        2.08,
+        28.47
+      ],
+      "excl_family_pp": [
+        10.83,
+        18.33,
+        16.67,
+        15.83,
+        9.17,
+        16.67
+      ],
+      "moves_by_family": [
+        [
+          9,
+          1
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    "priorM-base": {
+      "gained": 16,
+      "lost": 10,
+      "both": 16,
+      "neither": 102,
+      "pp": 4.17,
+      "net_family": [
+        2,
+        -1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "family_bootstrap_95_pp": [
+        0.69,
+        6.94
+      ],
+      "excl_family_pp": [
+        3.33,
+        5.83,
+        4.17,
+        4.17,
+        3.33,
+        4.17
+      ],
+      "moves_by_family": [
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    "priorP-base": {
+      "gained": 9,
+      "lost": 8,
+      "both": 18,
+      "neither": 109,
+      "pp": 0.69,
+      "net_family": [
+        1,
+        -3,
+        -1,
+        1,
+        1,
+        2
+      ],
+      "family_bootstrap_95_pp": [
+        -5.56,
+        5.56
+      ],
+      "excl_family_pp": [
+        0.0,
+        3.33,
+        1.67,
+        0.0,
+        0.0,
+        -0.83
+      ],
+      "moves_by_family": [
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    "D-base": {
+      "gained": 10,
+      "lost": 7,
+      "both": 19,
+      "neither": 108,
+      "pp": 2.08,
+      "net_family": [
+        2,
+        1,
+        0,
+        -1,
+        0,
+        1
+      ],
+      "family_bootstrap_95_pp": [
+        -1.39,
+        5.56
+      ],
+      "excl_family_pp": [
+        0.83,
+        1.67,
+        2.5,
+        3.33,
+        2.5,
+        1.67
+      ],
+      "moves_by_family": [
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    "C-base": {
+      "gained": 16,
+      "lost": 11,
+      "both": 15,
+      "neither": 102,
+      "pp": 3.47,
+      "net_family": [
+        5,
+        -3,
+        0,
+        -2,
+        5,
+        0
+      ],
+      "family_bootstrap_95_pp": [
+        -6.25,
+        13.89
+      ],
+      "excl_family_pp": [
+        0.0,
+        6.67,
+        4.17,
+        5.83,
+        0.0,
+        4.17
+      ],
+      "moves_by_family": [
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "A-base": {
+      "gained": 17,
+      "lost": 11,
+      "both": 15,
+      "neither": 101,
+      "pp": 4.17,
+      "net_family": [
+        6,
+        0,
+        -1,
+        -2,
+        3,
+        0
+      ],
+      "family_bootstrap_95_pp": [
+        -4.17,
+        13.89
+      ],
+      "excl_family_pp": [
+        0.0,
+        5.0,
+        5.83,
+        6.67,
+        2.5,
+        5.0
+      ],
+      "moves_by_family": [
+        [
+          8,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "E-base": {
+      "gained": 15,
+      "lost": 7,
+      "both": 19,
+      "neither": 103,
+      "pp": 5.56,
+      "net_family": [
+        3,
+        -4,
+        0,
+        2,
+        4,
+        3
+      ],
+      "family_bootstrap_95_pp": [
+        -4.17,
+        13.19
+      ],
+      "excl_family_pp": [
+        4.17,
+        10.0,
+        6.67,
+        5.0,
+        3.33,
+        4.17
+      ],
+      "moves_by_family": [
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ]
+    },
+    "priorD-priorA": {
+      "gained": 26,
+      "lost": 10,
+      "both": 21,
+      "neither": 87,
+      "pp": 11.11,
+      "net_family": [
+        5,
+        0,
+        -1,
+        3,
+        9,
+        0
+      ],
+      "family_bootstrap_95_pp": [
+        0.69,
+        23.61
+      ],
+      "excl_family_pp": [
+        9.17,
+        13.33,
+        14.17,
+        10.83,
+        5.83,
+        13.33
+      ],
+      "moves_by_family": [
+        [
+          7,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "priorM-priorD": {
+      "gained": 10,
+      "lost": 25,
+      "both": 22,
+      "neither": 87,
+      "pp": -10.42,
+      "net_family": [
+        -6,
+        0,
+        0,
+        -1,
+        -8,
+        0
+      ],
+      "family_bootstrap_95_pp": [
+        -21.53,
+        -0.69
+      ],
+      "excl_family_pp": [
+        -7.5,
+        -12.5,
+        -12.5,
+        -11.67,
+        -5.83,
+        -12.5
+      ],
+      "moves_by_family": [
+        [
+          0,
+          6
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "priorM-priorP": {
+      "gained": 9,
+      "lost": 4,
+      "both": 23,
+      "neither": 108,
+      "pp": 3.47,
+      "net_family": [
+        1,
+        2,
+        2,
+        0,
+        1,
+        -1
+      ],
+      "family_bootstrap_95_pp": [
+        0.0,
+        6.94
+      ],
+      "excl_family_pp": [
+        3.33,
+        2.5,
+        2.5,
+        4.17,
+        3.33,
+        5.0
+      ],
+      "moves_by_family": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "priorP-priorD": {
+      "gained": 5,
+      "lost": 25,
+      "both": 22,
+      "neither": 92,
+      "pp": -13.89,
+      "net_family": [
+        -7,
+        -2,
+        -2,
+        -1,
+        -9,
+        1
+      ],
+      "family_bootstrap_95_pp": [
+        -25.69,
+        -2.78
+      ],
+      "excl_family_pp": [
+        -10.83,
+        -15.0,
+        -15.0,
+        -15.83,
+        -9.17,
+        -17.5
+      ],
+      "moves_by_family": [
+        [
+          0,
+          7
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    "D-A": {
+      "gained": 9,
+      "lost": 12,
+      "both": 20,
+      "neither": 103,
+      "pp": -2.08,
+      "net_family": [
+        -4,
+        1,
+        1,
+        1,
+        -3,
+        1
+      ],
+      "family_bootstrap_95_pp": [
+        -9.03,
+        4.17
+      ],
+      "excl_family_pp": [
+        0.83,
+        -3.33,
+        -3.33,
+        -3.33,
+        0.0,
+        -3.33
+      ],
+      "moves_by_family": [
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    "E-C": {
+      "gained": 12,
+      "lost": 9,
+      "both": 22,
+      "neither": 101,
+      "pp": 2.08,
+      "net_family": [
+        -2,
+        -1,
+        0,
+        4,
+        -1,
+        3
+      ],
+      "family_bootstrap_95_pp": [
+        -4.86,
+        9.72
+      ],
+      "excl_family_pp": [
+        4.17,
+        3.33,
+        2.5,
+        -0.83,
+        3.33,
+        0.0
+      ],
+      "moves_by_family": [
+        [
+          2,
+          4
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          1
+        ]
+      ]
+    },
+    "D-priorD": {
+      "gained": 10,
+      "lost": 28,
+      "both": 19,
+      "neither": 87,
+      "pp": -12.5,
+      "net_family": [
+        -6,
+        2,
+        -1,
+        -3,
+        -10,
+        0
+      ],
+      "family_bootstrap_95_pp": [
+        -26.39,
+        0.0
+      ],
+      "excl_family_pp": [
+        -10.0,
+        -16.67,
+        -14.17,
+        -12.5,
+        -6.67,
+        -15.0
+      ],
+      "moves_by_family": [
+        [
+          2,
+          8
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "A-priorA": {
+      "gained": 14,
+      "lost": 13,
+      "both": 18,
+      "neither": 99,
+      "pp": 0.69,
+      "net_family": [
+        3,
+        1,
+        -3,
+        -1,
+        2,
+        -1
+      ],
+      "family_bootstrap_95_pp": [
+        -6.25,
+        7.64
+      ],
+      "excl_family_pp": [
+        -1.67,
+        0.0,
+        3.33,
+        1.67,
+        -0.83,
+        1.67
+      ],
+      "moves_by_family": [
+        [
+          5,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    "E-D": {
+      "gained": 16,
+      "lost": 11,
+      "both": 18,
+      "neither": 99,
+      "pp": 3.47,
+      "net_family": [
+        1,
+        -5,
+        0,
+        3,
+        4,
+        2
+      ],
+      "family_bootstrap_95_pp": [
+        -6.94,
+        11.81
+      ],
+      "excl_family_pp": [
+        3.33,
+        8.33,
+        4.17,
+        1.67,
+        0.83,
+        2.5
+      ],
+      "moves_by_family": [
+        [
+          4,
+          3
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    "C-A": {
+      "gained": 12,
+      "lost": 13,
+      "both": 19,
+      "neither": 100,
+      "pp": -0.69,
+      "net_family": [
+        -1,
+        -3,
+        1,
+        0,
+        2,
+        0
+      ],
+      "family_bootstrap_95_pp": [
+        -6.25,
+        4.17
+      ],
+      "excl_family_pp": [
+        0.0,
+        1.67,
+        -1.67,
+        -0.83,
+        -2.5,
+        -0.83
+      ],
+      "moves_by_family": [
+        [
+          4,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  "fresh_audit_s": {
+    "base5": 428.8,
+    "base7": 338.4,
+    "newA": 819.2,
+    "newC": 819.7,
+    "newD": 838.2,
+    "newE": 789.3,
+    "priorA": 766.2,
+    "priorD": 707.8,
+    "priorM": 760,
+    "priorP": 792.1
+  }
+}
