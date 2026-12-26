@@ -1,0 +1,343 @@
+{
+  "by_stream": {
+    "3128800": {
+      "pairs": {
+        "U6-B": {
+          "n": 24,
+          "left": 14,
+          "right": 13,
+          "gained": 2,
+          "lost": 1,
+          "pp": 4.1667
+        },
+        "C6-B": {
+          "n": 24,
+          "left": 14,
+          "right": 13,
+          "gained": 3,
+          "lost": 2,
+          "pp": 4.1667
+        },
+        "C6-U6": {
+          "n": 24,
+          "left": 14,
+          "right": 14,
+          "gained": 3,
+          "lost": 3,
+          "pp": 0.0
+        },
+        "C2-U2": {
+          "n": 24,
+          "left": 15,
+          "right": 14,
+          "gained": 3,
+          "lost": 2,
+          "pp": 4.1667
+        }
+      },
+      "old": {
+        "U": {
+          "early": {
+            "n": 8,
+            "left": 7,
+            "right": 7,
+            "gained": 1,
+            "lost": 1,
+            "pp": 0.0
+          },
+          "retained": {
+            "n": 8,
+            "left": 7,
+            "right": 7,
+            "gained": 1,
+            "lost": 1,
+            "pp": 0.0
+          },
+          "late_change": {
+            "n": 16,
+            "left": 7,
+            "right": 7,
+            "gained": 2,
+            "lost": 2,
+            "pp": 0.0
+          },
+          "late_start": {
+            "n": 16,
+            "left": 7,
+            "right": 6,
+            "gained": 3,
+            "lost": 2,
+            "pp": 6.25
+          },
+          "acquired": 1,
+          "acquired_lost": 0
+        },
+        "C": {
+          "early": {
+            "n": 8,
+            "left": 7,
+            "right": 7,
+            "gained": 1,
+            "lost": 1,
+            "pp": 0.0
+          },
+          "retained": {
+            "n": 8,
+            "left": 6,
+            "right": 7,
+            "gained": 0,
+            "lost": 1,
+            "pp": -12.5
+          },
+          "late_change": {
+            "n": 16,
+            "left": 8,
+            "right": 8,
+            "gained": 2,
+            "lost": 2,
+            "pp": 0.0
+          },
+          "late_start": {
+            "n": 16,
+            "left": 8,
+            "right": 6,
+            "gained": 3,
+            "lost": 1,
+            "pp": 12.5
+          },
+          "acquired": 1,
+          "acquired_lost": 0
+        }
+      },
+      "family": {
+        "B": [
+          4,
+          3,
+          1,
+          1,
+          1,
+          3
+        ],
+        "U2": [
+          3,
+          4,
+          0,
+          2,
+          3,
+          2
+        ],
+        "U6": [
+          4,
+          3,
+          1,
+          1,
+          2,
+          3
+        ],
+        "C2": [
+          3,
+          4,
+          2,
+          1,
+          2,
+          3
+        ],
+        "C6": [
+          3,
+          3,
+          3,
+          1,
+          1,
+          3
+        ]
+      }
+    },
+    "3129800": {
+      "pairs": {
+        "U6-B": {
+          "n": 24,
+          "left": 14,
+          "right": 13,
+          "gained": 3,
+          "lost": 2,
+          "pp": 4.1667
+        },
+        "C6-B": {
+          "n": 24,
+          "left": 17,
+          "right": 13,
+          "gained": 4,
+          "lost": 0,
+          "pp": 16.6667
+        },
+        "C6-U6": {
+          "n": 24,
+          "left": 17,
+          "right": 14,
+          "gained": 5,
+          "lost": 2,
+          "pp": 12.5
+        },
+        "C2-U2": {
+          "n": 24,
+          "left": 13,
+          "right": 14,
+          "gained": 1,
+          "lost": 2,
+          "pp": -4.1667
+        }
+      },
+      "old": {
+        "U": {
+          "early": {
+            "n": 8,
+            "left": 5,
+            "right": 6,
+            "gained": 1,
+            "lost": 2,
+            "pp": -12.5
+          },
+          "retained": {
+            "n": 8,
+            "left": 7,
+            "right": 5,
+            "gained": 2,
+            "lost": 0,
+            "pp": 25.0
+          },
+          "late_change": {
+            "n": 16,
+            "left": 7,
+            "right": 9,
+            "gained": 1,
+            "lost": 3,
+            "pp": -12.5
+          },
+          "late_start": {
+            "n": 16,
+            "left": 9,
+            "right": 7,
+            "gained": 2,
+            "lost": 0,
+            "pp": 12.5
+          },
+          "acquired": 1,
+          "acquired_lost": 0
+        },
+        "C": {
+          "early": {
+            "n": 8,
+            "left": 6,
+            "right": 6,
+            "gained": 2,
+            "lost": 2,
+            "pp": 0.0
+          },
+          "retained": {
+            "n": 8,
+            "left": 7,
+            "right": 6,
+            "gained": 2,
+            "lost": 1,
+            "pp": 12.5
+          },
+          "late_change": {
+            "n": 16,
+            "left": 10,
+            "right": 7,
+            "gained": 3,
+            "lost": 0,
+            "pp": 18.75
+          },
+          "late_start": {
+            "n": 16,
+            "left": 7,
+            "right": 7,
+            "gained": 1,
+            "lost": 1,
+            "pp": 0.0
+          },
+          "acquired": 2,
+          "acquired_lost": 1
+        }
+      },
+      "family": {
+        "B": [
+          3,
+          3,
+          1,
+          1,
+          2,
+          3
+        ],
+        "U2": [
+          3,
+          2,
+          2,
+          1,
+          3,
+          3
+        ],
+        "U6": [
+          4,
+          3,
+          0,
+          2,
+          2,
+          3
+        ],
+        "C2": [
+          3,
+          3,
+          0,
+          1,
+          3,
+          3
+        ],
+        "C6": [
+          4,
+          3,
+          2,
+          2,
+          3,
+          3
+        ]
+      }
+    }
+  },
+  "mechanism": {
+    "U": {
+      "updates": 6,
+      "nonzero": 393,
+      "high_active": 376,
+      "reweighted": 341,
+      "active_tokens": 66641,
+      "candidate_positions": 2725,
+      "pre_extra": 36.782508963219364,
+      "command_extra": 3.0720174329992913,
+      "total_variation": 39.37709822615191,
+      "eligible": 616,
+      "fallback": 16,
+      "offered": 32,
+      "took": 30,
+      "tokens": 117351
+    },
+    "C": {
+      "updates": 6,
+      "nonzero": 424,
+      "high_active": 415,
+      "reweighted": 364,
+      "active_tokens": 72312,
+      "candidate_positions": 2873,
+      "pre_extra": 35.30880315716888,
+      "command_extra": 2.333677332184544,
+      "total_variation": 37.190371148192135,
+      "eligible": 605,
+      "fallback": 25,
+      "offered": 32,
+      "took": 32,
+      "tokens": 119381
+    }
+  },
+  "positive_both": false
+}
