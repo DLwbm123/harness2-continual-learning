@@ -1,0 +1,162 @@
+{
+  "empty_scenes": 0,
+  "opportunity": {
+    "rates": {
+      "U": {
+        "n": 34,
+        "mean_pct": 16.3764
+      },
+      "V": {
+        "n": 30,
+        "mean_pct": 12.6092
+      },
+      "K": {
+        "n": 43,
+        "mean_pct": 13.0135
+      },
+      "S": {
+        "n": 37,
+        "mean_pct": 10.4039
+      },
+      "union": {
+        "n": 70,
+        "mean_pct": 25.531
+      }
+    },
+    "paired": {
+      "K-U": {
+        "mean_pp": -3.3629,
+        "scenes": 10,
+        "states": 310,
+        "more": 32,
+        "lost": 23,
+        "distinct": 274,
+        "affected_scenes": 10,
+        "positive_scenes": 3,
+        "negative_scenes": 5,
+        "family_pp": [
+          -18.4061,
+          -11.7168,
+          20.4891,
+          0.0,
+          -7.1809
+        ]
+      },
+      "K-V": {
+        "mean_pp": 0.4043,
+        "scenes": 10,
+        "states": 310,
+        "more": 31,
+        "lost": 18,
+        "distinct": 240,
+        "affected_scenes": 10,
+        "positive_scenes": 3,
+        "negative_scenes": 5,
+        "family_pp": [
+          -2.3719,
+          -14.3484,
+          19.4022,
+          -1.7241,
+          1.0638
+        ]
+      },
+      "K-S": {
+        "mean_pp": 3.2621,
+        "scenes": 8,
+        "states": 262,
+        "more": 6,
+        "lost": 0,
+        "distinct": 8,
+        "affected_scenes": 3,
+        "positive_scenes": 2,
+        "negative_scenes": 0,
+        "family_pp": [
+          2.6316,
+          0.0,
+          0.0,
+          10.4167
+        ]
+      }
+    }
+  },
+  "goal": {
+    "rates": {
+      "U": {
+        "n": 43,
+        "mean_pct": 21.1445
+      },
+      "V": {
+        "n": 39,
+        "mean_pct": 17.6206
+      },
+      "K": {
+        "n": 138,
+        "mean_pct": 50.5377
+      },
+      "S": {
+        "n": 137,
+        "mean_pct": 50.0114
+      },
+      "union": {
+        "n": 143,
+        "mean_pct": 52.3897
+      }
+    },
+    "paired": {
+      "K-U": {
+        "mean_pp": 29.3933,
+        "scenes": 10,
+        "states": 310,
+        "more": 98,
+        "lost": 3,
+        "distinct": 274,
+        "affected_scenes": 10,
+        "positive_scenes": 8,
+        "negative_scenes": 1,
+        "family_pp": [
+          16.888,
+          83.0201,
+          20.4891,
+          6.6667,
+          19.9025
+        ]
+      },
+      "K-V": {
+        "mean_pp": 32.9171,
+        "scenes": 10,
+        "states": 310,
+        "more": 102,
+        "lost": 3,
+        "distinct": 240,
+        "affected_scenes": 10,
+        "positive_scenes": 8,
+        "negative_scenes": 1,
+        "family_pp": [
+          29.981,
+          80.3885,
+          19.4022,
+          6.6667,
+          28.1472
+        ]
+      },
+      "K-S": {
+        "mean_pp": 0.6579,
+        "scenes": 8,
+        "states": 262,
+        "more": 1,
+        "lost": 0,
+        "distinct": 8,
+        "affected_scenes": 3,
+        "positive_scenes": 1,
+        "negative_scenes": 0,
+        "family_pp": [
+          2.6316,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "eligible_for_further_study": false
+}

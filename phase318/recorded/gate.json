@@ -1,0 +1,266 @@
+{
+  "empty": {
+    "scenes": 10,
+    "total": {
+      "n": 252,
+      "distinct": 230,
+      "K": 35,
+      "plus": 31,
+      "K_word": 96,
+      "K_both": 33,
+      "U": 17,
+      "minus": 13,
+      "U_word": 16,
+      "U_both": 15
+    },
+    "pct": {
+      "U": 18.1314,
+      "K": 10.8996,
+      "U_word": 17.8814,
+      "K_word": 50.6496,
+      "U_both": 16.8814,
+      "K_both": 9.6496
+    }
+  },
+  "held": {
+    "scenes": 6,
+    "total": {
+      "n": 58,
+      "distinct": 44,
+      "U": 17,
+      "minus": 10,
+      "U_word": 27,
+      "K_word": 42,
+      "U_both": 15,
+      "K": 8,
+      "K_both": 8,
+      "plus": 1
+    },
+    "pct": {
+      "U": 25.5413,
+      "K": 10.9117,
+      "U_word": 38.3191,
+      "K_word": 74.245,
+      "U_both": 23.6895,
+      "K_both": 10.9117
+    }
+  },
+  "later_rates": {
+    "U": 13.8529,
+    "K": 14.2508,
+    "pooled": 13.8529,
+    "context": 13.8529
+  },
+  "later_counts": {
+    "n": 262,
+    "U": 25,
+    "K": 38,
+    "pooled": 25,
+    "context": 25,
+    "selected": 0,
+    "added": 0,
+    "lost": 0
+  },
+  "stages": [
+    {
+      "pooled_prior": -0.2407834101382489,
+      "conditions": {
+        "empty": {
+          "support": 2,
+          "estimate": -0.1514976958525346,
+          "accept": false
+        },
+        "held": {
+          "support": 1,
+          "estimate": -0.6203917050691244,
+          "accept": false
+        }
+      },
+      "scores": {
+        "n": 42,
+        "U": 1,
+        "K": 0,
+        "pooled": 1,
+        "context": 1,
+        "selected": 0,
+        "added": 0,
+        "lost": 0
+      }
+    },
+    {
+      "pooled_prior": -0.2407834101382489,
+      "conditions": {
+        "empty": {
+          "support": 2,
+          "estimate": -0.1514976958525346,
+          "accept": false
+        },
+        "held": {
+          "support": 1,
+          "estimate": -0.6203917050691244,
+          "accept": false
+        }
+      },
+      "scores": {
+        "n": 19,
+        "U": 5,
+        "K": 1,
+        "pooled": 5,
+        "context": 5,
+        "selected": 0,
+        "added": 0,
+        "lost": 0
+      }
+    },
+    {
+      "pooled_prior": -0.1851676154332701,
+      "conditions": {
+        "empty": {
+          "support": 4,
+          "estimate": -0.15157033036539677,
+          "accept": false
+        },
+        "held": {
+          "support": 3,
+          "estimate": -0.3275419038583175,
+          "accept": false
+        }
+      },
+      "scores": {
+        "n": 40,
+        "U": 1,
+        "K": 0,
+        "pooled": 1,
+        "context": 1,
+        "selected": 0,
+        "added": 0,
+        "lost": 0
+      }
+    },
+    {
+      "pooled_prior": -0.1851676154332701,
+      "conditions": {
+        "empty": {
+          "support": 4,
+          "estimate": -0.15157033036539677,
+          "accept": false
+        },
+        "held": {
+          "support": 3,
+          "estimate": -0.3275419038583175,
+          "accept": false
+        }
+      },
+      "scores": {
+        "n": 46,
+        "U": 0,
+        "K": 20,
+        "pooled": 0,
+        "context": 0,
+        "selected": 0,
+        "added": 0,
+        "lost": 0
+      }
+    },
+    {
+      "pooled_prior": -0.05031166202283286,
+      "conditions": {
+        "empty": {
+          "support": 6,
+          "estimate": -0.026313601260066204,
+          "accept": false
+        },
+        "held": {
+          "support": 3,
+          "estimate": -0.2938279155057082,
+          "accept": false
+        }
+      },
+      "scores": {
+        "n": 29,
+        "U": 4,
+        "K": 4,
+        "pooled": 4,
+        "context": 4,
+        "selected": 0,
+        "added": 0,
+        "lost": 0
+      }
+    },
+    {
+      "pooled_prior": -0.05031166202283286,
+      "conditions": {
+        "empty": {
+          "support": 6,
+          "estimate": -0.026313601260066204,
+          "accept": false
+        },
+        "held": {
+          "support": 3,
+          "estimate": -0.2938279155057082,
+          "accept": false
+        }
+      },
+      "scores": {
+        "n": 15,
+        "U": 3,
+        "K": 3,
+        "pooled": 3,
+        "context": 3,
+        "selected": 0,
+        "added": 0,
+        "lost": 0
+      }
+    },
+    {
+      "pooled_prior": -0.03773374651712465,
+      "conditions": {
+        "empty": {
+          "support": 8,
+          "estimate": -0.019068588146083913,
+          "accept": false
+        },
+        "held": {
+          "support": 5,
+          "estimate": -0.1937889577528541,
+          "accept": false
+        }
+      },
+      "scores": {
+        "n": 24,
+        "U": 11,
+        "K": 5,
+        "pooled": 11,
+        "context": 11,
+        "selected": 0,
+        "added": 0,
+        "lost": 0
+      }
+    },
+    {
+      "pooled_prior": -0.03773374651712465,
+      "conditions": {
+        "empty": {
+          "support": 8,
+          "estimate": -0.019068588146083913,
+          "accept": false
+        },
+        "held": {
+          "support": 5,
+          "estimate": -0.1937889577528541,
+          "accept": false
+        }
+      },
+      "scores": {
+        "n": 47,
+        "U": 0,
+        "K": 5,
+        "pooled": 0,
+        "context": 0,
+        "selected": 0,
+        "added": 0,
+        "lost": 0
+      }
+    }
+  ]
+}
