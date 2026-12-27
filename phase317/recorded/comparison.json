@@ -1,0 +1,1647 @@
+{
+  "mechanism": {
+    "F": {
+      "later": {
+        "scenes": 8,
+        "events": 22,
+        "valid": 22,
+        "used": 22,
+        "unused": 0,
+        "changed_used": 16,
+        "changed_unused": 0,
+        "better": 4,
+        "worse": 2,
+        "censored": 4,
+        "vs_never": 0.023373180771625,
+        "vs_always": 0.0,
+        "original": 0.07798820985337501,
+        "revised": 0.101361390625,
+        "selected": 0.101361390625,
+        "supports_choice": false
+      },
+      "trend": [
+        {
+          "stage": 1,
+          "enabled": {
+            "immediate": true,
+            "return": true
+          },
+          "prior": {
+            "immediate": 0,
+            "return": 0
+          },
+          "next": {
+            "immediate": true,
+            "return": true
+          },
+          "summary": {
+            "scenes": 1,
+            "events": 2,
+            "valid": 2,
+            "used": 2,
+            "unused": 0,
+            "changed_used": 2,
+            "changed_unused": 0,
+            "better": 1,
+            "worse": 0,
+            "censored": 2,
+            "vs_never": 0.225,
+            "vs_always": 0.0,
+            "original": 0.0,
+            "revised": 0.225,
+            "selected": 0.225,
+            "supports_choice": false
+          }
+        },
+        {
+          "stage": 2,
+          "enabled": {
+            "immediate": true,
+            "return": true
+          },
+          "prior": {
+            "immediate": 0.225,
+            "return": 0.225
+          },
+          "next": {
+            "immediate": true,
+            "return": true
+          },
+          "summary": {
+            "scenes": 1,
+            "events": 4,
+            "valid": 4,
+            "used": 4,
+            "unused": 0,
+            "changed_used": 4,
+            "changed_unused": 0,
+            "better": 0,
+            "worse": 0,
+            "censored": 0,
+            "vs_never": 0.0,
+            "vs_always": 0.0,
+            "original": 0.0,
+            "revised": 0.0,
+            "selected": 0.0,
+            "supports_choice": false
+          }
+        },
+        {
+          "stage": 3,
+          "enabled": {
+            "immediate": true,
+            "return": true
+          },
+          "prior": {
+            "immediate": 0.05625,
+            "return": 0.16875
+          },
+          "next": {
+            "immediate": true,
+            "return": true
+          },
+          "summary": {
+            "scenes": 2,
+            "events": 6,
+            "valid": 6,
+            "used": 6,
+            "unused": 0,
+            "changed_used": 3,
+            "changed_unused": 0,
+            "better": 0,
+            "worse": 0,
+            "censored": 1,
+            "vs_never": 0.0,
+            "vs_always": 0.0,
+            "original": 0.0,
+            "revised": 0.0,
+            "selected": 0.0,
+            "supports_choice": false
+          }
+        },
+        {
+          "stage": 4,
+          "enabled": {
+            "immediate": true,
+            "return": true
+          },
+          "prior": {
+            "immediate": 0.0140625,
+            "return": 0.0703125
+          },
+          "next": {
+            "immediate": true,
+            "return": true
+          },
+          "summary": {
+            "scenes": 2,
+            "events": 3,
+            "valid": 3,
+            "used": 3,
+            "unused": 0,
+            "changed_used": 2,
+            "changed_unused": 0,
+            "better": 0,
+            "worse": 0,
+            "censored": 0,
+            "vs_never": 0.0,
+            "vs_always": 0.0,
+            "original": 0.0,
+            "revised": 0.0,
+            "selected": 0.0,
+            "supports_choice": false
+          }
+        },
+        {
+          "stage": 5,
+          "enabled": {
+            "immediate": true,
+            "return": true
+          },
+          "prior": {
+            "immediate": 0.0062499999999999995,
+            "return": 0.065625
+          },
+          "next": {
+            "immediate": true,
+            "return": true
+          },
+          "summary": {
+            "scenes": 2,
+            "events": 7,
+            "valid": 7,
+            "used": 7,
+            "unused": 0,
+            "changed_used": 6,
+            "changed_unused": 0,
+            "better": 4,
+            "worse": 2,
+            "censored": 2,
+            "vs_never": 0.0934927230865,
+            "vs_always": 0.0,
+            "original": 0.2613278394135,
+            "revised": 0.35482056250000005,
+            "selected": 0.35482056250000005,
+            "supports_choice": false
+          }
+        },
+        {
+          "stage": 6,
+          "enabled": {
+            "immediate": true,
+            "return": true
+          },
+          "prior": {
+            "immediate": 0.011375250243078127,
+            "return": 0.15529963615432502
+          },
+          "next": {
+            "immediate": true,
+            "return": true
+          },
+          "summary": {
+            "scenes": 1,
+            "events": 2,
+            "valid": 2,
+            "used": 2,
+            "unused": 0,
+            "changed_used": 1,
+            "changed_unused": 0,
+            "better": 0,
+            "worse": 0,
+            "censored": 1,
+            "vs_never": 0.0,
+            "vs_always": 0.0,
+            "original": 0.10125,
+            "revised": 0.10125,
+            "selected": 0.10125,
+            "supports_choice": false
+          }
+        }
+      ],
+      "usage": {
+        "tokens": 149697,
+        "decisions": 624,
+        "simulator_steps": 1266,
+        "nonzero": 351,
+        "fallback": 22,
+        "active_tokens": 63129,
+        "raw_tokens": 120109,
+        "reminder_tokens": 3543,
+        "suffix_tokens": 26045,
+        "updates": 6
+      },
+      "censored": {
+        "scenes": 3,
+        "events": 4,
+        "valid": 4,
+        "used": 4,
+        "unused": 0,
+        "changed_used": 4,
+        "changed_unused": 0,
+        "better": 1,
+        "worse": 1,
+        "censored": 4,
+        "vs_never": 0.06908333333333334,
+        "vs_always": 0.0,
+        "original": 0.075,
+        "revised": 0.14408333333333334,
+        "selected": 0.14408333333333334,
+        "supports_choice": false
+      },
+      "uncensored": {
+        "scenes": 8,
+        "events": 18,
+        "valid": 18,
+        "used": 18,
+        "unused": 0,
+        "changed_used": 12,
+        "changed_unused": 0,
+        "better": 3,
+        "worse": 1,
+        "censored": 0,
+        "vs_never": 0.004661321396625,
+        "vs_always": 0.0,
+        "original": 0.10089602235337501,
+        "revised": 0.10555734375,
+        "selected": 0.10555734375,
+        "supports_choice": false
+      },
+      "immediate": {
+        "scenes": 8,
+        "events": 18,
+        "valid": 18,
+        "used": 18,
+        "unused": 0,
+        "changed_used": 13,
+        "changed_unused": 0,
+        "better": 3,
+        "worse": 2,
+        "censored": 2,
+        "vs_never": 0.0049379776466250015,
+        "vs_always": 0.0,
+        "original": 0.10343664735337502,
+        "revised": 0.108374625,
+        "selected": 0.108374625,
+        "supports_choice": false
+      },
+      "return": {
+        "scenes": 4,
+        "events": 4,
+        "valid": 4,
+        "used": 4,
+        "unused": 0,
+        "changed_used": 3,
+        "changed_unused": 0,
+        "better": 1,
+        "worse": 0,
+        "censored": 2,
+        "vs_never": 0.125,
+        "vs_always": 0.0,
+        "original": 0.0,
+        "revised": 0.125,
+        "selected": 0.125,
+        "supports_choice": false
+      }
+    },
+    "H": {
+      "later": {
+        "scenes": 8,
+        "events": 20,
+        "valid": 20,
+        "used": 20,
+        "unused": 0,
+        "changed_used": 16,
+        "changed_unused": 0,
+        "better": 4,
+        "worse": 0,
+        "censored": 3,
+        "vs_never": 0.10717167986458334,
+        "vs_always": 0.0,
+        "original": 0.0541875,
+        "revised": 0.16135917986458334,
+        "selected": 0.16135917986458334,
+        "supports_choice": false
+      },
+      "trend": [
+        {
+          "stage": 1,
+          "enabled": {
+            "immediate": true,
+            "return": true
+          },
+          "prior": {
+            "immediate": 0,
+            "return": 0
+          },
+          "next": {
+            "immediate": true,
+            "return": true
+          },
+          "summary": {
+            "scenes": 1,
+            "events": 2,
+            "valid": 2,
+            "used": 2,
+            "unused": 0,
+            "changed_used": 2,
+            "changed_unused": 0,
+            "better": 1,
+            "worse": 0,
+            "censored": 2,
+            "vs_never": 0.225,
+            "vs_always": 0.0,
+            "original": 0.0,
+            "revised": 0.225,
+            "selected": 0.225,
+            "supports_choice": false
+          }
+        },
+        {
+          "stage": 2,
+          "enabled": {
+            "immediate": true,
+            "return": true
+          },
+          "prior": {
+            "immediate": 0.225,
+            "return": 0.225
+          },
+          "next": {
+            "immediate": true,
+            "return": true
+          },
+          "summary": {
+            "scenes": 1,
+            "events": 4,
+            "valid": 4,
+            "used": 4,
+            "unused": 0,
+            "changed_used": 3,
+            "changed_unused": 0,
+            "better": 0,
+            "worse": 0,
+            "censored": 0,
+            "vs_never": 0.0,
+            "vs_always": 0.0,
+            "original": 0.0,
+            "revised": 0.0,
+            "selected": 0.0,
+            "supports_choice": false
+          }
+        },
+        {
+          "stage": 3,
+          "enabled": {
+            "immediate": true,
+            "return": true
+          },
+          "prior": {
+            "immediate": 0.05625,
+            "return": 0.16875
+          },
+          "next": {
+            "immediate": true,
+            "return": true
+          },
+          "summary": {
+            "scenes": 1,
+            "events": 4,
+            "valid": 4,
+            "used": 4,
+            "unused": 0,
+            "changed_used": 4,
+            "changed_unused": 0,
+            "better": 0,
+            "worse": 0,
+            "censored": 0,
+            "vs_never": 0.0,
+            "vs_always": 0.0,
+            "original": 0.0,
+            "revised": 0.0,
+            "selected": 0.0,
+            "supports_choice": false
+          }
+        },
+        {
+          "stage": 4,
+          "enabled": {
+            "immediate": true,
+            "return": true
+          },
+          "prior": {
+            "immediate": 0.024999999999999998,
+            "return": 0.15
+          },
+          "next": {
+            "immediate": true,
+            "return": true
+          },
+          "summary": {
+            "scenes": 2,
+            "events": 5,
+            "valid": 5,
+            "used": 5,
+            "unused": 0,
+            "changed_used": 3,
+            "changed_unused": 0,
+            "better": 1,
+            "worse": 0,
+            "censored": 1,
+            "vs_never": 0.16406557500000002,
+            "vs_always": 0.0,
+            "original": 0.0405,
+            "revised": 0.20456557500000003,
+            "selected": 0.20456557500000003,
+            "supports_choice": false
+          }
+        },
+        {
+          "stage": 5,
+          "enabled": {
+            "immediate": true,
+            "return": true
+          },
+          "prior": {
+            "immediate": 0.15337770600000003,
+            "return": 0.11187541000000001
+          },
+          "next": {
+            "immediate": true,
+            "return": true
+          },
+          "summary": {
+            "scenes": 2,
+            "events": 5,
+            "valid": 5,
+            "used": 5,
+            "unused": 0,
+            "changed_used": 4,
+            "changed_unused": 0,
+            "better": 1,
+            "worse": 0,
+            "censored": 1,
+            "vs_never": 0.08333333333333333,
+            "vs_always": 0.0,
+            "original": 0.17625000000000002,
+            "revised": 0.25958333333333333,
+            "selected": 0.25958333333333333,
+            "supports_choice": false
+          }
+        },
+        {
+          "stage": 6,
+          "enabled": {
+            "immediate": true,
+            "return": true
+          },
+          "prior": {
+            "immediate": 0.10844150850340137,
+            "return": 0.20695706488095236
+          },
+          "next": {
+            "immediate": true,
+            "return": true
+          },
+          "summary": {
+            "scenes": 2,
+            "events": 2,
+            "valid": 2,
+            "used": 2,
+            "unused": 0,
+            "changed_used": 2,
+            "changed_unused": 0,
+            "better": 2,
+            "worse": 0,
+            "censored": 1,
+            "vs_never": 0.18128781112500003,
+            "vs_always": 0.0,
+            "original": 0.0,
+            "revised": 0.18128781112500003,
+            "selected": 0.18128781112500003,
+            "supports_choice": false
+          }
+        }
+      ],
+      "usage": {
+        "tokens": 149711,
+        "decisions": 625,
+        "simulator_steps": 1259,
+        "nonzero": 444,
+        "fallback": 27,
+        "active_tokens": 79203,
+        "raw_tokens": 123573,
+        "reminder_tokens": 3751,
+        "suffix_tokens": 22387,
+        "updates": 6
+      },
+      "censored": {
+        "scenes": 3,
+        "events": 3,
+        "valid": 3,
+        "used": 3,
+        "unused": 0,
+        "changed_used": 3,
+        "changed_unused": 0,
+        "better": 2,
+        "worse": 0,
+        "censored": 3,
+        "vs_never": 0.21095341666666667,
+        "vs_always": 0.0,
+        "original": 0.0,
+        "revised": 0.21095341666666667,
+        "selected": 0.21095341666666667,
+        "supports_choice": false
+      },
+      "uncensored": {
+        "scenes": 7,
+        "events": 17,
+        "valid": 17,
+        "used": 17,
+        "unused": 0,
+        "changed_used": 13,
+        "changed_unused": 0,
+        "better": 2,
+        "worse": 0,
+        "censored": 0,
+        "vs_never": 0.07969236032142858,
+        "vs_always": 0.0,
+        "original": 0.07842857142857143,
+        "revised": 0.15812093175000003,
+        "selected": 0.15812093175000003,
+        "supports_choice": false
+      },
+      "immediate": {
+        "scenes": 6,
+        "events": 16,
+        "valid": 16,
+        "used": 16,
+        "unused": 0,
+        "changed_used": 12,
+        "changed_unused": 0,
+        "better": 1,
+        "worse": 0,
+        "censored": 1,
+        "vs_never": 0.10937705000000002,
+        "vs_always": 0.0,
+        "original": 0.08475,
+        "revised": 0.19412705,
+        "selected": 0.19412705,
+        "supports_choice": false
+      },
+      "return": {
+        "scenes": 4,
+        "events": 4,
+        "valid": 4,
+        "used": 4,
+        "unused": 0,
+        "changed_used": 4,
+        "changed_unused": 0,
+        "better": 3,
+        "worse": 0,
+        "censored": 2,
+        "vs_never": 0.21564390556250002,
+        "vs_always": 0.0,
+        "original": 0.0,
+        "revised": 0.21564390556250002,
+        "selected": 0.21564390556250002,
+        "supports_choice": false
+      }
+    }
+  },
+  "streams": {
+    "3128800": {
+      "counts": {
+        "B": {
+          "success": 13,
+          "pct": 54.167,
+          "families": [
+            4,
+            3,
+            1,
+            1,
+            1,
+            3
+          ],
+          "any_fallback": 13
+        },
+        "U2": {
+          "success": 14,
+          "pct": 58.333,
+          "families": [
+            3,
+            4,
+            0,
+            2,
+            3,
+            2
+          ],
+          "any_fallback": 13
+        },
+        "U6": {
+          "success": 14,
+          "pct": 58.333,
+          "families": [
+            4,
+            3,
+            1,
+            1,
+            2,
+            3
+          ],
+          "any_fallback": 10
+        },
+        "F6": {
+          "success": 13,
+          "pct": 54.167,
+          "families": [
+            3,
+            3,
+            2,
+            1,
+            1,
+            3
+          ],
+          "any_fallback": 15
+        },
+        "F2": {
+          "success": 16,
+          "pct": 66.667,
+          "families": [
+            3,
+            2,
+            4,
+            2,
+            2,
+            3
+          ],
+          "any_fallback": 16
+        },
+        "Fon": {
+          "success": 13,
+          "pct": 54.167,
+          "families": [
+            4,
+            2,
+            1,
+            1,
+            2,
+            3
+          ],
+          "any_fallback": 13
+        },
+        "H6": {
+          "success": 16,
+          "pct": 66.667,
+          "families": [
+            3,
+            3,
+            1,
+            3,
+            3,
+            3
+          ],
+          "any_fallback": 13
+        },
+        "H2": {
+          "success": 10,
+          "pct": 41.667,
+          "families": [
+            2,
+            2,
+            0,
+            1,
+            2,
+            3
+          ],
+          "any_fallback": 16
+        },
+        "Hon": {
+          "success": 13,
+          "pct": 54.167,
+          "families": [
+            4,
+            4,
+            0,
+            1,
+            1,
+            3
+          ],
+          "any_fallback": 13
+        }
+      },
+      "paired": {
+        "H6-F6": {
+          "n": 24,
+          "left": 16,
+          "right": 13,
+          "gained": 5,
+          "lost": 2,
+          "pp": 12.5,
+          "by_family": [
+            0,
+            0,
+            -1,
+            2,
+            2,
+            0
+          ],
+          "flips_with_fallback": 5
+        },
+        "H6-U6": {
+          "n": 24,
+          "left": 16,
+          "right": 14,
+          "gained": 4,
+          "lost": 2,
+          "pp": 8.333,
+          "by_family": [
+            -1,
+            0,
+            0,
+            2,
+            1,
+            0
+          ],
+          "flips_with_fallback": 4
+        },
+        "H6-B": {
+          "n": 24,
+          "left": 16,
+          "right": 13,
+          "gained": 6,
+          "lost": 3,
+          "pp": 12.5,
+          "by_family": [
+            -1,
+            0,
+            0,
+            2,
+            2,
+            0
+          ],
+          "flips_with_fallback": 7
+        },
+        "F6-U6": {
+          "n": 24,
+          "left": 13,
+          "right": 14,
+          "gained": 3,
+          "lost": 4,
+          "pp": -4.167,
+          "by_family": [
+            -1,
+            0,
+            1,
+            0,
+            -1,
+            0
+          ],
+          "flips_with_fallback": 5
+        },
+        "F6-B": {
+          "n": 24,
+          "left": 13,
+          "right": 13,
+          "gained": 2,
+          "lost": 2,
+          "pp": 0.0,
+          "by_family": [
+            -1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "flips_with_fallback": 3
+        },
+        "U6-B": {
+          "n": 24,
+          "left": 14,
+          "right": 13,
+          "gained": 2,
+          "lost": 1,
+          "pp": 4.167,
+          "by_family": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "flips_with_fallback": 3
+        },
+        "Hon-H6": {
+          "n": 24,
+          "left": 13,
+          "right": 16,
+          "gained": 2,
+          "lost": 5,
+          "pp": -12.5,
+          "by_family": [
+            1,
+            1,
+            -1,
+            -2,
+            -2,
+            0
+          ],
+          "flips_with_fallback": 5
+        },
+        "Fon-F6": {
+          "n": 24,
+          "left": 13,
+          "right": 13,
+          "gained": 2,
+          "lost": 2,
+          "pp": 0.0,
+          "by_family": [
+            1,
+            -1,
+            -1,
+            0,
+            1,
+            0
+          ],
+          "flips_with_fallback": 2
+        },
+        "Hon-Fon": {
+          "n": 24,
+          "left": 13,
+          "right": 13,
+          "gained": 2,
+          "lost": 2,
+          "pp": 0.0,
+          "by_family": [
+            0,
+            2,
+            -1,
+            0,
+            -1,
+            0
+          ],
+          "flips_with_fallback": 4
+        }
+      },
+      "retention": {
+        "U": {
+          "early_old": {
+            "n": 8,
+            "left": 7,
+            "right": 7,
+            "gained": 1,
+            "lost": 1,
+            "pp": 0.0
+          },
+          "kept_old": {
+            "n": 8,
+            "left": 7,
+            "right": 7,
+            "gained": 1,
+            "lost": 1,
+            "pp": 0.0
+          },
+          "end_old": {
+            "n": 8,
+            "left": 7,
+            "right": 7,
+            "gained": 1,
+            "lost": 1,
+            "pp": 0.0
+          },
+          "new_before": {
+            "n": 16,
+            "left": 7,
+            "right": 6,
+            "gained": 3,
+            "lost": 2,
+            "pp": 6.25
+          },
+          "new_learning": {
+            "n": 16,
+            "left": 7,
+            "right": 7,
+            "gained": 2,
+            "lost": 2,
+            "pp": 0.0
+          },
+          "end_new": {
+            "n": 16,
+            "left": 7,
+            "right": 6,
+            "gained": 1,
+            "lost": 0,
+            "pp": 6.25
+          },
+          "acquired": 1,
+          "acquired_lost": 0
+        },
+        "F": {
+          "early_old": {
+            "n": 8,
+            "left": 5,
+            "right": 7,
+            "gained": 0,
+            "lost": 2,
+            "pp": -25.0
+          },
+          "kept_old": {
+            "n": 8,
+            "left": 6,
+            "right": 5,
+            "gained": 2,
+            "lost": 1,
+            "pp": 12.5
+          },
+          "end_old": {
+            "n": 8,
+            "left": 6,
+            "right": 7,
+            "gained": 0,
+            "lost": 1,
+            "pp": -12.5
+          },
+          "new_before": {
+            "n": 16,
+            "left": 11,
+            "right": 6,
+            "gained": 5,
+            "lost": 0,
+            "pp": 31.25
+          },
+          "new_learning": {
+            "n": 16,
+            "left": 7,
+            "right": 11,
+            "gained": 0,
+            "lost": 4,
+            "pp": -25.0
+          },
+          "end_new": {
+            "n": 16,
+            "left": 7,
+            "right": 6,
+            "gained": 2,
+            "lost": 1,
+            "pp": 6.25
+          },
+          "acquired": 0,
+          "acquired_lost": 0
+        },
+        "H": {
+          "early_old": {
+            "n": 8,
+            "left": 4,
+            "right": 7,
+            "gained": 0,
+            "lost": 3,
+            "pp": -37.5
+          },
+          "kept_old": {
+            "n": 8,
+            "left": 6,
+            "right": 4,
+            "gained": 3,
+            "lost": 1,
+            "pp": 25.0
+          },
+          "end_old": {
+            "n": 8,
+            "left": 6,
+            "right": 7,
+            "gained": 1,
+            "lost": 2,
+            "pp": -12.5
+          },
+          "new_before": {
+            "n": 16,
+            "left": 6,
+            "right": 6,
+            "gained": 1,
+            "lost": 1,
+            "pp": 0.0
+          },
+          "new_learning": {
+            "n": 16,
+            "left": 10,
+            "right": 6,
+            "gained": 4,
+            "lost": 0,
+            "pp": 25.0
+          },
+          "end_new": {
+            "n": 16,
+            "left": 10,
+            "right": 6,
+            "gained": 5,
+            "lost": 1,
+            "pp": 25.0
+          },
+          "acquired": 0,
+          "acquired_lost": 0
+        }
+      }
+    },
+    "3129800": {
+      "counts": {
+        "B": {
+          "success": 13,
+          "pct": 54.167,
+          "families": [
+            3,
+            3,
+            1,
+            1,
+            2,
+            3
+          ],
+          "any_fallback": 18
+        },
+        "U2": {
+          "success": 14,
+          "pct": 58.333,
+          "families": [
+            3,
+            2,
+            2,
+            1,
+            3,
+            3
+          ],
+          "any_fallback": 14
+        },
+        "U6": {
+          "success": 14,
+          "pct": 58.333,
+          "families": [
+            4,
+            3,
+            0,
+            2,
+            2,
+            3
+          ],
+          "any_fallback": 14
+        },
+        "F6": {
+          "success": 14,
+          "pct": 58.333,
+          "families": [
+            4,
+            0,
+            2,
+            2,
+            3,
+            3
+          ],
+          "any_fallback": 16
+        },
+        "F2": {
+          "success": 16,
+          "pct": 66.667,
+          "families": [
+            4,
+            3,
+            2,
+            2,
+            2,
+            3
+          ],
+          "any_fallback": 14
+        },
+        "Fon": {
+          "success": 15,
+          "pct": 62.5,
+          "families": [
+            4,
+            4,
+            0,
+            1,
+            3,
+            3
+          ],
+          "any_fallback": 14
+        },
+        "H6": {
+          "success": 16,
+          "pct": 66.667,
+          "families": [
+            4,
+            3,
+            3,
+            2,
+            1,
+            3
+          ],
+          "any_fallback": 12
+        },
+        "H2": {
+          "success": 15,
+          "pct": 62.5,
+          "families": [
+            4,
+            3,
+            2,
+            1,
+            2,
+            3
+          ],
+          "any_fallback": 18
+        },
+        "Hon": {
+          "success": 14,
+          "pct": 58.333,
+          "families": [
+            3,
+            3,
+            0,
+            2,
+            3,
+            3
+          ],
+          "any_fallback": 14
+        }
+      },
+      "paired": {
+        "H6-F6": {
+          "n": 24,
+          "left": 16,
+          "right": 14,
+          "gained": 6,
+          "lost": 4,
+          "pp": 8.333,
+          "by_family": [
+            0,
+            3,
+            1,
+            0,
+            -2,
+            0
+          ],
+          "flips_with_fallback": 9
+        },
+        "H6-U6": {
+          "n": 24,
+          "left": 16,
+          "right": 14,
+          "gained": 6,
+          "lost": 4,
+          "pp": 8.333,
+          "by_family": [
+            0,
+            0,
+            3,
+            0,
+            -1,
+            0
+          ],
+          "flips_with_fallback": 8
+        },
+        "H6-B": {
+          "n": 24,
+          "left": 16,
+          "right": 13,
+          "gained": 5,
+          "lost": 2,
+          "pp": 12.5,
+          "by_family": [
+            1,
+            0,
+            2,
+            1,
+            -1,
+            0
+          ],
+          "flips_with_fallback": 6
+        },
+        "F6-U6": {
+          "n": 24,
+          "left": 14,
+          "right": 14,
+          "gained": 3,
+          "lost": 3,
+          "pp": 0.0,
+          "by_family": [
+            0,
+            -3,
+            2,
+            0,
+            1,
+            0
+          ],
+          "flips_with_fallback": 3
+        },
+        "F6-B": {
+          "n": 24,
+          "left": 14,
+          "right": 13,
+          "gained": 4,
+          "lost": 3,
+          "pp": 4.167,
+          "by_family": [
+            1,
+            -3,
+            1,
+            1,
+            1,
+            0
+          ],
+          "flips_with_fallback": 6
+        },
+        "U6-B": {
+          "n": 24,
+          "left": 14,
+          "right": 13,
+          "gained": 3,
+          "lost": 2,
+          "pp": 4.167,
+          "by_family": [
+            1,
+            0,
+            -1,
+            1,
+            0,
+            0
+          ],
+          "flips_with_fallback": 5
+        },
+        "Hon-H6": {
+          "n": 24,
+          "left": 14,
+          "right": 16,
+          "gained": 3,
+          "lost": 5,
+          "pp": -8.333,
+          "by_family": [
+            -1,
+            0,
+            -3,
+            0,
+            2,
+            0
+          ],
+          "flips_with_fallback": 7
+        },
+        "Fon-F6": {
+          "n": 24,
+          "left": 15,
+          "right": 14,
+          "gained": 4,
+          "lost": 3,
+          "pp": 4.167,
+          "by_family": [
+            0,
+            4,
+            -2,
+            -1,
+            0,
+            0
+          ],
+          "flips_with_fallback": 6
+        },
+        "Hon-Fon": {
+          "n": 24,
+          "left": 14,
+          "right": 15,
+          "gained": 1,
+          "lost": 2,
+          "pp": -4.167,
+          "by_family": [
+            -1,
+            -1,
+            0,
+            1,
+            0,
+            0
+          ],
+          "flips_with_fallback": 3
+        }
+      },
+      "retention": {
+        "U": {
+          "early_old": {
+            "n": 8,
+            "left": 5,
+            "right": 6,
+            "gained": 1,
+            "lost": 2,
+            "pp": -12.5
+          },
+          "kept_old": {
+            "n": 8,
+            "left": 7,
+            "right": 5,
+            "gained": 2,
+            "lost": 0,
+            "pp": 25.0
+          },
+          "end_old": {
+            "n": 8,
+            "left": 7,
+            "right": 6,
+            "gained": 2,
+            "lost": 1,
+            "pp": 12.5
+          },
+          "new_before": {
+            "n": 16,
+            "left": 9,
+            "right": 7,
+            "gained": 2,
+            "lost": 0,
+            "pp": 12.5
+          },
+          "new_learning": {
+            "n": 16,
+            "left": 7,
+            "right": 9,
+            "gained": 1,
+            "lost": 3,
+            "pp": -12.5
+          },
+          "end_new": {
+            "n": 16,
+            "left": 7,
+            "right": 7,
+            "gained": 1,
+            "lost": 1,
+            "pp": 0.0
+          },
+          "acquired": 1,
+          "acquired_lost": 0
+        },
+        "F": {
+          "early_old": {
+            "n": 8,
+            "left": 7,
+            "right": 6,
+            "gained": 2,
+            "lost": 1,
+            "pp": 12.5
+          },
+          "kept_old": {
+            "n": 8,
+            "left": 4,
+            "right": 7,
+            "gained": 0,
+            "lost": 3,
+            "pp": -37.5
+          },
+          "end_old": {
+            "n": 8,
+            "left": 4,
+            "right": 6,
+            "gained": 1,
+            "lost": 3,
+            "pp": -25.0
+          },
+          "new_before": {
+            "n": 16,
+            "left": 9,
+            "right": 7,
+            "gained": 4,
+            "lost": 2,
+            "pp": 12.5
+          },
+          "new_learning": {
+            "n": 16,
+            "left": 10,
+            "right": 9,
+            "gained": 2,
+            "lost": 1,
+            "pp": 6.25
+          },
+          "end_new": {
+            "n": 16,
+            "left": 10,
+            "right": 7,
+            "gained": 3,
+            "lost": 0,
+            "pp": 18.75
+          },
+          "acquired": 2,
+          "acquired_lost": 1
+        },
+        "H": {
+          "early_old": {
+            "n": 8,
+            "left": 7,
+            "right": 6,
+            "gained": 1,
+            "lost": 0,
+            "pp": 12.5
+          },
+          "kept_old": {
+            "n": 8,
+            "left": 7,
+            "right": 7,
+            "gained": 0,
+            "lost": 0,
+            "pp": 0.0
+          },
+          "end_old": {
+            "n": 8,
+            "left": 7,
+            "right": 6,
+            "gained": 1,
+            "lost": 0,
+            "pp": 12.5
+          },
+          "new_before": {
+            "n": 16,
+            "left": 8,
+            "right": 7,
+            "gained": 2,
+            "lost": 1,
+            "pp": 6.25
+          },
+          "new_learning": {
+            "n": 16,
+            "left": 9,
+            "right": 8,
+            "gained": 3,
+            "lost": 2,
+            "pp": 6.25
+          },
+          "end_new": {
+            "n": 16,
+            "left": 9,
+            "right": 7,
+            "gained": 4,
+            "lost": 2,
+            "pp": 12.5
+          },
+          "acquired": 1,
+          "acquired_lost": 0
+        }
+      }
+    }
+  },
+  "overall": {
+    "H6-F6": {
+      "mean_pp": 10.417,
+      "same_gain": 2,
+      "same_loss": 0,
+      "opposite": 3,
+      "net_family_per_run": [
+        0.0,
+        1.5,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "family_interval_pp": [
+        0.0,
+        22.92
+      ]
+    },
+    "H6-U6": {
+      "mean_pp": 8.333,
+      "same_gain": 1,
+      "same_loss": 0,
+      "opposite": 2,
+      "net_family_per_run": [
+        -0.5,
+        0.0,
+        1.5,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "family_interval_pp": [
+        -4.17,
+        22.92
+      ]
+    },
+    "H6-B": {
+      "mean_pp": 12.5,
+      "same_gain": 1,
+      "same_loss": 0,
+      "opposite": 0,
+      "net_family_per_run": [
+        0.0,
+        0.0,
+        1.0,
+        1.5,
+        0.5,
+        0.0
+      ],
+      "family_interval_pp": [
+        2.08,
+        25.0
+      ]
+    },
+    "F6-U6": {
+      "mean_pp": -2.083,
+      "same_gain": 1,
+      "same_loss": 1,
+      "opposite": 2,
+      "net_family_per_run": [
+        -0.5,
+        -1.5,
+        1.5,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "family_interval_pp": [
+        -18.75,
+        16.67
+      ]
+    },
+    "F6-B": {
+      "mean_pp": 2.083,
+      "same_gain": 1,
+      "same_loss": 0,
+      "opposite": 0,
+      "net_family_per_run": [
+        0.0,
+        -1.5,
+        1.0,
+        0.5,
+        0.5,
+        0.0
+      ],
+      "family_interval_pp": [
+        -14.58,
+        14.58
+      ]
+    },
+    "U6-B": {
+      "mean_pp": 4.167,
+      "same_gain": 0,
+      "same_loss": 1,
+      "opposite": 0,
+      "net_family_per_run": [
+        0.5,
+        0.0,
+        -0.5,
+        0.5,
+        0.5,
+        0.0
+      ],
+      "family_interval_pp": [
+        -4.17,
+        10.42
+      ]
+    },
+    "Hon-H6": {
+      "mean_pp": -10.417,
+      "same_gain": 0,
+      "same_loss": 0,
+      "opposite": 2,
+      "net_family_per_run": [
+        0.0,
+        0.5,
+        -2.0,
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "family_interval_pp": [
+        -29.17,
+        4.17
+      ]
+    },
+    "Fon-F6": {
+      "mean_pp": 2.083,
+      "same_gain": 0,
+      "same_loss": 0,
+      "opposite": 1,
+      "net_family_per_run": [
+        0.5,
+        1.5,
+        -1.5,
+        -0.5,
+        0.5,
+        0.0
+      ],
+      "family_interval_pp": [
+        -16.67,
+        20.83
+      ]
+    },
+    "Hon-Fon": {
+      "mean_pp": -2.083,
+      "same_gain": 0,
+      "same_loss": 0,
+      "opposite": 1,
+      "net_family_per_run": [
+        -0.5,
+        0.5,
+        -0.5,
+        0.5,
+        -0.5,
+        0.0
+      ],
+      "family_interval_pp": [
+        -10.42,
+        6.25
+      ]
+    }
+  },
+  "positive_both": true
+}
