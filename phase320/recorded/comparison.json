@@ -1,0 +1,539 @@
+{
+  "initial": {
+    "n": 45,
+    "cut": 3,
+    "n_scenes": 2,
+    "vote_diff": 2,
+    "table": {
+      "U": {
+        "discounted": 0.16595238,
+        "any_pct": 42.85714,
+        "switched": 0,
+        "plus": 0,
+        "minus": 0,
+        "positive": 0.0,
+        "negative": 0.0,
+        "tie": 45
+      },
+      "K": {
+        "discounted": 0.07416283,
+        "any_pct": 22.35023,
+        "switched": 45,
+        "plus": 5,
+        "minus": 12,
+        "positive": 0.0355914,
+        "negative": -0.12738095,
+        "tie": 28
+      },
+      "J": {
+        "discounted": 0.1552381,
+        "any_pct": 39.28571,
+        "switched": 10,
+        "plus": 0,
+        "minus": 1,
+        "positive": 0.0,
+        "negative": -0.01071429,
+        "tie": 44
+      },
+      "F": {
+        "discounted": 0.16595238,
+        "any_pct": 42.85714,
+        "switched": 0,
+        "plus": 0,
+        "minus": 0,
+        "positive": 0.0,
+        "negative": 0.0,
+        "tie": 45
+      },
+      "L": {
+        "discounted": 0.16595238,
+        "any_pct": 42.85714,
+        "switched": 0,
+        "plus": 0,
+        "minus": 0,
+        "positive": 0.0,
+        "negative": 0.0,
+        "tie": 45
+      },
+      "R": {
+        "discounted": 0.16595238,
+        "any_pct": 42.85714,
+        "switched": 0,
+        "plus": 0,
+        "minus": 0,
+        "positive": 0.0,
+        "negative": 0.0,
+        "tie": 45
+      },
+      "random": {
+        "discounted": 0.16595238,
+        "any_pct": 42.85714,
+        "switched": 0
+      },
+      "O": {
+        "discounted": 0.20154378,
+        "any_pct": 50.92166,
+        "switched": 5,
+        "plus": 5,
+        "minus": 0,
+        "positive": 0.0355914,
+        "negative": 0.0,
+        "tie": 40
+      }
+    },
+    "effects": {
+      "R-U": {
+        "mean": 0.0,
+        "family": [
+          0.0
+        ],
+        "per_scene": [
+          0.0,
+          0.0
+        ],
+        "plus": 0,
+        "minus": 0,
+        "min_omit": 0.0,
+        "max_omit": 0.0
+      },
+      "R-K": {
+        "mean": 0.09178955,
+        "family": [
+          0.09178955
+        ],
+        "per_scene": [
+          -0.0711828,
+          0.2547619
+        ],
+        "plus": 1,
+        "minus": 1,
+        "min_omit": -0.0711828,
+        "max_omit": 0.2547619
+      },
+      "R-J": {
+        "mean": 0.01071429,
+        "family": [
+          0.01071429
+        ],
+        "per_scene": [
+          0.0,
+          0.02142857
+        ],
+        "plus": 1,
+        "minus": 0,
+        "min_omit": 0.0,
+        "max_omit": 0.02142857
+      },
+      "R-random": {
+        "mean": 0.0,
+        "family": [
+          0.0
+        ],
+        "per_scene": [
+          0.0,
+          0.0
+        ],
+        "plus": 0,
+        "minus": 0,
+        "min_omit": 0.0,
+        "max_omit": 0.0
+      },
+      "R-L": {
+        "mean": 0.0,
+        "family": [
+          0.0
+        ],
+        "per_scene": [
+          0.0,
+          0.0
+        ],
+        "plus": 0,
+        "minus": 0,
+        "min_omit": 0.0,
+        "max_omit": 0.0
+      },
+      "K-U": {
+        "mean": -0.09178955,
+        "family": [
+          -0.09178955
+        ],
+        "per_scene": [
+          0.0711828,
+          -0.2547619
+        ],
+        "plus": 1,
+        "minus": 1,
+        "min_omit": -0.2547619,
+        "max_omit": 0.0711828
+      },
+      "J-U": {
+        "mean": -0.01071429,
+        "family": [
+          -0.01071429
+        ],
+        "per_scene": [
+          0.0,
+          -0.02142857
+        ],
+        "plus": 0,
+        "minus": 1,
+        "min_omit": -0.02142857,
+        "max_omit": 0.0
+      },
+      "L-U": {
+        "mean": 0.0,
+        "family": [
+          0.0
+        ],
+        "per_scene": [
+          0.0,
+          0.0
+        ],
+        "plus": 0,
+        "minus": 0,
+        "min_omit": 0.0,
+        "max_omit": 0.0
+      },
+      "O-U": {
+        "mean": 0.0355914,
+        "family": [
+          0.0355914
+        ],
+        "per_scene": [
+          0.0711828,
+          0.0
+        ],
+        "plus": 1,
+        "minus": 0,
+        "min_omit": 0.0,
+        "max_omit": 0.0711828
+      }
+    },
+    "vs_frozen": null,
+    "changes": {
+      "J": 10,
+      "L": 0,
+      "F": 0
+    },
+    "veto": 0
+  },
+  "main": {
+    "n": 229,
+    "cut": 25,
+    "n_scenes": 8,
+    "vote_diff": 41,
+    "table": {
+      "U": {
+        "discounted": 0.05201824,
+        "any_pct": 16.10665,
+        "switched": 0,
+        "plus": 0,
+        "minus": 0,
+        "positive": 0.0,
+        "negative": 0.0,
+        "tie": 229
+      },
+      "K": {
+        "discounted": 0.07130264,
+        "any_pct": 24.07754,
+        "switched": 229,
+        "plus": 43,
+        "minus": 18,
+        "positive": 0.04918661,
+        "negative": -0.02990221,
+        "tie": 168
+      },
+      "J": {
+        "discounted": 0.06531863,
+        "any_pct": 21.27903,
+        "switched": 41,
+        "plus": 15,
+        "minus": 3,
+        "positive": 0.01674343,
+        "negative": -0.00344304,
+        "tie": 211
+      },
+      "F": {
+        "discounted": 0.05201824,
+        "any_pct": 16.10665,
+        "switched": 0,
+        "plus": 0,
+        "minus": 0,
+        "positive": 0.0,
+        "negative": 0.0,
+        "tie": 229
+      },
+      "L": {
+        "discounted": 0.04788724,
+        "any_pct": 14.7025,
+        "switched": 42,
+        "plus": 4,
+        "minus": 6,
+        "positive": 0.01250683,
+        "negative": -0.01663782,
+        "tie": 219
+      },
+      "R": {
+        "discounted": 0.05201824,
+        "any_pct": 16.10665,
+        "switched": 6,
+        "plus": 0,
+        "minus": 0,
+        "positive": 0.0,
+        "negative": 0.0,
+        "tie": 229
+      },
+      "random": {
+        "discounted": 0.05211798,
+        "any_pct": 16.14746,
+        "switched": 6
+      },
+      "O": {
+        "discounted": 0.10120484,
+        "any_pct": 32.56447,
+        "switched": 43,
+        "plus": 43,
+        "minus": 0,
+        "positive": 0.04918661,
+        "negative": 0.0,
+        "tie": 186
+      }
+    },
+    "effects": {
+      "R-U": {
+        "mean": 0.0,
+        "family": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "per_scene": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "plus": 0,
+        "minus": 0,
+        "min_omit": 0.0,
+        "max_omit": 0.0
+      },
+      "R-K": {
+        "mean": -0.0192844,
+        "family": [
+          0.01406629,
+          -0.07647491,
+          0.00225,
+          -0.01697899
+        ],
+        "per_scene": [
+          0.00793651,
+          0.02019608,
+          -0.00070175,
+          -0.15224806,
+          0.0,
+          0.0045,
+          -0.00602941,
+          -0.02792857
+        ],
+        "plus": 3,
+        "minus": 4,
+        "min_omit": -0.02492447,
+        "max_omit": -0.00028959
+      },
+      "R-J": {
+        "mean": -0.01330039,
+        "family": [
+          0.00494865,
+          -0.0353876,
+          0.0,
+          -0.02276261
+        ],
+        "per_scene": [
+          0.00793651,
+          0.00196078,
+          0.0,
+          -0.07077519,
+          0.0,
+          0.0,
+          -0.03838235,
+          -0.00714286
+        ],
+        "plus": 2,
+        "minus": 3,
+        "min_omit": -0.01633423,
+        "max_omit": -0.0050897
+      },
+      "R-random": {
+        "mean": -9.974e-05,
+        "family": [
+          0.0,
+          0.0,
+          0.0,
+          -0.00039898
+        ],
+        "per_scene": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.00079796
+        ],
+        "plus": 0,
+        "minus": 1,
+        "min_omit": -0.00011399,
+        "max_omit": 0.0
+      },
+      "R-L": {
+        "mean": 0.004131,
+        "family": [
+          0.0,
+          0.00313953,
+          0.00225,
+          0.01113445
+        ],
+        "per_scene": [
+          0.0,
+          0.0,
+          0.0,
+          0.00627907,
+          0.0,
+          0.0045,
+          0.02941176,
+          -0.00714286
+        ],
+        "plus": 3,
+        "minus": 1,
+        "min_omit": 0.00051946,
+        "max_omit": 0.00574155
+      },
+      "K-U": {
+        "mean": 0.0192844,
+        "family": [
+          -0.01406629,
+          0.07647491,
+          -0.00225,
+          0.01697899
+        ],
+        "per_scene": [
+          -0.00793651,
+          -0.02019608,
+          0.00070175,
+          0.15224806,
+          0.0,
+          -0.0045,
+          0.00602941,
+          0.02792857
+        ],
+        "plus": 4,
+        "minus": 3,
+        "min_omit": 0.00028959,
+        "max_omit": 0.02492447
+      },
+      "J-U": {
+        "mean": 0.01330039,
+        "family": [
+          -0.00494865,
+          0.0353876,
+          0.0,
+          0.02276261
+        ],
+        "per_scene": [
+          -0.00793651,
+          -0.00196078,
+          0.0,
+          0.07077519,
+          0.0,
+          0.0,
+          0.03838235,
+          0.00714286
+        ],
+        "plus": 3,
+        "minus": 2,
+        "min_omit": 0.0050897,
+        "max_omit": 0.01633423
+      },
+      "L-U": {
+        "mean": -0.004131,
+        "family": [
+          0.0,
+          -0.00313953,
+          -0.00225,
+          -0.01113445
+        ],
+        "per_scene": [
+          0.0,
+          0.0,
+          0.0,
+          -0.00627907,
+          0.0,
+          -0.0045,
+          -0.02941176,
+          0.00714286
+        ],
+        "plus": 1,
+        "minus": 3,
+        "min_omit": -0.00574155,
+        "max_omit": -0.00051946
+      },
+      "O-U": {
+        "mean": 0.04918661,
+        "family": [
+          0.01941176,
+          0.09110567,
+          0.0405,
+          0.04572899
+        ],
+        "per_scene": [
+          0.0,
+          0.03882353,
+          0.02368421,
+          0.15852713,
+          0.0,
+          0.081,
+          0.06352941,
+          0.02792857
+        ],
+        "plus": 6,
+        "minus": 0,
+        "min_omit": 0.03356653,
+        "max_omit": 0.05621326
+      }
+    },
+    "vs_frozen": {
+      "mean": 0.0,
+      "family": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "per_scene": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "plus": 0,
+      "minus": 0,
+      "min_omit": 0.0,
+      "max_omit": 0.0
+    },
+    "changes": {
+      "J": 47,
+      "L": 36,
+      "F": 6
+    },
+    "veto": 36
+  },
+  "advance": false
+}
