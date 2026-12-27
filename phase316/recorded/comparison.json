@@ -1,0 +1,1522 @@
+{
+  "additional": {
+    "n": 60,
+    "streams": {
+      "3128800": {
+        "counts": {
+          "B": {
+            "success": 26,
+            "pct": 43.333,
+            "families": [
+              7,
+              6,
+              3,
+              3,
+              4,
+              3
+            ],
+            "any_fallback": 43
+          },
+          "U2": {
+            "success": 32,
+            "pct": 53.333,
+            "families": [
+              9,
+              6,
+              4,
+              3,
+              7,
+              3
+            ],
+            "any_fallback": 47
+          },
+          "U6": {
+            "success": 27,
+            "pct": 45.0,
+            "families": [
+              7,
+              5,
+              5,
+              2,
+              5,
+              3
+            ],
+            "any_fallback": 44
+          },
+          "C2": {
+            "success": 27,
+            "pct": 45.0,
+            "families": [
+              8,
+              6,
+              4,
+              2,
+              5,
+              2
+            ],
+            "any_fallback": 43
+          },
+          "C6": {
+            "success": 28,
+            "pct": 46.667,
+            "families": [
+              10,
+              5,
+              3,
+              3,
+              6,
+              1
+            ],
+            "any_fallback": 42
+          }
+        },
+        "paired": {
+          "C-U": {
+            "n": 60,
+            "left": 28,
+            "right": 27,
+            "gained": 7,
+            "lost": 6,
+            "pp": 1.667,
+            "net_family": [
+              3,
+              0,
+              -2,
+              1,
+              1,
+              -2
+            ],
+            "exclude_family_pp": [
+              -4.0,
+              2.0,
+              6.0,
+              0.0,
+              0.0,
+              6.0
+            ],
+            "no_heat": {
+              "n": 50,
+              "left": 25,
+              "right": 22,
+              "gained": 7,
+              "lost": 4,
+              "pp": 6.0
+            },
+            "neither": {
+              "n": 10,
+              "left": 6,
+              "right": 6,
+              "gained": 0,
+              "lost": 0,
+              "pp": 0.0
+            },
+            "family_interval_pp": [
+              -11.67,
+              15.0
+            ]
+          },
+          "C-B": {
+            "n": 60,
+            "left": 28,
+            "right": 26,
+            "gained": 9,
+            "lost": 7,
+            "pp": 3.333,
+            "net_family": [
+              3,
+              -1,
+              0,
+              0,
+              2,
+              -2
+            ],
+            "exclude_family_pp": [
+              -2.0,
+              6.0,
+              4.0,
+              4.0,
+              0.0,
+              8.0
+            ],
+            "no_heat": {
+              "n": 50,
+              "left": 25,
+              "right": 23,
+              "gained": 7,
+              "lost": 5,
+              "pp": 4.0
+            },
+            "neither": {
+              "n": 10,
+              "left": 5,
+              "right": 5,
+              "gained": 0,
+              "lost": 0,
+              "pp": 0.0
+            },
+            "family_interval_pp": [
+              -10.0,
+              16.67
+            ]
+          },
+          "U-B": {
+            "n": 60,
+            "left": 27,
+            "right": 26,
+            "gained": 8,
+            "lost": 7,
+            "pp": 1.667,
+            "net_family": [
+              0,
+              -1,
+              2,
+              -1,
+              1,
+              0
+            ],
+            "exclude_family_pp": [
+              2.0,
+              4.0,
+              -2.0,
+              4.0,
+              0.0,
+              2.0
+            ],
+            "no_heat": {
+              "n": 50,
+              "left": 22,
+              "right": 23,
+              "gained": 5,
+              "lost": 6,
+              "pp": -2.0
+            },
+            "neither": {
+              "n": 10,
+              "left": 5,
+              "right": 5,
+              "gained": 0,
+              "lost": 0,
+              "pp": 0.0
+            },
+            "family_interval_pp": [
+              -6.67,
+              10.0
+            ]
+          }
+        },
+        "retention": {
+          "C": {
+            "early_old": {
+              "n": 20,
+              "left": 14,
+              "right": 13,
+              "gained": 3,
+              "lost": 2,
+              "pp": 5.0
+            },
+            "kept_old": {
+              "n": 20,
+              "left": 15,
+              "right": 14,
+              "gained": 3,
+              "lost": 2,
+              "pp": 5.0
+            },
+            "end_old": {
+              "n": 20,
+              "left": 15,
+              "right": 13,
+              "gained": 4,
+              "lost": 2,
+              "pp": 10.0
+            },
+            "new_before": {
+              "n": 40,
+              "left": 13,
+              "right": 13,
+              "gained": 6,
+              "lost": 6,
+              "pp": 0.0
+            },
+            "new_learning": {
+              "n": 40,
+              "left": 13,
+              "right": 13,
+              "gained": 4,
+              "lost": 4,
+              "pp": 0.0
+            },
+            "end_new": {
+              "n": 40,
+              "left": 13,
+              "right": 13,
+              "gained": 5,
+              "lost": 5,
+              "pp": 0.0
+            },
+            "acquired": 3,
+            "acquired_lost": 1
+          },
+          "U": {
+            "early_old": {
+              "n": 20,
+              "left": 15,
+              "right": 13,
+              "gained": 3,
+              "lost": 1,
+              "pp": 10.0
+            },
+            "kept_old": {
+              "n": 20,
+              "left": 12,
+              "right": 15,
+              "gained": 1,
+              "lost": 4,
+              "pp": -15.0
+            },
+            "end_old": {
+              "n": 20,
+              "left": 12,
+              "right": 13,
+              "gained": 2,
+              "lost": 3,
+              "pp": -5.0
+            },
+            "new_before": {
+              "n": 40,
+              "left": 17,
+              "right": 13,
+              "gained": 7,
+              "lost": 3,
+              "pp": 10.0
+            },
+            "new_learning": {
+              "n": 40,
+              "left": 15,
+              "right": 17,
+              "gained": 5,
+              "lost": 7,
+              "pp": -5.0
+            },
+            "end_new": {
+              "n": 40,
+              "left": 15,
+              "right": 13,
+              "gained": 6,
+              "lost": 4,
+              "pp": 5.0
+            },
+            "acquired": 3,
+            "acquired_lost": 2
+          }
+        }
+      },
+      "3129800": {
+        "counts": {
+          "B": {
+            "success": 33,
+            "pct": 55.0,
+            "families": [
+              8,
+              8,
+              6,
+              2,
+              6,
+              3
+            ],
+            "any_fallback": 44
+          },
+          "U2": {
+            "success": 33,
+            "pct": 55.0,
+            "families": [
+              8,
+              8,
+              7,
+              1,
+              5,
+              4
+            ],
+            "any_fallback": 49
+          },
+          "U6": {
+            "success": 33,
+            "pct": 55.0,
+            "families": [
+              8,
+              8,
+              5,
+              2,
+              6,
+              4
+            ],
+            "any_fallback": 45
+          },
+          "C2": {
+            "success": 36,
+            "pct": 60.0,
+            "families": [
+              9,
+              6,
+              5,
+              4,
+              8,
+              4
+            ],
+            "any_fallback": 43
+          },
+          "C6": {
+            "success": 30,
+            "pct": 50.0,
+            "families": [
+              8,
+              6,
+              3,
+              4,
+              5,
+              4
+            ],
+            "any_fallback": 40
+          }
+        },
+        "paired": {
+          "C-U": {
+            "n": 60,
+            "left": 30,
+            "right": 33,
+            "gained": 3,
+            "lost": 6,
+            "pp": -5.0,
+            "net_family": [
+              0,
+              -2,
+              -2,
+              2,
+              -1,
+              0
+            ],
+            "exclude_family_pp": [
+              -6.0,
+              -2.0,
+              -2.0,
+              -10.0,
+              -4.0,
+              -6.0
+            ],
+            "no_heat": {
+              "n": 50,
+              "left": 27,
+              "right": 28,
+              "gained": 2,
+              "lost": 3,
+              "pp": -2.0
+            },
+            "neither": {
+              "n": 13,
+              "left": 8,
+              "right": 8,
+              "gained": 0,
+              "lost": 0,
+              "pp": 0.0
+            },
+            "family_interval_pp": [
+              -15.0,
+              6.67
+            ]
+          },
+          "C-B": {
+            "n": 60,
+            "left": 30,
+            "right": 33,
+            "gained": 7,
+            "lost": 10,
+            "pp": -5.0,
+            "net_family": [
+              0,
+              -2,
+              -3,
+              2,
+              -1,
+              1
+            ],
+            "exclude_family_pp": [
+              -6.0,
+              -2.0,
+              0.0,
+              -10.0,
+              -4.0,
+              -8.0
+            ],
+            "no_heat": {
+              "n": 50,
+              "left": 27,
+              "right": 27,
+              "gained": 7,
+              "lost": 7,
+              "pp": 0.0
+            },
+            "neither": {
+              "n": 11,
+              "left": 7,
+              "right": 6,
+              "gained": 1,
+              "lost": 0,
+              "pp": 9.091
+            },
+            "family_interval_pp": [
+              -18.33,
+              8.33
+            ]
+          },
+          "U-B": {
+            "n": 60,
+            "left": 33,
+            "right": 33,
+            "gained": 7,
+            "lost": 7,
+            "pp": 0.0,
+            "net_family": [
+              0,
+              0,
+              -1,
+              0,
+              0,
+              1
+            ],
+            "exclude_family_pp": [
+              0.0,
+              0.0,
+              2.0,
+              0.0,
+              0.0,
+              -2.0
+            ],
+            "no_heat": {
+              "n": 50,
+              "left": 28,
+              "right": 27,
+              "gained": 5,
+              "lost": 4,
+              "pp": 2.0
+            },
+            "neither": {
+              "n": 9,
+              "left": 6,
+              "right": 5,
+              "gained": 1,
+              "lost": 0,
+              "pp": 11.111
+            },
+            "family_interval_pp": [
+              -5.0,
+              5.0
+            ]
+          }
+        },
+        "retention": {
+          "C": {
+            "early_old": {
+              "n": 20,
+              "left": 15,
+              "right": 16,
+              "gained": 1,
+              "lost": 2,
+              "pp": -5.0
+            },
+            "kept_old": {
+              "n": 20,
+              "left": 14,
+              "right": 15,
+              "gained": 2,
+              "lost": 3,
+              "pp": -5.0
+            },
+            "end_old": {
+              "n": 20,
+              "left": 14,
+              "right": 16,
+              "gained": 1,
+              "lost": 3,
+              "pp": -10.0
+            },
+            "new_before": {
+              "n": 40,
+              "left": 21,
+              "right": 17,
+              "gained": 9,
+              "lost": 5,
+              "pp": 10.0
+            },
+            "new_learning": {
+              "n": 40,
+              "left": 16,
+              "right": 21,
+              "gained": 3,
+              "lost": 8,
+              "pp": -12.5
+            },
+            "end_new": {
+              "n": 40,
+              "left": 16,
+              "right": 17,
+              "gained": 6,
+              "lost": 7,
+              "pp": -2.5
+            },
+            "acquired": 1,
+            "acquired_lost": 1
+          },
+          "U": {
+            "early_old": {
+              "n": 20,
+              "left": 16,
+              "right": 16,
+              "gained": 2,
+              "lost": 2,
+              "pp": 0.0
+            },
+            "kept_old": {
+              "n": 20,
+              "left": 16,
+              "right": 16,
+              "gained": 2,
+              "lost": 2,
+              "pp": 0.0
+            },
+            "end_old": {
+              "n": 20,
+              "left": 16,
+              "right": 16,
+              "gained": 1,
+              "lost": 1,
+              "pp": 0.0
+            },
+            "new_before": {
+              "n": 40,
+              "left": 17,
+              "right": 17,
+              "gained": 4,
+              "lost": 4,
+              "pp": 0.0
+            },
+            "new_learning": {
+              "n": 40,
+              "left": 17,
+              "right": 17,
+              "gained": 4,
+              "lost": 4,
+              "pp": 0.0
+            },
+            "end_new": {
+              "n": 40,
+              "left": 17,
+              "right": 17,
+              "gained": 6,
+              "lost": 6,
+              "pp": 0.0
+            },
+            "acquired": 2,
+            "acquired_lost": 1
+          }
+        }
+      }
+    },
+    "overall": {
+      "C-U": {
+        "mean_pp": -1.667,
+        "same_gain": 0,
+        "same_loss": 2,
+        "opposite": 0,
+        "net_family_per_run": [
+          1.5,
+          -1.0,
+          -2.0,
+          1.5,
+          0.0,
+          -1.0
+        ],
+        "family_interval_pp": [
+          -11.67,
+          8.33
+        ],
+        "exclude_family_pp": [
+          -5.0,
+          0.0,
+          2.0,
+          -5.0,
+          -2.0,
+          0.0
+        ],
+        "no_heat_mean_pp": 2.0
+      },
+      "C-B": {
+        "mean_pp": -0.833,
+        "same_gain": 1,
+        "same_loss": 2,
+        "opposite": 4,
+        "net_family_per_run": [
+          1.5,
+          -1.5,
+          -1.5,
+          1.0,
+          0.5,
+          -0.5
+        ],
+        "family_interval_pp": [
+          -10.0,
+          8.33
+        ],
+        "exclude_family_pp": [
+          -4.0,
+          2.0,
+          2.0,
+          -3.0,
+          -2.0,
+          0.0
+        ],
+        "no_heat_mean_pp": 2.0
+      },
+      "U-B": {
+        "mean_pp": 0.833,
+        "same_gain": 4,
+        "same_loss": 1,
+        "opposite": 0,
+        "net_family_per_run": [
+          0.0,
+          -0.5,
+          0.5,
+          -0.5,
+          0.5,
+          0.5
+        ],
+        "family_interval_pp": [
+          -2.5,
+          4.17
+        ],
+        "exclude_family_pp": [
+          1.0,
+          2.0,
+          0.0,
+          2.0,
+          0.0,
+          0.0
+        ],
+        "no_heat_mean_pp": 0.0
+      }
+    },
+    "between_streams": {
+      "B": {
+        "n": 60,
+        "left": 33,
+        "right": 26,
+        "gained": 11,
+        "lost": 4,
+        "pp": 11.667,
+        "changed": 15,
+        "changed_with_fallback": 15
+      },
+      "U2": {
+        "n": 60,
+        "left": 33,
+        "right": 32,
+        "gained": 7,
+        "lost": 6,
+        "pp": 1.667,
+        "changed": 13,
+        "changed_with_fallback": 13
+      },
+      "U6": {
+        "n": 60,
+        "left": 33,
+        "right": 27,
+        "gained": 9,
+        "lost": 3,
+        "pp": 10.0,
+        "changed": 12,
+        "changed_with_fallback": 12
+      },
+      "C2": {
+        "n": 60,
+        "left": 36,
+        "right": 27,
+        "gained": 12,
+        "lost": 3,
+        "pp": 15.0,
+        "changed": 15,
+        "changed_with_fallback": 15
+      },
+      "C6": {
+        "n": 60,
+        "left": 30,
+        "right": 28,
+        "gained": 9,
+        "lost": 7,
+        "pp": 3.333,
+        "changed": 16,
+        "changed_with_fallback": 16
+      }
+    },
+    "positive_both": false,
+    "positive_without_heat": true
+  },
+  "all": {
+    "n": 84,
+    "streams": {
+      "3128800": {
+        "counts": {
+          "B": {
+            "success": 39,
+            "pct": 46.429,
+            "families": [
+              11,
+              9,
+              4,
+              4,
+              5,
+              6
+            ],
+            "any_fallback": 56
+          },
+          "U2": {
+            "success": 46,
+            "pct": 54.762,
+            "families": [
+              12,
+              10,
+              4,
+              5,
+              10,
+              5
+            ],
+            "any_fallback": 60
+          },
+          "U6": {
+            "success": 41,
+            "pct": 48.81,
+            "families": [
+              11,
+              8,
+              6,
+              3,
+              7,
+              6
+            ],
+            "any_fallback": 54
+          },
+          "C2": {
+            "success": 42,
+            "pct": 50.0,
+            "families": [
+              11,
+              10,
+              6,
+              3,
+              7,
+              5
+            ],
+            "any_fallback": 57
+          },
+          "C6": {
+            "success": 42,
+            "pct": 50.0,
+            "families": [
+              13,
+              8,
+              6,
+              4,
+              7,
+              4
+            ],
+            "any_fallback": 56
+          }
+        },
+        "paired": {
+          "C-U": {
+            "n": 84,
+            "left": 42,
+            "right": 41,
+            "gained": 10,
+            "lost": 9,
+            "pp": 1.19,
+            "net_family": [
+              2,
+              0,
+              0,
+              1,
+              0,
+              -2
+            ],
+            "exclude_family_pp": [
+              -1.429,
+              1.429,
+              1.429,
+              0.0,
+              1.429,
+              4.286
+            ],
+            "no_heat": {
+              "n": 70,
+              "left": 36,
+              "right": 35,
+              "gained": 8,
+              "lost": 7,
+              "pp": 1.429
+            },
+            "neither": {
+              "n": 19,
+              "left": 11,
+              "right": 11,
+              "gained": 0,
+              "lost": 0,
+              "pp": 0.0
+            },
+            "family_interval_pp": [
+              -5.95,
+              8.33
+            ]
+          },
+          "C-B": {
+            "n": 84,
+            "left": 42,
+            "right": 39,
+            "gained": 12,
+            "lost": 9,
+            "pp": 3.571,
+            "net_family": [
+              2,
+              -1,
+              2,
+              0,
+              2,
+              -2
+            ],
+            "exclude_family_pp": [
+              1.429,
+              5.714,
+              1.429,
+              4.286,
+              1.429,
+              7.143
+            ],
+            "no_heat": {
+              "n": 70,
+              "left": 36,
+              "right": 35,
+              "gained": 8,
+              "lost": 7,
+              "pp": 1.429
+            },
+            "neither": {
+              "n": 17,
+              "left": 8,
+              "right": 8,
+              "gained": 0,
+              "lost": 0,
+              "pp": 0.0
+            },
+            "family_interval_pp": [
+              -5.95,
+              11.9
+            ]
+          },
+          "U-B": {
+            "n": 84,
+            "left": 41,
+            "right": 39,
+            "gained": 10,
+            "lost": 8,
+            "pp": 2.381,
+            "net_family": [
+              0,
+              -1,
+              2,
+              -1,
+              2,
+              0
+            ],
+            "exclude_family_pp": [
+              2.857,
+              4.286,
+              0.0,
+              4.286,
+              0.0,
+              2.857
+            ],
+            "no_heat": {
+              "n": 70,
+              "left": 35,
+              "right": 35,
+              "gained": 7,
+              "lost": 7,
+              "pp": 0.0
+            },
+            "neither": {
+              "n": 20,
+              "left": 9,
+              "right": 9,
+              "gained": 0,
+              "lost": 0,
+              "pp": 0.0
+            },
+            "family_interval_pp": [
+              -4.76,
+              9.52
+            ]
+          }
+        },
+        "retention": {
+          "C": {
+            "early_old": {
+              "n": 28,
+              "left": 21,
+              "right": 20,
+              "gained": 4,
+              "lost": 3,
+              "pp": 3.571
+            },
+            "kept_old": {
+              "n": 28,
+              "left": 21,
+              "right": 21,
+              "gained": 3,
+              "lost": 3,
+              "pp": 0.0
+            },
+            "end_old": {
+              "n": 28,
+              "left": 21,
+              "right": 20,
+              "gained": 5,
+              "lost": 4,
+              "pp": 3.571
+            },
+            "new_before": {
+              "n": 56,
+              "left": 21,
+              "right": 19,
+              "gained": 9,
+              "lost": 7,
+              "pp": 3.571
+            },
+            "new_learning": {
+              "n": 56,
+              "left": 21,
+              "right": 21,
+              "gained": 6,
+              "lost": 6,
+              "pp": 0.0
+            },
+            "end_new": {
+              "n": 56,
+              "left": 21,
+              "right": 19,
+              "gained": 7,
+              "lost": 5,
+              "pp": 3.571
+            },
+            "acquired": 4,
+            "acquired_lost": 1
+          },
+          "U": {
+            "early_old": {
+              "n": 28,
+              "left": 22,
+              "right": 20,
+              "gained": 4,
+              "lost": 2,
+              "pp": 7.143
+            },
+            "kept_old": {
+              "n": 28,
+              "left": 19,
+              "right": 22,
+              "gained": 2,
+              "lost": 5,
+              "pp": -10.714
+            },
+            "end_old": {
+              "n": 28,
+              "left": 19,
+              "right": 20,
+              "gained": 3,
+              "lost": 4,
+              "pp": -3.571
+            },
+            "new_before": {
+              "n": 56,
+              "left": 24,
+              "right": 19,
+              "gained": 10,
+              "lost": 5,
+              "pp": 8.929
+            },
+            "new_learning": {
+              "n": 56,
+              "left": 22,
+              "right": 24,
+              "gained": 7,
+              "lost": 9,
+              "pp": -3.571
+            },
+            "end_new": {
+              "n": 56,
+              "left": 22,
+              "right": 19,
+              "gained": 7,
+              "lost": 4,
+              "pp": 5.357
+            },
+            "acquired": 4,
+            "acquired_lost": 2
+          }
+        }
+      },
+      "3129800": {
+        "counts": {
+          "B": {
+            "success": 46,
+            "pct": 54.762,
+            "families": [
+              11,
+              11,
+              7,
+              3,
+              8,
+              6
+            ],
+            "any_fallback": 62
+          },
+          "U2": {
+            "success": 47,
+            "pct": 55.952,
+            "families": [
+              11,
+              10,
+              9,
+              2,
+              8,
+              7
+            ],
+            "any_fallback": 63
+          },
+          "U6": {
+            "success": 47,
+            "pct": 55.952,
+            "families": [
+              12,
+              11,
+              5,
+              4,
+              8,
+              7
+            ],
+            "any_fallback": 59
+          },
+          "C2": {
+            "success": 49,
+            "pct": 58.333,
+            "families": [
+              12,
+              9,
+              5,
+              5,
+              11,
+              7
+            ],
+            "any_fallback": 57
+          },
+          "C6": {
+            "success": 47,
+            "pct": 55.952,
+            "families": [
+              12,
+              9,
+              5,
+              6,
+              8,
+              7
+            ],
+            "any_fallback": 54
+          }
+        },
+        "paired": {
+          "C-U": {
+            "n": 84,
+            "left": 47,
+            "right": 47,
+            "gained": 8,
+            "lost": 8,
+            "pp": 0.0,
+            "net_family": [
+              0,
+              -2,
+              0,
+              2,
+              0,
+              0
+            ],
+            "exclude_family_pp": [
+              0.0,
+              2.857,
+              0.0,
+              -2.857,
+              0.0,
+              0.0
+            ],
+            "no_heat": {
+              "n": 70,
+              "left": 42,
+              "right": 42,
+              "gained": 5,
+              "lost": 5,
+              "pp": 0.0
+            },
+            "neither": {
+              "n": 18,
+              "left": 11,
+              "right": 10,
+              "gained": 1,
+              "lost": 0,
+              "pp": 5.556
+            },
+            "family_interval_pp": [
+              -7.14,
+              7.14
+            ]
+          },
+          "C-B": {
+            "n": 84,
+            "left": 47,
+            "right": 46,
+            "gained": 11,
+            "lost": 10,
+            "pp": 1.19,
+            "net_family": [
+              1,
+              -2,
+              -2,
+              3,
+              0,
+              1
+            ],
+            "exclude_family_pp": [
+              0.0,
+              4.286,
+              4.286,
+              -2.857,
+              1.429,
+              0.0
+            ],
+            "no_heat": {
+              "n": 70,
+              "left": 42,
+              "right": 39,
+              "gained": 10,
+              "lost": 7,
+              "pp": 4.286
+            },
+            "neither": {
+              "n": 15,
+              "left": 11,
+              "right": 10,
+              "gained": 1,
+              "lost": 0,
+              "pp": 6.667
+            },
+            "family_interval_pp": [
+              -8.33,
+              10.71
+            ]
+          },
+          "U-B": {
+            "n": 84,
+            "left": 47,
+            "right": 46,
+            "gained": 10,
+            "lost": 9,
+            "pp": 1.19,
+            "net_family": [
+              1,
+              0,
+              -2,
+              1,
+              0,
+              1
+            ],
+            "exclude_family_pp": [
+              0.0,
+              1.429,
+              4.286,
+              0.0,
+              1.429,
+              0.0
+            ],
+            "no_heat": {
+              "n": 70,
+              "left": 42,
+              "right": 39,
+              "gained": 8,
+              "lost": 5,
+              "pp": 4.286
+            },
+            "neither": {
+              "n": 13,
+              "left": 8,
+              "right": 7,
+              "gained": 1,
+              "lost": 0,
+              "pp": 7.692
+            },
+            "family_interval_pp": [
+              -5.95,
+              5.95
+            ]
+          }
+        },
+        "retention": {
+          "C": {
+            "early_old": {
+              "n": 28,
+              "left": 21,
+              "right": 22,
+              "gained": 3,
+              "lost": 4,
+              "pp": -3.571
+            },
+            "kept_old": {
+              "n": 28,
+              "left": 21,
+              "right": 21,
+              "gained": 4,
+              "lost": 4,
+              "pp": 0.0
+            },
+            "end_old": {
+              "n": 28,
+              "left": 21,
+              "right": 22,
+              "gained": 2,
+              "lost": 3,
+              "pp": -3.571
+            },
+            "new_before": {
+              "n": 56,
+              "left": 28,
+              "right": 24,
+              "gained": 10,
+              "lost": 6,
+              "pp": 7.143
+            },
+            "new_learning": {
+              "n": 56,
+              "left": 26,
+              "right": 28,
+              "gained": 6,
+              "lost": 8,
+              "pp": -3.571
+            },
+            "end_new": {
+              "n": 56,
+              "left": 26,
+              "right": 24,
+              "gained": 9,
+              "lost": 7,
+              "pp": 3.571
+            },
+            "acquired": 3,
+            "acquired_lost": 2
+          },
+          "U": {
+            "early_old": {
+              "n": 28,
+              "left": 21,
+              "right": 22,
+              "gained": 3,
+              "lost": 4,
+              "pp": -3.571
+            },
+            "kept_old": {
+              "n": 28,
+              "left": 23,
+              "right": 21,
+              "gained": 4,
+              "lost": 2,
+              "pp": 7.143
+            },
+            "end_old": {
+              "n": 28,
+              "left": 23,
+              "right": 22,
+              "gained": 3,
+              "lost": 2,
+              "pp": 3.571
+            },
+            "new_before": {
+              "n": 56,
+              "left": 26,
+              "right": 24,
+              "gained": 6,
+              "lost": 4,
+              "pp": 3.571
+            },
+            "new_learning": {
+              "n": 56,
+              "left": 24,
+              "right": 26,
+              "gained": 5,
+              "lost": 7,
+              "pp": -3.571
+            },
+            "end_new": {
+              "n": 56,
+              "left": 24,
+              "right": 24,
+              "gained": 7,
+              "lost": 7,
+              "pp": 0.0
+            },
+            "acquired": 3,
+            "acquired_lost": 1
+          }
+        }
+      }
+    },
+    "overall": {
+      "C-U": {
+        "mean_pp": 0.595,
+        "same_gain": 2,
+        "same_loss": 3,
+        "opposite": 1,
+        "net_family_per_run": [
+          1.0,
+          -1.0,
+          0.0,
+          1.5,
+          0.0,
+          -1.0
+        ],
+        "family_interval_pp": [
+          -4.76,
+          5.95
+        ],
+        "exclude_family_pp": [
+          -0.714,
+          2.143,
+          0.714,
+          -1.429,
+          0.714,
+          2.143
+        ],
+        "no_heat_mean_pp": 0.714
+      },
+      "C-B": {
+        "mean_pp": 2.381,
+        "same_gain": 2,
+        "same_loss": 2,
+        "opposite": 4,
+        "net_family_per_run": [
+          1.5,
+          -1.5,
+          0.0,
+          1.5,
+          1.0,
+          -0.5
+        ],
+        "family_interval_pp": [
+          -4.17,
+          8.33
+        ],
+        "exclude_family_pp": [
+          0.714,
+          5.0,
+          2.857,
+          0.714,
+          1.429,
+          3.571
+        ],
+        "no_heat_mean_pp": 2.857
+      },
+      "U-B": {
+        "mean_pp": 1.786,
+        "same_gain": 4,
+        "same_loss": 2,
+        "opposite": 0,
+        "net_family_per_run": [
+          0.5,
+          -0.5,
+          0.0,
+          0.0,
+          1.0,
+          0.5
+        ],
+        "family_interval_pp": [
+          -1.19,
+          4.76
+        ],
+        "exclude_family_pp": [
+          1.429,
+          2.857,
+          2.143,
+          2.143,
+          0.714,
+          1.429
+        ],
+        "no_heat_mean_pp": 2.143
+      }
+    },
+    "between_streams": {
+      "B": {
+        "n": 84,
+        "left": 46,
+        "right": 39,
+        "gained": 13,
+        "lost": 6,
+        "pp": 8.333,
+        "changed": 19,
+        "changed_with_fallback": 19
+      },
+      "U2": {
+        "n": 84,
+        "left": 47,
+        "right": 46,
+        "gained": 11,
+        "lost": 10,
+        "pp": 1.19,
+        "changed": 21,
+        "changed_with_fallback": 19
+      },
+      "U6": {
+        "n": 84,
+        "left": 47,
+        "right": 41,
+        "gained": 11,
+        "lost": 5,
+        "pp": 7.143,
+        "changed": 16,
+        "changed_with_fallback": 15
+      },
+      "C2": {
+        "n": 84,
+        "left": 49,
+        "right": 42,
+        "gained": 13,
+        "lost": 6,
+        "pp": 8.333,
+        "changed": 19,
+        "changed_with_fallback": 18
+      },
+      "C6": {
+        "n": 84,
+        "left": 47,
+        "right": 42,
+        "gained": 13,
+        "lost": 8,
+        "pp": 5.952,
+        "changed": 21,
+        "changed_with_fallback": 21
+      }
+    },
+    "positive_both": false,
+    "positive_without_heat": true
+  }
+}
