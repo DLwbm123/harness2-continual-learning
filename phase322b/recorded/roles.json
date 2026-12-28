@@ -1,0 +1,222 @@
+{
+  "navigation": {
+    "inspect_other": {
+      "n": 9,
+      "offers": 1
+    },
+    "place_goal": {
+      "n": 41,
+      "offers": 35
+    },
+    "place_other": {
+      "n": 63,
+      "offers": 0
+    },
+    "process_goal": {
+      "n": 44,
+      "offers": 0
+    },
+    "process_other": {
+      "n": 65,
+      "offers": 13
+    },
+    "seek_goal": {
+      "n": 365,
+      "offers": 42
+    },
+    "seek_other": {
+      "n": 618,
+      "offers": 51
+    }
+  },
+  "prior": {
+    "inspect_none": {
+      "n": 9,
+      "offers": 1
+    },
+    "place_first": {
+      "n": 8,
+      "offers": 2
+    },
+    "place_later": {
+      "n": 1,
+      "offers": 1
+    },
+    "place_none": {
+      "n": 95,
+      "offers": 32
+    },
+    "process_later": {
+      "n": 7,
+      "offers": 7
+    },
+    "process_none": {
+      "n": 102,
+      "offers": 6
+    },
+    "seek_first": {
+      "n": 51,
+      "offers": 5
+    },
+    "seek_later": {
+      "n": 88,
+      "offers": 19
+    },
+    "seek_none": {
+      "n": 844,
+      "offers": 69
+    }
+  },
+  "spread": {
+    "inspect_none": {
+      "families": 1,
+      "maximum_in_one": 1,
+      "positive_families": 1,
+      "positive_scenes": 1,
+      "scenes": 1
+    },
+    "inspect_other": {
+      "families": 1,
+      "maximum_in_one": 1,
+      "positive_families": 1,
+      "positive_scenes": 1,
+      "scenes": 1
+    },
+    "place_first": {
+      "families": 3,
+      "maximum_in_one": 1,
+      "positive_families": 2,
+      "positive_scenes": 2,
+      "scenes": 4
+    },
+    "place_goal": {
+      "families": 4,
+      "maximum_in_one": 19,
+      "positive_families": 4,
+      "positive_scenes": 6,
+      "scenes": 8
+    },
+    "place_later": {
+      "families": 1,
+      "maximum_in_one": 1,
+      "positive_families": 1,
+      "positive_scenes": 1,
+      "scenes": 1
+    },
+    "place_none": {
+      "families": 3,
+      "maximum_in_one": 19,
+      "positive_families": 2,
+      "positive_scenes": 3,
+      "scenes": 6
+    },
+    "place_other": {
+      "families": 3,
+      "maximum_in_one": 0,
+      "positive_families": 0,
+      "positive_scenes": 0,
+      "scenes": 6
+    },
+    "process_goal": {
+      "families": 3,
+      "maximum_in_one": 0,
+      "positive_families": 0,
+      "positive_scenes": 0,
+      "scenes": 8
+    },
+    "process_later": {
+      "families": 1,
+      "maximum_in_one": 4,
+      "positive_families": 1,
+      "positive_scenes": 2,
+      "scenes": 2
+    },
+    "process_none": {
+      "families": 3,
+      "maximum_in_one": 3,
+      "positive_families": 2,
+      "positive_scenes": 3,
+      "scenes": 8
+    },
+    "process_other": {
+      "families": 3,
+      "maximum_in_one": 4,
+      "positive_families": 3,
+      "positive_scenes": 5,
+      "scenes": 8
+    },
+    "seek_first": {
+      "families": 3,
+      "maximum_in_one": 3,
+      "positive_families": 2,
+      "positive_scenes": 2,
+      "scenes": 6
+    },
+    "seek_goal": {
+      "families": 4,
+      "maximum_in_one": 25,
+      "positive_families": 2,
+      "positive_scenes": 4,
+      "scenes": 16
+    },
+    "seek_later": {
+      "families": 2,
+      "maximum_in_one": 10,
+      "positive_families": 2,
+      "positive_scenes": 4,
+      "scenes": 6
+    },
+    "seek_none": {
+      "families": 5,
+      "maximum_in_one": 25,
+      "positive_families": 5,
+      "positive_scenes": 15,
+      "scenes": 20
+    },
+    "seek_other": {
+      "families": 5,
+      "maximum_in_one": 13,
+      "positive_families": 5,
+      "positive_scenes": 17,
+      "scenes": 20
+    }
+  },
+  "stages": {
+    "inspect": {
+      "E": 1,
+      "K": 0,
+      "S": 1,
+      "U": 1,
+      "any_offer": 1,
+      "best_minus_actor": 0,
+      "n": 5
+    },
+    "place": {
+      "E": 3,
+      "K": 12,
+      "S": 31,
+      "U": 16,
+      "any_offer": 34,
+      "best_minus_actor": 18,
+      "n": 45
+    },
+    "process": {
+      "E": 2,
+      "K": 1,
+      "S": 4,
+      "U": 8,
+      "any_offer": 13,
+      "best_minus_actor": 5,
+      "n": 49
+    },
+    "seek": {
+      "E": 30,
+      "K": 49,
+      "S": 47,
+      "U": 27,
+      "any_offer": 88,
+      "best_minus_actor": 61,
+      "n": 463
+    }
+  }
+}
