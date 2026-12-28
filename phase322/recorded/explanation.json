@@ -1,0 +1,107 @@
+{
+  "decomposition": {
+    "one": {
+      "content": 0.0,
+      "scope": 0.0,
+      "total": 0,
+      "joint_cut": 0.0,
+      "content_changed": 0.0990747492077775,
+      "scope_changed": 0.0,
+      "changed": 0.001736111111111111
+    },
+    "three": {
+      "content": 0.0,
+      "scope": 0.0,
+      "total": 0.0,
+      "joint_cut": 0.109375,
+      "content_changed": 0.09375,
+      "scope_changed": 0.0,
+      "changed": 0.0
+    }
+  },
+  "repeat": {
+    "0": {
+      "n": 84,
+      "both_better": 3,
+      "both_worse": 4,
+      "opposite": 0,
+      "both_tied": 68
+    },
+    "-1": {
+      "n": 4,
+      "both_better": 0,
+      "both_worse": 3,
+      "opposite": 0,
+      "both_tied": 1
+    },
+    "1": {
+      "n": 10,
+      "both_better": 10,
+      "both_worse": 0,
+      "opposite": 0,
+      "both_tied": 0
+    }
+  },
+  "cells": {
+    "A0": {
+      "n": 350,
+      "opposed": 310,
+      "unknown": 66,
+      "gain": 18,
+      "protect": 57,
+      "support": 187,
+      "used_gain": 3
+    },
+    "A1": {
+      "n": 113,
+      "opposed": 91,
+      "unknown": 46,
+      "gain": 4,
+      "support": 45,
+      "used_gain": -1
+    },
+    "A2": {
+      "n": 73,
+      "opposed": 60,
+      "unknown": 19,
+      "gain": -4,
+      "protect": 41
+    },
+    "A3": {
+      "n": 26,
+      "opposed": 26,
+      "unknown": 7,
+      "gain": -8,
+      "protect": 19
+    },
+    "B0": {
+      "n": 273,
+      "opposed": 256,
+      "protect": 66,
+      "gain": 18,
+      "support": 190,
+      "used_gain": 18
+    },
+    "B1": {
+      "n": 106,
+      "opposed": 91,
+      "unknown": 50,
+      "gain": 15,
+      "support": 41,
+      "used_gain": 0
+    },
+    "B2": {
+      "n": 31,
+      "opposed": 28,
+      "unknown": 4,
+      "gain": -7,
+      "protect": 24
+    },
+    "B3": {
+      "n": 16,
+      "opposed": 16,
+      "protect": 16,
+      "gain": -1
+    }
+  }
+}
