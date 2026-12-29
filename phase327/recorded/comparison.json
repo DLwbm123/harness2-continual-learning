@@ -1,0 +1,58 @@
+{
+  "gate": {
+    "counts": {
+      "tie": 51,
+      "cut": 35,
+      "switch": 4,
+      "keep": 5,
+      "opposite": 1
+    },
+    "selected": 9,
+    "parents": 5,
+    "rooms": 5,
+    "checks": {
+      "pairs": false,
+      "parents": false,
+      "rooms": true,
+      "keep": true,
+      "switch": true
+    },
+    "admitted": false
+  },
+  "selected_by_scene": {
+    "0": 4,
+    "3": 1,
+    "4": 1,
+    "7": 1,
+    "10": 2
+  },
+  "passed": false,
+  "immediate": 1,
+  "delayed": 8,
+  "posthoc": {
+    "candidates": 96,
+    "candidate_parents": 11,
+    "cut_paths": 55,
+    "cuts_per_pair": {
+      "0": 61,
+      "3": 5,
+      "1": 22,
+      "2": 7,
+      "4": 1
+    },
+    "complete_pairs": 61,
+    "no_progress_both_streams": 33,
+    "one_stream_ties": 18,
+    "stable_at_horizon": [
+      1,
+      4,
+      7,
+      9
+    ],
+    "selected_without_discount": {
+      "same": 6,
+      "one_tie": 1,
+      "both_tie": 2
+    }
+  }
+}
