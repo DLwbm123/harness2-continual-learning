@@ -1,0 +1,2120 @@
+{
+  "records": [
+    {
+      "f": 1,
+      "q": 0,
+      "r": 0,
+      "layout": 0,
+      "arms": {
+        "N": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 2748,
+          "tries": 18,
+          "fallback": 0,
+          "n": 16
+        },
+        "U": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 8,
+          "tokens": 1931,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "H": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 9,
+          "tokens": 3064,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        }
+      }
+    },
+    {
+      "f": 1,
+      "q": 0,
+      "r": 1,
+      "layout": 0,
+      "arms": {
+        "N": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 2220,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "U": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 0.333333333,
+          "suggestions": 2,
+          "followed": 2,
+          "tokens": 1671,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "H": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 9,
+          "tokens": 2416,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        }
+      }
+    },
+    {
+      "f": 1,
+      "q": 0,
+      "r": 2,
+      "layout": 0,
+      "arms": {
+        "N": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 1930,
+          "tries": 17,
+          "fallback": 0,
+          "n": 16
+        },
+        "U": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 0.333333333,
+          "suggestions": 4,
+          "followed": 4,
+          "tokens": 1736,
+          "tries": 17,
+          "fallback": 0,
+          "n": 16
+        },
+        "H": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 9,
+          "tokens": 2389,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        }
+      }
+    },
+    {
+      "f": 1,
+      "q": 0,
+      "r": 3,
+      "layout": 0,
+      "arms": {
+        "N": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 2143,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "U": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 6,
+          "tokens": 2374,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "H": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 10,
+          "tokens": 2305,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        }
+      }
+    },
+    {
+      "f": 1,
+      "q": 1,
+      "r": 0,
+      "layout": 1,
+      "arms": {
+        "N": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 1.0,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 1284,
+          "tries": 11,
+          "fallback": 0,
+          "n": 11
+        },
+        "U": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 1.0,
+          "suggestions": 11,
+          "followed": 5,
+          "tokens": 2069,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "H": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 1.0,
+          "suggestions": 6,
+          "followed": 2,
+          "tokens": 1502,
+          "tries": 13,
+          "fallback": 1,
+          "n": 12
+        }
+      }
+    },
+    {
+      "f": 1,
+      "q": 1,
+      "r": 1,
+      "layout": 1,
+      "arms": {
+        "N": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 1.0,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 1391,
+          "tries": 14,
+          "fallback": 1,
+          "n": 12
+        },
+        "U": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 1.0,
+          "suggestions": 8,
+          "followed": 4,
+          "tokens": 1669,
+          "tries": 14,
+          "fallback": 0,
+          "n": 13
+        },
+        "H": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 1.0,
+          "suggestions": 3,
+          "followed": 1,
+          "tokens": 917,
+          "tries": 10,
+          "fallback": 1,
+          "n": 9
+        }
+      }
+    },
+    {
+      "f": 1,
+      "q": 1,
+      "r": 2,
+      "layout": 1,
+      "arms": {
+        "N": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 1.0,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 1688,
+          "tries": 16,
+          "fallback": 1,
+          "n": 15
+        },
+        "U": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 1.0,
+          "suggestions": 11,
+          "followed": 6,
+          "tokens": 1839,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "H": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 1.0,
+          "suggestions": 1,
+          "followed": 0,
+          "tokens": 806,
+          "tries": 9,
+          "fallback": 1,
+          "n": 8
+        }
+      }
+    },
+    {
+      "f": 1,
+      "q": 1,
+      "r": 3,
+      "layout": 1,
+      "arms": {
+        "N": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 1.0,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 1242,
+          "tries": 14,
+          "fallback": 1,
+          "n": 12
+        },
+        "U": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 1.0,
+          "suggestions": 1,
+          "followed": 0,
+          "tokens": 852,
+          "tries": 8,
+          "fallback": 0,
+          "n": 7
+        },
+        "H": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 1.0,
+          "suggestions": 1,
+          "followed": 0,
+          "tokens": 614,
+          "tries": 6,
+          "fallback": 0,
+          "n": 6
+        }
+      }
+    },
+    {
+      "f": 1,
+      "q": 2,
+      "r": 0,
+      "layout": 2,
+      "arms": {
+        "N": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 2208,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "U": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 6,
+          "tokens": 2000,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "H": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 0.333333333,
+          "suggestions": 1,
+          "followed": 1,
+          "tokens": 2310,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        }
+      }
+    },
+    {
+      "f": 1,
+      "q": 2,
+      "r": 1,
+      "layout": 2,
+      "arms": {
+        "N": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 0.333333333,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 2490,
+          "tries": 17,
+          "fallback": 1,
+          "n": 16
+        },
+        "U": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 8,
+          "tokens": 1976,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "H": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 0.333333333,
+          "suggestions": 3,
+          "followed": 1,
+          "tokens": 1968,
+          "tries": 17,
+          "fallback": 0,
+          "n": 16
+        }
+      }
+    },
+    {
+      "f": 1,
+      "q": 2,
+      "r": 2,
+      "layout": 2,
+      "arms": {
+        "N": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 1605,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "U": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 9,
+          "tokens": 1845,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "H": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 1.0,
+          "suggestions": 2,
+          "followed": 1,
+          "tokens": 668,
+          "tries": 7,
+          "fallback": 0,
+          "n": 7
+        }
+      }
+    },
+    {
+      "f": 1,
+      "q": 2,
+      "r": 3,
+      "layout": 2,
+      "arms": {
+        "N": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 1915,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "U": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 11,
+          "tokens": 1930,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "H": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 0.333333333,
+          "suggestions": 1,
+          "followed": 1,
+          "tokens": 3266,
+          "tries": 20,
+          "fallback": 3,
+          "n": 16
+        }
+      }
+    },
+    {
+      "f": 1,
+      "q": 3,
+      "r": 0,
+      "layout": 3,
+      "arms": {
+        "N": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 1762,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "U": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 10,
+          "tokens": 1826,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "H": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 0.333333333,
+          "suggestions": 11,
+          "followed": 8,
+          "tokens": 2270,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        }
+      }
+    },
+    {
+      "f": 1,
+      "q": 3,
+      "r": 1,
+      "layout": 3,
+      "arms": {
+        "N": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 2534,
+          "tries": 18,
+          "fallback": 0,
+          "n": 16
+        },
+        "U": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 5,
+          "tokens": 2004,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "H": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 0.333333333,
+          "suggestions": 14,
+          "followed": 9,
+          "tokens": 1914,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        }
+      }
+    },
+    {
+      "f": 1,
+      "q": 3,
+      "r": 2,
+      "layout": 3,
+      "arms": {
+        "N": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 1993,
+          "tries": 17,
+          "fallback": 1,
+          "n": 16
+        },
+        "U": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 0.333333333,
+          "suggestions": 10,
+          "followed": 5,
+          "tokens": 2140,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "H": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 0.333333333,
+          "suggestions": 15,
+          "followed": 10,
+          "tokens": 2301,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        }
+      }
+    },
+    {
+      "f": 1,
+      "q": 3,
+      "r": 3,
+      "layout": 3,
+      "arms": {
+        "N": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 1954,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "U": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 8,
+          "tokens": 2086,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "H": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 7,
+          "tokens": 2110,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        }
+      }
+    },
+    {
+      "f": 2,
+      "q": 0,
+      "r": 0,
+      "layout": 3,
+      "arms": {
+        "N": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 1.0,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 1553,
+          "tries": 14,
+          "fallback": 0,
+          "n": 14
+        },
+        "U": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 11,
+          "tokens": 2278,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "H": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 1.0,
+          "suggestions": 8,
+          "followed": 6,
+          "tokens": 1758,
+          "tries": 15,
+          "fallback": 0,
+          "n": 14
+        }
+      }
+    },
+    {
+      "f": 2,
+      "q": 0,
+      "r": 1,
+      "layout": 3,
+      "arms": {
+        "N": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 2044,
+          "tries": 17,
+          "fallback": 0,
+          "n": 16
+        },
+        "U": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 11,
+          "tokens": 2034,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "H": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 8,
+          "tokens": 2119,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        }
+      }
+    },
+    {
+      "f": 2,
+      "q": 0,
+      "r": 2,
+      "layout": 3,
+      "arms": {
+        "N": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 2242,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "U": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 11,
+          "tokens": 1994,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "H": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 1.0,
+          "suggestions": 10,
+          "followed": 6,
+          "tokens": 1797,
+          "tries": 17,
+          "fallback": 0,
+          "n": 16
+        }
+      }
+    },
+    {
+      "f": 2,
+      "q": 0,
+      "r": 3,
+      "layout": 3,
+      "arms": {
+        "N": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 0.333333333,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 2214,
+          "tries": 17,
+          "fallback": 1,
+          "n": 16
+        },
+        "U": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 12,
+          "tokens": 1983,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "H": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 1.0,
+          "suggestions": 10,
+          "followed": 6,
+          "tokens": 2003,
+          "tries": 17,
+          "fallback": 0,
+          "n": 16
+        }
+      }
+    },
+    {
+      "f": 2,
+      "q": 1,
+      "r": 0,
+      "layout": 0,
+      "arms": {
+        "N": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 0.333333333,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 1822,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "U": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 9,
+          "tokens": 1949,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "H": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 0.333333333,
+          "suggestions": 7,
+          "followed": 5,
+          "tokens": 2084,
+          "tries": 18,
+          "fallback": 1,
+          "n": 16
+        }
+      }
+    },
+    {
+      "f": 2,
+      "q": 1,
+      "r": 1,
+      "layout": 0,
+      "arms": {
+        "N": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 0.333333333,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 2084,
+          "tries": 17,
+          "fallback": 0,
+          "n": 16
+        },
+        "U": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 12,
+          "tokens": 2032,
+          "tries": 17,
+          "fallback": 0,
+          "n": 16
+        },
+        "H": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 0.333333333,
+          "suggestions": 10,
+          "followed": 7,
+          "tokens": 2020,
+          "tries": 17,
+          "fallback": 0,
+          "n": 16
+        }
+      }
+    },
+    {
+      "f": 2,
+      "q": 1,
+      "r": 2,
+      "layout": 0,
+      "arms": {
+        "N": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 1970,
+          "tries": 17,
+          "fallback": 1,
+          "n": 16
+        },
+        "U": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 12,
+          "tokens": 2284,
+          "tries": 17,
+          "fallback": 0,
+          "n": 16
+        },
+        "H": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 0.333333333,
+          "suggestions": 11,
+          "followed": 7,
+          "tokens": 1876,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        }
+      }
+    },
+    {
+      "f": 2,
+      "q": 1,
+      "r": 3,
+      "layout": 0,
+      "arms": {
+        "N": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 0.666666667,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 1834,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "U": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 6,
+          "tokens": 2720,
+          "tries": 17,
+          "fallback": 0,
+          "n": 16
+        },
+        "H": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 0.333333333,
+          "suggestions": 10,
+          "followed": 7,
+          "tokens": 1758,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        }
+      }
+    },
+    {
+      "f": 2,
+      "q": 2,
+      "r": 0,
+      "layout": 2,
+      "arms": {
+        "N": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 0.333333333,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 1944,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "U": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 0.333333333,
+          "suggestions": 14,
+          "followed": 3,
+          "tokens": 2646,
+          "tries": 17,
+          "fallback": 1,
+          "n": 16
+        },
+        "H": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 2,
+          "tokens": 2515,
+          "tries": 17,
+          "fallback": 1,
+          "n": 16
+        }
+      }
+    },
+    {
+      "f": 2,
+      "q": 2,
+      "r": 1,
+      "layout": 2,
+      "arms": {
+        "N": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 1.0,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 1607,
+          "tries": 14,
+          "fallback": 0,
+          "n": 14
+        },
+        "U": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 0.333333333,
+          "suggestions": 11,
+          "followed": 1,
+          "tokens": 2954,
+          "tries": 20,
+          "fallback": 2,
+          "n": 16
+        },
+        "H": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 0.333333333,
+          "suggestions": 4,
+          "followed": 2,
+          "tokens": 2854,
+          "tries": 19,
+          "fallback": 2,
+          "n": 16
+        }
+      }
+    },
+    {
+      "f": 2,
+      "q": 2,
+      "r": 2,
+      "layout": 2,
+      "arms": {
+        "N": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 0.333333333,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 3861,
+          "tries": 25,
+          "fallback": 5,
+          "n": 16
+        },
+        "U": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 0.333333333,
+          "suggestions": 9,
+          "followed": 1,
+          "tokens": 2954,
+          "tries": 19,
+          "fallback": 1,
+          "n": 16
+        },
+        "H": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 0.333333333,
+          "suggestions": 8,
+          "followed": 1,
+          "tokens": 2480,
+          "tries": 17,
+          "fallback": 0,
+          "n": 16
+        }
+      }
+    },
+    {
+      "f": 2,
+      "q": 2,
+      "r": 3,
+      "layout": 2,
+      "arms": {
+        "N": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 0.333333333,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 2173,
+          "tries": 17,
+          "fallback": 0,
+          "n": 16
+        },
+        "U": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 0.333333333,
+          "suggestions": 3,
+          "followed": 2,
+          "tokens": 2356,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "H": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 0.333333333,
+          "suggestions": 4,
+          "followed": 2,
+          "tokens": 2241,
+          "tries": 17,
+          "fallback": 1,
+          "n": 16
+        }
+      }
+    },
+    {
+      "f": 2,
+      "q": 3,
+      "r": 0,
+      "layout": 1,
+      "arms": {
+        "N": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 1.0,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 1279,
+          "tries": 14,
+          "fallback": 2,
+          "n": 12
+        },
+        "U": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 8,
+          "tokens": 1985,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "H": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 1.0,
+          "suggestions": 4,
+          "followed": 2,
+          "tokens": 1233,
+          "tries": 14,
+          "fallback": 2,
+          "n": 12
+        }
+      }
+    },
+    {
+      "f": 2,
+      "q": 3,
+      "r": 1,
+      "layout": 1,
+      "arms": {
+        "N": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 1.0,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 2213,
+          "tries": 17,
+          "fallback": 1,
+          "n": 15
+        },
+        "U": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 1.0,
+          "suggestions": 2,
+          "followed": 1,
+          "tokens": 611,
+          "tries": 8,
+          "fallback": 0,
+          "n": 8
+        },
+        "H": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 1.0,
+          "suggestions": 4,
+          "followed": 2,
+          "tokens": 1087,
+          "tries": 12,
+          "fallback": 0,
+          "n": 12
+        }
+      }
+    },
+    {
+      "f": 2,
+      "q": 3,
+      "r": 2,
+      "layout": 1,
+      "arms": {
+        "N": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 1.0,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 1075,
+          "tries": 13,
+          "fallback": 1,
+          "n": 12
+        },
+        "U": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 9,
+          "tokens": 2223,
+          "tries": 17,
+          "fallback": 1,
+          "n": 16
+        },
+        "H": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 1.0,
+          "suggestions": 2,
+          "followed": 1,
+          "tokens": 688,
+          "tries": 8,
+          "fallback": 0,
+          "n": 8
+        }
+      }
+    },
+    {
+      "f": 2,
+      "q": 3,
+      "r": 3,
+      "layout": 1,
+      "arms": {
+        "N": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 1.0,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 516,
+          "tries": 8,
+          "fallback": 0,
+          "n": 8
+        },
+        "U": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 1.0,
+          "suggestions": 2,
+          "followed": 2,
+          "tokens": 531,
+          "tries": 8,
+          "fallback": 0,
+          "n": 8
+        },
+        "H": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 1.0,
+          "suggestions": 4,
+          "followed": 2,
+          "tokens": 937,
+          "tries": 10,
+          "fallback": 0,
+          "n": 10
+        }
+      }
+    },
+    {
+      "f": 3,
+      "q": 0,
+      "r": 0,
+      "layout": 3,
+      "arms": {
+        "N": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 2082,
+          "tries": 17,
+          "fallback": 0,
+          "n": 16
+        },
+        "U": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 8,
+          "tokens": 2402,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "H": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 8,
+          "tokens": 2603,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        }
+      }
+    },
+    {
+      "f": 3,
+      "q": 0,
+      "r": 1,
+      "layout": 3,
+      "arms": {
+        "N": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 2592,
+          "tries": 18,
+          "fallback": 0,
+          "n": 16
+        },
+        "U": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 5,
+          "tokens": 2845,
+          "tries": 18,
+          "fallback": 0,
+          "n": 16
+        },
+        "H": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 7,
+          "tokens": 2349,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        }
+      }
+    },
+    {
+      "f": 3,
+      "q": 0,
+      "r": 2,
+      "layout": 3,
+      "arms": {
+        "N": {
+          "seen": 1,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 2212,
+          "tries": 19,
+          "fallback": 0,
+          "n": 16
+        },
+        "U": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 4,
+          "tokens": 2006,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "H": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 8,
+          "tokens": 2613,
+          "tries": 17,
+          "fallback": 0,
+          "n": 16
+        }
+      }
+    },
+    {
+      "f": 3,
+      "q": 0,
+      "r": 3,
+      "layout": 3,
+      "arms": {
+        "N": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 1985,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "U": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 11,
+          "tokens": 2046,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "H": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 9,
+          "tokens": 2378,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        }
+      }
+    },
+    {
+      "f": 3,
+      "q": 1,
+      "r": 0,
+      "layout": 1,
+      "arms": {
+        "N": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 2065,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "U": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 0.333333333,
+          "suggestions": 6,
+          "followed": 5,
+          "tokens": 1712,
+          "tries": 18,
+          "fallback": 0,
+          "n": 16
+        },
+        "H": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 10,
+          "tokens": 2033,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        }
+      }
+    },
+    {
+      "f": 3,
+      "q": 1,
+      "r": 1,
+      "layout": 1,
+      "arms": {
+        "N": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 1771,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "U": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 0.333333333,
+          "suggestions": 13,
+          "followed": 8,
+          "tokens": 2100,
+          "tries": 17,
+          "fallback": 0,
+          "n": 16
+        },
+        "H": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 4,
+          "tokens": 2273,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        }
+      }
+    },
+    {
+      "f": 3,
+      "q": 1,
+      "r": 2,
+      "layout": 1,
+      "arms": {
+        "N": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 1967,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "U": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 12,
+          "tokens": 1763,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "H": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 8,
+          "tokens": 2017,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        }
+      }
+    },
+    {
+      "f": 3,
+      "q": 1,
+      "r": 3,
+      "layout": 1,
+      "arms": {
+        "N": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 2134,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "U": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 10,
+          "tokens": 1842,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "H": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 5,
+          "tokens": 1955,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        }
+      }
+    },
+    {
+      "f": 3,
+      "q": 2,
+      "r": 0,
+      "layout": 0,
+      "arms": {
+        "N": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 1783,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "U": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 11,
+          "tokens": 1871,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "H": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 1.0,
+          "suggestions": 8,
+          "followed": 5,
+          "tokens": 1473,
+          "tries": 13,
+          "fallback": 0,
+          "n": 13
+        }
+      }
+    },
+    {
+      "f": 3,
+      "q": 2,
+      "r": 1,
+      "layout": 0,
+      "arms": {
+        "N": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 1988,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "U": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 11,
+          "tokens": 2076,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "H": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 0.666666667,
+          "suggestions": 7,
+          "followed": 4,
+          "tokens": 1943,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        }
+      }
+    },
+    {
+      "f": 3,
+      "q": 2,
+      "r": 2,
+      "layout": 0,
+      "arms": {
+        "N": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 2245,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "U": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 14,
+          "tokens": 2021,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "H": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 0.333333333,
+          "suggestions": 5,
+          "followed": 4,
+          "tokens": 1943,
+          "tries": 17,
+          "fallback": 1,
+          "n": 16
+        }
+      }
+    },
+    {
+      "f": 3,
+      "q": 2,
+      "r": 3,
+      "layout": 0,
+      "arms": {
+        "N": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 2320,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "U": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 14,
+          "tokens": 1901,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "H": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 1.0,
+          "suggestions": 7,
+          "followed": 5,
+          "tokens": 1502,
+          "tries": 15,
+          "fallback": 0,
+          "n": 15
+        }
+      }
+    },
+    {
+      "f": 3,
+      "q": 3,
+      "r": 0,
+      "layout": 4,
+      "arms": {
+        "N": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 2415,
+          "tries": 21,
+          "fallback": 2,
+          "n": 16
+        },
+        "U": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 4,
+          "tokens": 1965,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "H": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 3,
+          "tokens": 2028,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        }
+      }
+    },
+    {
+      "f": 3,
+      "q": 3,
+      "r": 1,
+      "layout": 4,
+      "arms": {
+        "N": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 1738,
+          "tries": 19,
+          "fallback": 1,
+          "n": 16
+        },
+        "U": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 4,
+          "tokens": 2323,
+          "tries": 17,
+          "fallback": 0,
+          "n": 16
+        },
+        "H": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 3,
+          "tokens": 1942,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        }
+      }
+    },
+    {
+      "f": 3,
+      "q": 3,
+      "r": 2,
+      "layout": 4,
+      "arms": {
+        "N": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 1669,
+          "tries": 17,
+          "fallback": 0,
+          "n": 16
+        },
+        "U": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 0.666666667,
+          "suggestions": 12,
+          "followed": 3,
+          "tokens": 2311,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "H": {
+          "seen": 1,
+          "selected": 1,
+          "verified": 1,
+          "reward": 1.0,
+          "suggestions": 6,
+          "followed": 5,
+          "tokens": 1268,
+          "tries": 11,
+          "fallback": 0,
+          "n": 11
+        }
+      }
+    },
+    {
+      "f": 3,
+      "q": 3,
+      "r": 3,
+      "layout": 4,
+      "arms": {
+        "N": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 0,
+          "followed": 0,
+          "tokens": 1816,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "U": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 9,
+          "tokens": 1972,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        },
+        "H": {
+          "seen": 0,
+          "selected": 0,
+          "verified": 0,
+          "reward": 0.0,
+          "suggestions": 16,
+          "followed": 3,
+          "tokens": 1794,
+          "tries": 16,
+          "fallback": 0,
+          "n": 16
+        }
+      }
+    }
+  ],
+  "elapsed": 2457.337239742279,
+  "peak_bytes": 71135232,
+  "peak_mib": 12616,
+  "exit": 0
+}
