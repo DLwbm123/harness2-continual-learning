@@ -1,0 +1,1140 @@
+{
+  "pass_signal": false,
+  "checks": {
+    "coverage": true,
+    "directed": true,
+    "repeat": true,
+    "stable": false,
+    "omit": true
+  },
+  "counts": {
+    "any": 21,
+    "switch": 14,
+    "retain": 7,
+    "none": 19
+  },
+  "totals": {
+    "U": {
+      "streams": [
+        24,
+        22
+      ],
+      "correct": 46,
+      "unstable": 8
+    },
+    "V": {
+      "streams": [
+        23,
+        22
+      ],
+      "correct": 45,
+      "unstable": 7
+    },
+    "D": {
+      "streams": [
+        22,
+        23
+      ],
+      "correct": 45,
+      "unstable": 5
+    },
+    "XU": {
+      "streams": [
+        26,
+        24
+      ],
+      "correct": 50,
+      "unstable": 6
+    },
+    "XD": {
+      "streams": [
+        25,
+        24
+      ],
+      "correct": 49,
+      "unstable": 5
+    }
+  },
+  "relative": {
+    "U": {
+      "direction": {
+        "streams": [
+          {
+            "n": 21,
+            "left": 20,
+            "right": 16,
+            "net": 4,
+            "gain": 5,
+            "loss": 1,
+            "pp": 19.047619047619047
+          },
+          {
+            "n": 21,
+            "left": 19,
+            "right": 16,
+            "net": 3,
+            "gain": 4,
+            "loss": 1,
+            "pp": 14.285714285714286
+          }
+        ],
+        "pooled": {
+          "n": 42,
+          "left": 39,
+          "right": 32,
+          "net": 7,
+          "gain": 9,
+          "loss": 2,
+          "pp": 16.666666666666668
+        },
+        "stable_gain": 2,
+        "stable_loss": 0,
+        "opposite": 1,
+        "family": {
+          "0": [
+            5,
+            0
+          ],
+          "1": [
+            5,
+            2
+          ],
+          "2": [
+            2,
+            0
+          ],
+          "3": [
+            4,
+            1
+          ],
+          "4": [
+            0,
+            0
+          ],
+          "5": [
+            5,
+            4
+          ]
+        },
+        "omit": {
+          "0": 7,
+          "1": 5,
+          "2": 7,
+          "3": 6,
+          "4": 7,
+          "5": 3
+        },
+        "family_interval": [
+          2.380952380952381,
+          30.952380952380953
+        ],
+        "layout_interval": [
+          2.380952380952381,
+          32.5
+        ]
+      },
+      "change": {
+        "streams": [
+          {
+            "n": 40,
+            "left": 26,
+            "right": 24,
+            "net": 2,
+            "gain": 3,
+            "loss": 1,
+            "pp": 5.0
+          },
+          {
+            "n": 40,
+            "left": 24,
+            "right": 22,
+            "net": 2,
+            "gain": 3,
+            "loss": 1,
+            "pp": 5.0
+          }
+        ],
+        "pooled": {
+          "n": 80,
+          "left": 50,
+          "right": 46,
+          "net": 4,
+          "gain": 6,
+          "loss": 2,
+          "pp": 5.0
+        },
+        "stable_gain": 1,
+        "stable_loss": 0,
+        "opposite": 1,
+        "family": {
+          "0": [
+            8,
+            0
+          ],
+          "1": [
+            8,
+            0
+          ],
+          "2": [
+            8,
+            0
+          ],
+          "3": [
+            8,
+            1
+          ],
+          "4": [
+            1,
+            0
+          ],
+          "5": [
+            7,
+            3
+          ]
+        },
+        "omit": {
+          "0": 4,
+          "1": 4,
+          "2": 4,
+          "3": 3,
+          "4": 4,
+          "5": 1
+        },
+        "family_interval": [
+          -1.25,
+          11.25
+        ],
+        "layout_interval": [
+          -1.25,
+          12.5
+        ]
+      },
+      "switch": {
+        "streams": [
+          {
+            "n": 14,
+            "left": 13,
+            "right": 11,
+            "net": 2,
+            "gain": 3,
+            "loss": 1,
+            "pp": 14.285714285714286
+          },
+          {
+            "n": 14,
+            "left": 13,
+            "right": 11,
+            "net": 2,
+            "gain": 3,
+            "loss": 1,
+            "pp": 14.285714285714286
+          }
+        ],
+        "pooled": {
+          "n": 28,
+          "left": 26,
+          "right": 22,
+          "net": 4,
+          "gain": 6,
+          "loss": 2,
+          "pp": 14.285714285714286
+        },
+        "stable_gain": 1,
+        "stable_loss": 0,
+        "opposite": 1,
+        "family": {
+          "0": [
+            4,
+            0
+          ],
+          "1": [
+            2,
+            0
+          ],
+          "2": [
+            0,
+            0
+          ],
+          "3": [
+            4,
+            1
+          ],
+          "4": [
+            0,
+            0
+          ],
+          "5": [
+            4,
+            3
+          ]
+        },
+        "omit": {
+          "0": 4,
+          "1": 4,
+          "2": 4,
+          "3": 3,
+          "4": 4,
+          "5": 1
+        },
+        "family_interval": null,
+        "layout_interval": null
+      },
+      "retain": {
+        "streams": [
+          {
+            "n": 7,
+            "left": 7,
+            "right": 5,
+            "net": 2,
+            "gain": 2,
+            "loss": 0,
+            "pp": 28.571428571428573
+          },
+          {
+            "n": 7,
+            "left": 6,
+            "right": 5,
+            "net": 1,
+            "gain": 1,
+            "loss": 0,
+            "pp": 14.285714285714286
+          }
+        ],
+        "pooled": {
+          "n": 14,
+          "left": 13,
+          "right": 10,
+          "net": 3,
+          "gain": 3,
+          "loss": 0,
+          "pp": 21.428571428571427
+        },
+        "stable_gain": 1,
+        "stable_loss": 0,
+        "opposite": 0,
+        "family": {
+          "0": [
+            1,
+            0
+          ],
+          "1": [
+            3,
+            2
+          ],
+          "2": [
+            2,
+            0
+          ],
+          "3": [
+            0,
+            0
+          ],
+          "4": [
+            0,
+            0
+          ],
+          "5": [
+            1,
+            1
+          ]
+        },
+        "omit": {
+          "0": 3,
+          "1": 1,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2
+        },
+        "family_interval": null,
+        "layout_interval": null
+      }
+    },
+    "D": {
+      "direction": {
+        "streams": [
+          {
+            "n": 21,
+            "left": 20,
+            "right": 15,
+            "net": 5,
+            "gain": 6,
+            "loss": 1,
+            "pp": 23.80952380952381
+          },
+          {
+            "n": 21,
+            "left": 19,
+            "right": 17,
+            "net": 2,
+            "gain": 2,
+            "loss": 0,
+            "pp": 9.523809523809524
+          }
+        ],
+        "pooled": {
+          "n": 42,
+          "left": 39,
+          "right": 32,
+          "net": 7,
+          "gain": 8,
+          "loss": 1,
+          "pp": 16.666666666666668
+        },
+        "stable_gain": 2,
+        "stable_loss": 0,
+        "opposite": 0,
+        "family": {
+          "0": [
+            5,
+            0
+          ],
+          "1": [
+            5,
+            2
+          ],
+          "2": [
+            2,
+            0
+          ],
+          "3": [
+            4,
+            0
+          ],
+          "4": [
+            0,
+            0
+          ],
+          "5": [
+            5,
+            5
+          ]
+        },
+        "omit": {
+          "0": 7,
+          "1": 5,
+          "2": 7,
+          "3": 7,
+          "4": 7,
+          "5": 2
+        },
+        "family_interval": [
+          4.761904761904762,
+          28.571428571428573
+        ],
+        "layout_interval": [
+          2.5,
+          32.5
+        ]
+      },
+      "change": {
+        "streams": [
+          {
+            "n": 40,
+            "left": 25,
+            "right": 22,
+            "net": 3,
+            "gain": 4,
+            "loss": 1,
+            "pp": 7.5
+          },
+          {
+            "n": 40,
+            "left": 24,
+            "right": 23,
+            "net": 1,
+            "gain": 1,
+            "loss": 0,
+            "pp": 2.5
+          }
+        ],
+        "pooled": {
+          "n": 80,
+          "left": 49,
+          "right": 45,
+          "net": 4,
+          "gain": 5,
+          "loss": 1,
+          "pp": 5.0
+        },
+        "stable_gain": 1,
+        "stable_loss": 0,
+        "opposite": 0,
+        "family": {
+          "0": [
+            8,
+            0
+          ],
+          "1": [
+            8,
+            0
+          ],
+          "2": [
+            8,
+            0
+          ],
+          "3": [
+            8,
+            0
+          ],
+          "4": [
+            1,
+            0
+          ],
+          "5": [
+            7,
+            4
+          ]
+        },
+        "omit": {
+          "0": 4,
+          "1": 4,
+          "2": 4,
+          "3": 4,
+          "4": 4,
+          "5": 0
+        },
+        "family_interval": [
+          0.0,
+          11.25
+        ],
+        "layout_interval": [
+          -1.25,
+          12.820512820512821
+        ]
+      },
+      "switch": {
+        "streams": [
+          {
+            "n": 14,
+            "left": 13,
+            "right": 10,
+            "net": 3,
+            "gain": 4,
+            "loss": 1,
+            "pp": 21.428571428571427
+          },
+          {
+            "n": 14,
+            "left": 13,
+            "right": 12,
+            "net": 1,
+            "gain": 1,
+            "loss": 0,
+            "pp": 7.142857142857143
+          }
+        ],
+        "pooled": {
+          "n": 28,
+          "left": 26,
+          "right": 22,
+          "net": 4,
+          "gain": 5,
+          "loss": 1,
+          "pp": 14.285714285714286
+        },
+        "stable_gain": 1,
+        "stable_loss": 0,
+        "opposite": 0,
+        "family": {
+          "0": [
+            4,
+            0
+          ],
+          "1": [
+            2,
+            0
+          ],
+          "2": [
+            0,
+            0
+          ],
+          "3": [
+            4,
+            0
+          ],
+          "4": [
+            0,
+            0
+          ],
+          "5": [
+            4,
+            4
+          ]
+        },
+        "omit": {
+          "0": 4,
+          "1": 4,
+          "2": 4,
+          "3": 4,
+          "4": 4,
+          "5": 0
+        },
+        "family_interval": null,
+        "layout_interval": null
+      },
+      "retain": {
+        "streams": [
+          {
+            "n": 7,
+            "left": 7,
+            "right": 5,
+            "net": 2,
+            "gain": 2,
+            "loss": 0,
+            "pp": 28.571428571428573
+          },
+          {
+            "n": 7,
+            "left": 6,
+            "right": 5,
+            "net": 1,
+            "gain": 1,
+            "loss": 0,
+            "pp": 14.285714285714286
+          }
+        ],
+        "pooled": {
+          "n": 14,
+          "left": 13,
+          "right": 10,
+          "net": 3,
+          "gain": 3,
+          "loss": 0,
+          "pp": 21.428571428571427
+        },
+        "stable_gain": 1,
+        "stable_loss": 0,
+        "opposite": 0,
+        "family": {
+          "0": [
+            1,
+            0
+          ],
+          "1": [
+            3,
+            2
+          ],
+          "2": [
+            2,
+            0
+          ],
+          "3": [
+            0,
+            0
+          ],
+          "4": [
+            0,
+            0
+          ],
+          "5": [
+            1,
+            1
+          ]
+        },
+        "omit": {
+          "0": 3,
+          "1": 1,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2
+        },
+        "family_interval": null,
+        "layout_interval": null
+      }
+    }
+  },
+  "repeat": {
+    "any": {
+      "streams": [
+        {
+          "n": 21,
+          "left": 18,
+          "right": 17,
+          "net": 1,
+          "gain": 1,
+          "loss": 0,
+          "pp": 4.761904761904762
+        },
+        {
+          "n": 21,
+          "left": 17,
+          "right": 18,
+          "net": -1,
+          "gain": 1,
+          "loss": 2,
+          "pp": -4.761904761904762
+        }
+      ],
+      "pooled": {
+        "n": 42,
+        "left": 35,
+        "right": 35,
+        "net": 0,
+        "gain": 2,
+        "loss": 2,
+        "pp": 0.0
+      },
+      "stable_gain": 0,
+      "stable_loss": 0,
+      "opposite": 1,
+      "family": {
+        "0": [
+          5,
+          0
+        ],
+        "1": [
+          5,
+          0
+        ],
+        "2": [
+          2,
+          0
+        ],
+        "3": [
+          4,
+          -1
+        ],
+        "4": [
+          0,
+          0
+        ],
+        "5": [
+          5,
+          1
+        ]
+      },
+      "omit": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 1,
+        "4": 0,
+        "5": -1
+      },
+      "family_interval": null,
+      "layout_interval": null
+    },
+    "switch": {
+      "streams": [
+        {
+          "n": 14,
+          "left": 11,
+          "right": 10,
+          "net": 1,
+          "gain": 1,
+          "loss": 0,
+          "pp": 7.142857142857143
+        },
+        {
+          "n": 14,
+          "left": 11,
+          "right": 12,
+          "net": -1,
+          "gain": 1,
+          "loss": 2,
+          "pp": -7.142857142857143
+        }
+      ],
+      "pooled": {
+        "n": 28,
+        "left": 22,
+        "right": 22,
+        "net": 0,
+        "gain": 2,
+        "loss": 2,
+        "pp": 0.0
+      },
+      "stable_gain": 0,
+      "stable_loss": 0,
+      "opposite": 1,
+      "family": {
+        "0": [
+          4,
+          0
+        ],
+        "1": [
+          2,
+          0
+        ],
+        "2": [
+          0,
+          0
+        ],
+        "3": [
+          4,
+          -1
+        ],
+        "4": [
+          0,
+          0
+        ],
+        "5": [
+          4,
+          1
+        ]
+      },
+      "omit": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 1,
+        "4": 0,
+        "5": -1
+      },
+      "family_interval": null,
+      "layout_interval": null
+    },
+    "retain": {
+      "streams": [
+        {
+          "n": 7,
+          "left": 7,
+          "right": 7,
+          "net": 0,
+          "gain": 0,
+          "loss": 0,
+          "pp": 0.0
+        },
+        {
+          "n": 7,
+          "left": 6,
+          "right": 6,
+          "net": 0,
+          "gain": 0,
+          "loss": 0,
+          "pp": 0.0
+        }
+      ],
+      "pooled": {
+        "n": 14,
+        "left": 13,
+        "right": 13,
+        "net": 0,
+        "gain": 0,
+        "loss": 0,
+        "pp": 0.0
+      },
+      "stable_gain": 0,
+      "stable_loss": 0,
+      "opposite": 0,
+      "family": {
+        "0": [
+          1,
+          0
+        ],
+        "1": [
+          3,
+          0
+        ],
+        "2": [
+          2,
+          0
+        ],
+        "3": [
+          0,
+          0
+        ],
+        "4": [
+          0,
+          0
+        ],
+        "5": [
+          1,
+          0
+        ]
+      },
+      "omit": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "family_interval": null,
+      "layout_interval": null
+    },
+    "none": {
+      "streams": [
+        {
+          "n": 19,
+          "left": 6,
+          "right": 5,
+          "net": 1,
+          "gain": 1,
+          "loss": 0,
+          "pp": 5.2631578947368425
+        },
+        {
+          "n": 19,
+          "left": 5,
+          "right": 5,
+          "net": 0,
+          "gain": 1,
+          "loss": 1,
+          "pp": 0.0
+        }
+      ],
+      "pooled": {
+        "n": 38,
+        "left": 11,
+        "right": 10,
+        "net": 1,
+        "gain": 2,
+        "loss": 1,
+        "pp": 2.6315789473684212
+      },
+      "stable_gain": 0,
+      "stable_loss": 0,
+      "opposite": 1,
+      "family": {
+        "0": [
+          3,
+          0
+        ],
+        "1": [
+          3,
+          0
+        ],
+        "2": [
+          6,
+          0
+        ],
+        "3": [
+          4,
+          0
+        ],
+        "4": [
+          1,
+          0
+        ],
+        "5": [
+          2,
+          1
+        ]
+      },
+      "omit": {
+        "0": 1,
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 0
+      },
+      "family_interval": null,
+      "layout_interval": null
+    },
+    "all": {
+      "streams": [
+        {
+          "n": 40,
+          "left": 24,
+          "right": 22,
+          "net": 2,
+          "gain": 2,
+          "loss": 0,
+          "pp": 5.0
+        },
+        {
+          "n": 40,
+          "left": 22,
+          "right": 23,
+          "net": -1,
+          "gain": 2,
+          "loss": 3,
+          "pp": -2.5
+        }
+      ],
+      "pooled": {
+        "n": 80,
+        "left": 46,
+        "right": 45,
+        "net": 1,
+        "gain": 4,
+        "loss": 3,
+        "pp": 1.25
+      },
+      "stable_gain": 0,
+      "stable_loss": 0,
+      "opposite": 2,
+      "family": {
+        "0": [
+          8,
+          0
+        ],
+        "1": [
+          8,
+          0
+        ],
+        "2": [
+          8,
+          0
+        ],
+        "3": [
+          8,
+          -1
+        ],
+        "4": [
+          1,
+          0
+        ],
+        "5": [
+          7,
+          2
+        ]
+      },
+      "omit": {
+        "0": 1,
+        "1": 1,
+        "2": 1,
+        "3": 2,
+        "4": 1,
+        "5": -1
+      },
+      "family_interval": null,
+      "layout_interval": null
+    }
+  },
+  "raw_alternate": {
+    "streams": [
+      {
+        "n": 40,
+        "left": 23,
+        "right": 24,
+        "net": -1,
+        "gain": 3,
+        "loss": 4,
+        "pp": -2.5
+      },
+      {
+        "n": 40,
+        "left": 22,
+        "right": 22,
+        "net": 0,
+        "gain": 3,
+        "loss": 3,
+        "pp": 0.0
+      }
+    ],
+    "pooled": {
+      "n": 80,
+      "left": 45,
+      "right": 46,
+      "net": -1,
+      "gain": 6,
+      "loss": 7,
+      "pp": -1.25
+    },
+    "stable_gain": 1,
+    "stable_loss": 2,
+    "opposite": 1,
+    "family": {
+      "0": [
+        8,
+        0
+      ],
+      "1": [
+        8,
+        -2
+      ],
+      "2": [
+        8,
+        0
+      ],
+      "3": [
+        8,
+        -1
+      ],
+      "4": [
+        1,
+        0
+      ],
+      "5": [
+        7,
+        2
+      ]
+    },
+    "omit": {
+      "0": -1,
+      "1": 1,
+      "2": -1,
+      "3": 0,
+      "4": -1,
+      "5": -3
+    },
+    "family_interval": null,
+    "layout_interval": null
+  },
+  "unchanged": {
+    "streams": [
+      {
+        "n": 19,
+        "left": 5,
+        "right": 6,
+        "net": -1,
+        "gain": 0,
+        "loss": 1,
+        "pp": -5.2631578947368425
+      },
+      {
+        "n": 19,
+        "left": 4,
+        "right": 5,
+        "net": -1,
+        "gain": 0,
+        "loss": 1,
+        "pp": -5.2631578947368425
+      }
+    ],
+    "pooled": {
+      "n": 38,
+      "left": 9,
+      "right": 11,
+      "net": -2,
+      "gain": 0,
+      "loss": 2,
+      "pp": -5.2631578947368425
+    },
+    "stable_gain": 0,
+    "stable_loss": 1,
+    "opposite": 0,
+    "family": {
+      "0": [
+        3,
+        0
+      ],
+      "1": [
+        3,
+        0
+      ],
+      "2": [
+        6,
+        0
+      ],
+      "3": [
+        4,
+        -2
+      ],
+      "4": [
+        1,
+        0
+      ],
+      "5": [
+        2,
+        0
+      ]
+    },
+    "omit": {
+      "0": -2,
+      "1": -2,
+      "2": -2,
+      "3": 0,
+      "4": -2,
+      "5": -2
+    },
+    "family_interval": null,
+    "layout_interval": null
+  }
+}
