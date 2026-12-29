@@ -1,0 +1,2686 @@
+{
+  "train_groups": [
+    2,
+    2,
+    3,
+    1,
+    2,
+    1,
+    0,
+    3,
+    3
+  ],
+  "gather": [
+    {
+      "q": 0,
+      "rep": 0,
+      "length": 18,
+      "invalid": true,
+      "level": [
+        1,
+        0
+      ]
+    },
+    {
+      "q": 0,
+      "rep": 1,
+      "length": 21,
+      "invalid": true,
+      "level": [
+        1,
+        0
+      ]
+    },
+    {
+      "q": 1,
+      "rep": 0,
+      "length": 16,
+      "invalid": false,
+      "level": [
+        2,
+        2
+      ]
+    },
+    {
+      "q": 1,
+      "rep": 1,
+      "length": 24,
+      "invalid": false,
+      "level": [
+        1,
+        1
+      ]
+    },
+    {
+      "q": 2,
+      "rep": 0,
+      "length": 24,
+      "invalid": false,
+      "level": [
+        1,
+        1
+      ]
+    },
+    {
+      "q": 2,
+      "rep": 1,
+      "length": 24,
+      "invalid": false,
+      "level": [
+        1,
+        1
+      ]
+    },
+    {
+      "q": 3,
+      "rep": 0,
+      "length": 22,
+      "invalid": true,
+      "level": [
+        2,
+        1
+      ]
+    },
+    {
+      "q": 3,
+      "rep": 1,
+      "length": 5,
+      "invalid": true,
+      "level": [
+        0,
+        0
+      ]
+    },
+    {
+      "q": 4,
+      "rep": 0,
+      "length": 24,
+      "invalid": false,
+      "level": [
+        1,
+        1
+      ]
+    },
+    {
+      "q": 4,
+      "rep": 1,
+      "length": 12,
+      "invalid": false,
+      "level": [
+        2,
+        2
+      ]
+    },
+    {
+      "q": 5,
+      "rep": 0,
+      "length": 24,
+      "invalid": false,
+      "level": [
+        1,
+        1
+      ]
+    },
+    {
+      "q": 5,
+      "rep": 1,
+      "length": 24,
+      "invalid": false,
+      "level": [
+        0,
+        0
+      ]
+    },
+    {
+      "q": 6,
+      "rep": 0,
+      "length": 24,
+      "invalid": false,
+      "level": [
+        1,
+        1
+      ]
+    },
+    {
+      "q": 6,
+      "rep": 1,
+      "length": 13,
+      "invalid": true,
+      "level": [
+        1,
+        0
+      ]
+    },
+    {
+      "q": 7,
+      "rep": 0,
+      "length": 2,
+      "invalid": true,
+      "level": [
+        1,
+        0
+      ]
+    },
+    {
+      "q": 7,
+      "rep": 1,
+      "length": 8,
+      "invalid": false,
+      "level": [
+        2,
+        2
+      ]
+    },
+    {
+      "q": 8,
+      "rep": 0,
+      "length": 5,
+      "invalid": true,
+      "level": [
+        1,
+        0
+      ]
+    },
+    {
+      "q": 8,
+      "rep": 1,
+      "length": 8,
+      "invalid": false,
+      "level": [
+        2,
+        2
+      ]
+    }
+  ],
+  "pairs": [
+    {
+      "idx": 0,
+      "q": 1,
+      "rep": 1,
+      "stage": 0,
+      "t": 0,
+      "start": 0,
+      "immediate": [
+        0,
+        0
+      ],
+      "ends": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "horizon": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "cutoff": [
+        false,
+        false
+      ],
+      "choice": "abstain",
+      "verbs": [
+        "go",
+        "go"
+      ],
+      "tokens": [
+        45,
+        107
+      ],
+      "state_id": 0,
+      "action_pair_id": 0
+    },
+    {
+      "idx": 1,
+      "q": 1,
+      "rep": 0,
+      "stage": 0,
+      "t": 1,
+      "start": 0,
+      "immediate": [
+        1,
+        0
+      ],
+      "ends": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "horizon": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "cutoff": [
+        false,
+        false
+      ],
+      "choice": "teacher",
+      "verbs": [
+        "take",
+        "go"
+      ],
+      "tokens": [
+        89,
+        103
+      ],
+      "state_id": 1,
+      "action_pair_id": 1
+    },
+    {
+      "idx": 2,
+      "q": 0,
+      "rep": 1,
+      "stage": 0,
+      "t": 2,
+      "start": 0,
+      "immediate": [
+        0,
+        0
+      ],
+      "ends": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "horizon": [
+        8,
+        8,
+        4,
+        4
+      ],
+      "cutoff": [
+        false,
+        true
+      ],
+      "choice": "abstain",
+      "verbs": [
+        "go",
+        "go"
+      ],
+      "tokens": [
+        143,
+        197
+      ],
+      "state_id": 2,
+      "action_pair_id": 2
+    },
+    {
+      "idx": 3,
+      "q": 0,
+      "rep": 0,
+      "stage": 0,
+      "t": 3,
+      "start": 0,
+      "immediate": [
+        0,
+        0
+      ],
+      "ends": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "horizon": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "cutoff": [
+        false,
+        false
+      ],
+      "choice": "abstain",
+      "verbs": [
+        "go",
+        "go"
+      ],
+      "tokens": [
+        146,
+        124
+      ],
+      "state_id": 3,
+      "action_pair_id": 3
+    },
+    {
+      "idx": 4,
+      "q": 1,
+      "rep": 0,
+      "stage": 1,
+      "t": 9,
+      "start": 1,
+      "immediate": [
+        1,
+        1
+      ],
+      "ends": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "horizon": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "cutoff": [
+        false,
+        false
+      ],
+      "choice": "abstain",
+      "verbs": [
+        "go",
+        "examine"
+      ],
+      "tokens": [
+        236,
+        129
+      ],
+      "state_id": 4,
+      "action_pair_id": 4
+    },
+    {
+      "idx": 5,
+      "q": 1,
+      "rep": 0,
+      "stage": 2,
+      "t": 12,
+      "start": 2,
+      "immediate": [
+        2,
+        2
+      ],
+      "ends": [
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "horizon": [
+        2,
+        2,
+        4,
+        8
+      ],
+      "cutoff": [
+        true,
+        false
+      ],
+      "choice": "teacher",
+      "verbs": [
+        "go",
+        "go"
+      ],
+      "tokens": [
+        88,
+        115
+      ],
+      "state_id": 5,
+      "action_pair_id": 5
+    },
+    {
+      "idx": 6,
+      "q": 1,
+      "rep": 1,
+      "stage": 1,
+      "t": 20,
+      "start": 1,
+      "immediate": [
+        1,
+        1
+      ],
+      "ends": [
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "horizon": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "cutoff": [
+        false,
+        false
+      ],
+      "choice": "abstain",
+      "verbs": [
+        "go",
+        "go"
+      ],
+      "tokens": [
+        79,
+        79
+      ],
+      "state_id": 6,
+      "action_pair_id": 6
+    },
+    {
+      "idx": 7,
+      "q": 2,
+      "rep": 1,
+      "stage": 0,
+      "t": 0,
+      "start": 0,
+      "immediate": [
+        0,
+        0
+      ],
+      "ends": [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "horizon": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "cutoff": [
+        false,
+        false
+      ],
+      "choice": "teacher",
+      "verbs": [
+        "go",
+        "look"
+      ],
+      "tokens": [
+        90,
+        59
+      ],
+      "state_id": 7,
+      "action_pair_id": 7
+    },
+    {
+      "idx": 8,
+      "q": 3,
+      "rep": 0,
+      "stage": 0,
+      "t": 0,
+      "start": 0,
+      "immediate": [
+        0,
+        0
+      ],
+      "ends": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "horizon": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "cutoff": [
+        false,
+        false
+      ],
+      "choice": "teacher",
+      "verbs": [
+        "go",
+        "look"
+      ],
+      "tokens": [
+        47,
+        66
+      ],
+      "state_id": 8,
+      "action_pair_id": 8
+    },
+    {
+      "idx": 9,
+      "q": 3,
+      "rep": 1,
+      "stage": 0,
+      "t": 0,
+      "start": 0,
+      "immediate": [
+        0,
+        0
+      ],
+      "ends": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "horizon": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "cutoff": [
+        false,
+        false
+      ],
+      "choice": "teacher",
+      "verbs": [
+        "go",
+        "go"
+      ],
+      "tokens": [
+        81,
+        112
+      ],
+      "state_id": 8,
+      "action_pair_id": 9
+    },
+    {
+      "idx": 10,
+      "q": 2,
+      "rep": 1,
+      "stage": 1,
+      "t": 2,
+      "start": 1,
+      "immediate": [
+        1,
+        1
+      ],
+      "ends": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "horizon": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "cutoff": [
+        false,
+        false
+      ],
+      "choice": "abstain",
+      "verbs": [
+        "go",
+        "examine"
+      ],
+      "tokens": [
+        167,
+        126
+      ],
+      "state_id": 10,
+      "action_pair_id": 10
+    },
+    {
+      "idx": 11,
+      "q": 2,
+      "rep": 0,
+      "stage": 1,
+      "t": 5,
+      "start": 1,
+      "immediate": [
+        2,
+        1
+      ],
+      "ends": [
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "horizon": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "cutoff": [
+        false,
+        false
+      ],
+      "choice": "abstain",
+      "verbs": [
+        "move",
+        "go"
+      ],
+      "tokens": [
+        131,
+        117
+      ],
+      "state_id": 11,
+      "action_pair_id": 11
+    },
+    {
+      "idx": 12,
+      "q": 2,
+      "rep": 1,
+      "stage": 2,
+      "t": 6,
+      "start": 2,
+      "immediate": [
+        2,
+        2
+      ],
+      "ends": [
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "horizon": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "cutoff": [
+        false,
+        false
+      ],
+      "choice": "abstain",
+      "verbs": [
+        "go",
+        "examine"
+      ],
+      "tokens": [
+        178,
+        92
+      ],
+      "state_id": 12,
+      "action_pair_id": 12
+    },
+    {
+      "idx": 13,
+      "q": 2,
+      "rep": 0,
+      "stage": 2,
+      "t": 8,
+      "start": 2,
+      "immediate": [
+        2,
+        2
+      ],
+      "ends": [
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "horizon": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "cutoff": [
+        false,
+        false
+      ],
+      "choice": "abstain",
+      "verbs": [
+        "go",
+        "go"
+      ],
+      "tokens": [
+        176,
+        215
+      ],
+      "state_id": 13,
+      "action_pair_id": 13
+    },
+    {
+      "idx": 14,
+      "q": 3,
+      "rep": 0,
+      "stage": 1,
+      "t": 12,
+      "start": 1,
+      "immediate": [
+        1,
+        1
+      ],
+      "ends": [
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "horizon": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "cutoff": [
+        false,
+        false
+      ],
+      "choice": "abstain",
+      "verbs": [
+        "go",
+        "examine"
+      ],
+      "tokens": [
+        192,
+        113
+      ],
+      "state_id": 14,
+      "action_pair_id": 14
+    },
+    {
+      "idx": 15,
+      "q": 4,
+      "rep": 0,
+      "stage": 0,
+      "t": 0,
+      "start": 0,
+      "immediate": [
+        0,
+        0
+      ],
+      "ends": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "horizon": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "cutoff": [
+        false,
+        false
+      ],
+      "choice": "student",
+      "verbs": [
+        "go",
+        "go"
+      ],
+      "tokens": [
+        98,
+        106
+      ],
+      "state_id": 15,
+      "action_pair_id": 15
+    },
+    {
+      "idx": 16,
+      "q": 5,
+      "rep": 0,
+      "stage": 0,
+      "t": 0,
+      "start": 0,
+      "immediate": [
+        0,
+        0
+      ],
+      "ends": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "horizon": [
+        4,
+        4,
+        6,
+        6
+      ],
+      "cutoff": [
+        true,
+        true
+      ],
+      "choice": "student",
+      "verbs": [
+        "go",
+        "go"
+      ],
+      "tokens": [
+        57,
+        90
+      ],
+      "state_id": 16,
+      "action_pair_id": 16
+    },
+    {
+      "idx": 17,
+      "q": 4,
+      "rep": 1,
+      "stage": 0,
+      "t": 1,
+      "start": 0,
+      "immediate": [
+        1,
+        0
+      ],
+      "ends": [
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "horizon": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "cutoff": [
+        false,
+        false
+      ],
+      "choice": "abstain",
+      "verbs": [
+        "take",
+        "examine"
+      ],
+      "tokens": [
+        99,
+        107
+      ],
+      "state_id": 17,
+      "action_pair_id": 17
+    },
+    {
+      "idx": 18,
+      "q": 4,
+      "rep": 1,
+      "stage": 1,
+      "t": 5,
+      "start": 1,
+      "immediate": [
+        1,
+        1
+      ],
+      "ends": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "horizon": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "cutoff": [
+        false,
+        false
+      ],
+      "choice": "abstain",
+      "verbs": [
+        "open",
+        "go"
+      ],
+      "tokens": [
+        67,
+        146
+      ],
+      "state_id": 18,
+      "action_pair_id": 18
+    },
+    {
+      "idx": 19,
+      "q": 5,
+      "rep": 1,
+      "stage": 0,
+      "t": 5,
+      "start": 0,
+      "immediate": [
+        0,
+        0
+      ],
+      "ends": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "horizon": [
+        4,
+        4,
+        8,
+        8
+      ],
+      "cutoff": [
+        true,
+        false
+      ],
+      "choice": "abstain",
+      "verbs": [
+        "go",
+        "examine"
+      ],
+      "tokens": [
+        165,
+        115
+      ],
+      "state_id": 19,
+      "action_pair_id": 19
+    },
+    {
+      "idx": 20,
+      "q": 4,
+      "rep": 1,
+      "stage": 2,
+      "t": 8,
+      "start": 2,
+      "immediate": [
+        2,
+        2
+      ],
+      "ends": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "horizon": [
+        4,
+        8,
+        4,
+        5
+      ],
+      "cutoff": [
+        false,
+        false
+      ],
+      "choice": "abstain",
+      "verbs": [
+        "go",
+        "examine"
+      ],
+      "tokens": [
+        149,
+        166
+      ],
+      "state_id": 20,
+      "action_pair_id": 20
+    },
+    {
+      "idx": 21,
+      "q": 4,
+      "rep": 0,
+      "stage": 1,
+      "t": 10,
+      "start": 1,
+      "immediate": [
+        1,
+        1
+      ],
+      "ends": [
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "horizon": [
+        8,
+        8,
+        6,
+        6
+      ],
+      "cutoff": [
+        false,
+        true
+      ],
+      "choice": "abstain",
+      "verbs": [
+        "go",
+        "examine"
+      ],
+      "tokens": [
+        330,
+        168
+      ],
+      "state_id": 21,
+      "action_pair_id": 21
+    },
+    {
+      "idx": 22,
+      "q": 5,
+      "rep": 0,
+      "stage": 1,
+      "t": 11,
+      "start": 1,
+      "immediate": [
+        1,
+        1
+      ],
+      "ends": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "horizon": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "cutoff": [
+        false,
+        false
+      ],
+      "choice": "student",
+      "verbs": [
+        "go",
+        "go"
+      ],
+      "tokens": [
+        107,
+        221
+      ],
+      "state_id": 22,
+      "action_pair_id": 22
+    },
+    {
+      "idx": 23,
+      "q": 4,
+      "rep": 0,
+      "stage": 2,
+      "t": 13,
+      "start": 2,
+      "immediate": [
+        2,
+        2
+      ],
+      "ends": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "horizon": [
+        6,
+        6,
+        7,
+        7
+      ],
+      "cutoff": [
+        true,
+        true
+      ],
+      "choice": "abstain",
+      "verbs": [
+        "go",
+        "examine"
+      ],
+      "tokens": [
+        195,
+        121
+      ],
+      "state_id": 23,
+      "action_pair_id": 23
+    },
+    {
+      "idx": 24,
+      "q": 6,
+      "rep": 0,
+      "stage": 0,
+      "t": 0,
+      "start": 0,
+      "immediate": [
+        0,
+        0
+      ],
+      "ends": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "horizon": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "cutoff": [
+        false,
+        false
+      ],
+      "choice": "abstain",
+      "verbs": [
+        "go",
+        "go"
+      ],
+      "tokens": [
+        92,
+        87
+      ],
+      "state_id": 24,
+      "action_pair_id": 24
+    },
+    {
+      "idx": 25,
+      "q": 7,
+      "rep": 0,
+      "stage": 0,
+      "t": 0,
+      "start": 0,
+      "immediate": [
+        0,
+        0
+      ],
+      "ends": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "horizon": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "cutoff": [
+        true,
+        true
+      ],
+      "choice": "teacher",
+      "verbs": [
+        "go",
+        "go"
+      ],
+      "tokens": [
+        73,
+        66
+      ],
+      "state_id": 25,
+      "action_pair_id": 25
+    },
+    {
+      "idx": 26,
+      "q": 7,
+      "rep": 1,
+      "stage": 0,
+      "t": 0,
+      "start": 0,
+      "immediate": [
+        0,
+        0
+      ],
+      "ends": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "horizon": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "cutoff": [
+        true,
+        true
+      ],
+      "choice": "teacher",
+      "verbs": [
+        "go",
+        "go"
+      ],
+      "tokens": [
+        103,
+        65
+      ],
+      "state_id": 25,
+      "action_pair_id": 25
+    },
+    {
+      "idx": 27,
+      "q": 6,
+      "rep": 1,
+      "stage": 0,
+      "t": 1,
+      "start": 0,
+      "immediate": [
+        0,
+        0
+      ],
+      "ends": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "horizon": [
+        4,
+        4,
+        8,
+        8
+      ],
+      "cutoff": [
+        true,
+        false
+      ],
+      "choice": "abstain",
+      "verbs": [
+        "go",
+        "examine"
+      ],
+      "tokens": [
+        144,
+        75
+      ],
+      "state_id": 27,
+      "action_pair_id": 27
+    },
+    {
+      "idx": 28,
+      "q": 7,
+      "rep": 1,
+      "stage": 1,
+      "t": 3,
+      "start": 1,
+      "immediate": [
+        2,
+        1
+      ],
+      "ends": [
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "horizon": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "cutoff": [
+        true,
+        true
+      ],
+      "choice": "teacher",
+      "verbs": [
+        "move",
+        "go"
+      ],
+      "tokens": [
+        101,
+        121
+      ],
+      "state_id": 28,
+      "action_pair_id": 28
+    },
+    {
+      "idx": 29,
+      "q": 6,
+      "rep": 0,
+      "stage": 1,
+      "t": 23,
+      "start": 1,
+      "immediate": [
+        2,
+        1
+      ],
+      "ends": [
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "horizon": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "cutoff": [
+        true,
+        true
+      ],
+      "choice": "teacher",
+      "verbs": [
+        "move",
+        "go"
+      ],
+      "tokens": [
+        189,
+        152
+      ],
+      "state_id": 29,
+      "action_pair_id": 29
+    },
+    {
+      "idx": 30,
+      "q": 8,
+      "rep": 0,
+      "stage": 0,
+      "t": 0,
+      "start": 0,
+      "immediate": [
+        0,
+        0
+      ],
+      "ends": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "horizon": [
+        3,
+        3,
+        5,
+        5
+      ],
+      "cutoff": [
+        true,
+        true
+      ],
+      "choice": "teacher",
+      "verbs": [
+        "go",
+        "go"
+      ],
+      "tokens": [
+        104,
+        99
+      ],
+      "state_id": 30,
+      "action_pair_id": 30
+    },
+    {
+      "idx": 31,
+      "q": 8,
+      "rep": 1,
+      "stage": 0,
+      "t": 0,
+      "start": 0,
+      "immediate": [
+        0,
+        0
+      ],
+      "ends": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "horizon": [
+        3,
+        3,
+        2,
+        2
+      ],
+      "cutoff": [
+        true,
+        true
+      ],
+      "choice": "teacher",
+      "verbs": [
+        "go",
+        "go"
+      ],
+      "tokens": [
+        89,
+        103
+      ],
+      "state_id": 30,
+      "action_pair_id": 30
+    }
+  ],
+  "support": {
+    "count": 32,
+    "decisions": {
+      "abstain": 18,
+      "teacher": 11,
+      "student": 3
+    },
+    "when": {
+      "already": 3,
+      "delayed": 11
+    },
+    "parents": 8,
+    "layouts": 4,
+    "accepted": 14,
+    "advance": true
+  },
+  "cost": [
+    1230,
+    166267
+  ],
+  "updates": {
+    "T": {
+      "rows": 14,
+      "questions": 8,
+      "tokens": 2794,
+      "anchors": 16,
+      "probe_tokens": 128,
+      "steps": 4,
+      "updates": 4,
+      "beta": 5.0,
+      "lr": 0.0001,
+      "temperature": 0.85,
+      "mean_kl": 0.0015175085976721903,
+      "grad_norms": [
+        1.3994439840316772,
+        1.4450339078903198,
+        1.4701218605041504,
+        1.4863353967666626
+      ],
+      "kl_history": [
+        0.0008681874714397964,
+        0.0007976475676869654,
+        0.0011553956036323143,
+        0.0015175085976721903
+      ],
+      "loss_history": [
+        0.68638599194853,
+        0.6556546926657757,
+        0.6276640309904311,
+        0.5853420400659287
+      ],
+      "rejected": false,
+      "loss_before": 0.6931471805599454,
+      "nll_before": 0.6058193830152352,
+      "other_nll_before": 0.1092924775245289,
+      "relative_margin_before": 0.0,
+      "loss_after": 0.5853420400659287,
+      "nll_after": 0.5626923916861415,
+      "other_nll_after": 0.11258202185854316,
+      "relative_margin_after": 0.046416535663108036,
+      "update": true,
+      "changed_tensors": 32,
+      "change_norm": 0.28724091320102496,
+      "reserved_mib": 9818,
+      "seconds": 22.851518746465445
+    },
+    "P": {
+      "rows": 14,
+      "questions": 8,
+      "tokens": 2794,
+      "anchors": 16,
+      "probe_tokens": 128,
+      "steps": 4,
+      "updates": 4,
+      "beta": 5.0,
+      "lr": 0.0001,
+      "temperature": 0.85,
+      "mean_kl": 0.0016618442739400052,
+      "grad_norms": [
+        0.8051924705505371,
+        0.8127041459083557,
+        0.8317483067512512,
+        0.8479859828948975
+      ],
+      "kl_history": [
+        0.0004423177099113218,
+        0.0005645517053665117,
+        0.000783009361157383,
+        0.0016618442739400052
+      ],
+      "loss_history": [
+        0.6831727408638724,
+        0.6719838021176425,
+        0.6444510676991623,
+        0.6245188142339242
+      ],
+      "rejected": false,
+      "loss_before": 0.6931471805599454,
+      "nll_before": 0.47537581467380124,
+      "other_nll_before": 0.2397360458659629,
+      "relative_margin_before": 0.0,
+      "loss_after": 0.6245188142339242,
+      "nll_after": 0.44925229018554086,
+      "other_nll_after": 0.24267246496553221,
+      "relative_margin_after": 0.029059943587829668,
+      "update": true,
+      "changed_tensors": 32,
+      "change_norm": 0.2846978854380459,
+      "reserved_mib": 9818,
+      "seconds": 23.123729091137648
+    }
+  },
+  "dev": {
+    "N": [
+      {
+        "q": 0,
+        "rep": 0,
+        "length": 18,
+        "invalid": true,
+        "level": [
+          1,
+          0
+        ],
+        "repeated": 1,
+        "verbs": {
+          "go": 9,
+          "take": 1,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 0,
+        "rep": 1,
+        "length": 24,
+        "invalid": false,
+        "level": [
+          1,
+          0
+        ],
+        "repeated": 5,
+        "verbs": {
+          "go": 13,
+          "take": 1,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 1,
+        "rep": 0,
+        "length": 24,
+        "invalid": false,
+        "level": [
+          1,
+          0
+        ],
+        "repeated": 9,
+        "verbs": {
+          "go": 16,
+          "take": 1,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 1,
+        "rep": 1,
+        "length": 24,
+        "invalid": false,
+        "level": [
+          1,
+          0
+        ],
+        "repeated": 6,
+        "verbs": {
+          "go": 14,
+          "take": 1,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 2,
+        "rep": 0,
+        "length": 24,
+        "invalid": false,
+        "level": [
+          0,
+          0
+        ],
+        "repeated": 11,
+        "verbs": {
+          "go": 18,
+          "take": 0,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 2,
+        "rep": 1,
+        "length": 24,
+        "invalid": false,
+        "level": [
+          0,
+          0
+        ],
+        "repeated": 7,
+        "verbs": {
+          "go": 16,
+          "take": 0,
+          "move": 0,
+          "look": 1
+        }
+      },
+      {
+        "q": 3,
+        "rep": 0,
+        "length": 16,
+        "invalid": true,
+        "level": [
+          1,
+          0
+        ],
+        "repeated": 2,
+        "verbs": {
+          "go": 8,
+          "take": 1,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 3,
+        "rep": 1,
+        "length": 10,
+        "invalid": true,
+        "level": [
+          1,
+          0
+        ],
+        "repeated": 1,
+        "verbs": {
+          "go": 5,
+          "take": 1,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 4,
+        "rep": 0,
+        "length": 18,
+        "invalid": true,
+        "level": [
+          0,
+          0
+        ],
+        "repeated": 1,
+        "verbs": {
+          "go": 9,
+          "take": 0,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 4,
+        "rep": 1,
+        "length": 24,
+        "invalid": false,
+        "level": [
+          0,
+          0
+        ],
+        "repeated": 5,
+        "verbs": {
+          "go": 14,
+          "take": 0,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 5,
+        "rep": 0,
+        "length": 16,
+        "invalid": true,
+        "level": [
+          1,
+          0
+        ],
+        "repeated": 4,
+        "verbs": {
+          "go": 5,
+          "take": 1,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 5,
+        "rep": 1,
+        "length": 7,
+        "invalid": true,
+        "level": [
+          0,
+          0
+        ],
+        "repeated": 1,
+        "verbs": {
+          "go": 3,
+          "take": 0,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 6,
+        "rep": 0,
+        "length": 24,
+        "invalid": false,
+        "level": [
+          1,
+          0
+        ],
+        "repeated": 0,
+        "verbs": {
+          "go": 14,
+          "take": 1,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 6,
+        "rep": 1,
+        "length": 24,
+        "invalid": false,
+        "level": [
+          1,
+          0
+        ],
+        "repeated": 5,
+        "verbs": {
+          "go": 16,
+          "take": 1,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 7,
+        "rep": 0,
+        "length": 24,
+        "invalid": false,
+        "level": [
+          0,
+          0
+        ],
+        "repeated": 9,
+        "verbs": {
+          "go": 16,
+          "take": 0,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 7,
+        "rep": 1,
+        "length": 24,
+        "invalid": false,
+        "level": [
+          0,
+          0
+        ],
+        "repeated": 3,
+        "verbs": {
+          "go": 14,
+          "take": 0,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 8,
+        "rep": 0,
+        "length": 24,
+        "invalid": false,
+        "level": [
+          0,
+          0
+        ],
+        "repeated": 0,
+        "verbs": {
+          "go": 11,
+          "take": 0,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 8,
+        "rep": 1,
+        "length": 24,
+        "invalid": false,
+        "level": [
+          0,
+          0
+        ],
+        "repeated": 0,
+        "verbs": {
+          "go": 12,
+          "take": 0,
+          "move": 0,
+          "look": 0
+        }
+      }
+    ],
+    "T": [
+      {
+        "q": 0,
+        "rep": 0,
+        "length": 24,
+        "invalid": false,
+        "level": [
+          1,
+          0
+        ],
+        "repeated": 7,
+        "verbs": {
+          "go": 15,
+          "take": 1,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 0,
+        "rep": 1,
+        "length": 24,
+        "invalid": false,
+        "level": [
+          1,
+          0
+        ],
+        "repeated": 6,
+        "verbs": {
+          "go": 13,
+          "take": 1,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 1,
+        "rep": 0,
+        "length": 24,
+        "invalid": false,
+        "level": [
+          1,
+          0
+        ],
+        "repeated": 9,
+        "verbs": {
+          "go": 11,
+          "take": 1,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 1,
+        "rep": 1,
+        "length": 24,
+        "invalid": false,
+        "level": [
+          1,
+          0
+        ],
+        "repeated": 5,
+        "verbs": {
+          "go": 16,
+          "take": 1,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 2,
+        "rep": 0,
+        "length": 24,
+        "invalid": false,
+        "level": [
+          0,
+          0
+        ],
+        "repeated": 2,
+        "verbs": {
+          "go": 12,
+          "take": 0,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 2,
+        "rep": 1,
+        "length": 24,
+        "invalid": false,
+        "level": [
+          0,
+          0
+        ],
+        "repeated": 10,
+        "verbs": {
+          "go": 18,
+          "take": 0,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 3,
+        "rep": 0,
+        "length": 11,
+        "invalid": true,
+        "level": [
+          1,
+          0
+        ],
+        "repeated": 1,
+        "verbs": {
+          "go": 5,
+          "take": 1,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 3,
+        "rep": 1,
+        "length": 21,
+        "invalid": true,
+        "level": [
+          1,
+          0
+        ],
+        "repeated": 4,
+        "verbs": {
+          "go": 13,
+          "take": 1,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 4,
+        "rep": 0,
+        "length": 24,
+        "invalid": false,
+        "level": [
+          0,
+          0
+        ],
+        "repeated": 0,
+        "verbs": {
+          "go": 12,
+          "take": 0,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 4,
+        "rep": 1,
+        "length": 13,
+        "invalid": true,
+        "level": [
+          0,
+          0
+        ],
+        "repeated": 0,
+        "verbs": {
+          "go": 6,
+          "take": 0,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 5,
+        "rep": 0,
+        "length": 17,
+        "invalid": true,
+        "level": [
+          1,
+          0
+        ],
+        "repeated": 7,
+        "verbs": {
+          "go": 8,
+          "take": 1,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 5,
+        "rep": 1,
+        "length": 24,
+        "invalid": false,
+        "level": [
+          1,
+          0
+        ],
+        "repeated": 5,
+        "verbs": {
+          "go": 11,
+          "take": 1,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 6,
+        "rep": 0,
+        "length": 24,
+        "invalid": false,
+        "level": [
+          0,
+          0
+        ],
+        "repeated": 3,
+        "verbs": {
+          "go": 15,
+          "take": 0,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 6,
+        "rep": 1,
+        "length": 24,
+        "invalid": false,
+        "level": [
+          1,
+          0
+        ],
+        "repeated": 6,
+        "verbs": {
+          "go": 17,
+          "take": 1,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 7,
+        "rep": 0,
+        "length": 24,
+        "invalid": false,
+        "level": [
+          0,
+          0
+        ],
+        "repeated": 6,
+        "verbs": {
+          "go": 15,
+          "take": 0,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 7,
+        "rep": 1,
+        "length": 15,
+        "invalid": true,
+        "level": [
+          1,
+          0
+        ],
+        "repeated": 1,
+        "verbs": {
+          "go": 8,
+          "take": 1,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 8,
+        "rep": 0,
+        "length": 24,
+        "invalid": false,
+        "level": [
+          2,
+          1
+        ],
+        "repeated": 4,
+        "verbs": {
+          "go": 12,
+          "take": 2,
+          "move": 2,
+          "look": 0
+        }
+      },
+      {
+        "q": 8,
+        "rep": 1,
+        "length": 20,
+        "invalid": true,
+        "level": [
+          1,
+          0
+        ],
+        "repeated": 4,
+        "verbs": {
+          "go": 13,
+          "take": 1,
+          "move": 0,
+          "look": 0
+        }
+      }
+    ],
+    "P": [
+      {
+        "q": 0,
+        "rep": 0,
+        "length": 24,
+        "invalid": false,
+        "level": [
+          1,
+          1
+        ],
+        "repeated": 7,
+        "verbs": {
+          "go": 14,
+          "take": 1,
+          "move": 1,
+          "look": 0
+        }
+      },
+      {
+        "q": 0,
+        "rep": 1,
+        "length": 6,
+        "invalid": true,
+        "level": [
+          0,
+          0
+        ],
+        "repeated": 0,
+        "verbs": {
+          "go": 3,
+          "take": 0,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 1,
+        "rep": 0,
+        "length": 24,
+        "invalid": false,
+        "level": [
+          1,
+          0
+        ],
+        "repeated": 7,
+        "verbs": {
+          "go": 14,
+          "take": 1,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 1,
+        "rep": 1,
+        "length": 24,
+        "invalid": false,
+        "level": [
+          1,
+          0
+        ],
+        "repeated": 9,
+        "verbs": {
+          "go": 15,
+          "take": 1,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 2,
+        "rep": 0,
+        "length": 24,
+        "invalid": false,
+        "level": [
+          1,
+          0
+        ],
+        "repeated": 11,
+        "verbs": {
+          "go": 15,
+          "take": 1,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 2,
+        "rep": 1,
+        "length": 17,
+        "invalid": true,
+        "level": [
+          0,
+          0
+        ],
+        "repeated": 9,
+        "verbs": {
+          "go": 5,
+          "take": 0,
+          "move": 0,
+          "look": 7
+        }
+      },
+      {
+        "q": 3,
+        "rep": 0,
+        "length": 19,
+        "invalid": true,
+        "level": [
+          1,
+          0
+        ],
+        "repeated": 1,
+        "verbs": {
+          "go": 7,
+          "take": 1,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 3,
+        "rep": 1,
+        "length": 16,
+        "invalid": true,
+        "level": [
+          1,
+          0
+        ],
+        "repeated": 5,
+        "verbs": {
+          "go": 8,
+          "take": 1,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 4,
+        "rep": 0,
+        "length": 24,
+        "invalid": false,
+        "level": [
+          0,
+          0
+        ],
+        "repeated": 1,
+        "verbs": {
+          "go": 12,
+          "take": 0,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 4,
+        "rep": 1,
+        "length": 24,
+        "invalid": false,
+        "level": [
+          0,
+          0
+        ],
+        "repeated": 6,
+        "verbs": {
+          "go": 15,
+          "take": 0,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 5,
+        "rep": 0,
+        "length": 24,
+        "invalid": false,
+        "level": [
+          0,
+          0
+        ],
+        "repeated": 12,
+        "verbs": {
+          "go": 17,
+          "take": 0,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 5,
+        "rep": 1,
+        "length": 24,
+        "invalid": false,
+        "level": [
+          1,
+          0
+        ],
+        "repeated": 13,
+        "verbs": {
+          "go": 13,
+          "take": 1,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 6,
+        "rep": 0,
+        "length": 24,
+        "invalid": false,
+        "level": [
+          0,
+          0
+        ],
+        "repeated": 3,
+        "verbs": {
+          "go": 16,
+          "take": 0,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 6,
+        "rep": 1,
+        "length": 24,
+        "invalid": false,
+        "level": [
+          1,
+          0
+        ],
+        "repeated": 4,
+        "verbs": {
+          "go": 13,
+          "take": 1,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 7,
+        "rep": 0,
+        "length": 24,
+        "invalid": false,
+        "level": [
+          0,
+          0
+        ],
+        "repeated": 9,
+        "verbs": {
+          "go": 17,
+          "take": 0,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 7,
+        "rep": 1,
+        "length": 24,
+        "invalid": false,
+        "level": [
+          0,
+          0
+        ],
+        "repeated": 1,
+        "verbs": {
+          "go": 13,
+          "take": 0,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 8,
+        "rep": 0,
+        "length": 24,
+        "invalid": false,
+        "level": [
+          0,
+          0
+        ],
+        "repeated": 0,
+        "verbs": {
+          "go": 12,
+          "take": 0,
+          "move": 0,
+          "look": 0
+        }
+      },
+      {
+        "q": 8,
+        "rep": 1,
+        "length": 21,
+        "invalid": true,
+        "level": [
+          1,
+          0
+        ],
+        "repeated": 5,
+        "verbs": {
+          "go": 14,
+          "take": 1,
+          "move": 0,
+          "look": 0
+        }
+      }
+    ]
+  },
+  "review": {
+    "arms": {
+      "N": {
+        "full": 0,
+        "first": 0,
+        "zero": 9,
+        "invalid": 6,
+        "parents": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "net": 0
+      },
+      "T": {
+        "full": 0,
+        "first": 1,
+        "zero": 6,
+        "invalid": 6,
+        "parents": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "net": 0
+      },
+      "P": {
+        "full": 0,
+        "first": 1,
+        "zero": 9,
+        "invalid": 5,
+        "parents": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "advance": false
+  },
+  "dev_groups": [
+    2,
+    0,
+    1,
+    2,
+    1,
+    3,
+    0,
+    1,
+    1
+  ],
+  "resources": {
+    "seconds": 4930,
+    "peak_mib": 13066,
+    "bytes_now": 68984832,
+    "peak_bytes": 68980736
+  }
+}
