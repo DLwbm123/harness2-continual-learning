@@ -1,0 +1,90 @@
+{
+  "first_hold_no": {
+    "n4": {
+      "n": 72,
+      "toward": 35,
+      "failed": 7
+    },
+    "M0": {
+      "n": 72,
+      "toward": 31,
+      "failed": 15
+    },
+    "F": {
+      "n": 72,
+      "toward": 28,
+      "failed": 20
+    },
+    "P": {
+      "n": 72,
+      "toward": 21,
+      "failed": 30
+    }
+  },
+  "first_hold_yes": {
+    "n4": {
+      "n": 60,
+      "toward": 24,
+      "failed": 1
+    },
+    "M0": {
+      "n": 60,
+      "toward": 18,
+      "failed": 0
+    },
+    "F": {
+      "n": 60,
+      "toward": 27,
+      "failed": 3
+    },
+    "P": {
+      "n": 60,
+      "toward": 26,
+      "failed": 3
+    }
+  },
+  "second_hold_no": {
+    "n4": {
+      "n": 48,
+      "toward": 47,
+      "failed": 1
+    },
+    "M0": {
+      "n": 48,
+      "toward": 45,
+      "failed": 3
+    },
+    "F": {
+      "n": 48,
+      "toward": 41,
+      "failed": 7
+    },
+    "P": {
+      "n": 48,
+      "toward": 37,
+      "failed": 11
+    }
+  },
+  "second_hold_yes": {
+    "n4": {
+      "n": 48,
+      "toward": 48,
+      "failed": 0
+    },
+    "M0": {
+      "n": 48,
+      "toward": 47,
+      "failed": 0
+    },
+    "F": {
+      "n": 48,
+      "toward": 48,
+      "failed": 0
+    },
+    "P": {
+      "n": 48,
+      "toward": 47,
+      "failed": 0
+    }
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "first_explore": {
+    "states": 20,
+    "possible": 13,
+    "kept": 7,
+    "reverse": 2,
+    "n": 80,
+    "agreed": 35,
+    "legal_path": 46,
+    "invalid": 0,
+    "n4": {
+      "count": 80,
+      "best": 39,
+      "allowed": 49,
+      "bad": 0
+    },
+    "M0": {
+      "count": 80,
+      "best": 39,
+      "allowed": 48,
+      "bad": 0
+    },
+    "F": {
+      "count": 80,
+      "best": 33,
+      "allowed": 44,
+      "bad": 0
+    },
+    "P": {
+      "count": 80,
+      "best": 40,
+      "allowed": 50,
+      "bad": 0
+    }
+  },
+  "first_hold": {
+    "states": 33,
+    "possible": 25,
+    "kept": 14,
+    "reverse": 2,
+    "n": 132,
+    "agreed": 48,
+    "legal_path": 50,
+    "invalid": 23,
+    "n4": {
+      "count": 132,
+      "best": 69,
+      "allowed": 70,
+      "bad": 8
+    },
+    "M0": {
+      "count": 132,
+      "best": 57,
+      "allowed": 59,
+      "bad": 15
+    },
+    "F": {
+      "count": 132,
+      "best": 49,
+      "allowed": 51,
+      "bad": 23
+    },
+    "P": {
+      "count": 132,
+      "best": 47,
+      "allowed": 47,
+      "bad": 33
+    }
+  },
+  "first_take": {
+    "states": 10,
+    "possible": 1,
+    "kept": 1,
+    "reverse": 0,
+    "n": 40,
+    "agreed": 36,
+    "legal_path": 36,
+    "invalid": 2,
+    "n4": {
+      "count": 40,
+      "best": 33,
+      "allowed": 33,
+      "bad": 2
+    },
+    "M0": {
+      "count": 40,
+      "best": 33,
+      "allowed": 33,
+      "bad": 2
+    },
+    "F": {
+      "count": 40,
+      "best": 35,
+      "allowed": 35,
+      "bad": 2
+    },
+    "P": {
+      "count": 40,
+      "best": 33,
+      "allowed": 33,
+      "bad": 1
+    }
+  },
+  "second_explore": {
+    "states": 12,
+    "possible": 1,
+    "kept": 1,
+    "reverse": 0,
+    "n": 48,
+    "agreed": 46,
+    "legal_path": 46,
+    "invalid": 1,
+    "n4": {
+      "count": 48,
+      "best": 47,
+      "allowed": 47,
+      "bad": 1
+    },
+    "M0": {
+      "count": 48,
+      "best": 46,
+      "allowed": 46,
+      "bad": 0
+    },
+    "F": {
+      "count": 48,
+      "best": 44,
+      "allowed": 44,
+      "bad": 3
+    },
+    "P": {
+      "count": 48,
+      "best": 43,
+      "allowed": 43,
+      "bad": 4
+    }
+  },
+  "second_hold": {
+    "states": 24,
+    "possible": 0,
+    "kept": 0,
+    "reverse": 0,
+    "n": 96,
+    "agreed": 94,
+    "legal_path": 94,
+    "invalid": 2,
+    "n4": {
+      "count": 96,
+      "best": 95,
+      "allowed": 95,
+      "bad": 1
+    },
+    "M0": {
+      "count": 96,
+      "best": 92,
+      "allowed": 92,
+      "bad": 3
+    },
+    "F": {
+      "count": 96,
+      "best": 89,
+      "allowed": 89,
+      "bad": 7
+    },
+    "P": {
+      "count": 96,
+      "best": 84,
+      "allowed": 84,
+      "bad": 11
+    }
+  },
+  "second_take": {
+    "states": 12,
+    "possible": 0,
+    "kept": 0,
+    "reverse": 0,
+    "n": 48,
+    "agreed": 48,
+    "legal_path": 48,
+    "invalid": 0,
+    "n4": {
+      "count": 48,
+      "best": 45,
+      "allowed": 45,
+      "bad": 0
+    },
+    "M0": {
+      "count": 48,
+      "best": 47,
+      "allowed": 47,
+      "bad": 0
+    },
+    "F": {
+      "count": 48,
+      "best": 48,
+      "allowed": 48,
+      "bad": 0
+    },
+    "P": {
+      "count": 48,
+      "best": 46,
+      "allowed": 46,
+      "bad": 0
+    }
+  }
+}
