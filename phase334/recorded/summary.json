@@ -1,0 +1,910 @@
+{
+  "dev": {
+    "N": {
+      "rows": [
+        {
+          "q": 0,
+          "idx": 0,
+          "rep": 0,
+          "invalid": false,
+          "n": 6,
+          "rewritten": 0,
+          "ok": false,
+          "direct": false,
+          "exact": 0
+        },
+        {
+          "q": 0,
+          "idx": 0,
+          "rep": 1,
+          "invalid": false,
+          "n": 3,
+          "rewritten": 0,
+          "ok": true,
+          "direct": false,
+          "exact": 0
+        },
+        {
+          "q": 0,
+          "idx": 0,
+          "rep": 2,
+          "invalid": true,
+          "n": 1,
+          "rewritten": 0,
+          "ok": false,
+          "direct": false,
+          "exact": 0
+        },
+        {
+          "q": 0,
+          "idx": 1,
+          "rep": 0,
+          "invalid": false,
+          "n": 4,
+          "rewritten": 0,
+          "ok": true,
+          "direct": true,
+          "exact": 0
+        },
+        {
+          "q": 0,
+          "idx": 1,
+          "rep": 1,
+          "invalid": false,
+          "n": 6,
+          "rewritten": 0,
+          "ok": false,
+          "direct": false,
+          "exact": 0
+        },
+        {
+          "q": 0,
+          "idx": 1,
+          "rep": 2,
+          "invalid": false,
+          "n": 6,
+          "rewritten": 0,
+          "ok": false,
+          "direct": true,
+          "exact": 0
+        },
+        {
+          "q": 1,
+          "idx": 2,
+          "rep": 0,
+          "invalid": false,
+          "n": 6,
+          "rewritten": 0,
+          "ok": false,
+          "direct": false,
+          "exact": 0
+        },
+        {
+          "q": 1,
+          "idx": 2,
+          "rep": 1,
+          "invalid": false,
+          "n": 6,
+          "rewritten": 0,
+          "ok": false,
+          "direct": false,
+          "exact": 0
+        },
+        {
+          "q": 1,
+          "idx": 2,
+          "rep": 2,
+          "invalid": false,
+          "n": 6,
+          "rewritten": 0,
+          "ok": false,
+          "direct": false,
+          "exact": 0
+        },
+        {
+          "q": 3,
+          "idx": 3,
+          "rep": 0,
+          "invalid": false,
+          "n": 6,
+          "rewritten": 0,
+          "ok": false,
+          "direct": false,
+          "exact": 0
+        },
+        {
+          "q": 3,
+          "idx": 3,
+          "rep": 1,
+          "invalid": true,
+          "n": 5,
+          "rewritten": 0,
+          "ok": false,
+          "direct": false,
+          "exact": 0
+        },
+        {
+          "q": 3,
+          "idx": 3,
+          "rep": 2,
+          "invalid": true,
+          "n": 2,
+          "rewritten": 0,
+          "ok": false,
+          "direct": false,
+          "exact": 0
+        },
+        {
+          "q": 3,
+          "idx": 4,
+          "rep": 0,
+          "invalid": false,
+          "n": 6,
+          "rewritten": 0,
+          "ok": false,
+          "direct": false,
+          "exact": 0
+        },
+        {
+          "q": 3,
+          "idx": 4,
+          "rep": 1,
+          "invalid": true,
+          "n": 1,
+          "rewritten": 0,
+          "ok": false,
+          "direct": false,
+          "exact": 0
+        },
+        {
+          "q": 3,
+          "idx": 4,
+          "rep": 2,
+          "invalid": true,
+          "n": 2,
+          "rewritten": 0,
+          "ok": false,
+          "direct": false,
+          "exact": 0
+        },
+        {
+          "q": 5,
+          "idx": 5,
+          "rep": 0,
+          "invalid": false,
+          "n": 6,
+          "rewritten": 0,
+          "ok": false,
+          "direct": false,
+          "exact": 0
+        },
+        {
+          "q": 5,
+          "idx": 5,
+          "rep": 1,
+          "invalid": false,
+          "n": 4,
+          "rewritten": 0,
+          "ok": false,
+          "direct": false,
+          "exact": 0
+        },
+        {
+          "q": 5,
+          "idx": 5,
+          "rep": 2,
+          "invalid": false,
+          "n": 6,
+          "rewritten": 0,
+          "ok": false,
+          "direct": false,
+          "exact": 0
+        },
+        {
+          "q": 6,
+          "idx": 6,
+          "rep": 0,
+          "invalid": false,
+          "n": 6,
+          "rewritten": 0,
+          "ok": false,
+          "direct": true,
+          "exact": 0
+        },
+        {
+          "q": 6,
+          "idx": 6,
+          "rep": 1,
+          "invalid": false,
+          "n": 6,
+          "rewritten": 0,
+          "ok": false,
+          "direct": false,
+          "exact": 0
+        },
+        {
+          "q": 6,
+          "idx": 6,
+          "rep": 2,
+          "invalid": false,
+          "n": 6,
+          "rewritten": 0,
+          "ok": false,
+          "direct": false,
+          "exact": 0
+        },
+        {
+          "q": 6,
+          "idx": 7,
+          "rep": 0,
+          "invalid": true,
+          "n": 4,
+          "rewritten": 0,
+          "ok": false,
+          "direct": false,
+          "exact": 0
+        },
+        {
+          "q": 6,
+          "idx": 7,
+          "rep": 1,
+          "invalid": true,
+          "n": 4,
+          "rewritten": 0,
+          "ok": false,
+          "direct": true,
+          "exact": 0
+        },
+        {
+          "q": 6,
+          "idx": 7,
+          "rep": 2,
+          "invalid": true,
+          "n": 5,
+          "rewritten": 0,
+          "ok": false,
+          "direct": false,
+          "exact": 0
+        }
+      ],
+      "planner": [
+        0,
+        0
+      ],
+      "solver": [
+        133,
+        20650
+      ]
+    },
+    "U": {
+      "rows": [
+        {
+          "q": 0,
+          "idx": 0,
+          "rep": 0,
+          "invalid": true,
+          "n": 3,
+          "rewritten": 3,
+          "ok": false,
+          "direct": false,
+          "exact": 0
+        },
+        {
+          "q": 0,
+          "idx": 0,
+          "rep": 1,
+          "invalid": false,
+          "n": 5,
+          "rewritten": 5,
+          "ok": true,
+          "direct": false,
+          "exact": 0
+        },
+        {
+          "q": 0,
+          "idx": 0,
+          "rep": 2,
+          "invalid": true,
+          "n": 1,
+          "rewritten": 1,
+          "ok": false,
+          "direct": false,
+          "exact": 0
+        },
+        {
+          "q": 0,
+          "idx": 1,
+          "rep": 0,
+          "invalid": false,
+          "n": 3,
+          "rewritten": 3,
+          "ok": true,
+          "direct": false,
+          "exact": 0
+        },
+        {
+          "q": 0,
+          "idx": 1,
+          "rep": 1,
+          "invalid": true,
+          "n": 2,
+          "rewritten": 2,
+          "ok": false,
+          "direct": false,
+          "exact": 0
+        },
+        {
+          "q": 0,
+          "idx": 1,
+          "rep": 2,
+          "invalid": false,
+          "n": 3,
+          "rewritten": 3,
+          "ok": true,
+          "direct": false,
+          "exact": 0
+        },
+        {
+          "q": 1,
+          "idx": 2,
+          "rep": 0,
+          "invalid": true,
+          "n": 4,
+          "rewritten": 4,
+          "ok": false,
+          "direct": false,
+          "exact": 0
+        },
+        {
+          "q": 1,
+          "idx": 2,
+          "rep": 1,
+          "invalid": false,
+          "n": 6,
+          "rewritten": 6,
+          "ok": false,
+          "direct": false,
+          "exact": 0
+        },
+        {
+          "q": 1,
+          "idx": 2,
+          "rep": 2,
+          "invalid": false,
+          "n": 6,
+          "rewritten": 6,
+          "ok": false,
+          "direct": false,
+          "exact": 0
+        },
+        {
+          "q": 3,
+          "idx": 3,
+          "rep": 0,
+          "invalid": false,
+          "n": 2,
+          "rewritten": 2,
+          "ok": true,
+          "direct": true,
+          "exact": 0
+        },
+        {
+          "q": 3,
+          "idx": 3,
+          "rep": 1,
+          "invalid": false,
+          "n": 2,
+          "rewritten": 2,
+          "ok": true,
+          "direct": true,
+          "exact": 0
+        },
+        {
+          "q": 3,
+          "idx": 3,
+          "rep": 2,
+          "invalid": false,
+          "n": 2,
+          "rewritten": 2,
+          "ok": true,
+          "direct": true,
+          "exact": 0
+        },
+        {
+          "q": 3,
+          "idx": 4,
+          "rep": 0,
+          "invalid": false,
+          "n": 3,
+          "rewritten": 3,
+          "ok": true,
+          "direct": true,
+          "exact": 0
+        },
+        {
+          "q": 3,
+          "idx": 4,
+          "rep": 1,
+          "invalid": false,
+          "n": 3,
+          "rewritten": 3,
+          "ok": true,
+          "direct": true,
+          "exact": 0
+        },
+        {
+          "q": 3,
+          "idx": 4,
+          "rep": 2,
+          "invalid": false,
+          "n": 3,
+          "rewritten": 3,
+          "ok": true,
+          "direct": true,
+          "exact": 0
+        },
+        {
+          "q": 5,
+          "idx": 5,
+          "rep": 0,
+          "invalid": false,
+          "n": 2,
+          "rewritten": 2,
+          "ok": true,
+          "direct": true,
+          "exact": 0
+        },
+        {
+          "q": 5,
+          "idx": 5,
+          "rep": 1,
+          "invalid": true,
+          "n": 1,
+          "rewritten": 1,
+          "ok": false,
+          "direct": false,
+          "exact": 0
+        },
+        {
+          "q": 5,
+          "idx": 5,
+          "rep": 2,
+          "invalid": false,
+          "n": 2,
+          "rewritten": 2,
+          "ok": true,
+          "direct": true,
+          "exact": 0
+        },
+        {
+          "q": 6,
+          "idx": 6,
+          "rep": 0,
+          "invalid": false,
+          "n": 2,
+          "rewritten": 2,
+          "ok": true,
+          "direct": true,
+          "exact": 0
+        },
+        {
+          "q": 6,
+          "idx": 6,
+          "rep": 1,
+          "invalid": false,
+          "n": 2,
+          "rewritten": 2,
+          "ok": true,
+          "direct": true,
+          "exact": 0
+        },
+        {
+          "q": 6,
+          "idx": 6,
+          "rep": 2,
+          "invalid": false,
+          "n": 2,
+          "rewritten": 2,
+          "ok": true,
+          "direct": true,
+          "exact": 0
+        },
+        {
+          "q": 6,
+          "idx": 7,
+          "rep": 0,
+          "invalid": false,
+          "n": 2,
+          "rewritten": 2,
+          "ok": true,
+          "direct": true,
+          "exact": 0
+        },
+        {
+          "q": 6,
+          "idx": 7,
+          "rep": 1,
+          "invalid": false,
+          "n": 2,
+          "rewritten": 2,
+          "ok": true,
+          "direct": true,
+          "exact": 0
+        },
+        {
+          "q": 6,
+          "idx": 7,
+          "rep": 2,
+          "invalid": false,
+          "n": 2,
+          "rewritten": 2,
+          "ok": true,
+          "direct": true,
+          "exact": 0
+        }
+      ],
+      "planner": [
+        65,
+        627
+      ],
+      "solver": [
+        75,
+        7251
+      ]
+    },
+    "L": {
+      "rows": [
+        {
+          "q": 0,
+          "idx": 0,
+          "rep": 0,
+          "invalid": false,
+          "n": 5,
+          "rewritten": 5,
+          "ok": true,
+          "direct": true,
+          "exact": 1
+        },
+        {
+          "q": 0,
+          "idx": 0,
+          "rep": 1,
+          "invalid": true,
+          "n": 3,
+          "rewritten": 3,
+          "ok": false,
+          "direct": true,
+          "exact": 1
+        },
+        {
+          "q": 0,
+          "idx": 0,
+          "rep": 2,
+          "invalid": false,
+          "n": 2,
+          "rewritten": 2,
+          "ok": true,
+          "direct": true,
+          "exact": 1
+        },
+        {
+          "q": 0,
+          "idx": 1,
+          "rep": 0,
+          "invalid": false,
+          "n": 2,
+          "rewritten": 2,
+          "ok": true,
+          "direct": true,
+          "exact": 1
+        },
+        {
+          "q": 0,
+          "idx": 1,
+          "rep": 1,
+          "invalid": false,
+          "n": 2,
+          "rewritten": 2,
+          "ok": true,
+          "direct": true,
+          "exact": 1
+        },
+        {
+          "q": 0,
+          "idx": 1,
+          "rep": 2,
+          "invalid": false,
+          "n": 2,
+          "rewritten": 2,
+          "ok": true,
+          "direct": true,
+          "exact": 1
+        },
+        {
+          "q": 1,
+          "idx": 2,
+          "rep": 0,
+          "invalid": false,
+          "n": 6,
+          "rewritten": 2,
+          "ok": false,
+          "direct": true,
+          "exact": 1
+        },
+        {
+          "q": 1,
+          "idx": 2,
+          "rep": 1,
+          "invalid": false,
+          "n": 6,
+          "rewritten": 2,
+          "ok": false,
+          "direct": true,
+          "exact": 1
+        },
+        {
+          "q": 1,
+          "idx": 2,
+          "rep": 2,
+          "invalid": false,
+          "n": 6,
+          "rewritten": 2,
+          "ok": false,
+          "direct": true,
+          "exact": 1
+        },
+        {
+          "q": 3,
+          "idx": 3,
+          "rep": 0,
+          "invalid": false,
+          "n": 3,
+          "rewritten": 3,
+          "ok": true,
+          "direct": true,
+          "exact": 1
+        },
+        {
+          "q": 3,
+          "idx": 3,
+          "rep": 1,
+          "invalid": false,
+          "n": 2,
+          "rewritten": 2,
+          "ok": true,
+          "direct": true,
+          "exact": 1
+        },
+        {
+          "q": 3,
+          "idx": 3,
+          "rep": 2,
+          "invalid": false,
+          "n": 2,
+          "rewritten": 2,
+          "ok": true,
+          "direct": true,
+          "exact": 1
+        },
+        {
+          "q": 3,
+          "idx": 4,
+          "rep": 0,
+          "invalid": false,
+          "n": 3,
+          "rewritten": 3,
+          "ok": true,
+          "direct": true,
+          "exact": 1
+        },
+        {
+          "q": 3,
+          "idx": 4,
+          "rep": 1,
+          "invalid": false,
+          "n": 3,
+          "rewritten": 3,
+          "ok": true,
+          "direct": true,
+          "exact": 1
+        },
+        {
+          "q": 3,
+          "idx": 4,
+          "rep": 2,
+          "invalid": false,
+          "n": 3,
+          "rewritten": 3,
+          "ok": true,
+          "direct": true,
+          "exact": 1
+        },
+        {
+          "q": 5,
+          "idx": 5,
+          "rep": 0,
+          "invalid": false,
+          "n": 2,
+          "rewritten": 2,
+          "ok": true,
+          "direct": true,
+          "exact": 1
+        },
+        {
+          "q": 5,
+          "idx": 5,
+          "rep": 1,
+          "invalid": false,
+          "n": 2,
+          "rewritten": 2,
+          "ok": true,
+          "direct": true,
+          "exact": 1
+        },
+        {
+          "q": 5,
+          "idx": 5,
+          "rep": 2,
+          "invalid": false,
+          "n": 2,
+          "rewritten": 2,
+          "ok": true,
+          "direct": true,
+          "exact": 1
+        },
+        {
+          "q": 6,
+          "idx": 6,
+          "rep": 0,
+          "invalid": false,
+          "n": 2,
+          "rewritten": 2,
+          "ok": true,
+          "direct": true,
+          "exact": 1
+        },
+        {
+          "q": 6,
+          "idx": 6,
+          "rep": 1,
+          "invalid": false,
+          "n": 2,
+          "rewritten": 2,
+          "ok": true,
+          "direct": true,
+          "exact": 1
+        },
+        {
+          "q": 6,
+          "idx": 6,
+          "rep": 2,
+          "invalid": false,
+          "n": 2,
+          "rewritten": 2,
+          "ok": true,
+          "direct": true,
+          "exact": 1
+        },
+        {
+          "q": 6,
+          "idx": 7,
+          "rep": 0,
+          "invalid": false,
+          "n": 2,
+          "rewritten": 2,
+          "ok": true,
+          "direct": true,
+          "exact": 1
+        },
+        {
+          "q": 6,
+          "idx": 7,
+          "rep": 1,
+          "invalid": false,
+          "n": 2,
+          "rewritten": 2,
+          "ok": true,
+          "direct": true,
+          "exact": 1
+        },
+        {
+          "q": 6,
+          "idx": 7,
+          "rep": 2,
+          "invalid": false,
+          "n": 2,
+          "rewritten": 2,
+          "ok": true,
+          "direct": true,
+          "exact": 1
+        }
+      ],
+      "planner": [
+        68,
+        472
+      ],
+      "solver": [
+        69,
+        7160
+      ]
+    }
+  },
+  "dev_summary": {
+    "counts": {
+      "N": {
+        "direct": 4,
+        "ok": 2,
+        "exact": 0,
+        "invalid": 8
+      },
+      "U": {
+        "direct": 14,
+        "ok": 17,
+        "exact": 0,
+        "invalid": 5
+      },
+      "L": {
+        "direct": 24,
+        "ok": 20,
+        "exact": 24,
+        "invalid": 1
+      }
+    },
+    "pairs": {
+      "N": {
+        "win": 19,
+        "loss": 1,
+        "net": 18,
+        "by": {
+          "0": 3,
+          "1": 0,
+          "3": 6,
+          "5": 3,
+          "6": 6
+        },
+        "parents": 4,
+        "passed": true
+      },
+      "U": {
+        "win": 4,
+        "loss": 1,
+        "net": 3,
+        "by": {
+          "0": 2,
+          "1": 0,
+          "3": 0,
+          "5": 1,
+          "6": 0
+        },
+        "parents": 2,
+        "passed": false
+      }
+    },
+    "passed": false
+  },
+  "fit": {
+    "updates": 48,
+    "loss": [
+      8.169528007507324,
+      0.2514491677284241,
+      0.06414779275655746,
+      0.010762426070868969,
+      0.007513092365115881
+    ],
+    "tokens": 2801,
+    "n": 95,
+    "positive": 42,
+    "questions": [
+      8,
+      24
+    ],
+    "reserved_mib": 8212,
+    "changed_tensors": 32
+  },
+  "resources": {
+    "seconds": 933,
+    "peak_mib": 12464,
+    "bytes_now": 59867136,
+    "peak_bytes": 59863040
+  }
+}
