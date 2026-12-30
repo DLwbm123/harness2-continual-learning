@@ -1,0 +1,1009 @@
+{
+  "scores": {
+    "a": {
+      "A": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    "r3": {
+      "A": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    "k3": {
+      "A": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    "N": {
+      "A": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "E": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    "K": {
+      "A": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "E": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    "U": {
+      "A": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "E": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    "R": {
+      "A": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "E": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    "P": {
+      "A": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "E": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    "C": {
+      "A": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "E": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    "J": {
+      "A": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "E": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    }
+  },
+  "summary": {
+    "n": {
+      "A": 8,
+      "E": 12,
+      "total": 20
+    },
+    "counts": {
+      "a": {
+        "A": 7
+      },
+      "r3": {
+        "A": 5
+      },
+      "k3": {
+        "A": 6
+      },
+      "N": {
+        "A": 6,
+        "E": 3,
+        "total": 9
+      },
+      "K": {
+        "A": 7,
+        "E": 5,
+        "total": 12
+      },
+      "U": {
+        "A": 6,
+        "E": 4,
+        "total": 10
+      },
+      "R": {
+        "A": 7,
+        "E": 8,
+        "total": 15
+      },
+      "P": {
+        "A": 8,
+        "E": 6,
+        "total": 14
+      },
+      "C": {
+        "A": 8,
+        "E": 6,
+        "total": 14
+      },
+      "J": {
+        "A": 8,
+        "E": 9,
+        "total": 17
+      }
+    },
+    "retention": {
+      "N": {
+        "from_a": {
+          "reference": "a",
+          "n": 8,
+          "before": 7,
+          "after": 6,
+          "lost": 2,
+          "recovered": 1,
+          "lost_items": [
+            "A2",
+            "A4"
+          ],
+          "recovered_items": [
+            "A8"
+          ],
+          "forgetting": 1,
+          "forgetting_pp": 12.5
+        },
+        "from_pre_E": {
+          "reference": "r3",
+          "n": 8,
+          "before": 5,
+          "after": 6,
+          "lost": 2,
+          "recovered": 3,
+          "lost_items": [
+            "A2",
+            "A4"
+          ],
+          "recovered_items": [
+            "A6",
+            "A7",
+            "A8"
+          ],
+          "forgetting": -1,
+          "forgetting_pp": -12.5
+        }
+      },
+      "K": {
+        "from_a": {
+          "reference": "a",
+          "n": 8,
+          "before": 7,
+          "after": 7,
+          "lost": 0,
+          "recovered": 0,
+          "lost_items": [],
+          "recovered_items": [],
+          "forgetting": 0,
+          "forgetting_pp": 0.0
+        },
+        "from_pre_E": {
+          "reference": "k3",
+          "n": 8,
+          "before": 6,
+          "after": 7,
+          "lost": 0,
+          "recovered": 1,
+          "lost_items": [],
+          "recovered_items": [
+            "A4"
+          ],
+          "forgetting": -1,
+          "forgetting_pp": -12.5
+        }
+      },
+      "U": {
+        "from_a": {
+          "reference": "a",
+          "n": 8,
+          "before": 7,
+          "after": 6,
+          "lost": 2,
+          "recovered": 1,
+          "lost_items": [
+            "A4",
+            "A6"
+          ],
+          "recovered_items": [
+            "A8"
+          ],
+          "forgetting": 1,
+          "forgetting_pp": 12.5
+        },
+        "from_pre_E": {
+          "reference": "r3",
+          "n": 8,
+          "before": 5,
+          "after": 6,
+          "lost": 1,
+          "recovered": 2,
+          "lost_items": [
+            "A4"
+          ],
+          "recovered_items": [
+            "A7",
+            "A8"
+          ],
+          "forgetting": -1,
+          "forgetting_pp": -12.5
+        }
+      },
+      "R": {
+        "from_a": {
+          "reference": "a",
+          "n": 8,
+          "before": 7,
+          "after": 7,
+          "lost": 0,
+          "recovered": 0,
+          "lost_items": [],
+          "recovered_items": [],
+          "forgetting": 0,
+          "forgetting_pp": 0.0
+        },
+        "from_pre_E": {
+          "reference": "r3",
+          "n": 8,
+          "before": 5,
+          "after": 7,
+          "lost": 0,
+          "recovered": 2,
+          "lost_items": [],
+          "recovered_items": [
+            "A6",
+            "A7"
+          ],
+          "forgetting": -2,
+          "forgetting_pp": -25.0
+        }
+      },
+      "P": {
+        "from_a": {
+          "reference": "a",
+          "n": 8,
+          "before": 7,
+          "after": 8,
+          "lost": 0,
+          "recovered": 1,
+          "lost_items": [],
+          "recovered_items": [
+            "A8"
+          ],
+          "forgetting": -1,
+          "forgetting_pp": -12.5
+        },
+        "from_pre_E": {
+          "reference": "r3",
+          "n": 8,
+          "before": 5,
+          "after": 8,
+          "lost": 0,
+          "recovered": 3,
+          "lost_items": [],
+          "recovered_items": [
+            "A6",
+            "A7",
+            "A8"
+          ],
+          "forgetting": -3,
+          "forgetting_pp": -37.5
+        }
+      },
+      "C": {
+        "from_a": {
+          "reference": "a",
+          "n": 8,
+          "before": 7,
+          "after": 8,
+          "lost": 0,
+          "recovered": 1,
+          "lost_items": [],
+          "recovered_items": [
+            "A8"
+          ],
+          "forgetting": -1,
+          "forgetting_pp": -12.5
+        },
+        "from_pre_E": {
+          "reference": "r3",
+          "n": 8,
+          "before": 5,
+          "after": 8,
+          "lost": 0,
+          "recovered": 3,
+          "lost_items": [],
+          "recovered_items": [
+            "A6",
+            "A7",
+            "A8"
+          ],
+          "forgetting": -3,
+          "forgetting_pp": -37.5
+        }
+      },
+      "J": {
+        "from_a": {
+          "reference": "a",
+          "n": 8,
+          "before": 7,
+          "after": 8,
+          "lost": 0,
+          "recovered": 1,
+          "lost_items": [],
+          "recovered_items": [
+            "A8"
+          ],
+          "forgetting": -1,
+          "forgetting_pp": -12.5
+        },
+        "from_pre_E": {
+          "reference": "r3",
+          "n": 8,
+          "before": 5,
+          "after": 8,
+          "lost": 0,
+          "recovered": 3,
+          "lost_items": [],
+          "recovered_items": [
+            "A6",
+            "A7",
+            "A8"
+          ],
+          "forgetting": -3,
+          "forgetting_pp": -37.5
+        }
+      }
+    },
+    "pairs": {
+      "N": {
+        "A": {
+          "n": 8,
+          "win": 2,
+          "loss": 0,
+          "net": 2,
+          "tied": 6,
+          "delta_pp": 25.0,
+          "gained_items": [
+            "A2",
+            "A4"
+          ],
+          "lost_items": []
+        },
+        "E": {
+          "n": 12,
+          "win": 6,
+          "loss": 0,
+          "net": 6,
+          "tied": 6,
+          "delta_pp": 50.0,
+          "gained_items": [
+            "E3",
+            "E4",
+            "E5",
+            "E8",
+            "E9",
+            "E11"
+          ],
+          "lost_items": []
+        },
+        "total": {
+          "n": 20,
+          "win": 8,
+          "loss": 0,
+          "net": 8,
+          "tied": 12,
+          "delta_pp": 40.0,
+          "gained_items": [
+            "A2",
+            "A4",
+            "E3",
+            "E4",
+            "E5",
+            "E8",
+            "E9",
+            "E11"
+          ],
+          "lost_items": []
+        }
+      },
+      "K": {
+        "A": {
+          "n": 8,
+          "win": 1,
+          "loss": 0,
+          "net": 1,
+          "tied": 7,
+          "delta_pp": 12.5,
+          "gained_items": [
+            "A8"
+          ],
+          "lost_items": []
+        },
+        "E": {
+          "n": 12,
+          "win": 4,
+          "loss": 0,
+          "net": 4,
+          "tied": 8,
+          "delta_pp": 33.333333333333336,
+          "gained_items": [
+            "E3",
+            "E4",
+            "E8",
+            "E11"
+          ],
+          "lost_items": []
+        },
+        "total": {
+          "n": 20,
+          "win": 5,
+          "loss": 0,
+          "net": 5,
+          "tied": 15,
+          "delta_pp": 25.0,
+          "gained_items": [
+            "A8",
+            "E3",
+            "E4",
+            "E8",
+            "E11"
+          ],
+          "lost_items": []
+        }
+      },
+      "U": {
+        "A": {
+          "n": 8,
+          "win": 2,
+          "loss": 0,
+          "net": 2,
+          "tied": 6,
+          "delta_pp": 25.0,
+          "gained_items": [
+            "A4",
+            "A6"
+          ],
+          "lost_items": []
+        },
+        "E": {
+          "n": 12,
+          "win": 6,
+          "loss": 1,
+          "net": 5,
+          "tied": 5,
+          "delta_pp": 41.666666666666664,
+          "gained_items": [
+            "E3",
+            "E4",
+            "E7",
+            "E8",
+            "E10",
+            "E11"
+          ],
+          "lost_items": [
+            "E2"
+          ]
+        },
+        "total": {
+          "n": 20,
+          "win": 8,
+          "loss": 1,
+          "net": 7,
+          "tied": 11,
+          "delta_pp": 35.0,
+          "gained_items": [
+            "A4",
+            "A6",
+            "E3",
+            "E4",
+            "E7",
+            "E8",
+            "E10",
+            "E11"
+          ],
+          "lost_items": [
+            "E2"
+          ]
+        }
+      },
+      "R": {
+        "A": {
+          "n": 8,
+          "win": 1,
+          "loss": 0,
+          "net": 1,
+          "tied": 7,
+          "delta_pp": 12.5,
+          "gained_items": [
+            "A8"
+          ],
+          "lost_items": []
+        },
+        "E": {
+          "n": 12,
+          "win": 3,
+          "loss": 2,
+          "net": 1,
+          "tied": 7,
+          "delta_pp": 8.333333333333334,
+          "gained_items": [
+            "E4",
+            "E8",
+            "E11"
+          ],
+          "lost_items": [
+            "E2",
+            "E12"
+          ]
+        },
+        "total": {
+          "n": 20,
+          "win": 4,
+          "loss": 2,
+          "net": 2,
+          "tied": 14,
+          "delta_pp": 10.0,
+          "gained_items": [
+            "A8",
+            "E4",
+            "E8",
+            "E11"
+          ],
+          "lost_items": [
+            "E2",
+            "E12"
+          ]
+        }
+      },
+      "P": {
+        "A": {
+          "n": 8,
+          "win": 0,
+          "loss": 0,
+          "net": 0,
+          "tied": 8,
+          "delta_pp": 0.0,
+          "gained_items": [],
+          "lost_items": []
+        },
+        "E": {
+          "n": 12,
+          "win": 3,
+          "loss": 0,
+          "net": 3,
+          "tied": 9,
+          "delta_pp": 25.0,
+          "gained_items": [
+            "E8",
+            "E10",
+            "E11"
+          ],
+          "lost_items": []
+        },
+        "total": {
+          "n": 20,
+          "win": 3,
+          "loss": 0,
+          "net": 3,
+          "tied": 17,
+          "delta_pp": 15.0,
+          "gained_items": [
+            "E8",
+            "E10",
+            "E11"
+          ],
+          "lost_items": []
+        }
+      },
+      "C": {
+        "A": {
+          "n": 8,
+          "win": 0,
+          "loss": 0,
+          "net": 0,
+          "tied": 8,
+          "delta_pp": 0.0,
+          "gained_items": [],
+          "lost_items": []
+        },
+        "E": {
+          "n": 12,
+          "win": 4,
+          "loss": 1,
+          "net": 3,
+          "tied": 7,
+          "delta_pp": 25.0,
+          "gained_items": [
+            "E3",
+            "E4",
+            "E8",
+            "E11"
+          ],
+          "lost_items": [
+            "E12"
+          ]
+        },
+        "total": {
+          "n": 20,
+          "win": 4,
+          "loss": 1,
+          "net": 3,
+          "tied": 15,
+          "delta_pp": 15.0,
+          "gained_items": [
+            "E3",
+            "E4",
+            "E8",
+            "E11"
+          ],
+          "lost_items": [
+            "E12"
+          ]
+        }
+      }
+    },
+    "main": true,
+    "less_forgetting": true,
+    "less_forgetting_pre_E": true,
+    "mechanisms": true
+  },
+  "usage": {
+    "a": {
+      "planner": [
+        0,
+        0
+      ],
+      "solver": [
+        226,
+        31632
+      ],
+      "fallback": 5,
+      "projected": 0,
+      "offered": 0,
+      "chosen": 0,
+      "turns": 217
+    },
+    "r3": {
+      "planner": [
+        0,
+        0
+      ],
+      "solver": [
+        236,
+        32704
+      ],
+      "fallback": 1,
+      "projected": 0,
+      "offered": 0,
+      "chosen": 0,
+      "turns": 232
+    },
+    "k3": {
+      "planner": [
+        0,
+        0
+      ],
+      "solver": [
+        220,
+        29216
+      ],
+      "fallback": 16,
+      "projected": 0,
+      "offered": 0,
+      "chosen": 0,
+      "turns": 199
+    },
+    "N": {
+      "planner": [
+        0,
+        0
+      ],
+      "solver": [
+        793,
+        114939
+      ],
+      "fallback": 52,
+      "projected": 0,
+      "offered": 0,
+      "chosen": 0,
+      "turns": 719
+    },
+    "K": {
+      "planner": [
+        0,
+        0
+      ],
+      "solver": [
+        810,
+        113472
+      ],
+      "fallback": 71,
+      "projected": 0,
+      "offered": 0,
+      "chosen": 0,
+      "turns": 721
+    },
+    "U": {
+      "planner": [
+        689,
+        5878
+      ],
+      "solver": [
+        741,
+        93914
+      ],
+      "fallback": 37,
+      "projected": 611,
+      "offered": 0,
+      "chosen": 0,
+      "turns": 689
+    },
+    "R": {
+      "planner": [
+        523,
+        1359
+      ],
+      "solver": [
+        538,
+        72785
+      ],
+      "fallback": 9,
+      "projected": 56,
+      "offered": 395,
+      "chosen": 233,
+      "turns": 523
+    },
+    "P": {
+      "planner": [
+        536,
+        4965
+      ],
+      "solver": [
+        566,
+        66607
+      ],
+      "fallback": 24,
+      "projected": 517,
+      "offered": 405,
+      "chosen": 114,
+      "turns": 536
+    },
+    "C": {
+      "planner": [
+        588,
+        1465
+      ],
+      "solver": [
+        640,
+        87732
+      ],
+      "fallback": 33,
+      "projected": 50,
+      "offered": 0,
+      "chosen": 0,
+      "turns": 588
+    },
+    "J": {
+      "planner": [
+        359,
+        1054
+      ],
+      "solver": [
+        376,
+        54879
+      ],
+      "fallback": 14,
+      "projected": 58,
+      "offered": 216,
+      "chosen": 94,
+      "turns": 359
+    }
+  },
+  "training": {
+    "n4": {
+      "active": 4,
+      "tokens": 64594,
+      "update": true,
+      "changed_tensors": 32,
+      "mean_kl": 0.0002352786633663426,
+      "decisions": []
+    },
+    "k4": {
+      "active": 6,
+      "tokens": 62482,
+      "update": true,
+      "changed_tensors": 32,
+      "mean_kl": 0.0002913388620871476,
+      "decisions": [
+        {
+          "con": false,
+          "tie": true
+        },
+        {
+          "con": false,
+          "tie": true
+        },
+        {
+          "con": false,
+          "tie": true
+        },
+        {
+          "con": false,
+          "tie": false
+        },
+        {
+          "con": false,
+          "tie": false
+        },
+        {
+          "con": false,
+          "tie": false
+        },
+        {
+          "con": false,
+          "tie": true
+        },
+        {
+          "con": false,
+          "tie": true
+        },
+        {
+          "con": false,
+          "tie": true
+        }
+      ]
+    }
+  },
+  "resources": {
+    "seconds": 15770,
+    "peak_mib": 12558,
+    "bytes_now": 79777792,
+    "peak_bytes": 83202048
+  }
+}
