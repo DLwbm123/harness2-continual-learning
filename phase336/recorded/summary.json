@@ -1,0 +1,1757 @@
+{
+  "fit": {
+    "trials": 69,
+    "rooms": 1,
+    "parents": 4,
+    "types": 11,
+    "excluded": 4
+  },
+  "arms": {
+    "U": {
+      "rows": [
+        {
+          "first": 0,
+          "both": 0,
+          "same": 0,
+          "q": 0,
+          "rep": 0,
+          "n": 10,
+          "invalid": true,
+          "see1": 0,
+          "see2": 0,
+          "take1": 0,
+          "take2": 0,
+          "hints": {},
+          "followed": {},
+          "changed": 9
+        },
+        {
+          "first": 0,
+          "both": 0,
+          "same": 0,
+          "q": 0,
+          "rep": 1,
+          "n": 24,
+          "invalid": false,
+          "see1": 0,
+          "see2": 0,
+          "take1": 0,
+          "take2": 0,
+          "hints": {},
+          "followed": {},
+          "changed": 22
+        },
+        {
+          "first": 1,
+          "both": 0,
+          "same": 0,
+          "q": 1,
+          "rep": 0,
+          "n": 15,
+          "invalid": true,
+          "see1": 1,
+          "see2": 0,
+          "take1": 1,
+          "take2": 0,
+          "hints": {},
+          "followed": {},
+          "changed": 16
+        },
+        {
+          "first": 1,
+          "both": 0,
+          "same": 0,
+          "q": 1,
+          "rep": 1,
+          "n": 24,
+          "invalid": false,
+          "see1": 1,
+          "see2": 0,
+          "take1": 1,
+          "take2": 0,
+          "hints": {},
+          "followed": {},
+          "changed": 23
+        },
+        {
+          "first": 0,
+          "both": 0,
+          "same": 0,
+          "q": 2,
+          "rep": 0,
+          "n": 24,
+          "invalid": false,
+          "see1": 0,
+          "see2": 0,
+          "take1": 0,
+          "take2": 0,
+          "hints": {},
+          "followed": {},
+          "changed": 24
+        },
+        {
+          "first": 1,
+          "both": 0,
+          "same": 0,
+          "q": 2,
+          "rep": 1,
+          "n": 24,
+          "invalid": false,
+          "see1": 1,
+          "see2": 0,
+          "take1": 1,
+          "take2": 0,
+          "hints": {},
+          "followed": {},
+          "changed": 24
+        },
+        {
+          "first": 0,
+          "both": 0,
+          "same": 0,
+          "q": 3,
+          "rep": 0,
+          "n": 20,
+          "invalid": true,
+          "see1": 1,
+          "see2": 1,
+          "take1": 1,
+          "take2": 0,
+          "hints": {},
+          "followed": {},
+          "changed": 16
+        },
+        {
+          "first": 0,
+          "both": 0,
+          "same": 0,
+          "q": 3,
+          "rep": 1,
+          "n": 15,
+          "invalid": true,
+          "see1": 1,
+          "see2": 1,
+          "take1": 1,
+          "take2": 0,
+          "hints": {},
+          "followed": {},
+          "changed": 13
+        },
+        {
+          "first": 0,
+          "both": 0,
+          "same": 0,
+          "q": 4,
+          "rep": 0,
+          "n": 24,
+          "invalid": false,
+          "see1": 0,
+          "see2": 0,
+          "take1": 0,
+          "take2": 0,
+          "hints": {},
+          "followed": {},
+          "changed": 16
+        },
+        {
+          "first": 0,
+          "both": 0,
+          "same": 0,
+          "q": 4,
+          "rep": 1,
+          "n": 11,
+          "invalid": true,
+          "see1": 0,
+          "see2": 0,
+          "take1": 0,
+          "take2": 0,
+          "hints": {},
+          "followed": {},
+          "changed": 11
+        },
+        {
+          "first": 1,
+          "both": 0,
+          "same": 0,
+          "q": 5,
+          "rep": 0,
+          "n": 24,
+          "invalid": false,
+          "see1": 1,
+          "see2": 0,
+          "take1": 1,
+          "take2": 0,
+          "hints": {},
+          "followed": {},
+          "changed": 24
+        },
+        {
+          "first": 1,
+          "both": 0,
+          "same": 0,
+          "q": 5,
+          "rep": 1,
+          "n": 16,
+          "invalid": true,
+          "see1": 1,
+          "see2": 0,
+          "take1": 1,
+          "take2": 0,
+          "hints": {},
+          "followed": {},
+          "changed": 17
+        },
+        {
+          "first": 0,
+          "both": 0,
+          "same": 0,
+          "q": 6,
+          "rep": 0,
+          "n": 24,
+          "invalid": false,
+          "see1": 0,
+          "see2": 0,
+          "take1": 0,
+          "take2": 0,
+          "hints": {},
+          "followed": {},
+          "changed": 14
+        },
+        {
+          "first": 0,
+          "both": 0,
+          "same": 0,
+          "q": 6,
+          "rep": 1,
+          "n": 24,
+          "invalid": false,
+          "see1": 0,
+          "see2": 0,
+          "take1": 0,
+          "take2": 0,
+          "hints": {},
+          "followed": {},
+          "changed": 16
+        },
+        {
+          "first": 0,
+          "both": 0,
+          "same": 0,
+          "q": 7,
+          "rep": 0,
+          "n": 24,
+          "invalid": false,
+          "see1": 0,
+          "see2": 0,
+          "take1": 0,
+          "take2": 0,
+          "hints": {},
+          "followed": {},
+          "changed": 24
+        },
+        {
+          "first": 0,
+          "both": 0,
+          "same": 0,
+          "q": 7,
+          "rep": 1,
+          "n": 24,
+          "invalid": false,
+          "see1": 0,
+          "see2": 0,
+          "take1": 0,
+          "take2": 0,
+          "hints": {},
+          "followed": {},
+          "changed": 24
+        },
+        {
+          "first": 0,
+          "both": 0,
+          "same": 0,
+          "q": 8,
+          "rep": 0,
+          "n": 24,
+          "invalid": false,
+          "see1": 0,
+          "see2": 0,
+          "take1": 0,
+          "take2": 0,
+          "hints": {},
+          "followed": {},
+          "changed": 14
+        },
+        {
+          "first": 1,
+          "both": 0,
+          "same": 0,
+          "q": 8,
+          "rep": 1,
+          "n": 24,
+          "invalid": false,
+          "see1": 1,
+          "see2": 1,
+          "take1": 1,
+          "take2": 0,
+          "hints": {},
+          "followed": {},
+          "changed": 19
+        }
+      ],
+      "planner": [
+        381,
+        3411
+      ],
+      "solver": [
+        394,
+        47695
+      ]
+    },
+    "R": {
+      "rows": [
+        {
+          "first": 1,
+          "both": 0,
+          "same": 0,
+          "q": 0,
+          "rep": 0,
+          "n": 24,
+          "invalid": false,
+          "see1": 1,
+          "see2": 0,
+          "take1": 1,
+          "take2": 0,
+          "hints": {
+            "unseen": 13,
+            "open": 8,
+            "visible": 1
+          },
+          "followed": {
+            "open": 6,
+            "unseen": 4,
+            "visible": 1
+          },
+          "changed": 2
+        },
+        {
+          "first": 1,
+          "both": 0,
+          "same": 0,
+          "q": 0,
+          "rep": 1,
+          "n": 24,
+          "invalid": false,
+          "see1": 1,
+          "see2": 0,
+          "take1": 1,
+          "take2": 0,
+          "hints": {
+            "unseen": 11,
+            "open": 10,
+            "visible": 1
+          },
+          "followed": {
+            "open": 5,
+            "unseen": 3,
+            "visible": 1
+          },
+          "changed": 2
+        },
+        {
+          "first": 0,
+          "both": 0,
+          "same": 0,
+          "q": 1,
+          "rep": 0,
+          "n": 24,
+          "invalid": false,
+          "see1": 1,
+          "see2": 0,
+          "take1": 1,
+          "take2": 0,
+          "hints": {
+            "unseen": 4,
+            "open": 2,
+            "visible": 1
+          },
+          "followed": {
+            "unseen": 2,
+            "open": 2,
+            "visible": 1
+          },
+          "changed": 3
+        },
+        {
+          "first": 0,
+          "both": 0,
+          "same": 0,
+          "q": 1,
+          "rep": 1,
+          "n": 24,
+          "invalid": false,
+          "see1": 1,
+          "see2": 0,
+          "take1": 1,
+          "take2": 0,
+          "hints": {
+            "unseen": 2,
+            "open": 1,
+            "visible": 1
+          },
+          "followed": {
+            "unseen": 1,
+            "open": 1,
+            "visible": 1
+          },
+          "changed": 0
+        },
+        {
+          "first": 0,
+          "both": 0,
+          "same": 0,
+          "q": 2,
+          "rep": 0,
+          "n": 24,
+          "invalid": false,
+          "see1": 1,
+          "see2": 1,
+          "take1": 0,
+          "take2": 0,
+          "hints": {
+            "unseen": 14,
+            "open": 10
+          },
+          "followed": {
+            "unseen": 7,
+            "open": 8
+          },
+          "changed": 0
+        },
+        {
+          "first": 0,
+          "both": 0,
+          "same": 0,
+          "q": 2,
+          "rep": 1,
+          "n": 24,
+          "invalid": false,
+          "see1": 1,
+          "see2": 1,
+          "take1": 1,
+          "take2": 0,
+          "hints": {
+            "unseen": 13,
+            "open": 10,
+            "visible": 1
+          },
+          "followed": {
+            "open": 7,
+            "unseen": 6,
+            "visible": 1
+          },
+          "changed": 0
+        },
+        {
+          "first": 1,
+          "both": 1,
+          "same": 1,
+          "q": 3,
+          "rep": 0,
+          "n": 15,
+          "invalid": false,
+          "see1": 1,
+          "see2": 1,
+          "take1": 1,
+          "take2": 1,
+          "hints": {
+            "unseen": 6,
+            "open": 1,
+            "visible": 2,
+            "known": 2
+          },
+          "followed": {
+            "unseen": 4,
+            "open": 1,
+            "visible": 2,
+            "known": 1
+          },
+          "changed": 4
+        },
+        {
+          "first": 1,
+          "both": 1,
+          "same": 1,
+          "q": 3,
+          "rep": 1,
+          "n": 9,
+          "invalid": false,
+          "see1": 1,
+          "see2": 1,
+          "take1": 1,
+          "take2": 1,
+          "hints": {
+            "unseen": 1,
+            "visible": 2,
+            "known": 1
+          },
+          "followed": {
+            "unseen": 1,
+            "visible": 2,
+            "known": 1
+          },
+          "changed": 5
+        },
+        {
+          "first": 1,
+          "both": 1,
+          "same": 1,
+          "q": 4,
+          "rep": 0,
+          "n": 9,
+          "invalid": false,
+          "see1": 1,
+          "see2": 1,
+          "take1": 1,
+          "take2": 1,
+          "hints": {
+            "unseen": 1,
+            "visible": 2,
+            "known": 1
+          },
+          "followed": {
+            "visible": 2,
+            "known": 1
+          },
+          "changed": 5
+        },
+        {
+          "first": 0,
+          "both": 0,
+          "same": 0,
+          "q": 4,
+          "rep": 1,
+          "n": 24,
+          "invalid": false,
+          "see1": 0,
+          "see2": 0,
+          "take1": 0,
+          "take2": 0,
+          "hints": {
+            "unseen": 13,
+            "open": 11
+          },
+          "followed": {
+            "open": 10,
+            "unseen": 6
+          },
+          "changed": 0
+        },
+        {
+          "first": 0,
+          "both": 0,
+          "same": 0,
+          "q": 5,
+          "rep": 0,
+          "n": 24,
+          "invalid": false,
+          "see1": 0,
+          "see2": 0,
+          "take1": 0,
+          "take2": 0,
+          "hints": {
+            "unseen": 10,
+            "open": 14
+          },
+          "followed": {
+            "unseen": 6,
+            "open": 9
+          },
+          "changed": 0
+        },
+        {
+          "first": 1,
+          "both": 0,
+          "same": 0,
+          "q": 5,
+          "rep": 1,
+          "n": 24,
+          "invalid": false,
+          "see1": 1,
+          "see2": 0,
+          "take1": 1,
+          "take2": 0,
+          "hints": {
+            "unseen": 12,
+            "open": 9,
+            "visible": 1
+          },
+          "followed": {
+            "open": 8,
+            "unseen": 7,
+            "visible": 1
+          },
+          "changed": 5
+        },
+        {
+          "first": 0,
+          "both": 0,
+          "same": 0,
+          "q": 6,
+          "rep": 0,
+          "n": 24,
+          "invalid": false,
+          "see1": 0,
+          "see2": 0,
+          "take1": 0,
+          "take2": 0,
+          "hints": {
+            "unseen": 18,
+            "open": 6
+          },
+          "followed": {
+            "open": 6,
+            "unseen": 9
+          },
+          "changed": 0
+        },
+        {
+          "first": 1,
+          "both": 0,
+          "same": 0,
+          "q": 6,
+          "rep": 1,
+          "n": 24,
+          "invalid": false,
+          "see1": 1,
+          "see2": 0,
+          "take1": 1,
+          "take2": 0,
+          "hints": {
+            "unseen": 16,
+            "open": 5,
+            "visible": 1
+          },
+          "followed": {
+            "unseen": 7,
+            "open": 5,
+            "visible": 1
+          },
+          "changed": 2
+        },
+        {
+          "first": 0,
+          "both": 0,
+          "same": 0,
+          "q": 7,
+          "rep": 0,
+          "n": 24,
+          "invalid": false,
+          "see1": 0,
+          "see2": 0,
+          "take1": 0,
+          "take2": 0,
+          "hints": {
+            "unseen": 13,
+            "open": 11
+          },
+          "followed": {
+            "unseen": 6,
+            "open": 9
+          },
+          "changed": 0
+        },
+        {
+          "first": 0,
+          "both": 0,
+          "same": 0,
+          "q": 7,
+          "rep": 1,
+          "n": 24,
+          "invalid": false,
+          "see1": 0,
+          "see2": 0,
+          "take1": 0,
+          "take2": 0,
+          "hints": {
+            "unseen": 15,
+            "open": 9
+          },
+          "followed": {
+            "open": 9,
+            "unseen": 8
+          },
+          "changed": 0
+        },
+        {
+          "first": 0,
+          "both": 0,
+          "same": 0,
+          "q": 8,
+          "rep": 0,
+          "n": 24,
+          "invalid": false,
+          "see1": 0,
+          "see2": 0,
+          "take1": 0,
+          "take2": 0,
+          "hints": {
+            "unseen": 14,
+            "open": 10
+          },
+          "followed": {
+            "open": 10,
+            "unseen": 6
+          },
+          "changed": 0
+        },
+        {
+          "first": 0,
+          "both": 0,
+          "same": 0,
+          "q": 8,
+          "rep": 1,
+          "n": 24,
+          "invalid": false,
+          "see1": 0,
+          "see2": 0,
+          "take1": 0,
+          "take2": 0,
+          "hints": {
+            "unseen": 15,
+            "open": 9
+          },
+          "followed": {
+            "open": 9,
+            "unseen": 7
+          },
+          "changed": 0
+        }
+      ],
+      "planner": [
+        393,
+        938
+      ],
+      "solver": [
+        395,
+        48743
+      ]
+    },
+    "P": {
+      "rows": [
+        {
+          "first": 0,
+          "both": 0,
+          "same": 0,
+          "q": 0,
+          "rep": 0,
+          "n": 10,
+          "invalid": true,
+          "see1": 1,
+          "see2": 1,
+          "take1": 1,
+          "take2": 0,
+          "hints": {
+            "unseen": 4,
+            "open": 3,
+            "visible": 1
+          },
+          "followed": {
+            "unseen": 2,
+            "open": 3,
+            "visible": 1
+          },
+          "changed": 10
+        },
+        {
+          "first": 0,
+          "both": 0,
+          "same": 0,
+          "q": 0,
+          "rep": 1,
+          "n": 10,
+          "invalid": true,
+          "see1": 1,
+          "see2": 1,
+          "take1": 1,
+          "take2": 0,
+          "hints": {
+            "unseen": 4,
+            "open": 3,
+            "visible": 1
+          },
+          "followed": {
+            "unseen": 2,
+            "open": 3,
+            "visible": 1
+          },
+          "changed": 10
+        },
+        {
+          "first": 1,
+          "both": 0,
+          "same": 0,
+          "q": 1,
+          "rep": 0,
+          "n": 16,
+          "invalid": true,
+          "see1": 1,
+          "see2": 1,
+          "take1": 1,
+          "take2": 1,
+          "hints": {
+            "unseen": 3,
+            "open": 2,
+            "visible": 2
+          },
+          "followed": {
+            "open": 2,
+            "visible": 2,
+            "unseen": 1
+          },
+          "changed": 17
+        },
+        {
+          "first": 0,
+          "both": 0,
+          "same": 0,
+          "q": 1,
+          "rep": 1,
+          "n": 9,
+          "invalid": true,
+          "see1": 1,
+          "see2": 0,
+          "take1": 1,
+          "take2": 0,
+          "hints": {
+            "unseen": 1,
+            "visible": 1
+          },
+          "followed": {
+            "unseen": 1,
+            "visible": 1
+          },
+          "changed": 10
+        },
+        {
+          "first": 1,
+          "both": 0,
+          "same": 0,
+          "q": 2,
+          "rep": 0,
+          "n": 24,
+          "invalid": false,
+          "see1": 1,
+          "see2": 0,
+          "take1": 1,
+          "take2": 0,
+          "hints": {
+            "unseen": 16,
+            "open": 3,
+            "visible": 1
+          },
+          "followed": {
+            "open": 3,
+            "unseen": 3,
+            "visible": 1
+          },
+          "changed": 24
+        },
+        {
+          "first": 1,
+          "both": 0,
+          "same": 0,
+          "q": 2,
+          "rep": 1,
+          "n": 24,
+          "invalid": false,
+          "see1": 1,
+          "see2": 0,
+          "take1": 1,
+          "take2": 0,
+          "hints": {
+            "unseen": 19,
+            "open": 2,
+            "visible": 1
+          },
+          "followed": {
+            "unseen": 3,
+            "open": 2,
+            "visible": 1
+          },
+          "changed": 22
+        },
+        {
+          "first": 1,
+          "both": 0,
+          "same": 0,
+          "q": 3,
+          "rep": 0,
+          "n": 24,
+          "invalid": false,
+          "see1": 1,
+          "see2": 1,
+          "take1": 1,
+          "take2": 0,
+          "hints": {
+            "unseen": 12,
+            "open": 5,
+            "visible": 1,
+            "known": 2
+          },
+          "followed": {
+            "unseen": 3,
+            "open": 5,
+            "visible": 1
+          },
+          "changed": 22
+        },
+        {
+          "first": 1,
+          "both": 0,
+          "same": 0,
+          "q": 3,
+          "rep": 1,
+          "n": 24,
+          "invalid": false,
+          "see1": 1,
+          "see2": 1,
+          "take1": 1,
+          "take2": 0,
+          "hints": {
+            "unseen": 14,
+            "open": 4,
+            "visible": 1,
+            "known": 2
+          },
+          "followed": {
+            "unseen": 4,
+            "open": 4,
+            "visible": 1,
+            "known": 1
+          },
+          "changed": 20
+        },
+        {
+          "first": 1,
+          "both": 1,
+          "same": 1,
+          "q": 4,
+          "rep": 0,
+          "n": 16,
+          "invalid": false,
+          "see1": 1,
+          "see2": 1,
+          "take1": 1,
+          "take2": 1,
+          "hints": {
+            "unseen": 5,
+            "open": 2,
+            "visible": 2,
+            "known": 2
+          },
+          "followed": {
+            "open": 2,
+            "unseen": 2,
+            "visible": 2,
+            "known": 1
+          },
+          "changed": 16
+        },
+        {
+          "first": 1,
+          "both": 0,
+          "same": 0,
+          "q": 4,
+          "rep": 1,
+          "n": 10,
+          "invalid": true,
+          "see1": 1,
+          "see2": 1,
+          "take1": 1,
+          "take2": 0,
+          "hints": {
+            "unseen": 2,
+            "open": 1,
+            "visible": 2,
+            "known": 4
+          },
+          "followed": {
+            "unseen": 2,
+            "open": 1,
+            "known": 1,
+            "visible": 1
+          },
+          "changed": 8
+        },
+        {
+          "first": 1,
+          "both": 1,
+          "same": 1,
+          "q": 5,
+          "rep": 0,
+          "n": 23,
+          "invalid": false,
+          "see1": 1,
+          "see2": 1,
+          "take1": 1,
+          "take2": 1,
+          "hints": {
+            "unseen": 13,
+            "open": 3,
+            "visible": 2
+          },
+          "followed": {
+            "open": 2,
+            "unseen": 4,
+            "visible": 2
+          },
+          "changed": 23
+        },
+        {
+          "first": 0,
+          "both": 0,
+          "same": 0,
+          "q": 5,
+          "rep": 1,
+          "n": 2,
+          "invalid": true,
+          "see1": 0,
+          "see2": 0,
+          "take1": 0,
+          "take2": 0,
+          "hints": {
+            "unseen": 1,
+            "open": 2
+          },
+          "followed": {
+            "open": 1
+          },
+          "changed": 3
+        },
+        {
+          "first": 1,
+          "both": 1,
+          "same": 1,
+          "q": 6,
+          "rep": 0,
+          "n": 13,
+          "invalid": false,
+          "see1": 1,
+          "see2": 1,
+          "take1": 1,
+          "take2": 1,
+          "hints": {
+            "unseen": 2,
+            "open": 1,
+            "visible": 2,
+            "known": 4
+          },
+          "followed": {
+            "open": 1,
+            "unseen": 1,
+            "visible": 2,
+            "known": 1
+          },
+          "changed": 12
+        },
+        {
+          "first": 0,
+          "both": 0,
+          "same": 0,
+          "q": 6,
+          "rep": 1,
+          "n": 2,
+          "invalid": true,
+          "see1": 1,
+          "see2": 1,
+          "take1": 1,
+          "take2": 0,
+          "hints": {
+            "unseen": 1,
+            "visible": 1
+          },
+          "followed": {
+            "unseen": 1,
+            "visible": 1
+          },
+          "changed": 3
+        },
+        {
+          "first": 1,
+          "both": 1,
+          "same": 1,
+          "q": 7,
+          "rep": 0,
+          "n": 21,
+          "invalid": false,
+          "see1": 1,
+          "see2": 1,
+          "take1": 1,
+          "take2": 1,
+          "hints": {
+            "unseen": 3,
+            "open": 2,
+            "visible": 2,
+            "known": 7
+          },
+          "followed": {
+            "unseen": 2,
+            "open": 2,
+            "visible": 2,
+            "known": 1
+          },
+          "changed": 21
+        },
+        {
+          "first": 1,
+          "both": 0,
+          "same": 0,
+          "q": 7,
+          "rep": 1,
+          "n": 24,
+          "invalid": false,
+          "see1": 1,
+          "see2": 1,
+          "take1": 1,
+          "take2": 0,
+          "hints": {
+            "unseen": 3,
+            "open": 2,
+            "visible": 1,
+            "known": 13
+          },
+          "followed": {
+            "unseen": 2,
+            "open": 2,
+            "visible": 1
+          },
+          "changed": 24
+        },
+        {
+          "first": 0,
+          "both": 0,
+          "same": 0,
+          "q": 8,
+          "rep": 0,
+          "n": 11,
+          "invalid": true,
+          "see1": 1,
+          "see2": 1,
+          "take1": 1,
+          "take2": 0,
+          "hints": {
+            "unseen": 5,
+            "open": 4,
+            "visible": 1
+          },
+          "followed": {
+            "unseen": 2,
+            "open": 4,
+            "visible": 1
+          },
+          "changed": 9
+        },
+        {
+          "first": 0,
+          "both": 0,
+          "same": 0,
+          "q": 8,
+          "rep": 1,
+          "n": 11,
+          "invalid": true,
+          "see1": 1,
+          "see2": 1,
+          "take1": 1,
+          "take2": 0,
+          "hints": {
+            "unseen": 5,
+            "open": 4,
+            "visible": 1
+          },
+          "followed": {
+            "unseen": 2,
+            "open": 4,
+            "visible": 1
+          },
+          "changed": 9
+        }
+      ],
+      "planner": [
+        283,
+        2672
+      ],
+      "solver": [
+        299,
+        34746
+      ]
+    },
+    "J": {
+      "rows": [
+        {
+          "first": 1,
+          "both": 0,
+          "same": 0,
+          "q": 0,
+          "rep": 0,
+          "n": 12,
+          "invalid": true,
+          "see1": 1,
+          "see2": 1,
+          "take1": 1,
+          "take2": 1,
+          "hints": {
+            "unseen": 4,
+            "open": 3,
+            "visible": 2,
+            "known": 1
+          },
+          "followed": {
+            "open": 3,
+            "unseen": 2,
+            "visible": 2,
+            "known": 1
+          },
+          "changed": 3
+        },
+        {
+          "first": 1,
+          "both": 1,
+          "same": 1,
+          "q": 0,
+          "rep": 1,
+          "n": 13,
+          "invalid": false,
+          "see1": 1,
+          "see2": 1,
+          "take1": 1,
+          "take2": 1,
+          "hints": {
+            "unseen": 3,
+            "open": 3,
+            "visible": 2,
+            "known": 1
+          },
+          "followed": {
+            "open": 3,
+            "unseen": 2,
+            "visible": 2,
+            "known": 1
+          },
+          "changed": 4
+        },
+        {
+          "first": 0,
+          "both": 0,
+          "same": 0,
+          "q": 1,
+          "rep": 0,
+          "n": 24,
+          "invalid": false,
+          "see1": 1,
+          "see2": 0,
+          "take1": 1,
+          "take2": 0,
+          "hints": {
+            "unseen": 1,
+            "open": 1,
+            "visible": 1
+          },
+          "followed": {
+            "open": 1,
+            "visible": 1
+          },
+          "changed": 3
+        },
+        {
+          "first": 1,
+          "both": 0,
+          "same": 0,
+          "q": 1,
+          "rep": 1,
+          "n": 8,
+          "invalid": true,
+          "see1": 1,
+          "see2": 1,
+          "take1": 1,
+          "take2": 1,
+          "hints": {
+            "unseen": 2,
+            "visible": 2,
+            "open": 1
+          },
+          "followed": {
+            "unseen": 2,
+            "visible": 2,
+            "open": 1
+          },
+          "changed": 4
+        },
+        {
+          "first": 1,
+          "both": 0,
+          "same": 0,
+          "q": 2,
+          "rep": 0,
+          "n": 24,
+          "invalid": false,
+          "see1": 1,
+          "see2": 0,
+          "take1": 1,
+          "take2": 0,
+          "hints": {
+            "unseen": 11,
+            "open": 6,
+            "visible": 2,
+            "known": 3
+          },
+          "followed": {
+            "open": 5,
+            "unseen": 2,
+            "known": 1,
+            "visible": 1
+          },
+          "changed": 2
+        },
+        {
+          "first": 1,
+          "both": 0,
+          "same": 0,
+          "q": 2,
+          "rep": 1,
+          "n": 24,
+          "invalid": false,
+          "see1": 1,
+          "see2": 0,
+          "take1": 1,
+          "take2": 0,
+          "hints": {
+            "unseen": 18,
+            "open": 3,
+            "visible": 1
+          },
+          "followed": {
+            "open": 3,
+            "unseen": 2,
+            "visible": 1
+          },
+          "changed": 2
+        },
+        {
+          "first": 1,
+          "both": 1,
+          "same": 1,
+          "q": 3,
+          "rep": 0,
+          "n": 21,
+          "invalid": false,
+          "see1": 1,
+          "see2": 1,
+          "take1": 1,
+          "take2": 1,
+          "hints": {
+            "unseen": 10,
+            "open": 4,
+            "visible": 2,
+            "known": 1
+          },
+          "followed": {
+            "unseen": 4,
+            "open": 4,
+            "visible": 2,
+            "known": 1
+          },
+          "changed": 4
+        },
+        {
+          "first": 1,
+          "both": 0,
+          "same": 0,
+          "q": 3,
+          "rep": 1,
+          "n": 24,
+          "invalid": false,
+          "see1": 1,
+          "see2": 1,
+          "take1": 1,
+          "take2": 1,
+          "hints": {
+            "unseen": 13,
+            "open": 5,
+            "visible": 2,
+            "known": 1
+          },
+          "followed": {
+            "unseen": 5,
+            "open": 4,
+            "visible": 2,
+            "known": 1
+          },
+          "changed": 3
+        },
+        {
+          "first": 1,
+          "both": 1,
+          "same": 1,
+          "q": 4,
+          "rep": 0,
+          "n": 13,
+          "invalid": false,
+          "see1": 1,
+          "see2": 1,
+          "take1": 1,
+          "take2": 1,
+          "hints": {
+            "unseen": 4,
+            "open": 2,
+            "visible": 2,
+            "known": 1
+          },
+          "followed": {
+            "open": 2,
+            "unseen": 2,
+            "visible": 2,
+            "known": 1
+          },
+          "changed": 3
+        },
+        {
+          "first": 1,
+          "both": 0,
+          "same": 0,
+          "q": 4,
+          "rep": 1,
+          "n": 9,
+          "invalid": true,
+          "see1": 1,
+          "see2": 1,
+          "take1": 1,
+          "take2": 1,
+          "hints": {
+            "unseen": 2,
+            "open": 1,
+            "visible": 2,
+            "known": 1
+          },
+          "followed": {
+            "unseen": 2,
+            "open": 1,
+            "visible": 2,
+            "known": 1
+          },
+          "changed": 4
+        },
+        {
+          "first": 1,
+          "both": 0,
+          "same": 0,
+          "q": 5,
+          "rep": 0,
+          "n": 24,
+          "invalid": false,
+          "see1": 1,
+          "see2": 0,
+          "take1": 1,
+          "take2": 0,
+          "hints": {
+            "unseen": 10,
+            "open": 11,
+            "visible": 1
+          },
+          "followed": {
+            "open": 4,
+            "visible": 1
+          },
+          "changed": 3
+        },
+        {
+          "first": 1,
+          "both": 0,
+          "same": 0,
+          "q": 5,
+          "rep": 1,
+          "n": 24,
+          "invalid": false,
+          "see1": 1,
+          "see2": 0,
+          "take1": 1,
+          "take2": 0,
+          "hints": {
+            "unseen": 17,
+            "open": 3,
+            "visible": 1
+          },
+          "followed": {
+            "open": 3,
+            "unseen": 3,
+            "visible": 1
+          },
+          "changed": 3
+        },
+        {
+          "first": 1,
+          "both": 0,
+          "same": 0,
+          "q": 6,
+          "rep": 0,
+          "n": 8,
+          "invalid": true,
+          "see1": 1,
+          "see2": 1,
+          "take1": 1,
+          "take2": 1,
+          "hints": {
+            "unseen": 2,
+            "open": 1,
+            "visible": 2,
+            "known": 1
+          },
+          "followed": {
+            "open": 1,
+            "unseen": 1,
+            "visible": 2,
+            "known": 1
+          },
+          "changed": 3
+        },
+        {
+          "first": 1,
+          "both": 1,
+          "same": 1,
+          "q": 6,
+          "rep": 1,
+          "n": 8,
+          "invalid": false,
+          "see1": 1,
+          "see2": 1,
+          "take1": 1,
+          "take2": 1,
+          "hints": {
+            "unseen": 1,
+            "visible": 2,
+            "known": 1
+          },
+          "followed": {
+            "unseen": 1,
+            "visible": 2,
+            "known": 1
+          },
+          "changed": 4
+        },
+        {
+          "first": 1,
+          "both": 1,
+          "same": 1,
+          "q": 7,
+          "rep": 0,
+          "n": 20,
+          "invalid": false,
+          "see1": 1,
+          "see2": 1,
+          "take1": 1,
+          "take2": 1,
+          "hints": {
+            "unseen": 7,
+            "open": 5,
+            "visible": 2,
+            "known": 2
+          },
+          "followed": {
+            "unseen": 2,
+            "open": 5,
+            "visible": 2,
+            "known": 1
+          },
+          "changed": 3
+        },
+        {
+          "first": 1,
+          "both": 1,
+          "same": 1,
+          "q": 7,
+          "rep": 1,
+          "n": 16,
+          "invalid": false,
+          "see1": 1,
+          "see2": 1,
+          "take1": 1,
+          "take2": 1,
+          "hints": {
+            "unseen": 6,
+            "open": 3,
+            "visible": 2,
+            "known": 1
+          },
+          "followed": {
+            "unseen": 2,
+            "open": 3,
+            "visible": 2,
+            "known": 1
+          },
+          "changed": 2
+        },
+        {
+          "first": 0,
+          "both": 0,
+          "same": 0,
+          "q": 8,
+          "rep": 0,
+          "n": 11,
+          "invalid": true,
+          "see1": 1,
+          "see2": 1,
+          "take1": 1,
+          "take2": 0,
+          "hints": {
+            "unseen": 5,
+            "open": 4,
+            "visible": 1
+          },
+          "followed": {
+            "unseen": 2,
+            "open": 4,
+            "visible": 1
+          },
+          "changed": 1
+        },
+        {
+          "first": 1,
+          "both": 0,
+          "same": 0,
+          "q": 8,
+          "rep": 1,
+          "n": 21,
+          "invalid": true,
+          "see1": 1,
+          "see2": 1,
+          "take1": 1,
+          "take2": 1,
+          "hints": {
+            "unseen": 10,
+            "open": 6,
+            "visible": 2,
+            "known": 1
+          },
+          "followed": {
+            "unseen": 2,
+            "open": 6,
+            "visible": 2,
+            "known": 1
+          },
+          "changed": 2
+        }
+      ],
+      "planner": [
+        310,
+        948
+      ],
+      "solver": [
+        319,
+        40657
+      ]
+    }
+  },
+  "summary": {
+    "counts": {
+      "U": {
+        "see1": 8,
+        "take1": 8,
+        "first": 6,
+        "see2": 3,
+        "take2": 0,
+        "both": 0,
+        "same": 0,
+        "invalid": 6
+      },
+      "R": {
+        "see1": 11,
+        "take1": 10,
+        "first": 7,
+        "see2": 5,
+        "take2": 3,
+        "both": 3,
+        "same": 3,
+        "invalid": 0
+      },
+      "P": {
+        "see1": 17,
+        "take1": 17,
+        "first": 11,
+        "see2": 14,
+        "take2": 5,
+        "both": 4,
+        "same": 4,
+        "invalid": 9
+      },
+      "J": {
+        "see1": 18,
+        "take1": 18,
+        "first": 16,
+        "see2": 13,
+        "take2": 12,
+        "both": 6,
+        "same": 6,
+        "invalid": 6
+      }
+    },
+    "pairs": {
+      "U": {
+        "win": 6,
+        "loss": 0,
+        "parents": 5,
+        "by": {
+          "0": 1,
+          "1": 0,
+          "2": 0,
+          "3": 1,
+          "4": 1,
+          "5": 0,
+          "6": 1,
+          "7": 2,
+          "8": 0
+        },
+        "passed": true
+      },
+      "R": {
+        "win": 4,
+        "loss": 1,
+        "parents": 2,
+        "by": {
+          "0": 1,
+          "1": 0,
+          "2": 0,
+          "3": -1,
+          "4": 0,
+          "5": 0,
+          "6": 1,
+          "7": 2,
+          "8": 0
+        },
+        "passed": true
+      },
+      "P": {
+        "win": 4,
+        "loss": 2,
+        "parents": 2,
+        "by": {
+          "0": 1,
+          "1": 0,
+          "2": 0,
+          "3": 1,
+          "4": 0,
+          "5": -1,
+          "6": 0,
+          "7": 1,
+          "8": 0
+        },
+        "passed": true
+      }
+    },
+    "passed": true
+  },
+  "resources": {
+    "seconds": 2771,
+    "peak_mib": 12916,
+    "bytes_now": 49381376,
+    "peak_bytes": 68804608
+  }
+}
