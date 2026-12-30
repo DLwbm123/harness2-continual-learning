@@ -1,0 +1,126 @@
+{
+  "n4": {
+    "first_no": {
+      "n": 72,
+      "initial": {
+        "navigate": 8,
+        "other": 16,
+        "place": 2
+      },
+      "retry": {
+        "other": 3,
+        "navigate": 3,
+        "place": 1
+      },
+      "failed": {
+        "navigate": 5,
+        "other": 2
+      }
+    },
+    "second_no": {
+      "n": 48,
+      "initial": {
+        "premature": 10
+      },
+      "retry": {
+        "premature": 1
+      },
+      "failed": {
+        "premature": 1
+      }
+    },
+    "first_yes": {
+      "n": 60,
+      "initial": {
+        "other": 1
+      },
+      "retry": {
+        "marker": 1
+      },
+      "failed": {
+        "other": 1
+      }
+    },
+    "second_yes": {
+      "n": 48,
+      "initial": {},
+      "retry": {},
+      "failed": {}
+    },
+    "free": {
+      "n": 216,
+      "initial": {
+        "marker": 4,
+        "other": 5
+      },
+      "retry": {
+        "other": 2
+      },
+      "failed": {
+        "other": 2
+      }
+    }
+  },
+  "P": {
+    "first_no": {
+      "n": 72,
+      "initial": {
+        "premature": 2,
+        "navigate": 11,
+        "other": 16,
+        "place": 2
+      },
+      "retry": {
+        "navigate": 8,
+        "premature": 1,
+        "other": 12
+      },
+      "failed": {
+        "premature": 1,
+        "navigate": 8,
+        "other": 12
+      }
+    },
+    "second_no": {
+      "n": 48,
+      "initial": {
+        "premature": 15
+      },
+      "retry": {
+        "premature": 9
+      },
+      "failed": {
+        "premature": 9
+      }
+    },
+    "first_yes": {
+      "n": 60,
+      "initial": {
+        "other": 1,
+        "marker": 2
+      },
+      "retry": {},
+      "failed": {}
+    },
+    "second_yes": {
+      "n": 48,
+      "initial": {},
+      "retry": {},
+      "failed": {}
+    },
+    "free": {
+      "n": 216,
+      "initial": {
+        "marker": 4,
+        "other": 13
+      },
+      "retry": {
+        "other": 5,
+        "marker": 1
+      },
+      "failed": {
+        "other": 6
+      }
+    }
+  }
+}
