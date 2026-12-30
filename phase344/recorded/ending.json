@@ -1,0 +1,93 @@
+{
+  "r3": {
+    "won": 9,
+    "correct_pair": 9,
+    "disagree": 0,
+    "after_two": 12,
+    "withdrawn": 2,
+    "wrong": 1,
+    "separate": 0,
+    "never_needed": 0,
+    "early": 9,
+    "late": 0,
+    "final": 0
+  },
+  "n4": {
+    "won": 11,
+    "correct_pair": 11,
+    "disagree": 0,
+    "after_two": 12,
+    "withdrawn": 0,
+    "wrong": 1,
+    "separate": 0,
+    "never_needed": 0,
+    "early": 11,
+    "late": 0,
+    "final": 0
+  },
+  "C0": {
+    "won": 7,
+    "correct_pair": 7,
+    "disagree": 0,
+    "after_two": 9,
+    "withdrawn": 1,
+    "wrong": 1,
+    "separate": 0,
+    "never_needed": 0,
+    "early": 5,
+    "late": 2,
+    "final": 0
+  },
+  "M0": {
+    "won": 10,
+    "correct_pair": 10,
+    "disagree": 0,
+    "after_two": 11,
+    "withdrawn": 1,
+    "wrong": 0,
+    "separate": 0,
+    "never_needed": 1,
+    "early": 8,
+    "late": 1,
+    "final": 0
+  },
+  "R4": {
+    "won": 7,
+    "correct_pair": 7,
+    "disagree": 0,
+    "after_two": 12,
+    "withdrawn": 3,
+    "wrong": 1,
+    "separate": 1,
+    "never_needed": 0,
+    "early": 6,
+    "late": 1,
+    "final": 0
+  },
+  "C4": {
+    "won": 10,
+    "correct_pair": 10,
+    "disagree": 0,
+    "after_two": 12,
+    "withdrawn": 1,
+    "wrong": 1,
+    "separate": 0,
+    "never_needed": 0,
+    "early": 8,
+    "late": 2,
+    "final": 0
+  },
+  "M4": {
+    "won": 7,
+    "correct_pair": 7,
+    "disagree": 0,
+    "after_two": 12,
+    "withdrawn": 2,
+    "wrong": 3,
+    "separate": 0,
+    "never_needed": 0,
+    "early": 5,
+    "late": 2,
+    "final": 0
+  }
+}
