@@ -1,0 +1,609 @@
+{
+  "prefixes": 17,
+  "counts": {
+    "G4": {
+      "aggr": {
+        "touched": 17,
+        "applicable": 57,
+        "match": 31,
+        "visits": 17,
+        "proposed": 5,
+        "invalid": 3
+      },
+      "stages": {
+        "1": {
+          "visits": 63,
+          "available": 48,
+          "hit": 24
+        },
+        "2": {
+          "visits": 32,
+          "available": 9,
+          "hit": 7
+        },
+        "3": {
+          "visits": 24,
+          "available": 0,
+          "hit": 0
+        }
+      },
+      "unique": 6
+    },
+    "A": {
+      "aggr": {
+        "touched": 12,
+        "applicable": 47,
+        "match": 28,
+        "visits": 12,
+        "proposed": 7,
+        "invalid": 1
+      },
+      "stages": {
+        "1": {
+          "visits": 58,
+          "available": 42,
+          "hit": 26
+        },
+        "2": {
+          "visits": 21,
+          "available": 5,
+          "hit": 2
+        },
+        "3": {
+          "visits": 10,
+          "available": 0,
+          "hit": 0
+        }
+      },
+      "unique": 5
+    },
+    "F": {
+      "aggr": {
+        "touched": 12,
+        "applicable": 45,
+        "match": 29,
+        "visits": 12,
+        "proposed": 9,
+        "invalid": 0
+      },
+      "stages": {
+        "1": {
+          "visits": 52,
+          "available": 40,
+          "hit": 26
+        },
+        "2": {
+          "visits": 21,
+          "available": 5,
+          "hit": 3
+        },
+        "3": {
+          "visits": 12,
+          "available": 0,
+          "hit": 0
+        }
+      },
+      "unique": 7
+    },
+    "H": {
+      "aggr": {
+        "touched": 11,
+        "applicable": 49,
+        "match": 29,
+        "visits": 11,
+        "proposed": 7,
+        "invalid": 0
+      },
+      "stages": {
+        "1": {
+          "visits": 58,
+          "available": 42,
+          "hit": 26
+        },
+        "2": {
+          "visits": 23,
+          "available": 7,
+          "hit": 3
+        },
+        "3": {
+          "visits": 13,
+          "available": 0,
+          "hit": 0
+        }
+      },
+      "unique": 6
+    },
+    "U": {
+      "aggr": {
+        "touched": 13,
+        "applicable": 47,
+        "match": 22,
+        "visits": 13,
+        "proposed": 4,
+        "invalid": 2
+      },
+      "stages": {
+        "1": {
+          "visits": 57,
+          "available": 42,
+          "hit": 20
+        },
+        "2": {
+          "visits": 26,
+          "available": 5,
+          "hit": 2
+        },
+        "3": {
+          "visits": 16,
+          "available": 0,
+          "hit": 0
+        }
+      },
+      "unique": 6
+    },
+    "P": {
+      "aggr": {
+        "touched": 16,
+        "applicable": 44,
+        "match": 19,
+        "visits": 16,
+        "proposed": 8,
+        "invalid": 2
+      },
+      "stages": {
+        "1": {
+          "visits": 58,
+          "available": 42,
+          "hit": 19
+        },
+        "2": {
+          "visits": 21,
+          "available": 2,
+          "hit": 0
+        },
+        "3": {
+          "visits": 11,
+          "available": 0,
+          "hit": 0
+        }
+      },
+      "unique": 4
+    }
+  },
+  "detail": {
+    "A": {
+      "outside": {
+        "n": 64,
+        "net": -16
+      },
+      "same": {
+        "n": 2,
+        "net": 0
+      },
+      "censored": {
+        "n": 3,
+        "net": 2
+      },
+      "other": {
+        "n": 2,
+        "net": 0
+      },
+      "towards": {
+        "n": 1,
+        "net": 0
+      }
+    },
+    "F": {
+      "outside": {
+        "n": 67,
+        "net": -14
+      },
+      "censored": {
+        "n": 3,
+        "net": 1
+      },
+      "other": {
+        "n": 1,
+        "net": 0
+      },
+      "towards": {
+        "n": 1,
+        "net": 0
+      }
+    },
+    "H": {
+      "outside": {
+        "n": 60,
+        "net": -11
+      },
+      "censored": {
+        "n": 8,
+        "net": -1
+      },
+      "towards": {
+        "n": 3,
+        "net": 0
+      },
+      "same": {
+        "n": 1,
+        "net": 0
+      }
+    },
+    "U": {
+      "outside": {
+        "n": 61,
+        "net": -8
+      },
+      "censored": {
+        "n": 5,
+        "net": 0
+      },
+      "other": {
+        "n": 3,
+        "net": 0
+      },
+      "towards": {
+        "n": 1,
+        "net": 0
+      },
+      "away": {
+        "n": 1,
+        "net": 0
+      },
+      "same": {
+        "n": 1,
+        "net": 0
+      }
+    },
+    "P": {
+      "outside": {
+        "n": 55,
+        "net": -13
+      },
+      "censored": {
+        "n": 12,
+        "net": 0
+      },
+      "other": {
+        "n": 2,
+        "net": 0
+      },
+      "away": {
+        "n": 1,
+        "net": 0
+      },
+      "same": {
+        "n": 2,
+        "net": 0
+      }
+    }
+  },
+  "response": {
+    "G4": {
+      "shift": {
+        "cases": 40,
+        "new": 0,
+        "lost": 0,
+        "net": 0,
+        "proxy": 0.0
+      },
+      "per": {
+        "1": {
+          "cases": 4,
+          "new": 0,
+          "lost": 0,
+          "net": 0,
+          "proxy": 0.0
+        },
+        "2": {
+          "cases": 8,
+          "new": 0,
+          "lost": 0,
+          "net": 0,
+          "proxy": 0.0
+        },
+        "3": {
+          "cases": 6,
+          "new": 0,
+          "lost": 0,
+          "net": 0,
+          "proxy": 0.0
+        },
+        "4": {
+          "cases": 14,
+          "new": 0,
+          "lost": 0,
+          "net": 0,
+          "proxy": 0.0
+        },
+        "5": {
+          "cases": 4,
+          "new": 0,
+          "lost": 0,
+          "net": 0,
+          "proxy": 0
+        },
+        "7": {
+          "cases": 4,
+          "new": 0,
+          "lost": 0,
+          "net": 0,
+          "proxy": 0.0
+        }
+      }
+    },
+    "A": {
+      "shift": {
+        "cases": 40,
+        "new": 8,
+        "lost": 4,
+        "net": 4,
+        "proxy": 2.0
+      },
+      "per": {
+        "1": {
+          "cases": 4,
+          "new": 2,
+          "lost": 0,
+          "net": 2,
+          "proxy": 0.0
+        },
+        "2": {
+          "cases": 8,
+          "new": 1,
+          "lost": 0,
+          "net": 1,
+          "proxy": -0.5
+        },
+        "3": {
+          "cases": 6,
+          "new": 2,
+          "lost": 1,
+          "net": 1,
+          "proxy": 2.0
+        },
+        "4": {
+          "cases": 14,
+          "new": 1,
+          "lost": 1,
+          "net": 0,
+          "proxy": 1.0
+        },
+        "5": {
+          "cases": 4,
+          "new": 1,
+          "lost": 2,
+          "net": -1,
+          "proxy": -2
+        },
+        "7": {
+          "cases": 4,
+          "new": 1,
+          "lost": 0,
+          "net": 1,
+          "proxy": 1.5
+        }
+      }
+    },
+    "F": {
+      "shift": {
+        "cases": 40,
+        "new": 12,
+        "lost": 3,
+        "net": 9,
+        "proxy": 8.0
+      },
+      "per": {
+        "1": {
+          "cases": 4,
+          "new": 1,
+          "lost": 0,
+          "net": 1,
+          "proxy": 0.0
+        },
+        "2": {
+          "cases": 8,
+          "new": 4,
+          "lost": 0,
+          "net": 4,
+          "proxy": 1.0
+        },
+        "3": {
+          "cases": 6,
+          "new": 2,
+          "lost": 0,
+          "net": 2,
+          "proxy": 4.0
+        },
+        "4": {
+          "cases": 14,
+          "new": 3,
+          "lost": 1,
+          "net": 2,
+          "proxy": 2.5
+        },
+        "5": {
+          "cases": 4,
+          "new": 1,
+          "lost": 1,
+          "net": 0,
+          "proxy": -1
+        },
+        "7": {
+          "cases": 4,
+          "new": 1,
+          "lost": 1,
+          "net": 0,
+          "proxy": 1.5
+        }
+      }
+    },
+    "H": {
+      "shift": {
+        "cases": 40,
+        "new": 14,
+        "lost": 3,
+        "net": 11,
+        "proxy": 10.0
+      },
+      "per": {
+        "1": {
+          "cases": 4,
+          "new": 2,
+          "lost": 0,
+          "net": 2,
+          "proxy": 0.0
+        },
+        "2": {
+          "cases": 8,
+          "new": 5,
+          "lost": 1,
+          "net": 4,
+          "proxy": 3.0
+        },
+        "3": {
+          "cases": 6,
+          "new": 2,
+          "lost": 0,
+          "net": 2,
+          "proxy": 4.0
+        },
+        "4": {
+          "cases": 14,
+          "new": 3,
+          "lost": 0,
+          "net": 3,
+          "proxy": 4.0
+        },
+        "5": {
+          "cases": 4,
+          "new": 1,
+          "lost": 1,
+          "net": 0,
+          "proxy": -1
+        },
+        "7": {
+          "cases": 4,
+          "new": 1,
+          "lost": 1,
+          "net": 0,
+          "proxy": 0.0
+        }
+      }
+    },
+    "U": {
+      "shift": {
+        "cases": 40,
+        "new": 9,
+        "lost": 1,
+        "net": 8,
+        "proxy": 10.5
+      },
+      "per": {
+        "1": {
+          "cases": 4,
+          "new": 0,
+          "lost": 0,
+          "net": 0,
+          "proxy": 0.0
+        },
+        "2": {
+          "cases": 8,
+          "new": 3,
+          "lost": 0,
+          "net": 3,
+          "proxy": 3.0
+        },
+        "3": {
+          "cases": 6,
+          "new": 2,
+          "lost": 0,
+          "net": 2,
+          "proxy": 4.0
+        },
+        "4": {
+          "cases": 14,
+          "new": 2,
+          "lost": 1,
+          "net": 1,
+          "proxy": 2.0
+        },
+        "5": {
+          "cases": 4,
+          "new": 1,
+          "lost": 0,
+          "net": 1,
+          "proxy": 0
+        },
+        "7": {
+          "cases": 4,
+          "new": 1,
+          "lost": 0,
+          "net": 1,
+          "proxy": 1.5
+        }
+      }
+    },
+    "P": {
+      "shift": {
+        "cases": 40,
+        "new": 8,
+        "lost": 3,
+        "net": 5,
+        "proxy": 7.5
+      },
+      "per": {
+        "1": {
+          "cases": 4,
+          "new": 0,
+          "lost": 0,
+          "net": 0,
+          "proxy": 0.0
+        },
+        "2": {
+          "cases": 8,
+          "new": 1,
+          "lost": 1,
+          "net": 0,
+          "proxy": 2.0
+        },
+        "3": {
+          "cases": 6,
+          "new": 2,
+          "lost": 1,
+          "net": 1,
+          "proxy": 2.0
+        },
+        "4": {
+          "cases": 14,
+          "new": 3,
+          "lost": 1,
+          "net": 2,
+          "proxy": 2.0
+        },
+        "5": {
+          "cases": 4,
+          "new": 1,
+          "lost": 0,
+          "net": 1,
+          "proxy": 0
+        },
+        "7": {
+          "cases": 4,
+          "new": 1,
+          "lost": 0,
+          "net": 1,
+          "proxy": 1.5
+        }
+      }
+    }
+  },
+  "origin": {
+    "first": 55,
+    "not_ready": 48,
+    "strict": 19,
+    "covered": 8,
+    "selected": 3,
+    "immediately": 30
+  }
+}
