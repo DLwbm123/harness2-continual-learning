@@ -1,0 +1,7187 @@
+{
+  "stage": "completed",
+  "offline": {
+    "history": [
+      {
+        "step": 1,
+        "rate": 0.0001,
+        "batch": 3.0954350233078003,
+        "norm": 1.2575395107269287,
+        "kl": 0.0007862923505778403,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 56
+      },
+      {
+        "step": 2,
+        "rate": 0.0001,
+        "batch": 2.3216912150382996,
+        "norm": 1.5679142475128174,
+        "kl": 0.0005739671476048258,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 53
+      },
+      {
+        "step": 3,
+        "rate": 0.0001,
+        "batch": 3.7851306200027466,
+        "norm": 1.784972071647644,
+        "kl": 0.000609262480338657,
+        "commands": 8,
+        "invalid": 0,
+        "reused": 0,
+        "tokens": 60
+      },
+      {
+        "step": 4,
+        "rate": 0.0001,
+        "batch": 0.6295955181121826,
+        "norm": 0.6120017766952515,
+        "kl": 0.0008524576988975241,
+        "commands": 8,
+        "invalid": 0,
+        "reused": 0,
+        "tokens": 54
+      },
+      {
+        "step": 5,
+        "rate": 0.0001,
+        "batch": 1.6603858470916748,
+        "norm": 2.2685651779174805,
+        "kl": 0.0008526988049482043,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 57
+      },
+      {
+        "step": 6,
+        "rate": 0.0001,
+        "batch": 1.762874186038971,
+        "norm": 2.334221363067627,
+        "kl": 0.000904950071571875,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 59
+      },
+      {
+        "step": 7,
+        "rate": 0.0001,
+        "batch": 0.8578431010246277,
+        "norm": 0.5931175947189331,
+        "kl": 0.0010730166604844271,
+        "commands": 8,
+        "invalid": 0,
+        "reused": 0,
+        "tokens": 55
+      },
+      {
+        "step": 8,
+        "rate": 0.0001,
+        "batch": 3.504928559064865,
+        "norm": 4.326519012451172,
+        "kl": 0.0008458914886091407,
+        "commands": 8,
+        "invalid": 2,
+        "reused": 0,
+        "tokens": 57
+      },
+      {
+        "step": 9,
+        "rate": 0.0001,
+        "batch": 0.9705884456634521,
+        "norm": 1.891528606414795,
+        "kl": 0.0012048535257918047,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 56
+      },
+      {
+        "step": 10,
+        "rate": 0.0001,
+        "batch": 1.5582669991999865,
+        "norm": 1.6301120519638062,
+        "kl": 0.0015124060873290546,
+        "commands": 8,
+        "invalid": 0,
+        "reused": 0,
+        "tokens": 61
+      },
+      {
+        "step": 11,
+        "rate": 0.0001,
+        "batch": 2.695522904396057,
+        "norm": 2.4502744674682617,
+        "kl": 0.0020298863400967093,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 57
+      },
+      {
+        "step": 12,
+        "rate": 0.0001,
+        "batch": 3.6145652532577515,
+        "norm": 3.5787975788116455,
+        "kl": 0.0021575725650109234,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 56
+      },
+      {
+        "step": 13,
+        "rate": 0.0001,
+        "batch": 1.4960170984268188,
+        "norm": 2.28294038772583,
+        "kl": 0.0029495505787053844,
+        "commands": 8,
+        "invalid": 0,
+        "reused": 0,
+        "tokens": 62
+      },
+      {
+        "step": 14,
+        "rate": 0.0001,
+        "batch": 1.600643277168274,
+        "norm": 4.037661075592041,
+        "kl": 0.0032883854100873577,
+        "commands": 8,
+        "invalid": 2,
+        "reused": 0,
+        "tokens": 54
+      },
+      {
+        "step": 15,
+        "rate": 0.0001,
+        "batch": 1.7344797551631927,
+        "norm": 3.88425874710083,
+        "kl": 0.0036613629090425093,
+        "commands": 8,
+        "invalid": 2,
+        "reused": 0,
+        "tokens": 53
+      },
+      {
+        "step": 16,
+        "rate": 0.0001,
+        "batch": 0.4197303671389817,
+        "norm": 1.0874491930007935,
+        "kl": 0.004904888424789533,
+        "commands": 8,
+        "invalid": 0,
+        "reused": 0,
+        "tokens": 57
+      },
+      {
+        "step": 17,
+        "rate": 0.0001,
+        "batch": 0.04005763307213783,
+        "norm": 1.2616714239120483,
+        "kl": 0.004909199953544885,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 59
+      },
+      {
+        "step": 18,
+        "rate": 0.0001,
+        "batch": 1.1838234663009644,
+        "norm": 1.797825574874878,
+        "kl": 0.005113406099553686,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 59
+      },
+      {
+        "step": 19,
+        "rate": 0.0001,
+        "batch": 2.8416788429021835,
+        "norm": 5.492087364196777,
+        "kl": 0.006282149717662833,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 54
+      },
+      {
+        "step": 20,
+        "rate": 0.0001,
+        "batch": 3.243872493505478,
+        "norm": 4.882693290710449,
+        "kl": 0.006679401540168328,
+        "commands": 8,
+        "invalid": 2,
+        "reused": 0,
+        "tokens": 57
+      },
+      {
+        "step": 21,
+        "rate": 0.0001,
+        "batch": 1.639127500396853e-08,
+        "norm": 0.5199841260910034,
+        "kl": 0.006465388464675925,
+        "commands": 8,
+        "invalid": 0,
+        "reused": 0,
+        "tokens": 56
+      },
+      {
+        "step": 22,
+        "rate": 0.0001,
+        "batch": 2.911151885986328,
+        "norm": 4.968043804168701,
+        "kl": 0.007288708131454769,
+        "commands": 8,
+        "invalid": 2,
+        "reused": 0,
+        "tokens": 58
+      },
+      {
+        "step": 23,
+        "rate": 0.0001,
+        "batch": 1.32845788449049,
+        "norm": 4.487648010253906,
+        "kl": 0.00823224771374953,
+        "commands": 8,
+        "invalid": 2,
+        "reused": 0,
+        "tokens": 53
+      },
+      {
+        "step": 24,
+        "rate": 0.0001,
+        "batch": 2.7490570843219757,
+        "norm": 6.554798126220703,
+        "kl": 0.008332088757015299,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 56
+      },
+      {
+        "step": 25,
+        "rate": 0.0001,
+        "batch": 0.7652061581611633,
+        "norm": 2.403390645980835,
+        "kl": 0.009055293114215601,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 55
+      },
+      {
+        "step": 26,
+        "rate": 0.0001,
+        "batch": 0.0,
+        "norm": 0.602188766002655,
+        "kl": 0.009003788829431869,
+        "commands": 8,
+        "invalid": 0,
+        "reused": 0,
+        "tokens": 57
+      },
+      {
+        "step": 27,
+        "rate": 0.0001,
+        "batch": 1.3079313337802887,
+        "norm": 3.8157155513763428,
+        "kl": 0.009157335087365936,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 58
+      },
+      {
+        "step": 28,
+        "rate": 0.0001,
+        "batch": 1.1854584533721209,
+        "norm": 3.438488006591797,
+        "kl": 0.008869436191162094,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 57
+      },
+      {
+        "step": 29,
+        "rate": 0.0001,
+        "batch": 0.7712357640266418,
+        "norm": 2.658369302749634,
+        "kl": 0.00942572571511846,
+        "commands": 8,
+        "invalid": 0,
+        "reused": 0,
+        "tokens": 57
+      },
+      {
+        "step": 30,
+        "rate": 0.0001,
+        "batch": 1.0754416773561388,
+        "norm": 4.615246295928955,
+        "kl": 0.010505571626708843,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 57
+      },
+      {
+        "step": 31,
+        "rate": 0.0001,
+        "batch": 0.8403473788971496,
+        "norm": 3.4187140464782715,
+        "kl": 0.011269289127085358,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 59
+      },
+      {
+        "step": 32,
+        "rate": 0.0001,
+        "batch": 0.990349340438831,
+        "norm": 3.0937228202819824,
+        "kl": 0.011509387717524078,
+        "commands": 8,
+        "invalid": 0,
+        "reused": 0,
+        "tokens": 59
+      },
+      {
+        "step": 33,
+        "rate": 0.0001,
+        "batch": 1.3021220059858427,
+        "norm": 5.490738391876221,
+        "kl": 0.011958356670220383,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 58
+      },
+      {
+        "step": 34,
+        "rate": 0.0001,
+        "batch": 0.4780692107761978,
+        "norm": 2.4466300010681152,
+        "kl": 0.012813470122637227,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 57
+      },
+      {
+        "step": 35,
+        "rate": 0.0001,
+        "batch": 0.8283145163208068,
+        "norm": 4.91363000869751,
+        "kl": 0.013756703803665005,
+        "commands": 8,
+        "invalid": 0,
+        "reused": 0,
+        "tokens": 57
+      },
+      {
+        "step": 36,
+        "rate": 0.0001,
+        "batch": 1.228195418913515,
+        "norm": 4.515080451965332,
+        "kl": 0.014358912783791311,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 59
+      },
+      {
+        "step": 37,
+        "rate": 0.0001,
+        "batch": 2.131058841943741,
+        "norm": 9.734984397888184,
+        "kl": 0.016381545399781317,
+        "commands": 8,
+        "invalid": 2,
+        "reused": 0,
+        "tokens": 55
+      },
+      {
+        "step": 38,
+        "rate": 0.0001,
+        "batch": 0.37913692368414864,
+        "norm": 1.5949177742004395,
+        "kl": 0.0162329724553274,
+        "commands": 8,
+        "invalid": 0,
+        "reused": 0,
+        "tokens": 54
+      },
+      {
+        "step": 39,
+        "rate": 0.0001,
+        "batch": 0.3635801957871081,
+        "norm": 3.3528225421905518,
+        "kl": 0.018606319281389005,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 59
+      },
+      {
+        "step": 40,
+        "rate": 0.0001,
+        "batch": 9.55798047641565e-06,
+        "norm": 1.0825393199920654,
+        "kl": 0.017794795538065955,
+        "commands": 8,
+        "invalid": 0,
+        "reused": 0,
+        "tokens": 53
+      },
+      {
+        "step": 41,
+        "rate": 0.0001,
+        "batch": 0.627458609958012,
+        "norm": 3.7090067863464355,
+        "kl": 0.01844572025584057,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 57
+      },
+      {
+        "step": 42,
+        "rate": 0.0001,
+        "batch": 0.8843634905788349,
+        "norm": 5.22154426574707,
+        "kl": 0.018767228379147127,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 57
+      },
+      {
+        "step": 43,
+        "rate": 0.0001,
+        "batch": 0.3121901392174209,
+        "norm": 2.5653419494628906,
+        "kl": 0.018698119034525007,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 55
+      },
+      {
+        "step": 44,
+        "rate": 0.0001,
+        "batch": 0.298381352942215,
+        "norm": 1.6132429838180542,
+        "kl": 0.018766831839457154,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 58
+      },
+      {
+        "step": 45,
+        "rate": 5e-05,
+        "batch": 0.17733175264311285,
+        "norm": 3.1986520290374756,
+        "kl": 0.01871308113913983,
+        "commands": 8,
+        "invalid": 2,
+        "reused": 0,
+        "tokens": 55
+      },
+      {
+        "step": 46,
+        "rate": 5e-05,
+        "batch": 0.42058359217480756,
+        "norm": 3.324740171432495,
+        "kl": 0.019885449844878167,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 55
+      },
+      {
+        "step": 47,
+        "rate": 5e-05,
+        "batch": 0.35071932729124455,
+        "norm": 2.3550548553466797,
+        "kl": 0.019602008193032816,
+        "commands": 8,
+        "invalid": 0,
+        "reused": 0,
+        "tokens": 59
+      },
+      {
+        "step": 48,
+        "rate": 5e-05,
+        "batch": 0.4912690158598707,
+        "norm": 4.5345258712768555,
+        "kl": 0.019685484061483294,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 58
+      },
+      {
+        "step": 49,
+        "rate": 5e-05,
+        "batch": 0.2117942513723392,
+        "norm": 2.731624126434326,
+        "kl": 0.01962884864769876,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 56
+      },
+      {
+        "step": 50,
+        "rate": 5e-05,
+        "batch": 0.4661818453860178,
+        "norm": 3.0857925415039062,
+        "kl": 0.0195503894938156,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 58
+      },
+      {
+        "step": 51,
+        "rate": 5e-05,
+        "batch": 0.057494565942761255,
+        "norm": 2.4779608249664307,
+        "kl": 0.019238370237872005,
+        "commands": 8,
+        "invalid": 0,
+        "reused": 0,
+        "tokens": 61
+      },
+      {
+        "step": 52,
+        "rate": 5e-05,
+        "batch": 0.2979742460884154,
+        "norm": 2.5668694972991943,
+        "kl": 0.01963184168562293,
+        "commands": 8,
+        "invalid": 2,
+        "reused": 0,
+        "tokens": 57
+      },
+      {
+        "step": 53,
+        "rate": 5e-05,
+        "batch": 0.4035415858597844,
+        "norm": 2.5532407760620117,
+        "kl": 0.01906539819901809,
+        "commands": 8,
+        "invalid": 0,
+        "reused": 0,
+        "tokens": 56
+      },
+      {
+        "step": 54,
+        "rate": 5e-05,
+        "batch": 0.3268397054998786,
+        "norm": 3.08396315574646,
+        "kl": 0.019135844719130546,
+        "commands": 8,
+        "invalid": 0,
+        "reused": 0,
+        "tokens": 55
+      },
+      {
+        "step": 55,
+        "rate": 5e-05,
+        "batch": 0.09114726105326554,
+        "norm": 1.896073341369629,
+        "kl": 0.018512628885218874,
+        "commands": 8,
+        "invalid": 2,
+        "reused": 0,
+        "tokens": 59
+      },
+      {
+        "step": 56,
+        "rate": 5e-05,
+        "batch": 0.32531545707024634,
+        "norm": 3.3877885341644287,
+        "kl": 0.018061702154227532,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 55
+      },
+      {
+        "step": 57,
+        "rate": 5e-05,
+        "batch": 0.38788949241279624,
+        "norm": 2.8475866317749023,
+        "kl": 0.018717902872595005,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 56
+      },
+      {
+        "step": 58,
+        "rate": 5e-05,
+        "batch": 0.06333613199240062,
+        "norm": 1.9283918142318726,
+        "kl": 0.01731523974740412,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 53
+      },
+      {
+        "step": 59,
+        "rate": 5e-05,
+        "batch": 0.002540687823056942,
+        "norm": 1.1642471551895142,
+        "kl": 0.01705755754665006,
+        "commands": 8,
+        "invalid": 0,
+        "reused": 0,
+        "tokens": 61
+      },
+      {
+        "step": 60,
+        "rate": 5e-05,
+        "batch": 0.08390104508725926,
+        "norm": 2.423682689666748,
+        "kl": 0.015917552082100883,
+        "commands": 8,
+        "invalid": 0,
+        "reused": 0,
+        "tokens": 57
+      },
+      {
+        "step": 61,
+        "rate": 5e-05,
+        "batch": 0.0023558236425742507,
+        "norm": 0.8513858318328857,
+        "kl": 0.015738252390292473,
+        "commands": 8,
+        "invalid": 0,
+        "reused": 0,
+        "tokens": 57
+      },
+      {
+        "step": 62,
+        "rate": 5e-05,
+        "batch": 0.1739192451350391,
+        "norm": 2.5300276279449463,
+        "kl": 0.01570443468517624,
+        "commands": 8,
+        "invalid": 2,
+        "reused": 0,
+        "tokens": 55
+      },
+      {
+        "step": 63,
+        "rate": 5e-05,
+        "batch": 0.13255119661334902,
+        "norm": 1.6735572814941406,
+        "kl": 0.014699263250804506,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 56
+      },
+      {
+        "step": 64,
+        "rate": 5e-05,
+        "batch": 0.07641993399010971,
+        "norm": 1.1314955949783325,
+        "kl": 0.01402565889293328,
+        "commands": 8,
+        "invalid": 0,
+        "reused": 0,
+        "tokens": 57
+      },
+      {
+        "step": 65,
+        "rate": 5e-05,
+        "batch": 0.06505435903090984,
+        "norm": 0.8098263144493103,
+        "kl": 0.012595831358339638,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 55
+      },
+      {
+        "step": 66,
+        "rate": 5e-05,
+        "batch": 0.3709897883236408,
+        "norm": 3.1706016063690186,
+        "kl": 0.013430149221676402,
+        "commands": 8,
+        "invalid": 0,
+        "reused": 0,
+        "tokens": 59
+      },
+      {
+        "step": 67,
+        "rate": 5e-05,
+        "batch": 0.396268161945045,
+        "norm": 3.0453481674194336,
+        "kl": 0.011786566887167282,
+        "commands": 8,
+        "invalid": 0,
+        "reused": 0,
+        "tokens": 54
+      },
+      {
+        "step": 68,
+        "rate": 5e-05,
+        "batch": 0.17731768335215747,
+        "norm": 1.9041467905044556,
+        "kl": 0.011976882327871863,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 59
+      },
+      {
+        "step": 69,
+        "rate": 5e-05,
+        "batch": 0.01192800933495164,
+        "norm": 0.81300288438797,
+        "kl": 0.012063835136359558,
+        "commands": 8,
+        "invalid": 0,
+        "reused": 0,
+        "tokens": 60
+      },
+      {
+        "step": 70,
+        "rate": 5e-05,
+        "batch": 0.05080837701098062,
+        "norm": 1.1272538900375366,
+        "kl": 0.011551097817573464,
+        "commands": 8,
+        "invalid": 0,
+        "reused": 0,
+        "tokens": 56
+      },
+      {
+        "step": 71,
+        "rate": 5e-05,
+        "batch": 0.07113027875311673,
+        "norm": 1.5586050748825073,
+        "kl": 0.010603236823953921,
+        "commands": 8,
+        "invalid": 0,
+        "reused": 0,
+        "tokens": 59
+      },
+      {
+        "step": 72,
+        "rate": 5e-05,
+        "batch": 0.05487587983952835,
+        "norm": 1.4596401453018188,
+        "kl": 0.010933729361568112,
+        "commands": 8,
+        "invalid": 0,
+        "reused": 0,
+        "tokens": 57
+      },
+      {
+        "step": 73,
+        "rate": 5e-05,
+        "batch": 0.05902849149424583,
+        "norm": 1.0799847841262817,
+        "kl": 0.009964521967049222,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 56
+      },
+      {
+        "step": 74,
+        "rate": 5e-05,
+        "batch": 0.04779367137234658,
+        "norm": 0.6699341535568237,
+        "kl": 0.009865359570540022,
+        "commands": 8,
+        "invalid": 0,
+        "reused": 0,
+        "tokens": 55
+      },
+      {
+        "step": 75,
+        "rate": 5e-05,
+        "batch": 0.13930336630437523,
+        "norm": 1.792659878730774,
+        "kl": 0.008827380726870615,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 55
+      },
+      {
+        "step": 76,
+        "rate": 5e-05,
+        "batch": 0.11935883737169206,
+        "norm": 2.1961495876312256,
+        "kl": 0.008503349868988153,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 57
+      },
+      {
+        "step": 77,
+        "rate": 5e-05,
+        "batch": 0.12675538379698992,
+        "norm": 1.7853831052780151,
+        "kl": 0.00849424977786839,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 57
+      },
+      {
+        "step": 78,
+        "rate": 5e-05,
+        "batch": 0.4566511840093881,
+        "norm": 3.889866590499878,
+        "kl": 0.00805153580949991,
+        "commands": 8,
+        "invalid": 3,
+        "reused": 0,
+        "tokens": 56
+      },
+      {
+        "step": 79,
+        "rate": 5e-05,
+        "batch": 0.032255530706606805,
+        "norm": 1.006527304649353,
+        "kl": 0.008070524403592572,
+        "commands": 8,
+        "invalid": 0,
+        "reused": 0,
+        "tokens": 58
+      },
+      {
+        "step": 80,
+        "rate": 5e-05,
+        "batch": 0.11653898435179144,
+        "norm": 1.8685805797576904,
+        "kl": 0.007812913419911638,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 58
+      },
+      {
+        "step": 81,
+        "rate": 5e-05,
+        "batch": 0.02193973516114056,
+        "norm": 0.9896755218505859,
+        "kl": 0.007046505277685355,
+        "commands": 8,
+        "invalid": 0,
+        "reused": 0,
+        "tokens": 57
+      },
+      {
+        "step": 82,
+        "rate": 5e-05,
+        "batch": 0.019956538220867515,
+        "norm": 0.8781725168228149,
+        "kl": 0.006848218900813663,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 54
+      },
+      {
+        "step": 83,
+        "rate": 5e-05,
+        "batch": 0.05210089357569814,
+        "norm": 1.258021593093872,
+        "kl": 0.007652121053979499,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 60
+      },
+      {
+        "step": 84,
+        "rate": 5e-05,
+        "batch": 0.07928734563756734,
+        "norm": 1.1223458051681519,
+        "kl": 0.006931789423106238,
+        "commands": 8,
+        "invalid": 0,
+        "reused": 0,
+        "tokens": 58
+      },
+      {
+        "step": 85,
+        "rate": 5e-05,
+        "batch": 0.27573972777463496,
+        "norm": 2.8580946922302246,
+        "kl": 0.006527070146148617,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 57
+      },
+      {
+        "step": 86,
+        "rate": 5e-05,
+        "batch": 0.03302781283855438,
+        "norm": 0.9663848876953125,
+        "kl": 0.006163109534099931,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 56
+      },
+      {
+        "step": 87,
+        "rate": 5e-05,
+        "batch": 0.0664238614263013,
+        "norm": 1.2828086614608765,
+        "kl": 0.005855438274011249,
+        "commands": 8,
+        "invalid": 0,
+        "reused": 0,
+        "tokens": 56
+      },
+      {
+        "step": 88,
+        "rate": 5e-05,
+        "batch": 0.3216368064749986,
+        "norm": 2.9095962047576904,
+        "kl": 0.005716365643820609,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 59
+      },
+      {
+        "step": 89,
+        "rate": 5e-05,
+        "batch": 0.10450481716543436,
+        "norm": 1.0776758193969727,
+        "kl": 0.005470039929605264,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 57
+      },
+      {
+        "step": 90,
+        "rate": 5e-05,
+        "batch": 0.04105924372561276,
+        "norm": 0.8337110877037048,
+        "kl": 0.005601478482276434,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 54
+      },
+      {
+        "step": 91,
+        "rate": 5e-05,
+        "batch": 0.07071905792690814,
+        "norm": 1.458093523979187,
+        "kl": 0.005330683783540735,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 55
+      },
+      {
+        "step": 92,
+        "rate": 5e-05,
+        "batch": 0.024467176292091608,
+        "norm": 0.8630485534667969,
+        "kl": 0.004885202422883594,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 61
+      },
+      {
+        "step": 93,
+        "rate": 5e-05,
+        "batch": 0.20091728353872895,
+        "norm": 2.3750627040863037,
+        "kl": 0.004684299518885382,
+        "commands": 8,
+        "invalid": 2,
+        "reused": 0,
+        "tokens": 56
+      },
+      {
+        "step": 94,
+        "rate": 5e-05,
+        "batch": 0.021633927710354328,
+        "norm": 0.8649879693984985,
+        "kl": 0.00484715003403835,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 56
+      },
+      {
+        "step": 95,
+        "rate": 5e-05,
+        "batch": 0.0562155544757843,
+        "norm": 0.8275189399719238,
+        "kl": 0.00462836157566926,
+        "commands": 8,
+        "invalid": 1,
+        "reused": 0,
+        "tokens": 56
+      },
+      {
+        "step": 96,
+        "rate": 5e-05,
+        "batch": 0.3237361654173583,
+        "norm": 2.6532535552978516,
+        "kl": 0.004614466161001474,
+        "commands": 8,
+        "invalid": 0,
+        "reused": 0,
+        "tokens": 57
+      }
+    ],
+    "rejected": [
+      {
+        "step": 45,
+        "rate": 0.0001,
+        "kl": 0.020200908125843853
+      }
+    ],
+    "before": {
+      "own": {
+        "first": 2.6197748405988825,
+        "second": 1.3289823088535042,
+        "worst": 3.2300564521966977
+      },
+      "carry": {
+        "first": 2.6197748405988825,
+        "second": 1.631736866846897,
+        "worst": 2.9182266252275206
+      }
+    },
+    "after": {
+      "own": {
+        "first": 0.12490179516418382,
+        "second": 0.07451286652601909,
+        "worst": 0.16099276035201066
+      },
+      "carry": {
+        "first": 0.12490179516418382,
+        "second": 0.14445481530585608,
+        "worst": 0.2093858377098344
+      }
+    },
+    "old_kl": 0.004614466161001474,
+    "edges": 43,
+    "updates": 96,
+    "changes": 32,
+    "seconds": 234.19736210722476,
+    "reserved_mib": 10368,
+    "commands": 768,
+    "invalid": 77,
+    "reused": 0,
+    "tokens": 5453
+  },
+  "training": {
+    "R1": {
+      "v": 0.2638888888888889,
+      "full": 4,
+      "attempts": 602,
+      "calls": 558,
+      "fallback": 20,
+      "unaligned": 0,
+      "tokens": 64073,
+      "active": 7,
+      "update": true,
+      "mean_kl": 0.0007442726793619335,
+      "norm": 0.015191859565675259,
+      "change_norm": 0.010476793453482122,
+      "changed_tensors": 32
+    },
+    "C1": {
+      "v": 0.2569444444444444,
+      "full": 3,
+      "attempts": 610,
+      "calls": 566,
+      "fallback": 20,
+      "unaligned": 0,
+      "tokens": 63867,
+      "active": 6,
+      "update": true,
+      "mean_kl": 0.0006597520908447526,
+      "norm": 0.023350242525339127,
+      "change_norm": 0.011891540283523057,
+      "changed_tensors": 32
+    },
+    "I1": {
+      "v": 0.5069444444444444,
+      "full": 9,
+      "attempts": 612,
+      "calls": 549,
+      "fallback": 15,
+      "unaligned": 0,
+      "tokens": 75307,
+      "active": 7,
+      "update": true,
+      "mean_kl": 0.0004319295593530923,
+      "norm": 0.03685254231095314,
+      "change_norm": 0.012015367057603652,
+      "changed_tensors": 32
+    },
+    "R2": {
+      "v": 0.2569444444444444,
+      "full": 2,
+      "attempts": 602,
+      "calls": 574,
+      "fallback": 13,
+      "unaligned": 0,
+      "tokens": 65032,
+      "active": 6,
+      "update": true,
+      "mean_kl": 0.00040321173338892576,
+      "norm": 0.011065310798585415,
+      "change_norm": 0.00951280345244978,
+      "changed_tensors": 32
+    },
+    "C2": {
+      "v": 0.20833333333333334,
+      "full": 0,
+      "attempts": 620,
+      "calls": 576,
+      "fallback": 21,
+      "unaligned": 0,
+      "tokens": 65285,
+      "active": 5,
+      "update": true,
+      "mean_kl": 0.0004858189628570307,
+      "norm": 0.01759432628750801,
+      "change_norm": 0.011536433437974867,
+      "changed_tensors": 32
+    },
+    "I2": {
+      "v": 0.5138888888888888,
+      "full": 8,
+      "attempts": 612,
+      "calls": 537,
+      "fallback": 30,
+      "unaligned": 0,
+      "tokens": 73013,
+      "active": 8,
+      "update": true,
+      "mean_kl": 0.00043465827689538454,
+      "norm": 0.038613416254520416,
+      "change_norm": 0.011202812357193217,
+      "changed_tensors": 32
+    },
+    "R3": {
+      "v": 0.22916666666666666,
+      "full": 1,
+      "attempts": 620,
+      "calls": 576,
+      "fallback": 22,
+      "unaligned": 0,
+      "tokens": 66517,
+      "active": 5,
+      "update": true,
+      "mean_kl": 0.0003025757807384208,
+      "norm": 0.013096624054014683,
+      "change_norm": 0.009005142125900957,
+      "changed_tensors": 32
+    },
+    "C3": {
+      "v": 0.2361111111111111,
+      "full": 1,
+      "attempts": 611,
+      "calls": 574,
+      "fallback": 11,
+      "unaligned": 0,
+      "tokens": 63820,
+      "active": 5,
+      "update": true,
+      "mean_kl": 0.00046881921111384547,
+      "norm": 0.018659185618162155,
+      "change_norm": 0.011419355749670143,
+      "changed_tensors": 32
+    },
+    "I3": {
+      "v": 0.5138888888888888,
+      "full": 6,
+      "attempts": 639,
+      "calls": 554,
+      "fallback": 29,
+      "unaligned": 0,
+      "tokens": 75759,
+      "active": 9,
+      "update": true,
+      "mean_kl": 0.0005266522799097907,
+      "norm": 0.038912851363420486,
+      "change_norm": 0.010786227736939677,
+      "changed_tensors": 32
+    },
+    "R4": {
+      "v": 0.2222222222222222,
+      "full": 2,
+      "attempts": 619,
+      "calls": 572,
+      "fallback": 26,
+      "unaligned": 0,
+      "tokens": 63682,
+      "active": 7,
+      "update": true,
+      "mean_kl": 9.94797796415191e-05,
+      "norm": 0.013827843591570854,
+      "change_norm": 0.008444553869620975,
+      "changed_tensors": 32
+    },
+    "C4": {
+      "v": 0.1597222222222222,
+      "full": 0,
+      "attempts": 621,
+      "calls": 576,
+      "fallback": 24,
+      "unaligned": 1,
+      "tokens": 63041,
+      "active": 5,
+      "update": true,
+      "mean_kl": 0.0014161269735066323,
+      "norm": 0.017191549763083458,
+      "change_norm": 0.010292278930246016,
+      "changed_tensors": 32
+    },
+    "I4": {
+      "v": 0.5277777777777778,
+      "full": 8,
+      "attempts": 614,
+      "calls": 543,
+      "fallback": 28,
+      "unaligned": 0,
+      "tokens": 71712,
+      "active": 9,
+      "update": true,
+      "mean_kl": 0.0005273170091742133,
+      "norm": 0.05126791074872017,
+      "change_norm": 0.010253835818488407,
+      "changed_tensors": 32
+    }
+  },
+  "ending": {
+    "n4": {
+      "won": 11,
+      "correct_pair": 11,
+      "disagree": 0,
+      "after_two": 14,
+      "withdrawn": 2,
+      "wrong": 1,
+      "separate": 0,
+      "never_needed": 2,
+      "early": 9,
+      "late": 0,
+      "final": 0
+    },
+    "R4": {
+      "won": 8,
+      "correct_pair": 8,
+      "disagree": 0,
+      "after_two": 12,
+      "withdrawn": 2,
+      "wrong": 2,
+      "separate": 0,
+      "never_needed": 0,
+      "early": 8,
+      "late": 0,
+      "final": 0
+    },
+    "C4": {
+      "won": 6,
+      "correct_pair": 6,
+      "disagree": 0,
+      "after_two": 7,
+      "withdrawn": 1,
+      "wrong": 0,
+      "separate": 0,
+      "never_needed": 0,
+      "early": 6,
+      "late": 0,
+      "final": 0
+    },
+    "I0": {
+      "won": 14,
+      "correct_pair": 14,
+      "disagree": 0,
+      "after_two": 15,
+      "withdrawn": 1,
+      "wrong": 0,
+      "separate": 0,
+      "never_needed": 4,
+      "early": 5,
+      "late": 5,
+      "final": 0
+    },
+    "I4": {
+      "won": 17,
+      "correct_pair": 17,
+      "disagree": 0,
+      "after_two": 18,
+      "withdrawn": 0,
+      "wrong": 0,
+      "separate": 1,
+      "never_needed": 6,
+      "early": 4,
+      "late": 7,
+      "final": 0
+    }
+  },
+  "rows": [
+    {
+      "panel": "A",
+      "q": 0,
+      "r": 0,
+      "layout": 0,
+      "net": "n4",
+      "n": 46,
+      "repairs": 2,
+      "win": 1,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 0,
+      "r": 0,
+      "layout": 0,
+      "net": "R4",
+      "n": 39,
+      "repairs": 1,
+      "win": 1,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 0,
+      "r": 0,
+      "layout": 0,
+      "net": "C4",
+      "n": 39,
+      "repairs": 3,
+      "win": 1,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 0,
+      "r": 0,
+      "layout": 0,
+      "net": "I0",
+      "n": 7,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 0,
+      "r": 0,
+      "layout": 0,
+      "net": "I4",
+      "n": 7,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 0,
+      "r": 1,
+      "layout": 0,
+      "net": "n4",
+      "n": 21,
+      "repairs": 2,
+      "win": 1,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 0,
+      "r": 1,
+      "layout": 0,
+      "net": "R4",
+      "n": 16,
+      "repairs": 2,
+      "win": 1,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 0,
+      "r": 1,
+      "layout": 0,
+      "net": "C4",
+      "n": 50,
+      "repairs": 1,
+      "win": 0,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 0,
+      "r": 1,
+      "layout": 0,
+      "net": "I0",
+      "n": 4,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 0,
+      "r": 1,
+      "layout": 0,
+      "net": "I4",
+      "n": 7,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 0,
+      "r": 2,
+      "layout": 0,
+      "net": "n4",
+      "n": 17,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 0,
+      "r": 2,
+      "layout": 0,
+      "net": "R4",
+      "n": 35,
+      "repairs": 2,
+      "win": 1,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 0,
+      "r": 2,
+      "layout": 0,
+      "net": "C4",
+      "n": 50,
+      "repairs": 3,
+      "win": 0,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 0,
+      "r": 2,
+      "layout": 0,
+      "net": "I0",
+      "n": 31,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 0,
+      "r": 2,
+      "layout": 0,
+      "net": "I4",
+      "n": 6,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 1,
+      "r": 0,
+      "layout": 3,
+      "net": "n4",
+      "n": 23,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 1,
+      "r": 0,
+      "layout": 3,
+      "net": "R4",
+      "n": 14,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 1,
+      "r": 0,
+      "layout": 3,
+      "net": "C4",
+      "n": 17,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 1,
+      "r": 0,
+      "layout": 3,
+      "net": "I0",
+      "n": 13,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 1,
+      "r": 0,
+      "layout": 3,
+      "net": "I4",
+      "n": 30,
+      "repairs": 1,
+      "win": 1,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 1,
+      "r": 1,
+      "layout": 3,
+      "net": "n4",
+      "n": 24,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 1,
+      "r": 1,
+      "layout": 3,
+      "net": "R4",
+      "n": 50,
+      "repairs": 1,
+      "win": 1,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 1,
+      "r": 1,
+      "layout": 3,
+      "net": "C4",
+      "n": 22,
+      "repairs": 1,
+      "win": 1,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 1,
+      "r": 1,
+      "layout": 3,
+      "net": "I0",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 1,
+      "r": 1,
+      "layout": 3,
+      "net": "I4",
+      "n": 16,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 1,
+      "r": 2,
+      "layout": 3,
+      "net": "n4",
+      "n": 22,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 1,
+      "r": 2,
+      "layout": 3,
+      "net": "R4",
+      "n": 13,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 1,
+      "r": 2,
+      "layout": 3,
+      "net": "C4",
+      "n": 10,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 1,
+      "r": 2,
+      "layout": 3,
+      "net": "I0",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 1,
+      "r": 2,
+      "layout": 3,
+      "net": "I4",
+      "n": 17,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 2,
+      "r": 0,
+      "layout": 6,
+      "net": "n4",
+      "n": 4,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 2,
+      "r": 0,
+      "layout": 6,
+      "net": "R4",
+      "n": 4,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 2,
+      "r": 0,
+      "layout": 6,
+      "net": "C4",
+      "n": 4,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 2,
+      "r": 0,
+      "layout": 6,
+      "net": "I0",
+      "n": 13,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 2,
+      "r": 0,
+      "layout": 6,
+      "net": "I4",
+      "n": 50,
+      "repairs": 1,
+      "win": 0,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 2,
+      "r": 1,
+      "layout": 6,
+      "net": "n4",
+      "n": 4,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 2,
+      "r": 1,
+      "layout": 6,
+      "net": "R4",
+      "n": 4,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 2,
+      "r": 1,
+      "layout": 6,
+      "net": "C4",
+      "n": 4,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 2,
+      "r": 1,
+      "layout": 6,
+      "net": "I0",
+      "n": 17,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 2,
+      "r": 1,
+      "layout": 6,
+      "net": "I4",
+      "n": 4,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 2,
+      "r": 2,
+      "layout": 6,
+      "net": "n4",
+      "n": 4,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 2,
+      "r": 2,
+      "layout": 6,
+      "net": "R4",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 2,
+      "r": 2,
+      "layout": 6,
+      "net": "C4",
+      "n": 4,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 2,
+      "r": 2,
+      "layout": 6,
+      "net": "I0",
+      "n": 50,
+      "repairs": 1,
+      "win": 1,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 2,
+      "r": 2,
+      "layout": 6,
+      "net": "I4",
+      "n": 50,
+      "repairs": 1,
+      "win": 0,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 3,
+      "r": 0,
+      "layout": 9,
+      "net": "n4",
+      "n": 19,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 3,
+      "r": 0,
+      "layout": 9,
+      "net": "R4",
+      "n": 24,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 3,
+      "r": 0,
+      "layout": 9,
+      "net": "C4",
+      "n": 43,
+      "repairs": 1,
+      "win": 1,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 3,
+      "r": 0,
+      "layout": 9,
+      "net": "I0",
+      "n": 27,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 3,
+      "r": 0,
+      "layout": 9,
+      "net": "I4",
+      "n": 16,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 3,
+      "r": 1,
+      "layout": 9,
+      "net": "n4",
+      "n": 21,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 3,
+      "r": 1,
+      "layout": 9,
+      "net": "R4",
+      "n": 27,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 3,
+      "r": 1,
+      "layout": 9,
+      "net": "C4",
+      "n": 37,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 3,
+      "r": 1,
+      "layout": 9,
+      "net": "I0",
+      "n": 16,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 3,
+      "r": 1,
+      "layout": 9,
+      "net": "I4",
+      "n": 17,
+      "repairs": 2,
+      "win": 1,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 3,
+      "r": 2,
+      "layout": 9,
+      "net": "n4",
+      "n": 36,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 3,
+      "r": 2,
+      "layout": 9,
+      "net": "R4",
+      "n": 36,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 3,
+      "r": 2,
+      "layout": 9,
+      "net": "C4",
+      "n": 50,
+      "repairs": 2,
+      "win": 0,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 3,
+      "r": 2,
+      "layout": 9,
+      "net": "I0",
+      "n": 27,
+      "repairs": 1,
+      "win": 1,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 3,
+      "r": 2,
+      "layout": 9,
+      "net": "I4",
+      "n": 33,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 4,
+      "r": 0,
+      "layout": 12,
+      "net": "n4",
+      "n": 43,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 4,
+      "r": 0,
+      "layout": 12,
+      "net": "R4",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 4,
+      "r": 0,
+      "layout": 12,
+      "net": "C4",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 4,
+      "r": 0,
+      "layout": 12,
+      "net": "I0",
+      "n": 19,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 4,
+      "r": 0,
+      "layout": 12,
+      "net": "I4",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 4,
+      "r": 1,
+      "layout": 12,
+      "net": "n4",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 4,
+      "r": 1,
+      "layout": 12,
+      "net": "R4",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 4,
+      "r": 1,
+      "layout": 12,
+      "net": "C4",
+      "n": 46,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 4,
+      "r": 1,
+      "layout": 12,
+      "net": "I0",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 4,
+      "r": 1,
+      "layout": 12,
+      "net": "I4",
+      "n": 25,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 4,
+      "r": 2,
+      "layout": 12,
+      "net": "n4",
+      "n": 50,
+      "repairs": 1,
+      "win": 0,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 4,
+      "r": 2,
+      "layout": 12,
+      "net": "R4",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 4,
+      "r": 2,
+      "layout": 12,
+      "net": "C4",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 4,
+      "r": 2,
+      "layout": 12,
+      "net": "I0",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 4,
+      "r": 2,
+      "layout": 12,
+      "net": "I4",
+      "n": 50,
+      "repairs": 1,
+      "win": 0,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 5,
+      "r": 0,
+      "layout": 12,
+      "net": "n4",
+      "n": 8,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 5,
+      "r": 0,
+      "layout": 12,
+      "net": "R4",
+      "n": 12,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 5,
+      "r": 0,
+      "layout": 12,
+      "net": "C4",
+      "n": 34,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 5,
+      "r": 0,
+      "layout": 12,
+      "net": "I0",
+      "n": 4,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 5,
+      "r": 0,
+      "layout": 12,
+      "net": "I4",
+      "n": 4,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 5,
+      "r": 1,
+      "layout": 12,
+      "net": "n4",
+      "n": 6,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 5,
+      "r": 1,
+      "layout": 12,
+      "net": "R4",
+      "n": 6,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 5,
+      "r": 1,
+      "layout": 12,
+      "net": "C4",
+      "n": 29,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 5,
+      "r": 1,
+      "layout": 12,
+      "net": "I0",
+      "n": 6,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 5,
+      "r": 1,
+      "layout": 12,
+      "net": "I4",
+      "n": 5,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 5,
+      "r": 2,
+      "layout": 12,
+      "net": "n4",
+      "n": 30,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 5,
+      "r": 2,
+      "layout": 12,
+      "net": "R4",
+      "n": 22,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 5,
+      "r": 2,
+      "layout": 12,
+      "net": "C4",
+      "n": 25,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 5,
+      "r": 2,
+      "layout": 12,
+      "net": "I0",
+      "n": 7,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 5,
+      "r": 2,
+      "layout": 12,
+      "net": "I4",
+      "n": 4,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 6,
+      "r": 0,
+      "layout": 18,
+      "net": "n4",
+      "n": 4,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 6,
+      "r": 0,
+      "layout": 18,
+      "net": "R4",
+      "n": 4,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 6,
+      "r": 0,
+      "layout": 18,
+      "net": "C4",
+      "n": 4,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 6,
+      "r": 0,
+      "layout": 18,
+      "net": "I0",
+      "n": 6,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 6,
+      "r": 0,
+      "layout": 18,
+      "net": "I4",
+      "n": 4,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 6,
+      "r": 1,
+      "layout": 18,
+      "net": "n4",
+      "n": 4,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 6,
+      "r": 1,
+      "layout": 18,
+      "net": "R4",
+      "n": 4,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 6,
+      "r": 1,
+      "layout": 18,
+      "net": "C4",
+      "n": 32,
+      "repairs": 1,
+      "win": 1,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 6,
+      "r": 1,
+      "layout": 18,
+      "net": "I0",
+      "n": 6,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 6,
+      "r": 1,
+      "layout": 18,
+      "net": "I4",
+      "n": 6,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 6,
+      "r": 2,
+      "layout": 18,
+      "net": "n4",
+      "n": 4,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 6,
+      "r": 2,
+      "layout": 18,
+      "net": "R4",
+      "n": 4,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 6,
+      "r": 2,
+      "layout": 18,
+      "net": "C4",
+      "n": 50,
+      "repairs": 6,
+      "win": 0,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 6,
+      "r": 2,
+      "layout": 18,
+      "net": "I0",
+      "n": 4,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 6,
+      "r": 2,
+      "layout": 18,
+      "net": "I4",
+      "n": 4,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 7,
+      "r": 0,
+      "layout": 18,
+      "net": "n4",
+      "n": 22,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 7,
+      "r": 0,
+      "layout": 18,
+      "net": "R4",
+      "n": 24,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 7,
+      "r": 0,
+      "layout": 18,
+      "net": "C4",
+      "n": 23,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 7,
+      "r": 0,
+      "layout": 18,
+      "net": "I0",
+      "n": 4,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 7,
+      "r": 0,
+      "layout": 18,
+      "net": "I4",
+      "n": 4,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 7,
+      "r": 1,
+      "layout": 18,
+      "net": "n4",
+      "n": 27,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 7,
+      "r": 1,
+      "layout": 18,
+      "net": "R4",
+      "n": 24,
+      "repairs": 1,
+      "win": 1,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 7,
+      "r": 1,
+      "layout": 18,
+      "net": "C4",
+      "n": 14,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 7,
+      "r": 1,
+      "layout": 18,
+      "net": "I0",
+      "n": 6,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 7,
+      "r": 1,
+      "layout": 18,
+      "net": "I4",
+      "n": 4,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 7,
+      "r": 2,
+      "layout": 18,
+      "net": "n4",
+      "n": 25,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 7,
+      "r": 2,
+      "layout": 18,
+      "net": "R4",
+      "n": 23,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 7,
+      "r": 2,
+      "layout": 18,
+      "net": "C4",
+      "n": 36,
+      "repairs": 1,
+      "win": 1,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 7,
+      "r": 2,
+      "layout": 18,
+      "net": "I0",
+      "n": 4,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 7,
+      "r": 2,
+      "layout": 18,
+      "net": "I4",
+      "n": 4,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 8,
+      "r": 0,
+      "layout": 18,
+      "net": "n4",
+      "n": 38,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 8,
+      "r": 0,
+      "layout": 18,
+      "net": "R4",
+      "n": 26,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 8,
+      "r": 0,
+      "layout": 18,
+      "net": "C4",
+      "n": 20,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 8,
+      "r": 0,
+      "layout": 18,
+      "net": "I0",
+      "n": 4,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 8,
+      "r": 0,
+      "layout": 18,
+      "net": "I4",
+      "n": 4,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 8,
+      "r": 1,
+      "layout": 18,
+      "net": "n4",
+      "n": 26,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 8,
+      "r": 1,
+      "layout": 18,
+      "net": "R4",
+      "n": 7,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 8,
+      "r": 1,
+      "layout": 18,
+      "net": "C4",
+      "n": 22,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 8,
+      "r": 1,
+      "layout": 18,
+      "net": "I0",
+      "n": 4,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 8,
+      "r": 1,
+      "layout": 18,
+      "net": "I4",
+      "n": 4,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 8,
+      "r": 2,
+      "layout": 18,
+      "net": "n4",
+      "n": 9,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 8,
+      "r": 2,
+      "layout": 18,
+      "net": "R4",
+      "n": 29,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 8,
+      "r": 2,
+      "layout": 18,
+      "net": "C4",
+      "n": 7,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 8,
+      "r": 2,
+      "layout": 18,
+      "net": "I0",
+      "n": 6,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 8,
+      "r": 2,
+      "layout": 18,
+      "net": "I4",
+      "n": 6,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 9,
+      "r": 0,
+      "layout": 18,
+      "net": "n4",
+      "n": 7,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 9,
+      "r": 0,
+      "layout": 18,
+      "net": "R4",
+      "n": 7,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 9,
+      "r": 0,
+      "layout": 18,
+      "net": "C4",
+      "n": 7,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 9,
+      "r": 0,
+      "layout": 18,
+      "net": "I0",
+      "n": 4,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 9,
+      "r": 0,
+      "layout": 18,
+      "net": "I4",
+      "n": 4,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 9,
+      "r": 1,
+      "layout": 18,
+      "net": "n4",
+      "n": 7,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 9,
+      "r": 1,
+      "layout": 18,
+      "net": "R4",
+      "n": 7,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 9,
+      "r": 1,
+      "layout": 18,
+      "net": "C4",
+      "n": 7,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 9,
+      "r": 1,
+      "layout": 18,
+      "net": "I0",
+      "n": 8,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 9,
+      "r": 1,
+      "layout": 18,
+      "net": "I4",
+      "n": 8,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 9,
+      "r": 2,
+      "layout": 18,
+      "net": "n4",
+      "n": 7,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 9,
+      "r": 2,
+      "layout": 18,
+      "net": "R4",
+      "n": 7,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 9,
+      "r": 2,
+      "layout": 18,
+      "net": "C4",
+      "n": 7,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 9,
+      "r": 2,
+      "layout": 18,
+      "net": "I0",
+      "n": 6,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "A",
+      "q": 9,
+      "r": 2,
+      "layout": 18,
+      "net": "I4",
+      "n": 6,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "E",
+      "q": 0,
+      "r": 0,
+      "layout": 30,
+      "net": "n4",
+      "n": 50,
+      "repairs": 1,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 1
+    },
+    {
+      "panel": "E",
+      "q": 0,
+      "r": 0,
+      "layout": 30,
+      "net": "R4",
+      "n": 50,
+      "repairs": 4,
+      "win": 0,
+      "clean": 0,
+      "took": 2,
+      "put": 1
+    },
+    {
+      "panel": "E",
+      "q": 0,
+      "r": 0,
+      "layout": 30,
+      "net": "C4",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 0
+    },
+    {
+      "panel": "E",
+      "q": 0,
+      "r": 0,
+      "layout": 30,
+      "net": "I0",
+      "n": 50,
+      "repairs": 1,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 1
+    },
+    {
+      "panel": "E",
+      "q": 0,
+      "r": 0,
+      "layout": 30,
+      "net": "I4",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 1
+    },
+    {
+      "panel": "E",
+      "q": 0,
+      "r": 1,
+      "layout": 30,
+      "net": "n4",
+      "n": 22,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 0,
+      "r": 1,
+      "layout": 30,
+      "net": "R4",
+      "n": 47,
+      "repairs": 4,
+      "win": 1,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 0,
+      "r": 1,
+      "layout": 30,
+      "net": "C4",
+      "n": 50,
+      "repairs": 5,
+      "win": 0,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "E",
+      "q": 0,
+      "r": 1,
+      "layout": 30,
+      "net": "I0",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 1
+    },
+    {
+      "panel": "E",
+      "q": 0,
+      "r": 1,
+      "layout": 30,
+      "net": "I4",
+      "n": 50,
+      "repairs": 2,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 1
+    },
+    {
+      "panel": "E",
+      "q": 0,
+      "r": 2,
+      "layout": 30,
+      "net": "n4",
+      "n": 50,
+      "repairs": 1,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 1
+    },
+    {
+      "panel": "E",
+      "q": 0,
+      "r": 2,
+      "layout": 30,
+      "net": "R4",
+      "n": 50,
+      "repairs": 1,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 1
+    },
+    {
+      "panel": "E",
+      "q": 0,
+      "r": 2,
+      "layout": 30,
+      "net": "C4",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 1
+    },
+    {
+      "panel": "E",
+      "q": 0,
+      "r": 2,
+      "layout": 30,
+      "net": "I0",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 1
+    },
+    {
+      "panel": "E",
+      "q": 0,
+      "r": 2,
+      "layout": 30,
+      "net": "I4",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 1
+    },
+    {
+      "panel": "E",
+      "q": 1,
+      "r": 0,
+      "layout": 33,
+      "net": "n4",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 0
+    },
+    {
+      "panel": "E",
+      "q": 1,
+      "r": 0,
+      "layout": 33,
+      "net": "R4",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 0
+    },
+    {
+      "panel": "E",
+      "q": 1,
+      "r": 0,
+      "layout": 33,
+      "net": "C4",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 0
+    },
+    {
+      "panel": "E",
+      "q": 1,
+      "r": 0,
+      "layout": 33,
+      "net": "I0",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 0
+    },
+    {
+      "panel": "E",
+      "q": 1,
+      "r": 0,
+      "layout": 33,
+      "net": "I4",
+      "n": 36,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 1,
+      "r": 1,
+      "layout": 33,
+      "net": "n4",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 0
+    },
+    {
+      "panel": "E",
+      "q": 1,
+      "r": 1,
+      "layout": 33,
+      "net": "R4",
+      "n": 50,
+      "repairs": 1,
+      "win": 0,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 1,
+      "r": 1,
+      "layout": 33,
+      "net": "C4",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 0
+    },
+    {
+      "panel": "E",
+      "q": 1,
+      "r": 1,
+      "layout": 33,
+      "net": "I0",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 1
+    },
+    {
+      "panel": "E",
+      "q": 1,
+      "r": 1,
+      "layout": 33,
+      "net": "I4",
+      "n": 46,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 1,
+      "r": 2,
+      "layout": 33,
+      "net": "n4",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 0
+    },
+    {
+      "panel": "E",
+      "q": 1,
+      "r": 2,
+      "layout": 33,
+      "net": "R4",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 0
+    },
+    {
+      "panel": "E",
+      "q": 1,
+      "r": 2,
+      "layout": 33,
+      "net": "C4",
+      "n": 50,
+      "repairs": 1,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 0
+    },
+    {
+      "panel": "E",
+      "q": 1,
+      "r": 2,
+      "layout": 33,
+      "net": "I0",
+      "n": 33,
+      "repairs": 1,
+      "win": 1,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 1,
+      "r": 2,
+      "layout": 33,
+      "net": "I4",
+      "n": 27,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 2,
+      "r": 0,
+      "layout": 9,
+      "net": "n4",
+      "n": 50,
+      "repairs": 1,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 1
+    },
+    {
+      "panel": "E",
+      "q": 2,
+      "r": 0,
+      "layout": 9,
+      "net": "R4",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 1
+    },
+    {
+      "panel": "E",
+      "q": 2,
+      "r": 0,
+      "layout": 9,
+      "net": "C4",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 1
+    },
+    {
+      "panel": "E",
+      "q": 2,
+      "r": 0,
+      "layout": 9,
+      "net": "I0",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 1
+    },
+    {
+      "panel": "E",
+      "q": 2,
+      "r": 0,
+      "layout": 9,
+      "net": "I4",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 1
+    },
+    {
+      "panel": "E",
+      "q": 2,
+      "r": 1,
+      "layout": 9,
+      "net": "n4",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 1
+    },
+    {
+      "panel": "E",
+      "q": 2,
+      "r": 1,
+      "layout": 9,
+      "net": "R4",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 1
+    },
+    {
+      "panel": "E",
+      "q": 2,
+      "r": 1,
+      "layout": 9,
+      "net": "C4",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 1
+    },
+    {
+      "panel": "E",
+      "q": 2,
+      "r": 1,
+      "layout": 9,
+      "net": "I0",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 1
+    },
+    {
+      "panel": "E",
+      "q": 2,
+      "r": 1,
+      "layout": 9,
+      "net": "I4",
+      "n": 50,
+      "repairs": 1,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 1
+    },
+    {
+      "panel": "E",
+      "q": 2,
+      "r": 2,
+      "layout": 9,
+      "net": "n4",
+      "n": 50,
+      "repairs": 1,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 1
+    },
+    {
+      "panel": "E",
+      "q": 2,
+      "r": 2,
+      "layout": 9,
+      "net": "R4",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 1
+    },
+    {
+      "panel": "E",
+      "q": 2,
+      "r": 2,
+      "layout": 9,
+      "net": "C4",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 1
+    },
+    {
+      "panel": "E",
+      "q": 2,
+      "r": 2,
+      "layout": 9,
+      "net": "I0",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "E",
+      "q": 2,
+      "r": 2,
+      "layout": 9,
+      "net": "I4",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 1
+    },
+    {
+      "panel": "E",
+      "q": 3,
+      "r": 0,
+      "layout": 30,
+      "net": "n4",
+      "n": 46,
+      "repairs": 7,
+      "win": 1,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 3,
+      "r": 0,
+      "layout": 30,
+      "net": "R4",
+      "n": 50,
+      "repairs": 10,
+      "win": 1,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 3,
+      "r": 0,
+      "layout": 30,
+      "net": "C4",
+      "n": 20,
+      "repairs": 2,
+      "win": 1,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 3,
+      "r": 0,
+      "layout": 30,
+      "net": "I0",
+      "n": 37,
+      "repairs": 4,
+      "win": 1,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 3,
+      "r": 0,
+      "layout": 30,
+      "net": "I4",
+      "n": 39,
+      "repairs": 3,
+      "win": 1,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 3,
+      "r": 1,
+      "layout": 30,
+      "net": "n4",
+      "n": 25,
+      "repairs": 2,
+      "win": 1,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 3,
+      "r": 1,
+      "layout": 30,
+      "net": "R4",
+      "n": 48,
+      "repairs": 5,
+      "win": 1,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 3,
+      "r": 1,
+      "layout": 30,
+      "net": "C4",
+      "n": 33,
+      "repairs": 2,
+      "win": 1,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 3,
+      "r": 1,
+      "layout": 30,
+      "net": "I0",
+      "n": 50,
+      "repairs": 3,
+      "win": 0,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 3,
+      "r": 1,
+      "layout": 30,
+      "net": "I4",
+      "n": 50,
+      "repairs": 3,
+      "win": 0,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 3,
+      "r": 2,
+      "layout": 30,
+      "net": "n4",
+      "n": 31,
+      "repairs": 2,
+      "win": 1,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 3,
+      "r": 2,
+      "layout": 30,
+      "net": "R4",
+      "n": 49,
+      "repairs": 7,
+      "win": 1,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 3,
+      "r": 2,
+      "layout": 30,
+      "net": "C4",
+      "n": 50,
+      "repairs": 2,
+      "win": 0,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "E",
+      "q": 3,
+      "r": 2,
+      "layout": 30,
+      "net": "I0",
+      "n": 27,
+      "repairs": 3,
+      "win": 1,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 3,
+      "r": 2,
+      "layout": 30,
+      "net": "I4",
+      "n": 21,
+      "repairs": 1,
+      "win": 1,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 4,
+      "r": 0,
+      "layout": 9,
+      "net": "n4",
+      "n": 50,
+      "repairs": 7,
+      "win": 0,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 4,
+      "r": 0,
+      "layout": 9,
+      "net": "R4",
+      "n": 50,
+      "repairs": 2,
+      "win": 0,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 4,
+      "r": 0,
+      "layout": 9,
+      "net": "C4",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "E",
+      "q": 4,
+      "r": 0,
+      "layout": 9,
+      "net": "I0",
+      "n": 17,
+      "repairs": 2,
+      "win": 1,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 4,
+      "r": 0,
+      "layout": 9,
+      "net": "I4",
+      "n": 14,
+      "repairs": 1,
+      "win": 1,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 4,
+      "r": 1,
+      "layout": 9,
+      "net": "n4",
+      "n": 43,
+      "repairs": 3,
+      "win": 1,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 4,
+      "r": 1,
+      "layout": 9,
+      "net": "R4",
+      "n": 45,
+      "repairs": 2,
+      "win": 1,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 4,
+      "r": 1,
+      "layout": 9,
+      "net": "C4",
+      "n": 17,
+      "repairs": 2,
+      "win": 1,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 4,
+      "r": 1,
+      "layout": 9,
+      "net": "I0",
+      "n": 32,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 4,
+      "r": 1,
+      "layout": 9,
+      "net": "I4",
+      "n": 24,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 4,
+      "r": 2,
+      "layout": 9,
+      "net": "n4",
+      "n": 50,
+      "repairs": 1,
+      "win": 0,
+      "clean": 0,
+      "took": 2,
+      "put": 1
+    },
+    {
+      "panel": "E",
+      "q": 4,
+      "r": 2,
+      "layout": 9,
+      "net": "R4",
+      "n": 50,
+      "repairs": 1,
+      "win": 0,
+      "clean": 0,
+      "took": 2,
+      "put": 1
+    },
+    {
+      "panel": "E",
+      "q": 4,
+      "r": 2,
+      "layout": 9,
+      "net": "C4",
+      "n": 50,
+      "repairs": 4,
+      "win": 0,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 4,
+      "r": 2,
+      "layout": 9,
+      "net": "I0",
+      "n": 27,
+      "repairs": 1,
+      "win": 1,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 4,
+      "r": 2,
+      "layout": 9,
+      "net": "I4",
+      "n": 16,
+      "repairs": 1,
+      "win": 1,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 5,
+      "r": 0,
+      "layout": 45,
+      "net": "n4",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 1
+    },
+    {
+      "panel": "E",
+      "q": 5,
+      "r": 0,
+      "layout": 45,
+      "net": "R4",
+      "n": 50,
+      "repairs": 1,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 1
+    },
+    {
+      "panel": "E",
+      "q": 5,
+      "r": 0,
+      "layout": 45,
+      "net": "C4",
+      "n": 50,
+      "repairs": 2,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 1
+    },
+    {
+      "panel": "E",
+      "q": 5,
+      "r": 0,
+      "layout": 45,
+      "net": "I0",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "E",
+      "q": 5,
+      "r": 0,
+      "layout": 45,
+      "net": "I4",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 1
+    },
+    {
+      "panel": "E",
+      "q": 5,
+      "r": 1,
+      "layout": 45,
+      "net": "n4",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "E",
+      "q": 5,
+      "r": 1,
+      "layout": 45,
+      "net": "R4",
+      "n": 50,
+      "repairs": 4,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 1
+    },
+    {
+      "panel": "E",
+      "q": 5,
+      "r": 1,
+      "layout": 45,
+      "net": "C4",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "E",
+      "q": 5,
+      "r": 1,
+      "layout": 45,
+      "net": "I0",
+      "n": 50,
+      "repairs": 1,
+      "win": 0,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "E",
+      "q": 5,
+      "r": 1,
+      "layout": 45,
+      "net": "I4",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 2,
+      "put": 1
+    },
+    {
+      "panel": "E",
+      "q": 5,
+      "r": 2,
+      "layout": 45,
+      "net": "n4",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "E",
+      "q": 5,
+      "r": 2,
+      "layout": 45,
+      "net": "R4",
+      "n": 50,
+      "repairs": 1,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 0
+    },
+    {
+      "panel": "E",
+      "q": 5,
+      "r": 2,
+      "layout": 45,
+      "net": "C4",
+      "n": 50,
+      "repairs": 1,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 0
+    },
+    {
+      "panel": "E",
+      "q": 5,
+      "r": 2,
+      "layout": 45,
+      "net": "I0",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "E",
+      "q": 5,
+      "r": 2,
+      "layout": 45,
+      "net": "I4",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "E",
+      "q": 6,
+      "r": 0,
+      "layout": 33,
+      "net": "n4",
+      "n": 37,
+      "repairs": 1,
+      "win": 1,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 6,
+      "r": 0,
+      "layout": 33,
+      "net": "R4",
+      "n": 50,
+      "repairs": 6,
+      "win": 0,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 6,
+      "r": 0,
+      "layout": 33,
+      "net": "C4",
+      "n": 50,
+      "repairs": 1,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 1
+    },
+    {
+      "panel": "E",
+      "q": 6,
+      "r": 0,
+      "layout": 33,
+      "net": "I0",
+      "n": 25,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 6,
+      "r": 0,
+      "layout": 33,
+      "net": "I4",
+      "n": 27,
+      "repairs": 1,
+      "win": 1,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 6,
+      "r": 1,
+      "layout": 33,
+      "net": "n4",
+      "n": 43,
+      "repairs": 4,
+      "win": 1,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 6,
+      "r": 1,
+      "layout": 33,
+      "net": "R4",
+      "n": 50,
+      "repairs": 2,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 1
+    },
+    {
+      "panel": "E",
+      "q": 6,
+      "r": 1,
+      "layout": 33,
+      "net": "C4",
+      "n": 40,
+      "repairs": 5,
+      "win": 1,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 6,
+      "r": 1,
+      "layout": 33,
+      "net": "I0",
+      "n": 27,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 6,
+      "r": 1,
+      "layout": 33,
+      "net": "I4",
+      "n": 12,
+      "repairs": 1,
+      "win": 1,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 6,
+      "r": 2,
+      "layout": 33,
+      "net": "n4",
+      "n": 50,
+      "repairs": 17,
+      "win": 0,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 6,
+      "r": 2,
+      "layout": 33,
+      "net": "R4",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "E",
+      "q": 6,
+      "r": 2,
+      "layout": 33,
+      "net": "C4",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "E",
+      "q": 6,
+      "r": 2,
+      "layout": 33,
+      "net": "I0",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 1
+    },
+    {
+      "panel": "E",
+      "q": 6,
+      "r": 2,
+      "layout": 33,
+      "net": "I4",
+      "n": 26,
+      "repairs": 2,
+      "win": 1,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 7,
+      "r": 0,
+      "layout": 9,
+      "net": "n4",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 1
+    },
+    {
+      "panel": "E",
+      "q": 7,
+      "r": 0,
+      "layout": 9,
+      "net": "R4",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 1
+    },
+    {
+      "panel": "E",
+      "q": 7,
+      "r": 0,
+      "layout": 9,
+      "net": "C4",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 1
+    },
+    {
+      "panel": "E",
+      "q": 7,
+      "r": 0,
+      "layout": 9,
+      "net": "I0",
+      "n": 23,
+      "repairs": 1,
+      "win": 1,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 7,
+      "r": 0,
+      "layout": 9,
+      "net": "I4",
+      "n": 18,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 7,
+      "r": 1,
+      "layout": 9,
+      "net": "n4",
+      "n": 45,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 7,
+      "r": 1,
+      "layout": 9,
+      "net": "R4",
+      "n": 50,
+      "repairs": 6,
+      "win": 0,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 7,
+      "r": 1,
+      "layout": 9,
+      "net": "C4",
+      "n": 50,
+      "repairs": 1,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 0
+    },
+    {
+      "panel": "E",
+      "q": 7,
+      "r": 1,
+      "layout": 9,
+      "net": "I0",
+      "n": 26,
+      "repairs": 3,
+      "win": 1,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 7,
+      "r": 1,
+      "layout": 9,
+      "net": "I4",
+      "n": 24,
+      "repairs": 2,
+      "win": 1,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 7,
+      "r": 2,
+      "layout": 9,
+      "net": "n4",
+      "n": 22,
+      "repairs": 2,
+      "win": 1,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 7,
+      "r": 2,
+      "layout": 9,
+      "net": "R4",
+      "n": 23,
+      "repairs": 2,
+      "win": 1,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 7,
+      "r": 2,
+      "layout": 9,
+      "net": "C4",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 1
+    },
+    {
+      "panel": "E",
+      "q": 7,
+      "r": 2,
+      "layout": 9,
+      "net": "I0",
+      "n": 12,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 7,
+      "r": 2,
+      "layout": 9,
+      "net": "I4",
+      "n": 12,
+      "repairs": 0,
+      "win": 1,
+      "clean": 1,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 8,
+      "r": 0,
+      "layout": 9,
+      "net": "n4",
+      "n": 42,
+      "repairs": 2,
+      "win": 1,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 8,
+      "r": 0,
+      "layout": 9,
+      "net": "R4",
+      "n": 38,
+      "repairs": 4,
+      "win": 1,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 8,
+      "r": 0,
+      "layout": 9,
+      "net": "C4",
+      "n": 35,
+      "repairs": 4,
+      "win": 1,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 8,
+      "r": 0,
+      "layout": 9,
+      "net": "I0",
+      "n": 27,
+      "repairs": 1,
+      "win": 1,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 8,
+      "r": 0,
+      "layout": 9,
+      "net": "I4",
+      "n": 11,
+      "repairs": 1,
+      "win": 1,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 8,
+      "r": 1,
+      "layout": 9,
+      "net": "n4",
+      "n": 50,
+      "repairs": 3,
+      "win": 0,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 8,
+      "r": 1,
+      "layout": 9,
+      "net": "R4",
+      "n": 50,
+      "repairs": 1,
+      "win": 0,
+      "clean": 0,
+      "took": 1,
+      "put": 1
+    },
+    {
+      "panel": "E",
+      "q": 8,
+      "r": 1,
+      "layout": 9,
+      "net": "C4",
+      "n": 27,
+      "repairs": 1,
+      "win": 1,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 8,
+      "r": 1,
+      "layout": 9,
+      "net": "I0",
+      "n": 25,
+      "repairs": 1,
+      "win": 1,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 8,
+      "r": 1,
+      "layout": 9,
+      "net": "I4",
+      "n": 35,
+      "repairs": 3,
+      "win": 1,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 8,
+      "r": 2,
+      "layout": 9,
+      "net": "n4",
+      "n": 38,
+      "repairs": 2,
+      "win": 1,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 8,
+      "r": 2,
+      "layout": 9,
+      "net": "R4",
+      "n": 39,
+      "repairs": 4,
+      "win": 1,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 8,
+      "r": 2,
+      "layout": 9,
+      "net": "C4",
+      "n": 50,
+      "repairs": 0,
+      "win": 0,
+      "clean": 0,
+      "took": 0,
+      "put": 0
+    },
+    {
+      "panel": "E",
+      "q": 8,
+      "r": 2,
+      "layout": 9,
+      "net": "I0",
+      "n": 23,
+      "repairs": 1,
+      "win": 1,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    },
+    {
+      "panel": "E",
+      "q": 8,
+      "r": 2,
+      "layout": 9,
+      "net": "I4",
+      "n": 31,
+      "repairs": 2,
+      "win": 1,
+      "clean": 0,
+      "took": 2,
+      "put": 2
+    }
+  ],
+  "cost": {
+    "n4": [
+      1952,
+      268870
+    ],
+    "R4": [
+      2148,
+      309003
+    ],
+    "C4": [
+      2166,
+      304238
+    ],
+    "I0": [
+      1623,
+      256377
+    ],
+    "I4": [
+      1481,
+      233260
+    ]
+  },
+  "results": {
+    "A": {
+      "n4": {
+        "n": 30,
+        "wins": 28,
+        "clean": 26,
+        "rescued": 3,
+        "repairs": 5,
+        "actions": 608,
+        "trials": [
+          10,
+          9,
+          9
+        ],
+        "majority": 9,
+        "took_one": 0,
+        "took_two": 0,
+        "put_one": 0,
+        "put_two": 0
+      },
+      "R4": {
+        "n": 30,
+        "wins": 26,
+        "clean": 21,
+        "rescued": 5,
+        "repairs": 7,
+        "actions": 668,
+        "trials": [
+          9,
+          9,
+          8
+        ],
+        "majority": 9,
+        "took_one": 0,
+        "took_two": 0,
+        "put_one": 0,
+        "put_two": 0
+      },
+      "C4": {
+        "n": 30,
+        "wins": 24,
+        "clean": 19,
+        "rescued": 9,
+        "repairs": 19,
+        "actions": 793,
+        "trials": [
+          9,
+          9,
+          6
+        ],
+        "majority": 8,
+        "took_one": 0,
+        "took_two": 0,
+        "put_one": 0,
+        "put_two": 0
+      },
+      "I0": {
+        "n": 30,
+        "wins": 26,
+        "clean": 24,
+        "rescued": 2,
+        "repairs": 2,
+        "actions": 503,
+        "trials": [
+          10,
+          8,
+          8
+        ],
+        "majority": 8,
+        "took_one": 0,
+        "took_two": 0,
+        "put_one": 0,
+        "put_two": 0
+      },
+      "I4": {
+        "n": 30,
+        "wins": 26,
+        "clean": 24,
+        "rescued": 5,
+        "repairs": 6,
+        "actions": 449,
+        "trials": [
+          8,
+          10,
+          8
+        ],
+        "majority": 8,
+        "took_one": 0,
+        "took_two": 0,
+        "put_one": 0,
+        "put_two": 0
+      }
+    },
+    "E": {
+      "n4": {
+        "n": 27,
+        "wins": 11,
+        "clean": 2,
+        "rescued": 17,
+        "repairs": 57,
+        "actions": 1194,
+        "trials": [
+          3,
+          5,
+          3
+        ],
+        "majority": 4,
+        "took_one": 25,
+        "took_two": 15,
+        "put_one": 22,
+        "put_two": 14
+      },
+      "R4": {
+        "n": 27,
+        "wins": 8,
+        "clean": 0,
+        "rescued": 20,
+        "repairs": 68,
+        "actions": 1289,
+        "trials": [
+          2,
+          3,
+          3
+        ],
+        "majority": 2,
+        "took_one": 26,
+        "took_two": 14,
+        "put_one": 23,
+        "put_two": 12
+      },
+      "C4": {
+        "n": 27,
+        "wins": 6,
+        "clean": 0,
+        "rescued": 14,
+        "repairs": 33,
+        "actions": 1222,
+        "trials": [
+          2,
+          4,
+          0
+        ],
+        "majority": 2,
+        "took_one": 21,
+        "took_two": 7,
+        "put_one": 15,
+        "put_two": 7
+      },
+      "I0": {
+        "n": 27,
+        "wins": 14,
+        "clean": 4,
+        "rescued": 13,
+        "repairs": 23,
+        "actions": 1011,
+        "trials": [
+          5,
+          4,
+          5
+        ],
+        "majority": 5,
+        "took_one": 23,
+        "took_two": 15,
+        "put_one": 22,
+        "put_two": 15
+      },
+      "I4": {
+        "n": 27,
+        "wins": 17,
+        "clean": 6,
+        "rescued": 14,
+        "repairs": 24,
+        "actions": 919,
+        "trials": [
+          6,
+          5,
+          6
+        ],
+        "majority": 6,
+        "took_one": 26,
+        "took_two": 19,
+        "put_one": 26,
+        "put_two": 18
+      }
+    }
+  },
+  "paired": {
+    "A": {
+      "n4_R4": {
+        "delta": 2,
+        "wins": 2,
+        "losses": 0,
+        "ties": 28,
+        "clean": 5,
+        "initial": 26,
+        "held": 26,
+        "q": {
+          "positive": 2,
+          "negative": 0,
+          "tie": 8,
+          "net": [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "layout": {
+          "positive": 2,
+          "negative": 0,
+          "tie": 4,
+          "net": [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        "r": {
+          "positive": 2,
+          "negative": 0,
+          "tie": 1,
+          "net": [
+            1,
+            0,
+            1
+          ]
+        }
+      },
+      "n4_C4": {
+        "delta": 4,
+        "wins": 5,
+        "losses": 1,
+        "ties": 24,
+        "clean": 7,
+        "initial": 24,
+        "held": 23,
+        "q": {
+          "positive": 3,
+          "negative": 0,
+          "tie": 7,
+          "net": [
+            2,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "layout": {
+          "positive": 3,
+          "negative": 0,
+          "tie": 3,
+          "net": [
+            2,
+            0,
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        "r": {
+          "positive": 2,
+          "negative": 0,
+          "tie": 1,
+          "net": [
+            1,
+            0,
+            3
+          ]
+        }
+      },
+      "n4_I0": {
+        "delta": 2,
+        "wins": 2,
+        "losses": 0,
+        "ties": 28,
+        "clean": 2,
+        "initial": 26,
+        "held": 26,
+        "q": {
+          "positive": 1,
+          "negative": 0,
+          "tie": 9,
+          "net": [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "layout": {
+          "positive": 1,
+          "negative": 0,
+          "tie": 5,
+          "net": [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "r": {
+          "positive": 2,
+          "negative": 0,
+          "tie": 1,
+          "net": [
+            0,
+            1,
+            1
+          ]
+        }
+      },
+      "n4_I4": {
+        "delta": 2,
+        "wins": 3,
+        "losses": 1,
+        "ties": 26,
+        "clean": 2,
+        "initial": 26,
+        "held": 25,
+        "q": {
+          "positive": 1,
+          "negative": 0,
+          "tie": 9,
+          "net": [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "layout": {
+          "positive": 1,
+          "negative": 0,
+          "tie": 5,
+          "net": [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0
+          ]
+        },
+        "r": {
+          "positive": 2,
+          "negative": 1,
+          "tie": 0,
+          "net": [
+            2,
+            -1,
+            1
+          ]
+        }
+      },
+      "R4_n4": {
+        "delta": -2,
+        "wins": 0,
+        "losses": 2,
+        "ties": 28,
+        "clean": -5,
+        "initial": 28,
+        "held": 26,
+        "q": {
+          "positive": 0,
+          "negative": 2,
+          "tie": 8,
+          "net": [
+            0,
+            0,
+            -1,
+            0,
+            -1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "layout": {
+          "positive": 0,
+          "negative": 2,
+          "tie": 4,
+          "net": [
+            0,
+            0,
+            -1,
+            0,
+            -1,
+            0
+          ]
+        },
+        "r": {
+          "positive": 0,
+          "negative": 2,
+          "tie": 1,
+          "net": [
+            -1,
+            0,
+            -1
+          ]
+        }
+      },
+      "R4_C4": {
+        "delta": 2,
+        "wins": 4,
+        "losses": 2,
+        "ties": 24,
+        "clean": 2,
+        "initial": 24,
+        "held": 22,
+        "q": {
+          "positive": 3,
+          "negative": 2,
+          "tie": 5,
+          "net": [
+            2,
+            0,
+            -1,
+            1,
+            -1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "layout": {
+          "positive": 3,
+          "negative": 2,
+          "tie": 1,
+          "net": [
+            2,
+            0,
+            -1,
+            1,
+            -1,
+            1
+          ]
+        },
+        "r": {
+          "positive": 1,
+          "negative": 0,
+          "tie": 2,
+          "net": [
+            0,
+            0,
+            2
+          ]
+        }
+      },
+      "R4_I0": {
+        "delta": 0,
+        "wins": 2,
+        "losses": 2,
+        "ties": 26,
+        "clean": -3,
+        "initial": 26,
+        "held": 24,
+        "q": {
+          "positive": 1,
+          "negative": 2,
+          "tie": 7,
+          "net": [
+            0,
+            2,
+            -1,
+            0,
+            -1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "layout": {
+          "positive": 1,
+          "negative": 2,
+          "tie": 3,
+          "net": [
+            0,
+            2,
+            -1,
+            0,
+            -1,
+            0
+          ]
+        },
+        "r": {
+          "positive": 1,
+          "negative": 1,
+          "tie": 1,
+          "net": [
+            -1,
+            1,
+            0
+          ]
+        }
+      },
+      "R4_I4": {
+        "delta": 0,
+        "wins": 1,
+        "losses": 1,
+        "ties": 28,
+        "clean": -3,
+        "initial": 26,
+        "held": 25,
+        "q": {
+          "positive": 1,
+          "negative": 1,
+          "tie": 8,
+          "net": [
+            0,
+            0,
+            1,
+            0,
+            -1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "layout": {
+          "positive": 1,
+          "negative": 1,
+          "tie": 4,
+          "net": [
+            0,
+            0,
+            1,
+            0,
+            -1,
+            0
+          ]
+        },
+        "r": {
+          "positive": 1,
+          "negative": 1,
+          "tie": 1,
+          "net": [
+            1,
+            -1,
+            0
+          ]
+        }
+      },
+      "C4_n4": {
+        "delta": -4,
+        "wins": 1,
+        "losses": 5,
+        "ties": 24,
+        "clean": -7,
+        "initial": 28,
+        "held": 23,
+        "q": {
+          "positive": 0,
+          "negative": 3,
+          "tie": 7,
+          "net": [
+            -2,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ]
+        },
+        "layout": {
+          "positive": 0,
+          "negative": 3,
+          "tie": 3,
+          "net": [
+            -2,
+            0,
+            0,
+            -1,
+            0,
+            -1
+          ]
+        },
+        "r": {
+          "positive": 0,
+          "negative": 2,
+          "tie": 1,
+          "net": [
+            -1,
+            0,
+            -3
+          ]
+        }
+      },
+      "C4_R4": {
+        "delta": -2,
+        "wins": 2,
+        "losses": 4,
+        "ties": 24,
+        "clean": -2,
+        "initial": 26,
+        "held": 22,
+        "q": {
+          "positive": 2,
+          "negative": 3,
+          "tie": 5,
+          "net": [
+            -2,
+            0,
+            1,
+            -1,
+            1,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ]
+        },
+        "layout": {
+          "positive": 2,
+          "negative": 3,
+          "tie": 1,
+          "net": [
+            -2,
+            0,
+            1,
+            -1,
+            1,
+            -1
+          ]
+        },
+        "r": {
+          "positive": 0,
+          "negative": 1,
+          "tie": 2,
+          "net": [
+            0,
+            0,
+            -2
+          ]
+        }
+      },
+      "C4_I0": {
+        "delta": -2,
+        "wins": 3,
+        "losses": 5,
+        "ties": 22,
+        "clean": -5,
+        "initial": 26,
+        "held": 21,
+        "q": {
+          "positive": 1,
+          "negative": 3,
+          "tie": 6,
+          "net": [
+            -2,
+            2,
+            0,
+            -1,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ]
+        },
+        "layout": {
+          "positive": 1,
+          "negative": 3,
+          "tie": 2,
+          "net": [
+            -2,
+            2,
+            0,
+            -1,
+            0,
+            -1
+          ]
+        },
+        "r": {
+          "positive": 1,
+          "negative": 2,
+          "tie": 0,
+          "net": [
+            -1,
+            1,
+            -2
+          ]
+        }
+      },
+      "C4_I4": {
+        "delta": -2,
+        "wins": 2,
+        "losses": 4,
+        "ties": 24,
+        "clean": -5,
+        "initial": 26,
+        "held": 22,
+        "q": {
+          "positive": 1,
+          "negative": 3,
+          "tie": 6,
+          "net": [
+            -2,
+            0,
+            2,
+            -1,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ]
+        },
+        "layout": {
+          "positive": 1,
+          "negative": 3,
+          "tie": 2,
+          "net": [
+            -2,
+            0,
+            2,
+            -1,
+            0,
+            -1
+          ]
+        },
+        "r": {
+          "positive": 1,
+          "negative": 2,
+          "tie": 0,
+          "net": [
+            1,
+            -1,
+            -2
+          ]
+        }
+      },
+      "I0_n4": {
+        "delta": -2,
+        "wins": 0,
+        "losses": 2,
+        "ties": 28,
+        "clean": -2,
+        "initial": 28,
+        "held": 26,
+        "q": {
+          "positive": 0,
+          "negative": 1,
+          "tie": 9,
+          "net": [
+            0,
+            -2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "layout": {
+          "positive": 0,
+          "negative": 1,
+          "tie": 5,
+          "net": [
+            0,
+            -2,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "r": {
+          "positive": 0,
+          "negative": 2,
+          "tie": 1,
+          "net": [
+            0,
+            -1,
+            -1
+          ]
+        }
+      },
+      "I0_R4": {
+        "delta": 0,
+        "wins": 2,
+        "losses": 2,
+        "ties": 26,
+        "clean": 3,
+        "initial": 26,
+        "held": 24,
+        "q": {
+          "positive": 2,
+          "negative": 1,
+          "tie": 7,
+          "net": [
+            0,
+            -2,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "layout": {
+          "positive": 2,
+          "negative": 1,
+          "tie": 3,
+          "net": [
+            0,
+            -2,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        "r": {
+          "positive": 1,
+          "negative": 1,
+          "tie": 1,
+          "net": [
+            1,
+            -1,
+            0
+          ]
+        }
+      },
+      "I0_C4": {
+        "delta": 2,
+        "wins": 5,
+        "losses": 3,
+        "ties": 22,
+        "clean": 5,
+        "initial": 24,
+        "held": 21,
+        "q": {
+          "positive": 3,
+          "negative": 1,
+          "tie": 6,
+          "net": [
+            2,
+            -2,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "layout": {
+          "positive": 3,
+          "negative": 1,
+          "tie": 2,
+          "net": [
+            2,
+            -2,
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        "r": {
+          "positive": 2,
+          "negative": 1,
+          "tie": 0,
+          "net": [
+            1,
+            -1,
+            2
+          ]
+        }
+      },
+      "I0_I4": {
+        "delta": 0,
+        "wins": 3,
+        "losses": 3,
+        "ties": 24,
+        "clean": 0,
+        "initial": 26,
+        "held": 23,
+        "q": {
+          "positive": 1,
+          "negative": 1,
+          "tie": 8,
+          "net": [
+            0,
+            -2,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "layout": {
+          "positive": 1,
+          "negative": 1,
+          "tie": 4,
+          "net": [
+            0,
+            -2,
+            2,
+            0,
+            0,
+            0
+          ]
+        },
+        "r": {
+          "positive": 1,
+          "negative": 1,
+          "tie": 1,
+          "net": [
+            2,
+            -2,
+            0
+          ]
+        }
+      },
+      "I4_n4": {
+        "delta": -2,
+        "wins": 1,
+        "losses": 3,
+        "ties": 26,
+        "clean": -2,
+        "initial": 28,
+        "held": 25,
+        "q": {
+          "positive": 0,
+          "negative": 1,
+          "tie": 9,
+          "net": [
+            0,
+            0,
+            -2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "layout": {
+          "positive": 0,
+          "negative": 1,
+          "tie": 5,
+          "net": [
+            0,
+            0,
+            -2,
+            0,
+            0,
+            0
+          ]
+        },
+        "r": {
+          "positive": 1,
+          "negative": 2,
+          "tie": 0,
+          "net": [
+            -2,
+            1,
+            -1
+          ]
+        }
+      },
+      "I4_R4": {
+        "delta": 0,
+        "wins": 1,
+        "losses": 1,
+        "ties": 28,
+        "clean": 3,
+        "initial": 26,
+        "held": 25,
+        "q": {
+          "positive": 1,
+          "negative": 1,
+          "tie": 8,
+          "net": [
+            0,
+            0,
+            -1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "layout": {
+          "positive": 1,
+          "negative": 1,
+          "tie": 4,
+          "net": [
+            0,
+            0,
+            -1,
+            0,
+            1,
+            0
+          ]
+        },
+        "r": {
+          "positive": 1,
+          "negative": 1,
+          "tie": 1,
+          "net": [
+            -1,
+            1,
+            0
+          ]
+        }
+      },
+      "I4_C4": {
+        "delta": 2,
+        "wins": 4,
+        "losses": 2,
+        "ties": 24,
+        "clean": 5,
+        "initial": 24,
+        "held": 22,
+        "q": {
+          "positive": 3,
+          "negative": 1,
+          "tie": 6,
+          "net": [
+            2,
+            0,
+            -2,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "layout": {
+          "positive": 3,
+          "negative": 1,
+          "tie": 2,
+          "net": [
+            2,
+            0,
+            -2,
+            1,
+            0,
+            1
+          ]
+        },
+        "r": {
+          "positive": 2,
+          "negative": 1,
+          "tie": 0,
+          "net": [
+            -1,
+            1,
+            2
+          ]
+        }
+      },
+      "I4_I0": {
+        "delta": 0,
+        "wins": 3,
+        "losses": 3,
+        "ties": 24,
+        "clean": 0,
+        "initial": 26,
+        "held": 23,
+        "q": {
+          "positive": 1,
+          "negative": 1,
+          "tie": 8,
+          "net": [
+            0,
+            2,
+            -2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "layout": {
+          "positive": 1,
+          "negative": 1,
+          "tie": 4,
+          "net": [
+            0,
+            2,
+            -2,
+            0,
+            0,
+            0
+          ]
+        },
+        "r": {
+          "positive": 1,
+          "negative": 1,
+          "tie": 1,
+          "net": [
+            -2,
+            2,
+            0
+          ]
+        }
+      }
+    },
+    "E": {
+      "n4_R4": {
+        "delta": 3,
+        "wins": 3,
+        "losses": 0,
+        "ties": 24,
+        "clean": 2,
+        "initial": 8,
+        "held": 8,
+        "q": {
+          "positive": 2,
+          "negative": 0,
+          "tie": 7,
+          "net": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            1,
+            0
+          ]
+        },
+        "layout": {
+          "positive": 2,
+          "negative": 0,
+          "tie": 2,
+          "net": [
+            1,
+            0,
+            2,
+            0
+          ]
+        },
+        "r": {
+          "positive": 2,
+          "negative": 0,
+          "tie": 1,
+          "net": [
+            1,
+            2,
+            0
+          ]
+        }
+      },
+      "n4_C4": {
+        "delta": 5,
+        "wins": 6,
+        "losses": 1,
+        "ties": 20,
+        "clean": 2,
+        "initial": 6,
+        "held": 5,
+        "q": {
+          "positive": 4,
+          "negative": 0,
+          "tie": 5,
+          "net": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            2,
+            0
+          ]
+        },
+        "layout": {
+          "positive": 3,
+          "negative": 0,
+          "tie": 1,
+          "net": [
+            2,
+            2,
+            1,
+            0
+          ]
+        },
+        "r": {
+          "positive": 3,
+          "negative": 0,
+          "tie": 0,
+          "net": [
+            1,
+            1,
+            3
+          ]
+        }
+      },
+      "n4_I0": {
+        "delta": -3,
+        "wins": 2,
+        "losses": 5,
+        "ties": 20,
+        "clean": -2,
+        "initial": 14,
+        "held": 9,
+        "q": {
+          "positive": 2,
+          "negative": 4,
+          "tie": 3,
+          "net": [
+            1,
+            -1,
+            0,
+            1,
+            -2,
+            0,
+            0,
+            -1,
+            -1
+          ]
+        },
+        "layout": {
+          "positive": 1,
+          "negative": 2,
+          "tie": 1,
+          "net": [
+            -4,
+            2,
+            -1,
+            0
+          ]
+        },
+        "r": {
+          "positive": 1,
+          "negative": 2,
+          "tie": 0,
+          "net": [
+            -2,
+            1,
+            -2
+          ]
+        }
+      },
+      "n4_I4": {
+        "delta": -6,
+        "wins": 2,
+        "losses": 8,
+        "ties": 17,
+        "clean": -4,
+        "initial": 17,
+        "held": 9,
+        "q": {
+          "positive": 2,
+          "negative": 5,
+          "tie": 2,
+          "net": [
+            1,
+            -3,
+            0,
+            1,
+            -2,
+            0,
+            -1,
+            -1,
+            -1
+          ]
+        },
+        "layout": {
+          "positive": 1,
+          "negative": 2,
+          "tie": 1,
+          "net": [
+            -4,
+            2,
+            -4,
+            0
+          ]
+        },
+        "r": {
+          "positive": 0,
+          "negative": 2,
+          "tie": 1,
+          "net": [
+            -3,
+            0,
+            -3
+          ]
+        }
+      },
+      "R4_n4": {
+        "delta": -3,
+        "wins": 0,
+        "losses": 3,
+        "ties": 24,
+        "clean": -2,
+        "initial": 11,
+        "held": 8,
+        "q": {
+          "positive": 0,
+          "negative": 2,
+          "tie": 7,
+          "net": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -2,
+            -1,
+            0
+          ]
+        },
+        "layout": {
+          "positive": 0,
+          "negative": 2,
+          "tie": 2,
+          "net": [
+            -1,
+            0,
+            -2,
+            0
+          ]
+        },
+        "r": {
+          "positive": 0,
+          "negative": 2,
+          "tie": 1,
+          "net": [
+            -1,
+            -2,
+            0
+          ]
+        }
+      },
+      "R4_C4": {
+        "delta": 2,
+        "wins": 4,
+        "losses": 2,
+        "ties": 21,
+        "clean": 0,
+        "initial": 6,
+        "held": 4,
+        "q": {
+          "positive": 3,
+          "negative": 1,
+          "tie": 5,
+          "net": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -1,
+            1,
+            0
+          ]
+        },
+        "layout": {
+          "positive": 2,
+          "negative": 1,
+          "tie": 1,
+          "net": [
+            1,
+            2,
+            -1,
+            0
+          ]
+        },
+        "r": {
+          "positive": 1,
+          "negative": 1,
+          "tie": 1,
+          "net": [
+            0,
+            -1,
+            3
+          ]
+        }
+      },
+      "R4_I0": {
+        "delta": -6,
+        "wins": 2,
+        "losses": 8,
+        "ties": 17,
+        "clean": -4,
+        "initial": 14,
+        "held": 6,
+        "q": {
+          "positive": 2,
+          "negative": 5,
+          "tie": 2,
+          "net": [
+            1,
+            -1,
+            0,
+            1,
+            -2,
+            0,
+            -2,
+            -2,
+            -1
+          ]
+        },
+        "layout": {
+          "positive": 1,
+          "negative": 2,
+          "tie": 1,
+          "net": [
+            -5,
+            2,
+            -3,
+            0
+          ]
+        },
+        "r": {
+          "positive": 0,
+          "negative": 3,
+          "tie": 0,
+          "net": [
+            -3,
+            -1,
+            -2
+          ]
+        }
+      },
+      "R4_I4": {
+        "delta": -9,
+        "wins": 2,
+        "losses": 11,
+        "ties": 14,
+        "clean": -6,
+        "initial": 17,
+        "held": 6,
+        "q": {
+          "positive": 2,
+          "negative": 5,
+          "tie": 2,
+          "net": [
+            1,
+            -3,
+            0,
+            1,
+            -2,
+            0,
+            -3,
+            -2,
+            -1
+          ]
+        },
+        "layout": {
+          "positive": 1,
+          "negative": 2,
+          "tie": 1,
+          "net": [
+            -5,
+            2,
+            -6,
+            0
+          ]
+        },
+        "r": {
+          "positive": 0,
+          "negative": 3,
+          "tie": 0,
+          "net": [
+            -4,
+            -2,
+            -3
+          ]
+        }
+      },
+      "C4_n4": {
+        "delta": -5,
+        "wins": 1,
+        "losses": 6,
+        "ties": 20,
+        "clean": -2,
+        "initial": 11,
+        "held": 5,
+        "q": {
+          "positive": 0,
+          "negative": 4,
+          "tie": 5,
+          "net": [
+            -1,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            -1,
+            -2,
+            0
+          ]
+        },
+        "layout": {
+          "positive": 0,
+          "negative": 3,
+          "tie": 1,
+          "net": [
+            -2,
+            -2,
+            -1,
+            0
+          ]
+        },
+        "r": {
+          "positive": 0,
+          "negative": 3,
+          "tie": 0,
+          "net": [
+            -1,
+            -1,
+            -3
+          ]
+        }
+      },
+      "C4_R4": {
+        "delta": -2,
+        "wins": 2,
+        "losses": 4,
+        "ties": 21,
+        "clean": 0,
+        "initial": 8,
+        "held": 4,
+        "q": {
+          "positive": 1,
+          "negative": 3,
+          "tie": 5,
+          "net": [
+            -1,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            1,
+            -1,
+            0
+          ]
+        },
+        "layout": {
+          "positive": 1,
+          "negative": 2,
+          "tie": 1,
+          "net": [
+            -1,
+            -2,
+            1,
+            0
+          ]
+        },
+        "r": {
+          "positive": 1,
+          "negative": 1,
+          "tie": 1,
+          "net": [
+            0,
+            1,
+            -3
+          ]
+        }
+      },
+      "C4_I0": {
+        "delta": -8,
+        "wins": 1,
+        "losses": 9,
+        "ties": 17,
+        "clean": -4,
+        "initial": 14,
+        "held": 5,
+        "q": {
+          "positive": 0,
+          "negative": 5,
+          "tie": 4,
+          "net": [
+            0,
+            -1,
+            0,
+            0,
+            -2,
+            0,
+            -1,
+            -3,
+            -1
+          ]
+        },
+        "layout": {
+          "positive": 0,
+          "negative": 2,
+          "tie": 2,
+          "net": [
+            -6,
+            0,
+            -2,
+            0
+          ]
+        },
+        "r": {
+          "positive": 0,
+          "negative": 2,
+          "tie": 1,
+          "net": [
+            -3,
+            0,
+            -5
+          ]
+        }
+      },
+      "C4_I4": {
+        "delta": -11,
+        "wins": 1,
+        "losses": 12,
+        "ties": 14,
+        "clean": -6,
+        "initial": 17,
+        "held": 5,
+        "q": {
+          "positive": 0,
+          "negative": 5,
+          "tie": 4,
+          "net": [
+            0,
+            -3,
+            0,
+            0,
+            -2,
+            0,
+            -2,
+            -3,
+            -1
+          ]
+        },
+        "layout": {
+          "positive": 0,
+          "negative": 2,
+          "tie": 2,
+          "net": [
+            -6,
+            0,
+            -5,
+            0
+          ]
+        },
+        "r": {
+          "positive": 0,
+          "negative": 3,
+          "tie": 0,
+          "net": [
+            -4,
+            -1,
+            -6
+          ]
+        }
+      },
+      "I0_n4": {
+        "delta": 3,
+        "wins": 5,
+        "losses": 2,
+        "ties": 20,
+        "clean": 2,
+        "initial": 11,
+        "held": 9,
+        "q": {
+          "positive": 4,
+          "negative": 2,
+          "tie": 3,
+          "net": [
+            -1,
+            1,
+            0,
+            -1,
+            2,
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "layout": {
+          "positive": 2,
+          "negative": 1,
+          "tie": 1,
+          "net": [
+            4,
+            -2,
+            1,
+            0
+          ]
+        },
+        "r": {
+          "positive": 2,
+          "negative": 1,
+          "tie": 0,
+          "net": [
+            2,
+            -1,
+            2
+          ]
+        }
+      },
+      "I0_R4": {
+        "delta": 6,
+        "wins": 8,
+        "losses": 2,
+        "ties": 17,
+        "clean": 4,
+        "initial": 8,
+        "held": 6,
+        "q": {
+          "positive": 5,
+          "negative": 2,
+          "tie": 2,
+          "net": [
+            -1,
+            1,
+            0,
+            -1,
+            2,
+            0,
+            2,
+            2,
+            1
+          ]
+        },
+        "layout": {
+          "positive": 2,
+          "negative": 1,
+          "tie": 1,
+          "net": [
+            5,
+            -2,
+            3,
+            0
+          ]
+        },
+        "r": {
+          "positive": 3,
+          "negative": 0,
+          "tie": 0,
+          "net": [
+            3,
+            1,
+            2
+          ]
+        }
+      },
+      "I0_C4": {
+        "delta": 8,
+        "wins": 9,
+        "losses": 1,
+        "ties": 17,
+        "clean": 4,
+        "initial": 6,
+        "held": 5,
+        "q": {
+          "positive": 5,
+          "negative": 0,
+          "tie": 4,
+          "net": [
+            0,
+            1,
+            0,
+            0,
+            2,
+            0,
+            1,
+            3,
+            1
+          ]
+        },
+        "layout": {
+          "positive": 2,
+          "negative": 0,
+          "tie": 2,
+          "net": [
+            6,
+            0,
+            2,
+            0
+          ]
+        },
+        "r": {
+          "positive": 2,
+          "negative": 0,
+          "tie": 1,
+          "net": [
+            3,
+            0,
+            5
+          ]
+        }
+      },
+      "I0_I4": {
+        "delta": -3,
+        "wins": 0,
+        "losses": 3,
+        "ties": 24,
+        "clean": -2,
+        "initial": 17,
+        "held": 14,
+        "q": {
+          "positive": 0,
+          "negative": 2,
+          "tie": 7,
+          "net": [
+            0,
+            -2,
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0
+          ]
+        },
+        "layout": {
+          "positive": 0,
+          "negative": 1,
+          "tie": 3,
+          "net": [
+            0,
+            0,
+            -3,
+            0
+          ]
+        },
+        "r": {
+          "positive": 0,
+          "negative": 3,
+          "tie": 0,
+          "net": [
+            -1,
+            -1,
+            -1
+          ]
+        }
+      },
+      "I4_n4": {
+        "delta": 6,
+        "wins": 8,
+        "losses": 2,
+        "ties": 17,
+        "clean": 4,
+        "initial": 11,
+        "held": 9,
+        "q": {
+          "positive": 5,
+          "negative": 2,
+          "tie": 2,
+          "net": [
+            -1,
+            3,
+            0,
+            -1,
+            2,
+            0,
+            1,
+            1,
+            1
+          ]
+        },
+        "layout": {
+          "positive": 2,
+          "negative": 1,
+          "tie": 1,
+          "net": [
+            4,
+            -2,
+            4,
+            0
+          ]
+        },
+        "r": {
+          "positive": 2,
+          "negative": 0,
+          "tie": 1,
+          "net": [
+            3,
+            0,
+            3
+          ]
+        }
+      },
+      "I4_R4": {
+        "delta": 9,
+        "wins": 11,
+        "losses": 2,
+        "ties": 14,
+        "clean": 6,
+        "initial": 8,
+        "held": 6,
+        "q": {
+          "positive": 5,
+          "negative": 2,
+          "tie": 2,
+          "net": [
+            -1,
+            3,
+            0,
+            -1,
+            2,
+            0,
+            3,
+            2,
+            1
+          ]
+        },
+        "layout": {
+          "positive": 2,
+          "negative": 1,
+          "tie": 1,
+          "net": [
+            5,
+            -2,
+            6,
+            0
+          ]
+        },
+        "r": {
+          "positive": 3,
+          "negative": 0,
+          "tie": 0,
+          "net": [
+            4,
+            2,
+            3
+          ]
+        }
+      },
+      "I4_C4": {
+        "delta": 11,
+        "wins": 12,
+        "losses": 1,
+        "ties": 14,
+        "clean": 6,
+        "initial": 6,
+        "held": 5,
+        "q": {
+          "positive": 5,
+          "negative": 0,
+          "tie": 4,
+          "net": [
+            0,
+            3,
+            0,
+            0,
+            2,
+            0,
+            2,
+            3,
+            1
+          ]
+        },
+        "layout": {
+          "positive": 2,
+          "negative": 0,
+          "tie": 2,
+          "net": [
+            6,
+            0,
+            5,
+            0
+          ]
+        },
+        "r": {
+          "positive": 3,
+          "negative": 0,
+          "tie": 0,
+          "net": [
+            4,
+            1,
+            6
+          ]
+        }
+      },
+      "I4_I0": {
+        "delta": 3,
+        "wins": 3,
+        "losses": 0,
+        "ties": 24,
+        "clean": 2,
+        "initial": 14,
+        "held": 14,
+        "q": {
+          "positive": 2,
+          "negative": 0,
+          "tie": 7,
+          "net": [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "layout": {
+          "positive": 1,
+          "negative": 0,
+          "tie": 3,
+          "net": [
+            0,
+            0,
+            3,
+            0
+          ]
+        },
+        "r": {
+          "positive": 3,
+          "negative": 0,
+          "tie": 0,
+          "net": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    }
+  },
+  "gate": {
+    "R4": true,
+    "C4": true,
+    "start": false,
+    "continue": false,
+    "direct": false
+  },
+  "resources": {
+    "seconds": 10646,
+    "peak_mib": 25664,
+    "bytes_now": 100749312,
+    "peak_bytes": 111616000
+  }
+}

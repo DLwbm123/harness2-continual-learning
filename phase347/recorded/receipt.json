@@ -1,0 +1,134 @@
+{
+  "R": {
+    "both": {
+      "n": 32,
+      "censored": 17,
+      "picked": 26,
+      "towards": 5,
+      "elsewhere": 10,
+      "right": 8,
+      "wrong": 1,
+      "full": 8,
+      "strict": 8,
+      "clean": 4,
+      "observed": 29,
+      "mean_v": 0.515625
+    },
+    "extra": {
+      "n": 48,
+      "censored": 20,
+      "picked": 14,
+      "towards": 2,
+      "elsewhere": 3,
+      "right": 0,
+      "wrong": 0,
+      "full": 1,
+      "strict": 1,
+      "clean": 0,
+      "observed": 14,
+      "mean_v": 0.08854166666666667
+    },
+    "rest": {
+      "n": 64,
+      "censored": 9,
+      "picked": 35,
+      "towards": 30,
+      "elsewhere": 5,
+      "right": 18,
+      "wrong": 0,
+      "full": 0,
+      "strict": 0,
+      "clean": 0,
+      "observed": 40,
+      "mean_v": 0.22265625
+    }
+  },
+  "C": {
+    "both": {
+      "n": 32,
+      "censored": 18,
+      "picked": 27,
+      "towards": 7,
+      "elsewhere": 11,
+      "right": 7,
+      "wrong": 3,
+      "full": 3,
+      "strict": 3,
+      "clean": 1,
+      "observed": 29,
+      "mean_v": 0.453125
+    },
+    "extra": {
+      "n": 48,
+      "censored": 10,
+      "picked": 8,
+      "towards": 0,
+      "elsewhere": 2,
+      "right": 0,
+      "wrong": 0,
+      "full": 0,
+      "strict": 0,
+      "clean": 0,
+      "observed": 8,
+      "mean_v": 0.046875
+    },
+    "rest": {
+      "n": 64,
+      "censored": 7,
+      "picked": 35,
+      "towards": 31,
+      "elsewhere": 4,
+      "right": 19,
+      "wrong": 1,
+      "full": 1,
+      "strict": 1,
+      "clean": 0,
+      "observed": 37,
+      "mean_v": 0.22265625
+    }
+  },
+  "I": {
+    "both": {
+      "n": 32,
+      "censored": 10,
+      "picked": 32,
+      "towards": 20,
+      "elsewhere": 2,
+      "right": 15,
+      "wrong": 4,
+      "full": 13,
+      "strict": 13,
+      "clean": 8,
+      "observed": 32,
+      "mean_v": 0.7578125
+    },
+    "extra": {
+      "n": 48,
+      "censored": 27,
+      "picked": 48,
+      "towards": 33,
+      "elsewhere": 3,
+      "right": 13,
+      "wrong": 3,
+      "full": 16,
+      "strict": 16,
+      "clean": 11,
+      "observed": 48,
+      "mean_v": 0.6197916666666666
+    },
+    "rest": {
+      "n": 64,
+      "censored": 13,
+      "picked": 49,
+      "towards": 8,
+      "elsewhere": 30,
+      "right": 6,
+      "wrong": 24,
+      "full": 2,
+      "strict": 2,
+      "clean": 1,
+      "observed": 51,
+      "mean_v": 0.31640625
+    }
+  }
+}
