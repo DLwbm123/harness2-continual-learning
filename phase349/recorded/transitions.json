@@ -1,0 +1,202 @@
+{
+  "n4": [
+    {
+      "n": 32,
+      "seen": 12,
+      "held": 12,
+      "processed": 0,
+      "placed": 8,
+      "premature": 0,
+      "premature_target": 0,
+      "stop": 2,
+      "first_walk": 11,
+      "success": 8
+    },
+    {
+      "n": 16,
+      "seen": 4,
+      "held": 4,
+      "processed": 4,
+      "placed": 2,
+      "premature": 0,
+      "premature_target": 0,
+      "stop": 3,
+      "first_walk": 4,
+      "success": 2
+    },
+    {
+      "n": 16,
+      "seen": 11,
+      "held": 11,
+      "processed": 7,
+      "placed": 6,
+      "premature": 1,
+      "premature_target": 1,
+      "stop": 5,
+      "first_walk": 10,
+      "success": 6
+    },
+    {
+      "n": 16,
+      "seen": 1,
+      "held": 0,
+      "processed": 0,
+      "placed": 0,
+      "premature": 0,
+      "premature_target": 0,
+      "stop": 1,
+      "first_walk": 0,
+      "success": 0
+    }
+  ],
+  "Y": [
+    {
+      "n": 32,
+      "seen": 25,
+      "held": 25,
+      "processed": 0,
+      "placed": 17,
+      "premature": 0,
+      "premature_target": 0,
+      "stop": 3,
+      "first_walk": 21,
+      "success": 17
+    },
+    {
+      "n": 16,
+      "seen": 9,
+      "held": 7,
+      "processed": 5,
+      "placed": 3,
+      "premature": 2,
+      "premature_target": 2,
+      "stop": 5,
+      "first_walk": 7,
+      "success": 3
+    },
+    {
+      "n": 16,
+      "seen": 8,
+      "held": 8,
+      "processed": 3,
+      "placed": 3,
+      "premature": 4,
+      "premature_target": 3,
+      "stop": 5,
+      "first_walk": 6,
+      "success": 3
+    },
+    {
+      "n": 16,
+      "seen": 5,
+      "held": 4,
+      "processed": 0,
+      "placed": 0,
+      "premature": 2,
+      "premature_target": 2,
+      "stop": 1,
+      "first_walk": 3,
+      "success": 0
+    }
+  ],
+  "U": [
+    {
+      "n": 32,
+      "seen": 21,
+      "held": 21,
+      "processed": 0,
+      "placed": 18,
+      "premature": 0,
+      "premature_target": 0,
+      "stop": 2,
+      "first_walk": 20,
+      "success": 18
+    },
+    {
+      "n": 16,
+      "seen": 5,
+      "held": 5,
+      "processed": 4,
+      "placed": 1,
+      "premature": 1,
+      "premature_target": 1,
+      "stop": 4,
+      "first_walk": 5,
+      "success": 1
+    },
+    {
+      "n": 16,
+      "seen": 9,
+      "held": 9,
+      "processed": 4,
+      "placed": 4,
+      "premature": 5,
+      "premature_target": 3,
+      "stop": 2,
+      "first_walk": 7,
+      "success": 4
+    },
+    {
+      "n": 16,
+      "seen": 4,
+      "held": 2,
+      "processed": 1,
+      "placed": 1,
+      "premature": 0,
+      "premature_target": 0,
+      "stop": 2,
+      "first_walk": 1,
+      "success": 1
+    }
+  ],
+  "B": [
+    {
+      "n": 32,
+      "seen": 15,
+      "held": 15,
+      "processed": 0,
+      "placed": 14,
+      "premature": 0,
+      "premature_target": 0,
+      "stop": 0,
+      "first_walk": 15,
+      "success": 14
+    },
+    {
+      "n": 16,
+      "seen": 5,
+      "held": 4,
+      "processed": 4,
+      "placed": 1,
+      "premature": 0,
+      "premature_target": 0,
+      "stop": 4,
+      "first_walk": 4,
+      "success": 1
+    },
+    {
+      "n": 16,
+      "seen": 8,
+      "held": 8,
+      "processed": 5,
+      "placed": 5,
+      "premature": 3,
+      "premature_target": 2,
+      "stop": 5,
+      "first_walk": 6,
+      "success": 5
+    },
+    {
+      "n": 16,
+      "seen": 1,
+      "held": 1,
+      "processed": 1,
+      "placed": 1,
+      "premature": 0,
+      "premature_target": 0,
+      "stop": 0,
+      "first_walk": 1,
+      "success": 1
+    }
+  ]
+}
