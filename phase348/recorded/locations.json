@@ -1,0 +1,696 @@
+{
+  "previous": {
+    "n4": {
+      "items": {
+        "1": {
+          "n": 8,
+          "taken": 1,
+          "wrong": 0,
+          "wrong_local": 0,
+          "wrong_put_first": 0,
+          "censored": 2,
+          "capped": 6,
+          "right": 0,
+          "source": 0,
+          "local": 0,
+          "other": 0,
+          "different": 0
+        },
+        "2": {
+          "n": 8,
+          "taken": 8,
+          "wrong": 0,
+          "wrong_local": 0,
+          "wrong_put_first": 0,
+          "censored": 0,
+          "capped": 2,
+          "right": 6,
+          "source": 0,
+          "local": 0,
+          "other": 0,
+          "different": 0
+        },
+        "4": {
+          "n": 8,
+          "taken": 7,
+          "wrong": 0,
+          "wrong_local": 0,
+          "wrong_put_first": 0,
+          "censored": 1,
+          "capped": 4,
+          "right": 3,
+          "source": 0,
+          "local": 0,
+          "other": 0,
+          "different": 0
+        },
+        "6": {
+          "n": 8,
+          "taken": 0,
+          "wrong": 0,
+          "wrong_local": 0,
+          "wrong_put_first": 0,
+          "censored": 1,
+          "capped": 7,
+          "right": 0,
+          "source": 0,
+          "local": 0,
+          "other": 0,
+          "different": 0
+        }
+      },
+      "total": {
+        "n": 32,
+        "taken": 16,
+        "wrong": 0,
+        "wrong_local": 0,
+        "wrong_put_first": 0,
+        "censored": 4,
+        "capped": 19,
+        "right": 9,
+        "source": 0,
+        "local": 0,
+        "other": 0,
+        "different": 0
+      }
+    },
+    "I": {
+      "items": {
+        "1": {
+          "n": 8,
+          "taken": 7,
+          "wrong": 1,
+          "wrong_local": 1,
+          "wrong_put_first": 0,
+          "censored": 2,
+          "capped": 2,
+          "right": 3,
+          "source": 0,
+          "local": 1,
+          "other": 0,
+          "different": 0
+        },
+        "2": {
+          "n": 8,
+          "taken": 8,
+          "wrong": 4,
+          "wrong_local": 0,
+          "wrong_put_first": 1,
+          "censored": 2,
+          "capped": 0,
+          "right": 2,
+          "source": 4,
+          "local": 0,
+          "other": 0,
+          "different": 0
+        },
+        "4": {
+          "n": 8,
+          "taken": 8,
+          "wrong": 6,
+          "wrong_local": 5,
+          "wrong_put_first": 0,
+          "censored": 1,
+          "capped": 0,
+          "right": 1,
+          "source": 4,
+          "local": 1,
+          "other": 0,
+          "different": 1
+        },
+        "6": {
+          "n": 8,
+          "taken": 1,
+          "wrong": 0,
+          "wrong_local": 0,
+          "wrong_put_first": 0,
+          "censored": 0,
+          "capped": 8,
+          "right": 0,
+          "source": 0,
+          "local": 0,
+          "other": 0,
+          "different": 0
+        }
+      },
+      "total": {
+        "n": 32,
+        "taken": 24,
+        "wrong": 11,
+        "wrong_local": 6,
+        "wrong_put_first": 1,
+        "censored": 5,
+        "capped": 10,
+        "right": 6,
+        "source": 8,
+        "local": 2,
+        "other": 0,
+        "different": 1
+      }
+    }
+  },
+  "online": {
+    "R": {
+      "items": {
+        "1": {
+          "n": 16,
+          "taken": 3,
+          "wrong": 0,
+          "wrong_local": 0,
+          "wrong_put_first": 0,
+          "censored": 5,
+          "capped": 10,
+          "right": 1,
+          "source": 0,
+          "local": 0,
+          "other": 0,
+          "different": 0
+        },
+        "2": {
+          "n": 16,
+          "taken": 16,
+          "wrong": 0,
+          "wrong_local": 0,
+          "wrong_put_first": 0,
+          "censored": 0,
+          "capped": 7,
+          "right": 9,
+          "source": 0,
+          "local": 0,
+          "other": 0,
+          "different": 0
+        },
+        "4": {
+          "n": 16,
+          "taken": 16,
+          "wrong": 0,
+          "wrong_local": 0,
+          "wrong_put_first": 0,
+          "censored": 3,
+          "capped": 5,
+          "right": 8,
+          "source": 0,
+          "local": 0,
+          "other": 0,
+          "different": 0
+        },
+        "6": {
+          "n": 16,
+          "taken": 0,
+          "wrong": 0,
+          "wrong_local": 0,
+          "wrong_put_first": 0,
+          "censored": 1,
+          "capped": 15,
+          "right": 0,
+          "source": 0,
+          "local": 0,
+          "other": 0,
+          "different": 0
+        }
+      },
+      "total": {
+        "n": 64,
+        "taken": 35,
+        "wrong": 0,
+        "wrong_local": 0,
+        "wrong_put_first": 0,
+        "censored": 9,
+        "capped": 37,
+        "right": 18,
+        "source": 0,
+        "local": 0,
+        "other": 0,
+        "different": 0
+      }
+    },
+    "C": {
+      "items": {
+        "1": {
+          "n": 16,
+          "taken": 3,
+          "wrong": 0,
+          "wrong_local": 0,
+          "wrong_put_first": 0,
+          "censored": 4,
+          "capped": 12,
+          "right": 0,
+          "source": 0,
+          "local": 0,
+          "other": 0,
+          "different": 0
+        },
+        "2": {
+          "n": 16,
+          "taken": 16,
+          "wrong": 0,
+          "wrong_local": 0,
+          "wrong_put_first": 0,
+          "censored": 0,
+          "capped": 6,
+          "right": 10,
+          "source": 0,
+          "local": 0,
+          "other": 0,
+          "different": 0
+        },
+        "4": {
+          "n": 16,
+          "taken": 16,
+          "wrong": 1,
+          "wrong_local": 1,
+          "wrong_put_first": 0,
+          "censored": 3,
+          "capped": 3,
+          "right": 9,
+          "source": 0,
+          "local": 1,
+          "other": 0,
+          "different": 0
+        },
+        "6": {
+          "n": 16,
+          "taken": 0,
+          "wrong": 0,
+          "wrong_local": 0,
+          "wrong_put_first": 0,
+          "censored": 0,
+          "capped": 16,
+          "right": 0,
+          "source": 0,
+          "local": 0,
+          "other": 0,
+          "different": 0
+        }
+      },
+      "total": {
+        "n": 64,
+        "taken": 35,
+        "wrong": 1,
+        "wrong_local": 1,
+        "wrong_put_first": 0,
+        "censored": 7,
+        "capped": 37,
+        "right": 19,
+        "source": 0,
+        "local": 1,
+        "other": 0,
+        "different": 0
+      }
+    },
+    "I": {
+      "items": {
+        "1": {
+          "n": 16,
+          "taken": 15,
+          "wrong": 5,
+          "wrong_local": 4,
+          "wrong_put_first": 1,
+          "censored": 5,
+          "capped": 4,
+          "right": 2,
+          "source": 3,
+          "local": 1,
+          "other": 0,
+          "different": 1
+        },
+        "2": {
+          "n": 16,
+          "taken": 16,
+          "wrong": 6,
+          "wrong_local": 3,
+          "wrong_put_first": 1,
+          "censored": 7,
+          "capped": 0,
+          "right": 3,
+          "source": 3,
+          "local": 3,
+          "other": 0,
+          "different": 0
+        },
+        "4": {
+          "n": 16,
+          "taken": 16,
+          "wrong": 12,
+          "wrong_local": 12,
+          "wrong_put_first": 3,
+          "censored": 1,
+          "capped": 2,
+          "right": 1,
+          "source": 12,
+          "local": 0,
+          "other": 0,
+          "different": 0
+        },
+        "6": {
+          "n": 16,
+          "taken": 2,
+          "wrong": 1,
+          "wrong_local": 0,
+          "wrong_put_first": 0,
+          "censored": 0,
+          "capped": 15,
+          "right": 0,
+          "source": 0,
+          "local": 0,
+          "other": 1,
+          "different": 0
+        }
+      },
+      "total": {
+        "n": 64,
+        "taken": 49,
+        "wrong": 24,
+        "wrong_local": 19,
+        "wrong_put_first": 5,
+        "censored": 13,
+        "capped": 21,
+        "right": 6,
+        "source": 18,
+        "local": 4,
+        "other": 1,
+        "different": 1
+      }
+    }
+  },
+  "current": {
+    "n4": {
+      "items": {
+        "1": {
+          "n": 8,
+          "taken": 1,
+          "wrong": 0,
+          "wrong_local": 0,
+          "wrong_put_first": 0,
+          "censored": 0,
+          "capped": 8,
+          "right": 0,
+          "source": 0,
+          "local": 0,
+          "other": 0,
+          "different": 0
+        },
+        "2": {
+          "n": 8,
+          "taken": 8,
+          "wrong": 0,
+          "wrong_local": 0,
+          "wrong_put_first": 0,
+          "censored": 0,
+          "capped": 2,
+          "right": 6,
+          "source": 0,
+          "local": 0,
+          "other": 0,
+          "different": 0
+        },
+        "4": {
+          "n": 8,
+          "taken": 8,
+          "wrong": 0,
+          "wrong_local": 0,
+          "wrong_put_first": 0,
+          "censored": 2,
+          "capped": 1,
+          "right": 5,
+          "source": 0,
+          "local": 0,
+          "other": 0,
+          "different": 0
+        },
+        "6": {
+          "n": 8,
+          "taken": 0,
+          "wrong": 0,
+          "wrong_local": 0,
+          "wrong_put_first": 0,
+          "censored": 0,
+          "capped": 8,
+          "right": 0,
+          "source": 0,
+          "local": 0,
+          "other": 0,
+          "different": 0
+        }
+      },
+      "total": {
+        "n": 32,
+        "taken": 17,
+        "wrong": 0,
+        "wrong_local": 0,
+        "wrong_put_first": 0,
+        "censored": 2,
+        "capped": 19,
+        "right": 11,
+        "source": 0,
+        "local": 0,
+        "other": 0,
+        "different": 0
+      }
+    },
+    "I": {
+      "items": {
+        "1": {
+          "n": 8,
+          "taken": 8,
+          "wrong": 3,
+          "wrong_local": 3,
+          "wrong_put_first": 0,
+          "censored": 2,
+          "capped": 2,
+          "right": 1,
+          "source": 1,
+          "local": 2,
+          "other": 0,
+          "different": 0
+        },
+        "2": {
+          "n": 8,
+          "taken": 8,
+          "wrong": 5,
+          "wrong_local": 2,
+          "wrong_put_first": 2,
+          "censored": 1,
+          "capped": 0,
+          "right": 2,
+          "source": 3,
+          "local": 2,
+          "other": 0,
+          "different": 0
+        },
+        "4": {
+          "n": 8,
+          "taken": 8,
+          "wrong": 3,
+          "wrong_local": 2,
+          "wrong_put_first": 0,
+          "censored": 3,
+          "capped": 1,
+          "right": 1,
+          "source": 2,
+          "local": 0,
+          "other": 0,
+          "different": 1
+        },
+        "6": {
+          "n": 8,
+          "taken": 2,
+          "wrong": 0,
+          "wrong_local": 0,
+          "wrong_put_first": 0,
+          "censored": 1,
+          "capped": 7,
+          "right": 0,
+          "source": 0,
+          "local": 0,
+          "other": 0,
+          "different": 0
+        }
+      },
+      "total": {
+        "n": 32,
+        "taken": 26,
+        "wrong": 11,
+        "wrong_local": 7,
+        "wrong_put_first": 2,
+        "censored": 7,
+        "capped": 10,
+        "right": 4,
+        "source": 6,
+        "local": 4,
+        "other": 0,
+        "different": 1
+      }
+    },
+    "J": {
+      "items": {
+        "1": {
+          "n": 8,
+          "taken": 2,
+          "wrong": 1,
+          "wrong_local": 0,
+          "wrong_put_first": 0,
+          "censored": 0,
+          "capped": 7,
+          "right": 0,
+          "source": 0,
+          "local": 0,
+          "other": 0,
+          "different": 1
+        },
+        "2": {
+          "n": 8,
+          "taken": 8,
+          "wrong": 0,
+          "wrong_local": 0,
+          "wrong_put_first": 0,
+          "censored": 0,
+          "capped": 0,
+          "right": 8,
+          "source": 0,
+          "local": 0,
+          "other": 0,
+          "different": 0
+        },
+        "4": {
+          "n": 8,
+          "taken": 5,
+          "wrong": 0,
+          "wrong_local": 0,
+          "wrong_put_first": 0,
+          "censored": 0,
+          "capped": 4,
+          "right": 4,
+          "source": 0,
+          "local": 0,
+          "other": 0,
+          "different": 0
+        },
+        "6": {
+          "n": 8,
+          "taken": 0,
+          "wrong": 0,
+          "wrong_local": 0,
+          "wrong_put_first": 0,
+          "censored": 0,
+          "capped": 8,
+          "right": 0,
+          "source": 0,
+          "local": 0,
+          "other": 0,
+          "different": 0
+        }
+      },
+      "total": {
+        "n": 32,
+        "taken": 15,
+        "wrong": 1,
+        "wrong_local": 0,
+        "wrong_put_first": 0,
+        "censored": 0,
+        "capped": 19,
+        "right": 12,
+        "source": 0,
+        "local": 0,
+        "other": 0,
+        "different": 1
+      }
+    },
+    "G": {
+      "items": {
+        "1": {
+          "n": 8,
+          "taken": 2,
+          "wrong": 0,
+          "wrong_local": 0,
+          "wrong_put_first": 0,
+          "censored": 1,
+          "capped": 7,
+          "right": 0,
+          "source": 0,
+          "local": 0,
+          "other": 0,
+          "different": 0
+        },
+        "2": {
+          "n": 8,
+          "taken": 7,
+          "wrong": 0,
+          "wrong_local": 0,
+          "wrong_put_first": 0,
+          "censored": 1,
+          "capped": 0,
+          "right": 7,
+          "source": 0,
+          "local": 0,
+          "other": 0,
+          "different": 0
+        },
+        "4": {
+          "n": 8,
+          "taken": 4,
+          "wrong": 0,
+          "wrong_local": 0,
+          "wrong_put_first": 0,
+          "censored": 3,
+          "capped": 4,
+          "right": 1,
+          "source": 0,
+          "local": 0,
+          "other": 0,
+          "different": 0
+        },
+        "6": {
+          "n": 8,
+          "taken": 0,
+          "wrong": 0,
+          "wrong_local": 0,
+          "wrong_put_first": 0,
+          "censored": 0,
+          "capped": 8,
+          "right": 0,
+          "source": 0,
+          "local": 0,
+          "other": 0,
+          "different": 0
+        }
+      },
+      "total": {
+        "n": 32,
+        "taken": 13,
+        "wrong": 0,
+        "wrong_local": 0,
+        "wrong_put_first": 0,
+        "censored": 5,
+        "capped": 19,
+        "right": 8,
+        "source": 0,
+        "local": 0,
+        "other": 0,
+        "different": 0
+      }
+    }
+  },
+  "coverage": {
+    "1": {
+      "direct": false,
+      "alternate": false,
+      "pairs": 0
+    },
+    "2": {
+      "direct": false,
+      "alternate": true,
+      "pairs": 10
+    },
+    "4": {
+      "direct": false,
+      "alternate": true,
+      "pairs": 10
+    },
+    "6": {
+      "direct": false,
+      "alternate": false,
+      "pairs": 0
+    }
+  }
+}
